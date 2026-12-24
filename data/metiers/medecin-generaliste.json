@@ -1,0 +1,47 @@
+{
+  "id": "medecin-generaliste",
+  "nom": "Médecin généraliste",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": false,
+  "resume": "Écouter, examiner et soigner des patients de tous les âges.",
+  "quotidien": [
+    "Recevoir des patients, de l'enfant à la personne âgée",
+    "Examiner, poser un diagnostic et prescrire un traitement",
+    "Orienter vers un spécialiste si besoin",
+    "Faire de la prévention : bilans, dépistages, vaccins"
+  ],
+  "qualites": [
+    "Sens de l'écoute",
+    "Sang-froid",
+    "Endurance"
+  ],
+  "bon_a_savoir": "Les journées sont longues, avec parfois des gardes la nuit ou le week-end.",
+  "etudes": {
+    "valeur": "Doctorat en médecine, en 7 ans.",
+    "annee": null,
+    "sources": [
+      "formation"
+    ]
+  },
+  "sources": [
+    {
+      "id": "onisep",
+      "titre": "Onisep (France) : médecin généraliste",
+      "url": "https://www.onisep.fr/ressources/univers-metier/metiers/medecin-generaliste",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "formation",
+      "titre": "FMP Rabat : formation au diplôme de docteur en médecine (PDF)",
+      "url": "https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,76 @@
+{
+  "id": "concours-isic",
+  "nom": "Concours d'accès à la licence de l'ISIC",
+  "ecoles": [
+    "isic-rabat"
+  ],
+  "lien_officiel": "https://preinscription.isic.ma",
+  "epreuves": {
+    "valeur": [
+      "Écrit : connaissances et culture générale",
+      "Oral : entretien devant des professeurs de l'ISIC"
+    ],
+    "annee": "2026-2027",
+    "sources": [
+      "avis"
+    ]
+  },
+  "modalites": {
+    "valeur": "Présélection sur les notes du bac, puis écrit et oral, en arabe, en français ou en anglais.",
+    "annee": "2026-2027",
+    "sources": [
+      "avis"
+    ]
+  },
+  "sessions": [
+    {
+      "annee": "2026",
+      "etapes": [
+        {
+          "type": "inscription",
+          "debut": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          },
+          "fin": {
+            "valeur": "2026-06-18",
+            "annee": "2026-2027",
+            "sources": [
+              "avis"
+            ]
+          }
+        },
+        {
+          "type": "écrit",
+          "debut": {
+            "valeur": "2026-07-12",
+            "annee": "2026-2027",
+            "sources": [
+              "avis"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-07-12",
+            "annee": "2026-2027",
+            "sources": [
+              "avis"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "avis",
+      "titre": "ISIC : avis des concours d'accès 2026-2027 (PDF)",
+      "url": "https://isic.ac.ma/wp-content/uploads/2026/05/Avis-concours-dacces-les-3-cycles-de-formation_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

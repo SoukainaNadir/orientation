@@ -1,0 +1,46 @@
+{
+  "id": "concours-medecine",
+  "nom": "Concours commun médecine, pharmacie et médecine dentaire",
+  "ecoles": [
+    "fmp-rabat"
+  ],
+  "lien_officiel": "https://www.cursussup.gov.ma/",
+  "epreuves": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "modalites": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "La presse a publié des informations pour 2026. Elles restent à confirmer sur une page officielle."
+  },
+  "sessions": [],
+  "sources": [
+    {
+      "id": "annonce",
+      "titre": "FMP Rabat : annonce du concours d'accès 2026-2027",
+      "url": "https://fmp.um5.ac.ma/node/annoncecoucours20262026",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "ministere",
+      "titre": "Ministère : concours commun de médecine, médecine dentaire et pharmacie",
+      "url": "https://www.enssup.gov.ma/en/concours-commun-d-acces-aux-formations-de-medecine-medecine-dentaire-et-pharmacie",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "presse",
+      "titre": "Le Matin : concours de médecine 2026",
+      "url": "https://lematin.ma/enseignement/concours-medecine-2026-plus-de-7000-places-ouvertes-au-maroc/351395",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

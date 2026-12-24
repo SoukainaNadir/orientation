@@ -1,0 +1,114 @@
+// Contrôle les fiches de data/, les assemble pour l'application et liste les liens à vérifier.
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { z } from 'zod';
+import * as s from '../src/modele/schemas.ts';
+
+const erreurs: string[] = [];
+
+function lire<T extends z.ZodType>(chemin: string, schema: T): z.infer<T> | undefined {
+  let brut: unknown;
+  try {
+    brut = JSON.parse(readFileSync(chemin, 'utf8'));
+  } catch (e) {
+    erreurs.push(`${chemin} : JSON illisible (${(e as Error).message})`);
+    return undefined;
+  }
+  const resultat = schema.safeParse(brut);
+  if (resultat.success) return resultat.data;
+  for (const i of resultat.error.issues) erreurs.push(`${chemin} : ${i.path.join('.') || 'fiche'} : ${i.message}`);
+  return undefined;
+}
+
+function lireDossier<T extends z.ZodType<{ id: string; nom: string; image: { fichier: string } | null }>>(nom: string, schema: T) {
+  const fiches: z.infer<T>[] = [];
+  for (const fichier of readdirSync(`data/${nom}`).filter((f) => f.endsWith('.json')).sort()) {
+    const chemin = `data/${nom}/${fichier}`;
+    const fiche = lire(chemin, schema);
+    if (!fiche) continue;
+    if (`${fiche.id}.json` !== fichier) erreurs.push(`${chemin} : l'id « ${fiche.id} » doit être le nom du fichier`);
+    if (fiche.image && !existsSync(`public/images/${fiche.image.fichier}`))
+      erreurs.push(`${chemin} : image absente de public/images : ${fiche.image.fichier}`);
+    fiches.push(fiche);
+  }
+  return fiches.sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
+}
+
+const domaines = lireDossier('domaines', s.domaine);
+const metiers = lireDossier('metiers', s.metier);
+const ecoles = lireDossier('ecoles', s.ecole);
+const concours = lireDossier('concours', s.concours);
+const types = lire('data/types-etablissement.json', z.array(s.typeEtablissement)) ?? [];
+const villes = lire('data/villes.json', z.array(s.ville)) ?? [];
+const checklist = lire('data/checklist.json', s.checklist);
+
+function relier(origine: string, champ: string, ids: string[], cibles: { id: string }[]) {
+  for (const id of ids) if (!cibles.some((c) => c.id === id)) erreurs.push(`${origine} : ${champ} inconnu : ${id}`);
+}
+for (const m of metiers) relier(`métier ${m.id}`, 'domaine', m.domaines, domaines);
+for (const e of ecoles) {
+  relier(`école ${e.id}`, 'domaine', e.domaines, domaines);
+  relier(`école ${e.id}`, 'type', [e.type], types);
+  relier(`école ${e.id}`, 'ville', [e.ville], villes);
+  relier(`école ${e.id}`, 'métier', e.formations.flatMap((f) => f.metiers), metiers);
+}
+for (const c of concours) relier(`concours ${c.id}`, 'école', c.ecoles, ecoles);
+
+if (checklist) {
+  const ids = checklist.groupes.flatMap((g) => g.elements.map((e) => e.id));
+  if (new Set(ids).size !== ids.length) erreurs.push('data/checklist.json : deux éléments portent le même id');
+  for (const e of checklist.groupes.flatMap((g) => g.elements))
+    relier(`checklist ${e.id}`, 'source', e.sources, checklist.sources);
+}
+
+if (erreurs.length > 0 || !checklist) {
+  console.error(`${erreurs.length} erreur(s) dans les fiches :\n- ${erreurs.join('\n- ')}`);
+  process.exit(1);
+}
+
+const catalogue: s.Catalogue = { domaines, metiers, ecoles, concours, types, villes, checklist };
+mkdirSync('src/genere', { recursive: true });
+// Espaces insécables avant « : ; ? ! » et dans les guillemets, pour éviter une ponctuation seule en début de ligne.
+const texte = JSON.stringify(catalogue).replace(/ (?=[:;?!»])|(?<=«) /g, '\u00a0');
+writeFileSync('src/genere/catalogue.json', texte);
+
+// --- LIENS_A_VERIFIER.md
+
+function valeursPour(noeud: unknown, idSource: string, chemin: string[] = []): string[] {
+  if (!noeud || typeof noeud !== 'object') return [];
+  if ('valeur' in noeud) {
+    const { valeur, sources } = noeud as s.Info<unknown>;
+    if (valeur === null || !sources.includes(idSource)) return [];
+    const texte = Array.isArray(valeur) ? valeur.join(', ') : typeof valeur === 'object' ? JSON.stringify(valeur) : String(valeur);
+    const nom = chemin.filter((c) => !/^\d+$/.test(c)).join(' / ').replaceAll('_', ' ');
+    return [`${nom} : ${texte}`];
+  }
+  return Object.entries(noeud).flatMap(([cle, v]) => valeursPour(v, idSource, [...chemin, cle]));
+}
+
+const sections: string[] = [];
+for (const [titre, fiches] of [
+  ['Écoles', ecoles],
+  ['Concours', concours],
+  ['Métiers', metiers],
+  ['Domaines', domaines],
+  ['Checklist', [{ nom: 'Documents à préparer', ...checklist }]],
+] as const) {
+  const restantes = fiches.filter((f) => f.statut_verification === 'à vérifier');
+  if (restantes.length === 0) continue;
+  sections.push(`## ${titre}\n`);
+  for (const f of restantes) {
+    sections.push(`### ${f.nom}\n`);
+    for (const src of f.sources) {
+      const marques = [!src.officielle && 'non officiel', !src.consulte_le && 'page pas encore ouverte'].filter(Boolean);
+      sections.push(`- [ ] [${src.titre}](${src.url})${marques.length ? ` (${marques.join(', ')})` : ''}`);
+      for (const v of valeursPour(f, src.id)) sections.push(`  - ${v}`);
+    }
+    sections.push('');
+  }
+}
+writeFileSync(
+  'LIENS_A_VERIFIER.md',
+  `# Liens à vérifier\n\nFichier généré par \`npm run catalogue\` : ne pas le modifier à la main.\nSous chaque lien figurent les informations à contrôler sur la page.\n\n${sections.join('\n').trim() || 'Toutes les fiches sont vérifiées.'}\n`,
+);
+
+console.log(`${domaines.length} domaines, ${metiers.length} métiers, ${ecoles.length} écoles, ${concours.length} concours : fiches valides.`);

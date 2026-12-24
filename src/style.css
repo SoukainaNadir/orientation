@@ -1,0 +1,47 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Figtree';
+  src: url('@fontsource-variable/figtree/files/figtree-latin-wght-normal.woff2') format('woff2');
+  font-weight: 300 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: 'Figtree', system-ui, sans-serif;
+  --font-titre: 'Bricolage Grotesque', 'Figtree', system-ui, sans-serif;
+  --color-fond: #f6f7fc;
+  --color-encre: #1d2145;
+  --color-doux: #565b7d;
+  --color-trait: #dfe2f0;
+  --color-majorelle: #3338a8;
+  --color-majorelle-clair: #e9eafa;
+  --color-safran: #f4b942;
+  --color-safran-clair: #fdf1d7;
+  --color-safran-fonce: #7a4b00;
+  --color-menthe: #17694f;
+  --color-menthe-clair: #def3ea;
+}
+
+@layer base {
+  body {
+    background: var(--color-fond);
+    color: var(--color-encre);
+    -webkit-tap-highlight-color: transparent;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-titre);
+    text-wrap: balance;
+  }
+  button, summary, label, select { cursor: pointer; }
+  :focus-visible {
+    outline: 3px solid var(--color-safran);
+    outline-offset: 2px;
+  }
+}

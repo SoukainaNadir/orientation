@@ -1,0 +1,121 @@
+{
+  "id": "fmp-rabat",
+  "nom": "Faculté de médecine et de pharmacie de Rabat",
+  "sigle": "FMP Rabat",
+  "type": "fmp",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "sante"
+  ],
+  "presentation": "Une faculté publique de l'Université Mohammed V. On y apprend d'abord les sciences de base (anatomie, biochimie, physiologie), puis la médecine à l'hôpital, avec des stages de plus en plus longs.",
+  "pour_qui": "Pour toi si tu aimes la biologie, le contact humain et que des études longues ne te font pas peur.",
+  "lien_officiel": "https://fmp.um5.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Un concours est annoncé par la faculté, mais la page officielle n'a pas pu être lue."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "formation"
+      ],
+      "note": "Déduit de « Sciences expérimentales », qui regroupe la filière Sciences Physiques."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat Sciences expérimentales, Sciences mathématiques, Sciences agronomiques ou équivalent, dans la limite des places disponibles.",
+      "annee": null,
+      "sources": [
+        "formation"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Un seuil a été annoncé dans la presse pour 2026-2027. La note officielle reste à trouver."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Médecine générale",
+      "diplome": {
+        "valeur": "Docteur en médecine",
+        "annee": null,
+        "sources": [
+          "formation"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 7,
+        "annee": null,
+        "sources": [
+          "formation"
+        ]
+      },
+      "metiers": [
+        "medecin-generaliste"
+      ],
+      "debouches": "Exercer comme médecin généraliste, ou se présenter ensuite aux concours pour se spécialiser."
+    },
+    {
+      "nom": "Pharmacie",
+      "diplome": {
+        "valeur": "Doctorat en pharmacie",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [],
+      "debouches": "Pharmacie, laboratoires et industrie du médicament."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "formation",
+      "titre": "FMP Rabat : formation au diplôme de docteur en médecine (PDF)",
+      "url": "https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "annonce",
+      "titre": "FMP Rabat : annonce du concours d'accès 2026-2027",
+      "url": "https://fmp.um5.ac.ma/node/annoncecoucours20262026",
+      "officielle": true,
+      "consulte_le": null
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

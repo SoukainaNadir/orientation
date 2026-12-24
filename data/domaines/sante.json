@@ -1,0 +1,33 @@
+{
+  "id": "sante",
+  "nom": "Santé",
+  "icone": "stethoscope",
+  "couleur": "#1c7c86",
+  "resume": "Prévenir, soigner et accompagner les personnes.",
+  "etudes": "Le corps humain, la biologie, la chimie, puis des stages auprès des patients.",
+  "matieres_utiles": [
+    "SVT",
+    "Physique-chimie",
+    "Mathématiques"
+  ],
+  "idee_recue": "La santé ne se limite pas au métier de médecin : pharmacie, soins, analyses et rééducation en font partie.",
+  "image": null,
+  "sources": [
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "onisep-secteurs",
+      "titre": "Onisep (France) : panorama des secteurs professionnels",
+      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ensa",
+    "nom": "ENSA",
+    "nom_complet": "École nationale des sciences appliquées",
+    "couleur": "#2f5fb3"
+  },
+  {
+    "id": "fmp",
+    "nom": "FMP",
+    "nom_complet": "Faculté de médecine et de pharmacie",
+    "couleur": "#1c7c86"
+  },
+  {
+    "id": "encg",
+    "nom": "ENCG",
+    "nom_complet": "École nationale de commerce et de gestion",
+    "couleur": "#b0472f"
+  },
+  {
+    "id": "ena",
+    "nom": "ENA",
+    "nom_complet": "École nationale d'architecture",
+    "couleur": "#a3552b"
+  },
+  {
+    "id": "institut-specialise",
+    "nom": "Institut",
+    "nom_complet": "Institut spécialisé",
+    "couleur": "#5b4a8a"
+  }
+]

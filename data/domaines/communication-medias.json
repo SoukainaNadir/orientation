@@ -1,0 +1,33 @@
+{
+  "id": "communication-medias",
+  "nom": "Communication et médias",
+  "icone": "megaphone",
+  "couleur": "#b0472f",
+  "resume": "Informer, raconter et faire passer un message.",
+  "etudes": "L'écriture, l'actualité, l'image, le son, le web et les langues.",
+  "matieres_utiles": [
+    "Français",
+    "Arabe",
+    "Anglais"
+  ],
+  "idee_recue": "On ne passe pas forcément à la télévision : beaucoup de métiers se font en coulisses.",
+  "image": null,
+  "sources": [
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "onisep-secteurs",
+      "titre": "Onisep (France) : panorama des secteurs professionnels",
+      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

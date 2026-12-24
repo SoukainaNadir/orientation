@@ -1,0 +1,47 @@
+{
+  "id": "architecte",
+  "nom": "Architecte",
+  "domaines": [
+    "architecture"
+  ],
+  "moins_connu": false,
+  "resume": "Concevoir des bâtiments et suivre leur construction.",
+  "quotidien": [
+    "Étudier la demande d'un client et la faisabilité du projet",
+    "Dessiner les plans sur ordinateur",
+    "Préparer les demandes de permis de construire",
+    "Suivre le chantier jusqu'à la livraison"
+  ],
+  "qualites": [
+    "Créativité",
+    "Organisation",
+    "Pédagogie"
+  ],
+  "bon_a_savoir": "Les projets changent souvent en cours de route, et on se déplace beaucoup.",
+  "etudes": {
+    "valeur": "Diplôme d'architecte, en 6 ans.",
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ]
+  },
+  "sources": [
+    {
+      "id": "onisep",
+      "titre": "Onisep (France) : architecte",
+      "url": "https://www.onisep.fr/ressources/univers-metier/metiers/architecte",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

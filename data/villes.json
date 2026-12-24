@@ -1,0 +1,17 @@
+[
+  {
+    "id": "casablanca",
+    "nom": "Casablanca",
+    "region": "Casablanca-Settat"
+  },
+  {
+    "id": "marrakech",
+    "nom": "Marrakech",
+    "region": "Marrakech-Safi"
+  },
+  {
+    "id": "rabat",
+    "nom": "Rabat",
+    "region": "Rabat-Salé-Kénitra"
+  }
+]

@@ -1,0 +1,142 @@
+{
+  "id": "iav-hassan-2",
+  "nom": "Institut agronomique et vétérinaire Hassan II",
+  "sigle": "IAV Hassan II",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "agronomie-veterinaire"
+  ],
+  "presentation": "Un institut public installé à Rabat, avec un second campus près d'Agadir. Tout commence par une année préparatoire, l'APESA, avant de se diriger vers l'agronomie ou la médecine vétérinaire.",
+  "pour_qui": "Pour toi si tu aimes la biologie, les animaux ou la nature, et que le travail de terrain te plaît.",
+  "lien_officiel": "https://iav.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "concours-2026"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Une copie de l'avis 2026 est à contrôler sur le site officiel."
+    },
+    "conditions": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Une copie de l'avis 2026 est à contrôler sur le site officiel."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Médecine vétérinaire",
+      "diplome": {
+        "valeur": "Docteur vétérinaire",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": "2025-2026",
+        "sources": [
+          "amci",
+          "brochure-veto"
+        ]
+      },
+      "metiers": [
+        "veterinaire"
+      ],
+      "debouches": "Clinique, élevage, contrôle sanitaire, laboratoires et organismes publics."
+    },
+    {
+      "nom": "Agronomie",
+      "diplome": {
+        "valeur": "Ingénieur agronome",
+        "annee": "2025-2026",
+        "sources": [
+          "amci",
+          "brochure-agro"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": "2025-2026",
+        "sources": [
+          "amci",
+          "brochure-agro"
+        ]
+      },
+      "metiers": [],
+      "debouches": "Conseil agricole, agro-industrie, gestion des ressources naturelles, recherche et enseignement."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "brochure-veto",
+      "titre": "IAV Hassan II : brochure médecine vétérinaire (PDF, 2020)",
+      "url": "https://www.iav.ac.ma/sites/default/files/2020-06/M%C3%A9decine-v%C3%A9t%C3%A9rinaire-Brochure.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "brochure-agro",
+      "titre": "IAV Hassan II : brochure agronomie (PDF, 2020)",
+      "url": "https://www.iav.ac.ma/sites/default/files/2020-06/Brochure%20Agronomie%20%281%29.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "concours-2026",
+      "titre": "IAV Hassan II : concours d'accès à l'APESA 2026-2027",
+      "url": "https://www.iav.ac.ma/index.php/fr/liav-hassan-ii-organise-le-concours-dacces-lapesa-2026-2027",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "avis-officiel",
+      "titre": "IAV Hassan II : avis du concours d'accès à l'APESA 2026-2027",
+      "url": "https://www.iav.ac.ma/fr/concours-dacces-lapesa-2026-2027",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "avis-copie",
+      "titre": "Copie de l'avis APESA 2026 sur un site d'orientation (PDF)",
+      "url": "https://tawjih.info/2026/apesa.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

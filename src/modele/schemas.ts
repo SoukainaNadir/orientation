@@ -1,0 +1,199 @@
+import { z } from 'zod';
+
+const identifiant = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'identifiant en minuscules, chiffres et tirets');
+const jour = z.iso.date();
+const adresse = z.url({ protocol: /^https?$/ });
+
+/** `consulte_le` vaut null quand la page n'a pas encore pu être ouverte. */
+export const source = z.strictObject({
+  id: identifiant,
+  titre: z.string().min(1),
+  url: adresse,
+  officielle: z.boolean(),
+  consulte_le: jour.nullable(),
+});
+
+/** Donnée sensible : `valeur: null` s'affiche « à vérifier ». */
+const info = <T extends z.ZodType>(valeur: T) =>
+  z
+    .strictObject({
+      valeur: valeur.nullable(),
+      annee: z.string().nullable(),
+      sources: z.array(identifiant),
+      note: z.string().optional(),
+    })
+    .refine((i) => {
+      const { valeur: v, sources } = i as unknown as { valeur: unknown; sources: string[] };
+      return v === null || sources.length > 0;
+    }, 'une valeur doit citer au moins une source');
+
+const image = z.strictObject({
+  fichier: z.string(),
+  alt: z.string().min(1),
+  auteur: z.string().min(1),
+  licence: z.string().min(1),
+  url_source: adresse,
+});
+
+const verification = {
+  sources: z.array(source).min(1),
+  statut_verification: z.enum(['à vérifier', 'vérifié']),
+  verifie_le: jour.nullable(),
+};
+
+const commun = { id: identifiant, nom: z.string().min(1), image: image.nullable(), ...verification };
+
+type Verifiable = {
+  sources: z.infer<typeof source>[];
+  statut_verification: string;
+  verifie_le: string | null;
+};
+
+/** Règles communes : sources connues, valeurs officielles, statut cohérent. */
+function controler<T extends z.ZodType<Verifiable>>(schema: T) {
+  return schema.superRefine((fiche, ctx) => {
+    const erreur = (message: string) => ctx.addIssue({ code: 'custom', message });
+    const verifiee = fiche.statut_verification === 'vérifié';
+    if (verifiee !== (fiche.verifie_le !== null)) erreur('« vérifié » et `verifie_le` vont ensemble');
+    if (verifiee && !fiche.sources.some((s) => s.officielle)) erreur('« vérifié » demande une source officielle');
+
+    const parId = new Map(fiche.sources.map((s) => [s.id, s]));
+    if (parId.size !== fiche.sources.length) erreur('deux sources portent le même identifiant');
+
+    const parcourir = (noeud: unknown) => {
+      if (!noeud || typeof noeud !== 'object') return;
+      if ('valeur' in noeud) {
+        const { valeur, sources } = noeud as { valeur: unknown; sources: string[] };
+        const citees = sources.map((id) => parId.get(id));
+        sources.forEach((id, i) => citees[i] || erreur(`source inconnue : ${id}`));
+        if (valeur !== null && !citees.some((s) => s?.officielle && s.consulte_le))
+          erreur(`« ${String(valeur)} » ne repose sur aucune source officielle consultée`);
+        return;
+      }
+      Object.values(noeud).forEach(parcourir);
+    };
+    parcourir(fiche);
+  });
+}
+
+export const domaine = controler(
+  z.strictObject({
+    ...commun,
+    icone: z.string(),
+    couleur: z.string().regex(/^#[0-9a-f]{6}$/),
+    resume: z.string(),
+    etudes: z.string(),
+    matieres_utiles: z.array(z.string()),
+    idee_recue: z.string(),
+  }),
+);
+
+export const metier = controler(
+  z.strictObject({
+    ...commun,
+    domaines: z.array(identifiant).min(1),
+    moins_connu: z.boolean(),
+    resume: z.string(),
+    quotidien: z.array(z.string()).min(1),
+    qualites: z.array(z.string()).min(1),
+    bon_a_savoir: z.string(),
+    etudes: info(z.string()),
+  }),
+);
+
+export const ecole = controler(
+  z.strictObject({
+    ...commun,
+    sigle: z.string().nullable(),
+    type: identifiant,
+    secteur: z.enum(['public', 'privé']),
+    ville: identifiant,
+    domaines: z.array(identifiant).min(1),
+    presentation: z.string(),
+    pour_qui: z.string(),
+    lien_officiel: adresse.nullable(),
+    // Bornes larges autour du Maroc : elles repèrent une latitude et une longitude inversées.
+    coordonnees: info(z.strictObject({ lat: z.number().min(20).max(36.5), lon: z.number().min(-18).max(-0.5) })),
+    acces: z.strictObject({
+      mode: info(z.enum(['concours', 'sélection sur dossier', 'inscription directe'])),
+      bac_sciences_physiques: info(z.enum(['oui', 'non', 'sous conditions'])),
+      conditions: info(z.string()),
+      seuil: info(z.string()),
+    }),
+    formations: z
+      .array(
+        z.strictObject({
+          nom: z.string(),
+          diplome: info(z.string()),
+          duree_annees: info(z.number().positive()),
+          metiers: z.array(identifiant),
+          debouches: z.string(),
+        }),
+      )
+      .min(1),
+    frais: info(z.string()),
+  }),
+);
+
+export const concours = controler(
+  z.strictObject({
+    ...commun,
+    ecoles: z.array(identifiant).min(1),
+    lien_officiel: adresse.nullable(),
+    epreuves: info(z.array(z.string()).min(1)),
+    modalites: info(z.string()),
+    sessions: z.array(
+      z.strictObject({
+        annee: z.string(),
+        etapes: z.array(
+          z.strictObject({
+            type: z.enum(['inscription', 'présélection', 'écrit', 'oral', 'résultats']),
+            debut: info(jour),
+            fin: info(jour),
+          }),
+        ),
+      }),
+    ),
+  }),
+);
+
+export const typeEtablissement = z.strictObject({
+  id: identifiant,
+  nom: z.string(),
+  nom_complet: z.string(),
+  couleur: z.string().regex(/^#[0-9a-f]{6}$/),
+});
+
+export const ville = z.strictObject({ id: identifiant, nom: z.string(), region: z.string() });
+
+export const checklist = controler(
+  z.strictObject({
+    groupes: z.array(
+      z.strictObject({
+        id: identifiant,
+        titre: z.string(),
+        note: z.string().optional(),
+        elements: z.array(z.strictObject({ id: identifiant, texte: z.string(), sources: z.array(identifiant) })),
+      }),
+    ),
+    ...verification,
+  }),
+);
+
+export type Source = z.infer<typeof source>;
+export type Domaine = z.infer<typeof domaine>;
+export type Metier = z.infer<typeof metier>;
+export type Ecole = z.infer<typeof ecole>;
+export type Concours = z.infer<typeof concours>;
+export type Checklist = z.infer<typeof checklist>;
+export type Info<T> = { valeur: T | null; annee: string | null; sources: string[]; note?: string };
+
+export type Catalogue = {
+  domaines: Domaine[];
+  metiers: Metier[];
+  ecoles: Ecole[];
+  concours: Concours[];
+  types: z.infer<typeof typeEtablissement>[];
+  villes: z.infer<typeof ville>[];
+  checklist: Checklist;
+};

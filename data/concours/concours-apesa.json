@@ -1,0 +1,69 @@
+{
+  "id": "concours-apesa",
+  "nom": "Concours d'accès à l'APESA",
+  "ecoles": [
+    "iav-hassan-2"
+  ],
+  "lien_officiel": "https://apesa.iav.ac.ma",
+  "epreuves": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "modalites": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Une copie de l'avis 2026 est à contrôler sur le site officiel."
+  },
+  "sessions": [
+    {
+      "annee": "2026",
+      "etapes": [
+        {
+          "type": "écrit",
+          "debut": {
+            "valeur": "2026-07-19",
+            "annee": "2026-2027",
+            "sources": [
+              "concours-2026"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-07-19",
+            "annee": "2026-2027",
+            "sources": [
+              "concours-2026"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "concours-2026",
+      "titre": "IAV Hassan II : concours d'accès à l'APESA 2026-2027",
+      "url": "https://www.iav.ac.ma/index.php/fr/liav-hassan-ii-organise-le-concours-dacces-lapesa-2026-2027",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "avis-officiel",
+      "titre": "IAV Hassan II : avis du concours d'accès à l'APESA 2026-2027",
+      "url": "https://www.iav.ac.ma/fr/concours-dacces-lapesa-2026-2027",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "avis-copie",
+      "titre": "Copie de l'avis APESA 2026 sur un site d'orientation (PDF)",
+      "url": "https://tawjih.info/2026/apesa.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

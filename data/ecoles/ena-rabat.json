@@ -1,0 +1,112 @@
+{
+  "id": "ena-rabat",
+  "nom": "École nationale d'architecture de Rabat",
+  "sigle": "ENA Rabat",
+  "type": "ena",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "architecture"
+  ],
+  "presentation": "L'école publique qui forme des architectes. On y apprend surtout par le projet, en atelier, avec des cours, des séminaires et trois stages d'un mois : chantier, agence et administration.",
+  "pour_qui": "Pour toi si tu aimes dessiner, observer les lieux et imaginer des espaces, avec une base scientifique.",
+  "lien_officiel": "https://www.enarabat.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "acces"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "acces"
+      ],
+      "note": "Déduit de « baccalauréat scientifique »."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat scientifique, technique ou économique, marocain ou étranger. Présélection sur la moyenne du bac.",
+      "annee": null,
+      "sources": [
+        "acces"
+      ],
+      "note": "Une limite d'âge existe, mais elle diffère selon les documents trouvés : à vérifier."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'architecte",
+      "diplome": {
+        "valeur": "Diplôme d'architecte",
+        "annee": "2025-2026",
+        "sources": [
+          "amci",
+          "cour-comptes"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": "2025-2026",
+        "sources": [
+          "amci",
+          "cour-comptes"
+        ]
+      },
+      "metiers": [
+        "architecte"
+      ],
+      "debouches": "Architecte en agence, en bureau d'études ou dans l'administration."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "acces",
+      "titre": "ENA Rabat : modalités d'accès",
+      "url": "https://www.enarabat.ac.ma/modalite-dacces-modalite-dacces/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "cycle",
+      "titre": "ENA Rabat : présentation du cycle architecte",
+      "url": "https://www.enarabat.ac.ma/presentation-cycle-architecte/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "cour-comptes",
+      "titre": "Cour des comptes : rapport sur l'ENA de Rabat (PDF)",
+      "url": "https://www.courdescomptes.ma/wp-content/uploads/2023/01/31_Ecole-Nationale-dArchitecture-de-Rabat.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

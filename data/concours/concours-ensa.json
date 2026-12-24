@@ -1,0 +1,77 @@
+{
+  "id": "concours-ensa",
+  "nom": "Concours commun des ENSA",
+  "ecoles": [
+    "ensa-marrakech"
+  ],
+  "lien_officiel": "https://www.cursussup.gov.ma/",
+  "epreuves": {
+    "valeur": [
+      "Mathématiques (QCM)",
+      "Physique (QCM)"
+    ],
+    "annee": "2026-2027",
+    "sources": [
+      "consignes"
+    ],
+    "note": "L'intitulé exact de l'épreuve de physique est à contrôler dans le PDF."
+  },
+  "modalites": {
+    "valeur": "Les deux QCM se passent ensemble, en 3 heures. Bonne réponse : +2 points. Mauvaise réponse : -1 point. Sans réponse : 0. Calculatrice interdite.",
+    "annee": "2026-2027",
+    "sources": [
+      "consignes"
+    ]
+  },
+  "sessions": [
+    {
+      "annee": "2026",
+      "etapes": [
+        {
+          "type": "écrit",
+          "debut": {
+            "valeur": "2026-07-22",
+            "annee": "2026-2027",
+            "sources": [
+              "consignes"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-07-22",
+            "annee": "2026-2027",
+            "sources": [
+              "consignes"
+            ]
+          }
+        },
+        {
+          "type": "résultats",
+          "debut": {
+            "valeur": "2026-07-25",
+            "annee": "2026-2027",
+            "sources": [
+              "consignes"
+            ]
+          },
+          "fin": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "consignes",
+      "titre": "ENSA Marrakech : consignes du concours commun 2026-2027 (PDF)",
+      "url": "https://ensa-marrakech.uca.ma/wp-content/uploads/2026/07/Consignes_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,112 @@
+{
+  "id": "encg-casablanca",
+  "nom": "École nationale de commerce et de gestion de Casablanca",
+  "sigle": "ENCG Casablanca",
+  "type": "encg",
+  "secteur": "public",
+  "ville": "casablanca",
+  "domaines": [
+    "commerce-gestion"
+  ],
+  "presentation": "Une école publique de l'Université Hassan II. Les premières années donnent une base commune, puis on choisit une filière Commerce ou Gestion. Trois stages sont prévus, dont un de fin d'études.",
+  "pour_qui": "Pour toi si tu aimes organiser, convaincre ou manier les chiffres, et que l'entreprise t'attire.",
+  "lien_officiel": "https://www.encgcasa.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "avis-tafem"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2019-2020",
+      "sources": [
+        "admission"
+      ],
+      "note": "Déduit de « Sciences expérimentales ». La page de l'école date de 2019-2020."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat Sciences expérimentales, Sciences mathématiques A ou B, filières techniques, économiques ou de gestion, ou bac étranger. Présélection par ordre de mérite.",
+      "annee": "2019-2020",
+      "sources": [
+        "admission"
+      ],
+      "note": "Page ancienne : à confirmer pour la prochaine rentrée."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Le seuil de présélection varie selon la filière du bac."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Diplôme de l'ENCG",
+      "diplome": {
+        "valeur": "Diplôme de l'ENCG (DENCG)",
+        "annee": null,
+        "sources": [
+          "diplome"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": "2025-2026",
+        "sources": [
+          "amci",
+          "diplome"
+        ]
+      },
+      "metiers": [
+        "controleur-de-gestion"
+      ],
+      "debouches": "Postes de cadre en entreprise ou dans l'administration, ou création d'entreprise."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "diplome",
+      "titre": "ENCG Casablanca : diplôme de l'ENCG",
+      "url": "https://www.encgcasa.ma/formation/dipl%C3%B4me-de-lencg/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "admission",
+      "titre": "ENCG Casablanca : admission à l'ENCG",
+      "url": "https://www.encgcasa.ma/etudiant/admission-%C3%A0-lencg/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "avis-tafem",
+      "titre": "ENCG Casablanca : avis aux candidats TAFEM 2026 (PDF)",
+      "url": "https://encgcasa.ma/documents/516/avis_aux_candidats_TAFEM_2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

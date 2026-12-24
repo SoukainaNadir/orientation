@@ -1,0 +1,33 @@
+{
+  "id": "agronomie-veterinaire",
+  "nom": "Agronomie et vétérinaire",
+  "icone": "sprout",
+  "couleur": "#4d7c2a",
+  "resume": "Produire mieux, nourrir, soigner les animaux et protéger la nature.",
+  "etudes": "La biologie, la chimie, les sols, les plantes, l'élevage et la santé animale, avec beaucoup de travail sur le terrain.",
+  "matieres_utiles": [
+    "SVT",
+    "Physique-chimie",
+    "Mathématiques"
+  ],
+  "idee_recue": "On ne travaille pas forcément dans une ferme : il y a aussi des laboratoires, des bureaux d'études et des entreprises.",
+  "image": null,
+  "sources": [
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "onisep-secteurs",
+      "titre": "Onisep (France) : panorama des secteurs professionnels",
+      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

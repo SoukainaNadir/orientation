@@ -1,0 +1,113 @@
+{
+  "id": "ensa-marrakech",
+  "nom": "École nationale des sciences appliquées de Marrakech",
+  "sigle": "ENSA Marrakech",
+  "type": "ensa",
+  "secteur": "public",
+  "ville": "marrakech",
+  "domaines": [
+    "ingenierie",
+    "informatique"
+  ],
+  "presentation": "Une école d'ingénieurs publique de l'Université Cadi Ayyad, accessible juste après le bac. Les deux premières années forment un cycle préparatoire intégré, les trois suivantes le cycle d'ingénieur.",
+  "pour_qui": "Pour toi si tu aimes les maths et la physique et que tu veux faire de l'ingénierie sans passer par une classe préparatoire séparée.",
+  "lien_officiel": "https://ensa-marrakech.uca.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "consignes"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "ensa-safi"
+      ],
+      "note": "Déduit de « baccalauréat scientifique », sur la page d'une autre ENSA du même réseau."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat scientifique ou technique, avec une présélection nationale.",
+      "annee": null,
+      "sources": [
+        "ensa-safi"
+      ],
+      "note": "Indiqué par l'ENSA de Safi pour le cycle préparatoire. À confirmer pour Marrakech."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Le seuil de présélection change chaque année."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur (préparatoire intégré compris)",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "ensa-safi",
+          "presentation"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "presentation"
+        ]
+      },
+      "metiers": [
+        "data-scientist"
+      ],
+      "debouches": "Spécialités citées par l'école : informatique, cyberdéfense et télécoms, industrie et logistique, réseaux, électronique embarquée, data science et IA, biomédical, finance, mécatronique."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "presentation",
+      "titre": "ENSA Marrakech : présentation de l'établissement",
+      "url": "https://ensa-marrakech.uca.ma/en/school/presentation-of-the-institution/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "filieres",
+      "titre": "ENSA Marrakech : formation initiale et filières",
+      "url": "https://ensa-marrakech.uca.ma/en/training/initial-training/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "consignes",
+      "titre": "ENSA Marrakech : consignes du concours commun 2026-2027 (PDF)",
+      "url": "https://ensa-marrakech.uca.ma/wp-content/uploads/2026/07/Consignes_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ensa-safi",
+      "titre": "ENSA Safi : cycle préparatoire (PDF)",
+      "url": "https://ensas.uca.ma/contenu/filieres/new/cp.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

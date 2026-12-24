@@ -1,0 +1,33 @@
+{
+  "id": "tourisme-hotellerie",
+  "nom": "Tourisme et hôtellerie",
+  "icone": "luggage",
+  "couleur": "#8a6414",
+  "resume": "Accueillir des voyageurs et organiser leur séjour.",
+  "etudes": "Les langues, la gestion, l'accueil, la géographie, la cuisine ou la réception selon la spécialité.",
+  "matieres_utiles": [
+    "Langues",
+    "Géographie",
+    "Économie"
+  ],
+  "idee_recue": "Ce ne sont pas que des emplois de saison : on peut aussi diriger un hôtel ou une agence.",
+  "image": null,
+  "sources": [
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "onisep-secteurs",
+      "titre": "Onisep (France) : panorama des secteurs professionnels",
+      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

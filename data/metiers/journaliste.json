@@ -1,0 +1,47 @@
+{
+  "id": "journaliste",
+  "nom": "Journaliste",
+  "domaines": [
+    "communication-medias"
+  ],
+  "moins_connu": false,
+  "resume": "Chercher, vérifier et raconter l'information.",
+  "quotidien": [
+    "Se documenter et interroger des témoins",
+    "Recouper les sources et choisir un angle",
+    "Écrire un article ou monter un reportage",
+    "Préparer des contenus pour le web"
+  ],
+  "qualites": [
+    "Curiosité",
+    "Esprit critique",
+    "Aisance à l'écrit et à l'oral"
+  ],
+  "bon_a_savoir": "L'actualité n'attend pas : on travaille parfois le week-end ou le soir.",
+  "etudes": {
+    "valeur": "Licence en information et communication, en 3 ans.",
+    "annee": null,
+    "sources": [
+      "licence"
+    ]
+  },
+  "sources": [
+    {
+      "id": "onisep",
+      "titre": "Onisep (France) : journaliste",
+      "url": "https://www.onisep.fr/ressources/univers-metier/metiers/journaliste",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "licence",
+      "titre": "ISIC : licence en information et communication",
+      "url": "https://isic.ac.ma/fr/licence-en-information-et-communication/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

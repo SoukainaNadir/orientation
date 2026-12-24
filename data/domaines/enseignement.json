@@ -1,0 +1,25 @@
+{
+  "id": "enseignement",
+  "nom": "Enseignement",
+  "icone": "book-open",
+  "couleur": "#2b7a62",
+  "resume": "Transmettre des connaissances et accompagner des élèves.",
+  "etudes": "Une ou plusieurs matières, la pédagogie et la psychologie de l'enfant ou de l'adolescent.",
+  "matieres_utiles": [
+    "La matière à enseigner",
+    "Langues"
+  ],
+  "idee_recue": "Le travail ne s'arrête pas aux heures de cours : il faut préparer, corriger et suivre les élèves.",
+  "image": null,
+  "sources": [
+    {
+      "id": "onisep-secteurs",
+      "titre": "Onisep (France) : panorama des secteurs professionnels",
+      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,68 @@
+{
+  "id": "tafem",
+  "nom": "TAFEM, le concours des ENCG",
+  "ecoles": [
+    "encg-casablanca"
+  ],
+  "lien_officiel": "https://www.cursussup.gov.ma/",
+  "epreuves": {
+    "valeur": [
+      "QCM d'aptitudes"
+    ],
+    "annee": null,
+    "sources": [
+      "encg-marrakech"
+    ]
+  },
+  "modalites": {
+    "valeur": "Pré-candidature en ligne, présélection sur les notes du bac (75 % national, 25 % régional), puis épreuve écrite.",
+    "annee": null,
+    "sources": [
+      "encg-marrakech"
+    ],
+    "note": "Document de l'ENCG Marrakech, sans date."
+  },
+  "sessions": [
+    {
+      "annee": "2026",
+      "etapes": [
+        {
+          "type": "écrit",
+          "debut": {
+            "valeur": "2026-07-20",
+            "annee": "2026-2027",
+            "sources": [
+              "avis-tafem"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-07-20",
+            "annee": "2026-2027",
+            "sources": [
+              "avis-tafem"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "avis-tafem",
+      "titre": "ENCG Casablanca : avis aux candidats TAFEM 2026 (PDF)",
+      "url": "https://encgcasa.ma/documents/516/avis_aux_candidats_TAFEM_2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "encg-marrakech",
+      "titre": "ENCG Marrakech : conditions d'accès, TAFEM et TAFSEM (PDF)",
+      "url": "https://www.uca.ma/public/files/docs/site-158-4ea1895e76441128dd0a323af0766bf2-452054704.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

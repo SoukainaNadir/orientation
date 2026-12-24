@@ -1,0 +1,26 @@
+{
+  "id": "ingenierie",
+  "nom": "Ingénierie",
+  "icone": "cog",
+  "couleur": "#4a5a78",
+  "resume": "Résoudre des problèmes concrets avec les sciences et la technique.",
+  "etudes": "Les mathématiques, la physique, puis une spécialité : industrie, énergie, électronique, télécoms, mécanique.",
+  "matieres_utiles": [
+    "Mathématiques",
+    "Physique-chimie",
+    "Langues"
+  ],
+  "idee_recue": "Un ingénieur ne fait pas que des calculs : il travaille en équipe et gère des projets.",
+  "image": null,
+  "sources": [
+    {
+      "id": "onisep-secteurs",
+      "titre": "Onisep (France) : panorama des secteurs professionnels",
+      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

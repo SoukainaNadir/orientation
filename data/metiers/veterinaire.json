@@ -1,0 +1,47 @@
+{
+  "id": "veterinaire",
+  "nom": "Vétérinaire",
+  "domaines": [
+    "agronomie-veterinaire"
+  ],
+  "moins_connu": false,
+  "resume": "Soigner les animaux et veiller à la santé des élevages.",
+  "quotidien": [
+    "Soigner et opérer des animaux de compagnie",
+    "Conseiller les éleveurs et suivre leurs animaux",
+    "Contrôler la sécurité sanitaire",
+    "Rassurer et conseiller les propriétaires"
+  ],
+  "qualites": [
+    "Sens de l'observation",
+    "Habileté",
+    "Résistance physique"
+  ],
+  "bon_a_savoir": "On décide souvent vite, et les urgences peuvent tomber à toute heure.",
+  "etudes": {
+    "valeur": "Diplôme de docteur vétérinaire, en 6 ans.",
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ]
+  },
+  "sources": [
+    {
+      "id": "onisep",
+      "titre": "Onisep (France) : vétérinaire",
+      "url": "https://www.onisep.fr/ressources/univers-metier/metiers/veterinaire",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,33 @@
+{
+  "id": "arts-design",
+  "nom": "Arts et design",
+  "icone": "palette",
+  "couleur": "#b13a6b",
+  "resume": "Créer des images, des objets, des espaces ou des spectacles.",
+  "etudes": "Le dessin, le graphisme, la couleur, l'histoire de l'art et les outils numériques, surtout par des projets.",
+  "matieres_utiles": [
+    "Arts",
+    "Langues",
+    "Informatique"
+  ],
+  "idee_recue": "Créer ne veut pas dire travailler seul : les designers répondent souvent aux besoins d'une équipe ou d'un client.",
+  "image": null,
+  "sources": [
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "onisep-secteurs",
+      "titre": "Onisep (France) : panorama des secteurs professionnels",
+      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

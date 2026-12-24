@@ -1,0 +1,33 @@
+{
+  "id": "commerce-gestion",
+  "nom": "Commerce et gestion",
+  "icone": "chart-column",
+  "couleur": "#1f6f8b",
+  "resume": "Faire vivre une entreprise : vendre, compter, organiser, diriger.",
+  "etudes": "L'économie, la comptabilité, le marketing, la finance, les ressources humaines et les langues.",
+  "matieres_utiles": [
+    "Mathématiques",
+    "Langues",
+    "Économie"
+  ],
+  "idee_recue": "Ce n'est pas réservé aux bacs économiques : des écoles recrutent aussi des bacs scientifiques.",
+  "image": null,
+  "sources": [
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "onisep-secteurs",
+      "titre": "Onisep (France) : panorama des secteurs professionnels",
+      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

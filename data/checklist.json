@@ -1,0 +1,124 @@
+{
+  "groupes": [
+    {
+      "id": "explorer",
+      "titre": "Explorer",
+      "elements": [
+        {
+          "id": "lire-domaines",
+          "texte": "Lire au moins trois domaines différents",
+          "sources": []
+        },
+        {
+          "id": "choisir-ecoles",
+          "texte": "Ajouter les écoles qui te plaisent à ta liste",
+          "sources": []
+        },
+        {
+          "id": "en-parler",
+          "texte": "En parler avec un professeur ou un proche",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "titre": "Documents à préparer",
+      "note": "Relevés dans des avis 2026. Chaque école publie sa propre liste.",
+      "elements": [
+        {
+          "id": "cin",
+          "texte": "Carte d'identité nationale et ses copies",
+          "sources": [
+            "encg-kenitra",
+            "ensa",
+            "isic"
+          ]
+        },
+        {
+          "id": "bac",
+          "texte": "Original du baccalauréat et une copie",
+          "sources": [
+            "encg-kenitra",
+            "ensa"
+          ]
+        },
+        {
+          "id": "releves",
+          "texte": "Relevés de notes du bac, régional et national",
+          "sources": [
+            "encg-kenitra",
+            "isic"
+          ]
+        },
+        {
+          "id": "photos",
+          "texte": "Photos d'identité",
+          "sources": [
+            "encg-kenitra"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inscriptions",
+      "titre": "Inscriptions",
+      "elements": [
+        {
+          "id": "lire-avis",
+          "texte": "Lire l'avis officiel de chaque concours choisi",
+          "sources": []
+        },
+        {
+          "id": "noter-dates",
+          "texte": "Noter la date limite de chaque inscription",
+          "sources": []
+        },
+        {
+          "id": "inscription-ligne",
+          "texte": "S'inscrire en ligne et garder le reçu",
+          "sources": []
+        },
+        {
+          "id": "convocation",
+          "texte": "Imprimer la convocation avant le concours",
+          "sources": [
+            "consignes"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "encg-kenitra",
+      "titre": "ENCG Kénitra : avis d'inscription TAFEM 2026",
+      "url": "https://encg.uit.ac.ma/avis-dinscription-tafem-2026-encg-kenitra/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ensa",
+      "titre": "ENSA Marrakech : avis aux admis 2026 (PDF)",
+      "url": "https://ensa-marrakech.uca.ma/wp-content/uploads/2026/07/avis_resultats_bac.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "isic",
+      "titre": "ISIC : avis des concours d'accès 2026-2027 (PDF)",
+      "url": "https://isic.ac.ma/wp-content/uploads/2026/05/Avis-concours-dacces-les-3-cycles-de-formation_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "consignes",
+      "titre": "ENSA Marrakech : consignes du concours commun 2026-2027 (PDF)",
+      "url": "https://ensa-marrakech.uca.ma/wp-content/uploads/2026/07/Consignes_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

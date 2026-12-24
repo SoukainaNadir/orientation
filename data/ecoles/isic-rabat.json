@@ -1,0 +1,97 @@
+{
+  "id": "isic-rabat",
+  "nom": "Institut supérieur de l'information et de la communication",
+  "sigle": "ISIC",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "communication-medias"
+  ],
+  "presentation": "Un institut public spécialisé dans le journalisme et la communication, héritier du Centre de formation des journalistes ouvert en 1969. La licence est organisée en sections arabophone, francophone et anglophone.",
+  "pour_qui": "Pour toi si tu suis l'actualité, que tu aimes écrire et que tu es à l'aise en langues.",
+  "lien_officiel": "https://isic.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "avis"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "avis"
+      ],
+      "note": "L'avis accepte toutes les séries de bac."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat 2025 ou 2026, toutes séries. Avoir entre 17 et 25 ans au 31 décembre 2026.",
+      "annee": "2026-2027",
+      "sources": [
+        "avis"
+      ]
+    },
+    "seuil": {
+      "valeur": "14/20 de moyenne générale au bac, et 14/20 en arabe, en français et en troisième langue.",
+      "annee": "2026-2027",
+      "sources": [
+        "avis"
+      ]
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licence en information et communication",
+      "diplome": {
+        "valeur": "Licence en information et communication",
+        "annee": null,
+        "sources": [
+          "licence"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "licence"
+        ]
+      },
+      "metiers": [
+        "journaliste"
+      ],
+      "debouches": "Journaliste, reporter, producteur ou animateur, attaché de presse, chargé de communication."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "licence",
+      "titre": "ISIC : licence en information et communication",
+      "url": "https://isic.ac.ma/fr/licence-en-information-et-communication/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "avis",
+      "titre": "ISIC : avis des concours d'accès 2026-2027 (PDF)",
+      "url": "https://isic.ac.ma/wp-content/uploads/2026/05/Avis-concours-dacces-les-3-cycles-de-formation_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

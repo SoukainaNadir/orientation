@@ -1,0 +1,47 @@
+{
+  "id": "controleur-de-gestion",
+  "nom": "Contrôleur de gestion",
+  "domaines": [
+    "commerce-gestion"
+  ],
+  "moins_connu": false,
+  "resume": "Aider une entreprise à suivre ses budgets et à tenir ses objectifs.",
+  "quotidien": [
+    "Préparer les budgets avec les équipes",
+    "Analyser les résultats et les coûts",
+    "Rédiger des rapports pour la direction",
+    "Proposer des solutions quand les objectifs s'éloignent"
+  ],
+  "qualites": [
+    "Aisance avec les chiffres",
+    "Rigueur",
+    "Diplomatie"
+  ],
+  "bon_a_savoir": "Les périodes de budget et de bilan sont intenses. Le métier existe dans presque tous les secteurs.",
+  "etudes": {
+    "valeur": "Diplôme de l'ENCG, en 10 semestres, avec une option Audit et contrôle de gestion.",
+    "annee": null,
+    "sources": [
+      "diplome"
+    ]
+  },
+  "sources": [
+    {
+      "id": "onisep",
+      "titre": "Onisep (France) : contrôleur / contrôleuse de gestion",
+      "url": "https://www.onisep.fr/ressources/univers-metier/metiers/controleur-controleuse-de-gestion",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "diplome",
+      "titre": "ENCG Casablanca : diplôme de l'ENCG",
+      "url": "https://www.encgcasa.ma/formation/dipl%C3%B4me-de-lencg/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

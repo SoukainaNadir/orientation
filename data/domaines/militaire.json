@@ -1,0 +1,26 @@
+{
+  "id": "militaire",
+  "nom": "Militaire",
+  "icone": "shield",
+  "couleur": "#5f6b3a",
+  "resume": "Servir son pays dans l'armée, la marine, l'aviation ou un corps technique.",
+  "etudes": "Une formation militaire et sportive, associée à des études scientifiques, techniques ou juridiques.",
+  "matieres_utiles": [
+    "Sport",
+    "Mathématiques",
+    "Langues"
+  ],
+  "idee_recue": "Tous les postes ne sont pas des postes de combat : il existe aussi des ingénieurs, des médecins et des techniciens.",
+  "image": null,
+  "sources": [
+    {
+      "id": "onisep-secteurs",
+      "titre": "Onisep (France) : panorama des secteurs professionnels",
+      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

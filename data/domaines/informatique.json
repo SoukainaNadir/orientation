@@ -1,0 +1,26 @@
+{
+  "id": "informatique",
+  "nom": "Informatique",
+  "icone": "laptop",
+  "couleur": "#2f5fb3",
+  "resume": "Concevoir des logiciels, des réseaux et des systèmes qui exploitent les données.",
+  "etudes": "La programmation, les mathématiques, les réseaux, la sécurité et l'analyse de données.",
+  "matieres_utiles": [
+    "Mathématiques",
+    "Physique",
+    "Anglais"
+  ],
+  "idee_recue": "Il n'est pas nécessaire de savoir déjà programmer pour commencer.",
+  "image": null,
+  "sources": [
+    {
+      "id": "onisep-secteurs",
+      "titre": "Onisep (France) : panorama des secteurs professionnels",
+      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
