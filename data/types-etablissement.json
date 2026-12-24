@@ -52,5 +52,23 @@
     "nom": "École d'ingénieurs",
     "nom_complet": "Autre école d'ingénieurs",
     "couleur": "#8a3f6b"
+  },
+  {
+    "id": "fmd",
+    "nom": "FMD",
+    "nom_complet": "Faculté de médecine dentaire",
+    "couleur": "#3f8fa8"
+  },
+  {
+    "id": "ispits",
+    "nom": "ISPITS",
+    "nom_complet": "Institut supérieur des professions infirmières et techniques de santé",
+    "couleur": "#2e8b6f"
+  },
+  {
+    "id": "ecole-militaire",
+    "nom": "École militaire",
+    "nom_complet": "École militaire",
+    "couleur": "#5f6b3a"
   }
 ]

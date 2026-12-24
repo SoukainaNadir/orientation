@@ -1,0 +1,72 @@
+{
+  "id": "officier-armee-de-terre",
+  "nom": "Officier de l'armée de terre",
+  "domaines": [
+    "militaire"
+  ],
+  "moins_connu": false,
+  "resume": "Commander une unité et préparer ses missions sur le terrain.",
+  "quotidien": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Le quotidien en unité est à vérifier. Pendant la formation : cours, sport, exercices tactiques et sorties sur le terrain."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Unités des Forces Armées Royales, notamment l'infanterie, l'artillerie et l'arme blindée.",
+    "annee": null,
+    "sources": [
+      "map-arm-terre",
+      "map-arm-2022"
+    ],
+    "note": "Source : MAP."
+  },
+  "bon_a_savoir": {
+    "valeur": "Le cycle d'élèves officiers de l'armée de terre est ouvert aux femmes depuis 2019.",
+    "annee": null,
+    "sources": [
+      "map-arm-2022"
+    ],
+    "note": "Source : MAP."
+  },
+  "etudes": {
+    "valeur": "Académie Royale Militaire de Meknès, en 4 ans.",
+    "annee": "2022",
+    "sources": [
+      "map-arm-2022",
+      "map-arm-terre"
+    ],
+    "note": "Source : MAP."
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "map-arm-2022",
+      "titre": "Agence MAP : l'Académie Royale Militaire de Meknès (2022)",
+      "url": "https://www.mapnews.ma/fr/dossier/arm-de-mekn%C3%A8s-ces-futures-officiers-f%C3%A9minins-des-far-au-service-de-la-patrie",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "map-arm-terre",
+      "titre": "Agence MAP : le cycle d'élèves officiers de l'armée de terre",
+      "url": "https://www.mapnews.ma/fr/dossier/%C3%A9l%C3%A8ves-officiers-femmes-de-l%E2%80%99arm%C3%A9e-de-terre%E2%80%A6la-fiert%C3%A9-d%E2%80%99int%C3%A9grer-une-institution",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "far",
+      "titre": "Forces Armées Royales : portail de recrutement",
+      "url": "https://recrutement.far.ma/Concours?categorieId=3",
+      "officielle": true,
+      "consulte_le": null
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

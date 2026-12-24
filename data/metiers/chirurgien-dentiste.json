@@ -1,0 +1,82 @@
+{
+  "id": "chirurgien-dentiste",
+  "nom": "Chirurgien-dentiste",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": false,
+  "resume": "Soigner les dents et la bouche, et prévenir les problèmes.",
+  "quotidien": {
+    "valeur": [
+      "Examiner le patient et choisir les soins nécessaires",
+      "Soigner en suivant les données de la science",
+      "Expliquer les honoraires et remettre un devis pour un traitement coûteux",
+      "Participer aux actions de prévention"
+    ],
+    "annee": null,
+    "sources": [
+      "code-dentiste"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Cabinet privé, services publics, enseignement et recherche, service de santé des Forces Armées Royales.",
+    "annee": null,
+    "sources": [
+      "loi-dentiste"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Pour exercer dans le privé, il faut être inscrit à l'Ordre national des médecins dentistes. Le secret professionnel est obligatoire.",
+    "annee": null,
+    "sources": [
+      "loi-dentiste",
+      "code-dentiste"
+    ]
+  },
+  "etudes": {
+    "valeur": "Doctorat en médecine dentaire, en 6 ans.",
+    "annee": "2025-2026",
+    "sources": [
+      "amci",
+      "fmd-guide"
+    ]
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "code-dentiste",
+      "titre": "Code de déontologie des chirurgiens-dentistes (ministère de la Santé, PDF)",
+      "url": "https://www.sante.gov.ma/Reglementation/ProfSante/Documents/CODE-DEO-CHIR-DENT.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "loi-dentiste",
+      "titre": "Loi 07-05 sur l'Ordre national des médecins dentistes (ministère de la Santé, PDF)",
+      "url": "https://www.sante.gov.ma/Reglementation/ORDRESPROFESSIONNELS/07-05.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "fmd-guide",
+      "titre": "FMD Rabat : guide de l'étudiant 2019-2020 (PDF)",
+      "url": "https://fmd.um5.ac.ma/sites/fmd.um5.ac.ma/files/guide2020_0.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
