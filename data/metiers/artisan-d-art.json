@@ -1,0 +1,81 @@
+{
+  "id": "artisan-d-art",
+  "nom": "Artisan d'art",
+  "domaines": [
+    "arts-design"
+  ],
+  "moins_connu": true,
+  "resume": "Fabriquer à la main des pièces du patrimoine marocain et les renouveler.",
+  "quotidien": {
+    "valeur": [
+      "Dessiner une pièce avant de la réaliser",
+      "Travailler le zellige, le plâtre, le bois, le métal, le cuir ou le tissage",
+      "Calculer un prix de revient"
+    ],
+    "annee": null,
+    "sources": [
+      "aat-formation",
+      "aat-bijouterie"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "À la tête de son atelier : l'académie forme des maîtres artisans entrepreneurs.",
+    "annee": null,
+    "sources": [
+      "aat-formation"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Les sciences comptent : maths, physique et chimie font partie de la formation, et du concours.",
+    "annee": null,
+    "sources": [
+      "aat-formation",
+      "aat-acces"
+    ]
+  },
+  "etudes": {
+    "valeur": "Académie des arts traditionnels de Casablanca, en 3 ans, après un bac+2.",
+    "annee": null,
+    "sources": [
+      "aat-formation",
+      "aat-acces"
+    ]
+  },
+  "image": {
+    "fichier": "metier-artisan-d-art.webp",
+    "alt": "Un artisan trace des motifs géométriques sur une grande jarre",
+    "auteur": "Martin Bichsel",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/moroccan-artisan-crafting-traditional-pottery-30563522/"
+  },
+  "sources": [
+    {
+      "id": "aat-formation",
+      "titre": "Académie des arts traditionnels : formation initiale",
+      "url": "https://www.aat.ac.ma/fr/formations/formation-initiale",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "aat-bijouterie",
+      "titre": "Académie des arts traditionnels : filière bijouterie",
+      "url": "https://www.fmh2.ma/fr/formations/formation-initiale/fili%C3%A8re-bijouterie",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "aat-acces",
+      "titre": "Académie des arts traditionnels : conditions d'accès",
+      "url": "https://www.aat.ac.ma/fr/admissions/conditions-d%E2%80%99acc%C3%A8s",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

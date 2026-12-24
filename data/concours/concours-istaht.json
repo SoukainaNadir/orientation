@@ -1,0 +1,71 @@
+{
+  "id": "concours-istaht",
+  "nom": "Concours d'accès aux ISTAHT",
+  "ecoles": [
+    "istaht-tanger",
+    "istaht-ouarzazate"
+  ],
+  "lien_officiel": "https://istahttanger.ma/avis-de-concours-2026-2027/",
+  "epreuves": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "modalites": {
+    "valeur": "Inscription en ligne, présélection sur dossier, puis concours du 16 au 29 juillet 2026.",
+    "annee": "2026-2027",
+    "sources": [
+      "istaht-2026",
+      "istaht-ministere"
+    ],
+    "note": "Dates publiées par l'institut de Tanger : à confirmer pour Ouarzazate."
+  },
+  "sessions": [
+    {
+      "annee": "2026",
+      "etapes": [
+        {
+          "type": "inscription",
+          "debut": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          },
+          "fin": {
+            "valeur": "2026-07-14",
+            "annee": "2026-2027",
+            "sources": [
+              "istaht-2026"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "istaht-2026",
+      "titre": "ISTAHT Tanger : avis de concours 2026-2027",
+      "url": "https://istahttanger.ma/avis-de-concours-2026-2027/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "istaht-ministere",
+      "titre": "Ministère du Tourisme : formation professionnelle (PDF, 2023)",
+      "url": "https://mtaess.gov.ma/wp-content/uploads/2023/05/Formation-Professionnelle.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "istaht-2025",
+      "titre": "Ministère du Tourisme : concours des instituts hôteliers 2025-2026 (PDF)",
+      "url": "https://mtaess.gov.ma/wp-content/uploads/2025/06/ANNONCE-DU-CONCOURS-DACCES-au-EFPHT-AU-TITRE-DE-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,65 @@
+{
+  "id": "analyste-performance-sportive",
+  "nom": "Analyste de la performance sportive",
+  "domaines": [
+    "sport"
+  ],
+  "moins_connu": true,
+  "resume": "Mesurer et décrypter le jeu pour aider les entraîneurs à décider.",
+  "quotidien": {
+    "valeur": [
+      "Évaluer la performance physique",
+      "Analyser les gestes sur vidéo avec des logiciels",
+      "Traiter des données",
+      "Rédiger des rapports pour les entraîneurs"
+    ],
+    "annee": null,
+    "sources": [
+      "i2s-performance"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Clubs professionnels, fédérations, centres de performance, laboratoires, entreprises de technologies sportives.",
+    "annee": null,
+    "sources": [
+      "i2s-performance"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Biologie, physique et maths servent dès l'écrit du concours.",
+    "annee": null,
+    "sources": [
+      "i2s-performance"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence en analyse de la performance sportive, à l'Institut des sciences du sport de Settat.",
+    "annee": null,
+    "sources": [
+      "i2s-performance"
+    ]
+  },
+  "image": {
+    "fichier": "metier-analyste-performance-sportive.webp",
+    "alt": "Une sportive porte un masque qui mesure sa respiration, à côté de son entraîneur",
+    "auteur": "vo2-master",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/an-athlete-wearing-an-athletic-performance-analyzer-mask-and-looking-at-the-data-with-a-trainer-20523354/"
+  },
+  "sources": [
+    {
+      "id": "i2s-performance",
+      "titre": "Institut des sciences du sport de Settat : licence analyse de la performance",
+      "url": "https://www.i2s.uh1.ac.ma/LAPS",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

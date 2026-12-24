@@ -1,0 +1,146 @@
+{
+  "id": "ims-kenitra",
+  "nom": "Institut des métiers de sport de Kénitra",
+  "sigle": "IMS",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "kenitra",
+  "domaines": [
+    "sport"
+  ],
+  "presentation": "Un institut public de l'Université Ibn Tofail. Ses licences vont de l'encadrement sportif au parasport, en passant par le management, l'analyse et les technologies du sport.",
+  "pour_qui": "Pour toi si tu veux faire du sport ton métier, sur le terrain ou dans l'organisation.",
+  "lien_officiel": "https://ims.uit.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.24462,
+      "lon": -6.59468
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2025-2026",
+      "sources": [
+        "ims-inscription",
+        "ims-encadrement"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2025-2026",
+      "sources": [
+        "ims-inscription",
+        "ims-encadrement"
+      ]
+    },
+    "conditions": {
+      "valeur": "Encadrement sportif et santé : bac Sciences mathématiques, Sciences physiques, SVT ou Sciences agricoles. Étude du dossier, écrit, épreuve sportive et entretien.",
+      "annee": "2025-2026",
+      "sources": [
+        "ims-encadrement",
+        "ims-inscription"
+      ],
+      "note": "Les bacs acceptés changent selon la licence."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Encadrement sportif et santé",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": null,
+        "sources": [
+          "ims-encadrement"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "ims-descriptif"
+        ],
+        "note": "Déduit des six semestres."
+      },
+      "metiers": [
+        "entraineur-sportif"
+      ],
+      "debouches": "Animateur sportif, préparateur physique, conseiller technique, chargé de projets sportifs."
+    },
+    {
+      "nom": "Métiers du parasport",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "ims-parasport"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "ims-parasport"
+        ]
+      },
+      "metiers": [
+        "encadrant-parasport"
+      ],
+      "debouches": "Éducateur en activité physique adaptée, référent parasport, consultant sur l'inclusion."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "ims-inscription",
+      "titre": "Institut des métiers de sport de Kénitra : pré-inscription 2025-2026",
+      "url": "https://ims.uit.ac.ma/pre-inscription-imsk-2025-2026/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ims-encadrement",
+      "titre": "Institut des métiers de sport de Kénitra : licence encadrement sportif et santé",
+      "url": "https://ims.uit.ac.ma/licence-professionnelle-encadrement-sportif-et-sante/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ims-descriptif",
+      "titre": "Institut des métiers de sport de Kénitra : descriptif encadrement sportif et santé (PDF)",
+      "url": "https://ims.uit.ac.ma/wp-content/uploads/2021/06/Descriptif-Licence-Fr-Encadrement-Sportif-et-Sante-Version-finale.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ims-parasport",
+      "titre": "Institut des métiers de sport de Kénitra : descriptif métiers du parasport (PDF)",
+      "url": "https://ims.uit.ac.ma/wp-content/uploads/2024/05/MPAR.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/1117448007",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

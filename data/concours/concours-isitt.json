@@ -1,0 +1,102 @@
+{
+  "id": "concours-isitt",
+  "nom": "Concours d'accès au cycle normal de l'ISITT",
+  "ecoles": [
+    "isitt-tanger"
+  ],
+  "lien_officiel": "https://www.isitt.ma/index.php/actualites/news/281-concours-d-acces-au-cycle-normal-de-l-isitt-session-juillet-2026",
+  "epreuves": {
+    "valeur": [
+      "Écrit : culture générale, français et anglais",
+      "Oral : entretien en français et en anglais"
+    ],
+    "annee": "2024-2025",
+    "sources": [
+      "isitt-avis"
+    ]
+  },
+  "modalites": {
+    "valeur": "Candidature en ligne, présélection sur la moyenne du bac, épreuve écrite d'une heure, puis oral.",
+    "annee": "2026-2027",
+    "sources": [
+      "isitt-2026",
+      "isitt-avis"
+    ],
+    "note": "La présélection et l'oral sont décrits dans l'avis 2024-2025."
+  },
+  "sessions": [
+    {
+      "annee": "2026",
+      "etapes": [
+        {
+          "type": "inscription",
+          "debut": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          },
+          "fin": {
+            "valeur": "2026-07-03",
+            "annee": "2026-2027",
+            "sources": [
+              "isitt-2026"
+            ]
+          }
+        },
+        {
+          "type": "présélection",
+          "debut": {
+            "valeur": "2026-07-15",
+            "annee": "2026-2027",
+            "sources": [
+              "isitt-2026"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-07-15",
+            "annee": "2026-2027",
+            "sources": [
+              "isitt-2026"
+            ]
+          }
+        },
+        {
+          "type": "écrit",
+          "debut": {
+            "valeur": "2026-07-19",
+            "annee": "2026-2027",
+            "sources": [
+              "isitt-2026"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-07-19",
+            "annee": "2026-2027",
+            "sources": [
+              "isitt-2026"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "isitt-avis",
+      "titre": "Ministère du Tourisme : avis du concours de l'ISITT 2024-2025 (PDF)",
+      "url": "https://mtaess.gov.ma/wp-content/uploads/2024/08/Avis-de-concours-dacces-au-CN-de-lISITT-2024-2025.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "isitt-2026",
+      "titre": "ISITT Tanger : concours du cycle normal, juillet 2026",
+      "url": "https://www.isitt.ma/index.php/actualites/news/281-concours-d-acces-au-cycle-normal-de-l-isitt-session-juillet-2026",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

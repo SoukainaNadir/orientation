@@ -1,0 +1,79 @@
+{
+  "id": "monteur",
+  "nom": "Monteur",
+  "domaines": [
+    "communication-medias"
+  ],
+  "moins_connu": false,
+  "resume": "Assembler les images et les sons pour raconter une histoire.",
+  "quotidien": {
+    "valeur": [
+      "Monter les images",
+      "Ajouter les trucages et l'habillage",
+      "Étalonner les couleurs",
+      "Suivre parfois le montage et le mixage du son"
+    ],
+    "annee": null,
+    "sources": [
+      "ofppt-audiovisuel"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Organisation",
+      "Esprit d'équipe",
+      "Autonomie",
+      "Écoute",
+      "Résistance au stress"
+    ],
+    "annee": null,
+    "sources": [
+      "ofppt-audiovisuel"
+    ],
+    "note": "Qualités citées pour l'ensemble de l'audiovisuel."
+  },
+  "debouches": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "bon_a_savoir": {
+    "valeur": "On travaille en postproduction, seul ou avec un réalisateur, un producteur ou un directeur artistique.",
+    "annee": null,
+    "sources": [
+      "ofppt-audiovisuel"
+    ]
+  },
+  "etudes": {
+    "valeur": "Technicien spécialisé en audiovisuel, option montage, en 2 ans.",
+    "annee": null,
+    "sources": [
+      "amci"
+    ]
+  },
+  "image": {
+    "fichier": "metier-monteur.webp",
+    "alt": "Un écran affiche les pistes colorées d'un logiciel de montage vidéo",
+    "auteur": "fukajaz",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/professional-video-editing-interface-on-computer-screen-31718971/"
+  },
+  "sources": [
+    {
+      "id": "ofppt-audiovisuel",
+      "titre": "OFPPT : brochure audiovisuel et cinéma (PDF)",
+      "url": "https://www.ofppt.ma/sites/default/files/2020-12/Brochure-Audio-Visuel-et-Cinema-def.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,87 @@
+{
+  "id": "cuisinier",
+  "nom": "Cuisinier",
+  "domaines": [
+    "tourisme-hotellerie"
+  ],
+  "moins_connu": false,
+  "resume": "Préparer des plats et faire tourner une cuisine.",
+  "quotidien": {
+    "valeur": [
+      "Préparer les plats et les envoyer en salle",
+      "Organiser son poste",
+      "Participer aux achats et au stockage",
+      "Respecter l'hygiène et la sécurité"
+    ],
+    "annee": null,
+    "sources": [
+      "istaht-cuisine"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Rigueur",
+      "Technique",
+      "Sens de l'innovation",
+      "Hygiène"
+    ],
+    "annee": null,
+    "sources": [
+      "ofppt-tourisme"
+    ]
+  },
+  "debouches": {
+    "valeur": "Commis, cuisinier, cuisine de collectivité, chef à domicile, traiteur.",
+    "annee": null,
+    "sources": [
+      "istaht-cuisine"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On débute souvent comme commis, sous la direction d'un cuisinier confirmé, avant de prendre des responsabilités.",
+    "annee": null,
+    "sources": [
+      "ofppt-tourisme"
+    ]
+  },
+  "etudes": {
+    "valeur": "Formation de cuisine de l'ISTAHT de Tanger, en 2 ans, ouverte dès la fin de la 2e année du bac.",
+    "annee": null,
+    "sources": [
+      "istaht-cuisine",
+      "istaht-2026"
+    ]
+  },
+  "image": {
+    "fichier": "metier-cuisinier.webp",
+    "alt": "Un cuisinier dresse une assiette dans une cuisine de restaurant",
+    "auteur": "willians-huerta",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/chef-preparing-dish-in-a-professional-kitchen-36430082/"
+  },
+  "sources": [
+    {
+      "id": "istaht-cuisine",
+      "titre": "ISTAHT Tanger : cuisine",
+      "url": "https://istahttanger.ma/index.php/cuisine/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ofppt-tourisme",
+      "titre": "OFPPT : brochure tourisme, hôtellerie, restauration 2021 (PDF)",
+      "url": "https://www.ofppt.ma/sites/default/files/2021-09/Brochure-THR.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "istaht-2026",
+      "titre": "ISTAHT Tanger : avis de concours 2026-2027",
+      "url": "https://istahttanger.ma/avis-de-concours-2026-2027/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

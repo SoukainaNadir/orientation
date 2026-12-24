@@ -5,13 +5,43 @@
     "region": "Casablanca-Settat"
   },
   {
+    "id": "kenitra",
+    "nom": "Kénitra",
+    "region": "Rabat-Salé-Kénitra"
+  },
+  {
     "id": "marrakech",
     "nom": "Marrakech",
     "region": "Marrakech-Safi"
   },
   {
+    "id": "ouarzazate",
+    "nom": "Ouarzazate",
+    "region": "Drâa-Tafilalet"
+  },
+  {
     "id": "rabat",
     "nom": "Rabat",
     "region": "Rabat-Salé-Kénitra"
+  },
+  {
+    "id": "sale",
+    "nom": "Salé",
+    "region": "Rabat-Salé-Kénitra"
+  },
+  {
+    "id": "settat",
+    "nom": "Settat",
+    "region": "Casablanca-Settat"
+  },
+  {
+    "id": "tanger",
+    "nom": "Tanger",
+    "region": "Tanger-Tétouan-Al Hoceïma"
+  },
+  {
+    "id": "tetouan",
+    "nom": "Tétouan",
+    "region": "Tanger-Tétouan-Al Hoceïma"
   }
 ]

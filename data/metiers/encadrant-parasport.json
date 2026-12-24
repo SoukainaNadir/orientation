@@ -1,0 +1,74 @@
+{
+  "id": "encadrant-parasport",
+  "nom": "Encadrant en activité physique adaptée",
+  "domaines": [
+    "sport"
+  ],
+  "moins_connu": true,
+  "resume": "Rendre le sport accessible aux personnes malades, âgées ou en situation de handicap.",
+  "quotidien": {
+    "valeur": [
+      "Évaluer les capacités physiques de chaque personne",
+      "Concevoir un programme adapté",
+      "Encadrer les séances",
+      "Travailler avec une équipe de plusieurs métiers"
+    ],
+    "annee": null,
+    "sources": [
+      "i2s-sante"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Établissements de santé, centres de rééducation, associations, clubs et centres de remise en forme.",
+    "annee": null,
+    "sources": [
+      "i2s-sante",
+      "ims-parasport"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le métier touche à la prévention et à l'inclusion autant qu'au sport.",
+    "annee": null,
+    "sources": [
+      "i2s-sante"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence activité physique adaptée et santé à Settat, ou métiers du parasport à Kénitra, en 3 ans.",
+    "annee": null,
+    "sources": [
+      "i2s-sante",
+      "ims-parasport"
+    ]
+  },
+  "image": {
+    "fichier": "metier-encadrant-parasport.webp",
+    "alt": "Des joueurs de basket en fauteuil roulant sur un terrain couvert",
+    "auteur": "kampus",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/men-on-wheelchair-playing-basketball-6763735/"
+  },
+  "sources": [
+    {
+      "id": "i2s-sante",
+      "titre": "Institut des sciences du sport de Settat : licence activité physique adaptée et santé",
+      "url": "https://www.i2s.uh1.ac.ma/LAPAS",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ims-parasport",
+      "titre": "Institut des métiers de sport de Kénitra : descriptif métiers du parasport (PDF)",
+      "url": "https://ims.uit.ac.ma/wp-content/uploads/2024/05/MPAR.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

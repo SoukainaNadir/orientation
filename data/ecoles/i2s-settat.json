@@ -1,0 +1,173 @@
+{
+  "id": "i2s-settat",
+  "nom": "Institut des sciences du sport de Settat",
+  "sigle": "I2S",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "settat",
+  "domaines": [
+    "sport"
+  ],
+  "presentation": "Un institut public de l'Université Hassan Ier, avec cinq licences : entraînement, analyse de la performance, activité physique adaptée et santé, management et technologies du sport.",
+  "pour_qui": "Pour toi si tu pratiques un sport et que tu veux comprendre le corps, les données ou l'organisation d'un club.",
+  "lien_officiel": "https://www.i2s.uh1.ac.ma/I2SWebSite",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "i2s-entrainement",
+        "i2s-management"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "i2s-entrainement",
+        "i2s-sante",
+        "i2s-management"
+      ]
+    },
+    "conditions": {
+      "valeur": "Bac Sciences mathématiques, Sciences physiques, SVT ou Sciences agricoles. Présélection sur les notes du bac, puis écrit, épreuve sportive et entretien. En management : écrit et entretien. En analyse de la performance : toutes séries.",
+      "annee": null,
+      "sources": [
+        "i2s-entrainement",
+        "i2s-management",
+        "i2s-performance"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Entraînement sportif",
+      "diplome": {
+        "valeur": "Licence entraînement sportif",
+        "annee": null,
+        "sources": [
+          "i2s-entrainement"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "La page ne donne pas la durée."
+      },
+      "metiers": [
+        "entraineur-sportif",
+        "enseignant-eps"
+      ],
+      "debouches": "Animateur sportif, préparateur physique, enseignant d'EPS, conseiller technique de fédération."
+    },
+    {
+      "nom": "Analyse de la performance sportive",
+      "diplome": {
+        "valeur": "Licence en analyse de la performance sportive",
+        "annee": null,
+        "sources": [
+          "i2s-performance"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "La page ne donne pas la durée."
+      },
+      "metiers": [
+        "analyste-performance-sportive"
+      ],
+      "debouches": "Clubs professionnels, fédérations, centres de performance, laboratoires."
+    },
+    {
+      "nom": "Activité physique adaptée et santé",
+      "diplome": {
+        "valeur": "Licence activité physique adaptée et santé",
+        "annee": null,
+        "sources": [
+          "i2s-sante"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "La page ne donne pas la durée."
+      },
+      "metiers": [
+        "encadrant-parasport"
+      ],
+      "debouches": "Établissements de santé, centres de rééducation, associations, remise en forme."
+    },
+    {
+      "nom": "Management du sport",
+      "diplome": {
+        "valeur": "Licence professionnelle en management du sport",
+        "annee": null,
+        "sources": [
+          "i2s-management"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "i2s-management"
+        ],
+        "note": "Déduit des six semestres."
+      },
+      "metiers": [],
+      "debouches": "Chef de projet événementiel, responsable de centre sportif, communication, marketing."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "i2s-entrainement",
+      "titre": "Institut des sciences du sport de Settat : licence entraînement sportif",
+      "url": "https://www.i2s.uh1.ac.ma/LES",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "i2s-management",
+      "titre": "Institut des sciences du sport de Settat : licence management du sport",
+      "url": "https://www.i2s.uh1.ac.ma/LMS",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "i2s-sante",
+      "titre": "Institut des sciences du sport de Settat : licence activité physique adaptée et santé",
+      "url": "https://www.i2s.uh1.ac.ma/LAPAS",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "i2s-performance",
+      "titre": "Institut des sciences du sport de Settat : licence analyse de la performance",
+      "url": "https://www.i2s.uh1.ac.ma/LAPS",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

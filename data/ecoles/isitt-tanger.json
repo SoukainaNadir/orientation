@@ -1,0 +1,128 @@
+{
+  "id": "isitt-tanger",
+  "nom": "Institut supérieur international de tourisme de Tanger",
+  "sigle": "ISITT",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "tanger",
+  "domaines": [
+    "tourisme-hotellerie"
+  ],
+  "presentation": "L'institut public du tourisme et de l'hôtellerie. La filière du concours s'appelle « Administration et management des entreprises touristiques et hôtelières ». Cours en français, anglais obligatoire.",
+  "pour_qui": "Pour toi si tu aimes les langues, le contact et l'idée de diriger un jour une équipe.",
+  "lien_officiel": "https://www.isitt.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 35.77407,
+      "lon": -5.77784
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "isitt-2026",
+        "isitt-avis"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2024-2025",
+      "sources": [
+        "isitt-avis"
+      ],
+      "note": "L'avis accepte toutes les séries de bac."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat de l'année ou des deux années précédentes, toutes séries. 25 ans au plus à la date du concours.",
+      "annee": "2024-2025",
+      "sources": [
+        "isitt-avis"
+      ],
+      "note": "L'avis 2026 n'a pas pu être lu : à confirmer."
+    },
+    "seuil": {
+      "valeur": "14/20 de moyenne de présélection.",
+      "annee": "2024-2025",
+      "sources": [
+        "isitt-avis"
+      ],
+      "note": "À confirmer pour la prochaine session."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle normal",
+      "diplome": {
+        "valeur": "Diplôme du cycle normal",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci",
+          "isitt"
+        ]
+      },
+      "metiers": [
+        "agent-de-voyages",
+        "organisateur-evenements"
+      ],
+      "debouches": "Agences de voyages, réservations, communication, hébergement, restauration, banquets."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "isitt-2026",
+      "titre": "ISITT Tanger : concours du cycle normal, juillet 2026",
+      "url": "https://www.isitt.ma/index.php/actualites/news/281-concours-d-acces-au-cycle-normal-de-l-isitt-session-juillet-2026",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "isitt-avis",
+      "titre": "Ministère du Tourisme : avis du concours de l'ISITT 2024-2025 (PDF)",
+      "url": "https://mtaess.gov.ma/wp-content/uploads/2024/08/Avis-de-concours-dacces-au-CN-de-lISITT-2024-2025.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "isitt",
+      "titre": "ISITT Tanger : cycle normal",
+      "url": "https://www.isitt.ma/index.php/formations/cycle-normal",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/511058156",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,95 @@
+{
+  "id": "entraineur-sportif",
+  "nom": "Entraîneur sportif",
+  "domaines": [
+    "sport"
+  ],
+  "moins_connu": false,
+  "resume": "Faire progresser une équipe ou un sportif.",
+  "quotidien": {
+    "valeur": [
+      "Concevoir des programmes d'entraînement",
+      "Adapter les séances à chaque public",
+      "Animer une séance, un match ou un événement"
+    ],
+    "annee": null,
+    "sources": [
+      "i2s-performance",
+      "eps"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Clubs, associations, fédérations, ligues et comités sportifs.",
+    "annee": null,
+    "sources": [
+      "i2s-entrainement"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "L'IRFC propose aussi un brevet d'entraînement en trois niveaux, accessible dès 18 ans avec une pratique sportive.",
+    "annee": null,
+    "sources": [
+      "irfc-brevet"
+    ],
+    "note": "Page non datée : à confirmer."
+  },
+  "etudes": {
+    "valeur": "Licence en entraînement sportif à Settat, ou à l'IRFC de Salé, en 3 ans.",
+    "annee": null,
+    "sources": [
+      "i2s-entrainement",
+      "amci"
+    ]
+  },
+  "image": {
+    "fichier": "metier-entraineur-sportif.webp",
+    "alt": "Un entraîneur siffle au bord d'un terrain de football",
+    "auteur": "Bryan Vasquez",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/football-coach-blowing-whistle-on-field-32101179/"
+  },
+  "sources": [
+    {
+      "id": "i2s-performance",
+      "titre": "Institut des sciences du sport de Settat : licence analyse de la performance",
+      "url": "https://www.i2s.uh1.ac.ma/LAPS",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "eps",
+      "titre": "Université Cadi Ayyad : licence d'éducation, éducation physique et sportive",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/enseignement-secondaire-education-physique-et-sportivele-eps",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "i2s-entrainement",
+      "titre": "Institut des sciences du sport de Settat : licence entraînement sportif",
+      "url": "https://www.i2s.uh1.ac.ma/LES",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "irfc-brevet",
+      "titre": "IRFC : brevet d'aptitude à l'entraînement sportif",
+      "url": "https://irfc.ma/index.php/formation-continue/brevet-d-aptitude-a-l-entrainement-sportif-b-a-e-s",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

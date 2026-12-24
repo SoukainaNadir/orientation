@@ -12,9 +12,17 @@
     ]
   },
   "matieres_utiles": {
-    "valeur": null,
+    "valeur": [
+      "Français",
+      "Anglais",
+      "Éducation physique"
+    ],
     "annee": null,
-    "sources": []
+    "sources": [
+      "i2s-performance",
+      "i2s"
+    ],
+    "note": "Matières conseillées pour la licence d'analyse de la performance. Les autres licences de Settat demandent un bac scientifique."
   },
   "debouches": {
     "valeur": "Animateur sportif, préparateur physique, enseignant d'EPS, conseiller technique auprès de fédérations, chargé de projets sportifs dans une ONG.",
@@ -36,6 +44,13 @@
       "id": "i2s",
       "titre": "Institut des Sciences du Sport de Settat : licence entraînement sportif",
       "url": "https://www.i2s.uh1.ac.ma/LES",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "i2s-performance",
+      "titre": "Institut des sciences du sport de Settat : licence analyse de la performance",
+      "url": "https://www.i2s.uh1.ac.ma/LAPS",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }
