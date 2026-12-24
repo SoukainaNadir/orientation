@@ -41,7 +41,13 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
+  "image": {
+    "fichier": "metier-veterinaire.webp",
+    "alt": "Un vétérinaire examine un chien sur une table avec une assistante",
+    "auteur": "Mikhail Nilov",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-doctor-looking-the-dog-7470754/"
+  },
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

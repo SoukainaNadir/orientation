@@ -41,7 +41,13 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
+  "image": {
+    "fichier": "metier-medecin-generaliste.webp",
+    "alt": "Une médecin écoute le dos d'une patiente avec un stéthoscope",
+    "auteur": "Thirdman",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/photo-of-doctor-checking-on-her-patient-5327584/"
+  },
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

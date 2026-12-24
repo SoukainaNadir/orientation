@@ -41,7 +41,13 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
+  "image": {
+    "fichier": "metier-journaliste.webp",
+    "alt": "Des journalistes tendent leurs micros vers une femme qui répond à une interview",
+    "auteur": "Tahir Xəlfəquliyev",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/female-spokesperson-giving-press-interview-outdoors-33317197/"
+  },
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

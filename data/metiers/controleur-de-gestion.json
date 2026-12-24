@@ -41,7 +41,13 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
+  "image": {
+    "fichier": "metier-controleur-de-gestion.webp",
+    "alt": "Une calculatrice et un rapport avec des graphiques sur un bureau",
+    "auteur": "Bia Limova",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/financial-analysis-with-calculator-and-report-33175667/"
+  },
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

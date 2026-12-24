@@ -41,7 +41,13 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
+  "image": {
+    "fichier": "metier-architecte.webp",
+    "alt": "Des mains tracent un plan de bâtiment à la règle",
+    "auteur": "Tima Miroshnichenko",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-person-working-on-a-project-6614837/"
+  },
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

@@ -51,7 +51,13 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
+  "image": {
+    "fichier": "metier-data-scientist.webp",
+    "alt": "Un ordinateur portable affiche des tableaux de bord et des graphiques",
+    "auteur": "Lukas Blazek",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/close-up-photo-of-gray-laptop-577210/"
+  },
   "statut_verification": "à vérifier",
   "verifie_le": null
 }
