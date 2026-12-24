@@ -46,7 +46,13 @@
       "fmd-guide"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-chirurgien-dentiste.webp",
+    "alt": "Un dentiste montre à un patient comment se brosser les dents sur un modèle",
+    "auteur": "Karola G",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/dentist-having-a-discussion-with-a-patient-6627320/"
+  },
   "sources": [
     {
       "id": "code-dentiste",

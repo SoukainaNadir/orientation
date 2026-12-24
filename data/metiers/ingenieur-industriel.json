@@ -77,7 +77,13 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
+  "image": {
+    "fichier": "metier-ingenieur-industriel.webp",
+    "alt": "Une ingénieure casquée tient des documents dans une usine",
+    "auteur": "Sergey Sergeev",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/female-engineer-in-industrial-plant-holding-documents-32845671/"
+  },
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

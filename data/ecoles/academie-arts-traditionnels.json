@@ -2,7 +2,7 @@
   "id": "academie-arts-traditionnels",
   "nom": "Académie des arts traditionnels",
   "sigle": "AAT",
-  "type": "institut-specialise",
+  "type": "ecole-art",
   "secteur": "public",
   "ville": "casablanca",
   "domaines": [

@@ -84,7 +84,13 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
+  "image": {
+    "fichier": "metier-ingenieur-genie-civil.webp",
+    "alt": "Deux personnes casquées discutent devant un chantier en ville",
+    "auteur": "mikael-blomkvist",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-two-engineer-talking-together-8961073/"
+  },
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

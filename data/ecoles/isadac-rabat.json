@@ -2,7 +2,7 @@
   "id": "isadac-rabat",
   "nom": "Institut supérieur d'art dramatique et d'animation culturelle",
   "sigle": "ISADAC",
-  "type": "institut-specialise",
+  "type": "ecole-art",
   "secteur": "public",
   "ville": "rabat",
   "domaines": [
@@ -31,12 +31,10 @@
       ]
     },
     "bac_sciences_physiques": {
-      "valeur": "oui",
-      "annee": "2025-2026",
-      "sources": [
-        "amci"
-      ],
-      "note": "Bac de toutes séries. Répertoire destiné aux candidats étrangers : à confirmer pour un bac marocain."
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Le seul document trouvé vise les candidats étrangers."
     },
     "conditions": {
       "valeur": "Baccalauréat. Inscription en ligne avec photo, carte d'identité, copie du bac et certificat médical, puis convocation au concours.",
@@ -48,8 +46,7 @@
     "seuil": {
       "valeur": null,
       "annee": null,
-      "sources": [],
-      "note": "Le répertoire de l'AMCI cite une mention au bac et un âge maximal de 22 ans, pour les candidats étrangers."
+      "sources": []
     }
   },
   "formations": [

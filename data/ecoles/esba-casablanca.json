@@ -2,7 +2,7 @@
   "id": "esba-casablanca",
   "nom": "École supérieure des beaux-arts de Casablanca",
   "sigle": "ESBA",
-  "type": "institut-specialise",
+  "type": "ecole-art",
   "secteur": "public",
   "ville": "casablanca",
   "domaines": [

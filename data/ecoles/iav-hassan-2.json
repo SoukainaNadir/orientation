@@ -92,6 +92,27 @@
         "ingenieur-agronome"
       ],
       "debouches": "Conseil agricole, agro-industrie, gestion des ressources naturelles, recherche et enseignement."
+    },
+    {
+      "nom": "Topographie et géomatique",
+      "diplome": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "Une formation d'ingénieur ; l'intitulé exact du diplôme est à vérifier."
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "brochure-topo"
+        ],
+        "note": "Document mis en ligne en 2020, qui cite aussi d'autres durées : à confirmer."
+      },
+      "metiers": [
+        "ingenieur-topographe"
+      ],
+      "debouches": "Urbanisme, habitat, équipement et agriculture ; bureaux d'études et travaux topographiques."
     }
   ],
   "frais": {
@@ -134,6 +155,13 @@
       "url": "https://www.iav.ac.ma/fr/concours-dacces-lapesa-2026-2027",
       "officielle": true,
       "consulte_le": null
+    },
+    {
+      "id": "brochure-topo",
+      "titre": "IAV Hassan II : sciences géomatiques et ingénierie topographique (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/2020-06/SGIT.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
     },
     {
       "id": "osm",

@@ -2,7 +2,7 @@
   "id": "irfc-sale",
   "nom": "Institut royal de formation des cadres",
   "sigle": "IRFC",
-  "type": "institut-specialise",
+  "type": "institut-sport",
   "secteur": "public",
   "ville": "sale",
   "domaines": [
@@ -18,27 +18,22 @@
   },
   "acces": {
     "mode": {
-      "valeur": "concours",
-      "annee": "2025-2026",
-      "sources": [
-        "amci"
-      ]
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Le seul document trouvé vise les candidats étrangers."
     },
     "bac_sciences_physiques": {
-      "valeur": "oui",
-      "annee": "2025-2026",
-      "sources": [
-        "amci"
-      ],
-      "note": "Bac de toutes séries. Répertoire destiné aux candidats étrangers : à confirmer pour un bac marocain."
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Le seul document trouvé vise les candidats étrangers."
     },
     "conditions": {
-      "valeur": "Baccalauréat de toutes séries, maîtrise de l'arabe et du français, 22 ans au plus. Sélection du dossier, puis concours.",
-      "annee": "2025-2026",
-      "sources": [
-        "amci"
-      ],
-      "note": "Répertoire destiné aux candidats étrangers : à confirmer pour un bac marocain."
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Le seul document trouvé vise les candidats étrangers."
     },
     "seuil": {
       "valeur": null,

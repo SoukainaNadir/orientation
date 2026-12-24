@@ -2,7 +2,7 @@
   "id": "i2s-settat",
   "nom": "Institut des sciences du sport de Settat",
   "sigle": "I2S",
-  "type": "institut-specialise",
+  "type": "institut-sport",
   "secteur": "public",
   "ville": "settat",
   "domaines": [

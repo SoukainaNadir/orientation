@@ -46,7 +46,13 @@
       "ena-missions"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-ingenieur-agronome.webp",
+    "alt": "Une femme observe de jeunes plants",
+    "auteur": "shvetsa",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/female-gardener-checking-seedling-in-greenhouse-5230952/"
+  },
   "sources": [
     {
       "id": "iav-vegetal",

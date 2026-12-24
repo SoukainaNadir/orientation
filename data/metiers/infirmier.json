@@ -46,7 +46,13 @@
       "amci"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-infirmier.webp",
+    "alt": "Une infirmière prend la tension d'une patiente à l'hôpital",
+    "auteur": "rdne",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-nurse-checking-a-woman-s-blood-pressure-6129678/"
+  },
   "sources": [
     {
       "id": "ispits-soins",

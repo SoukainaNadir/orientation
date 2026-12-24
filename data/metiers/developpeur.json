@@ -78,7 +78,13 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
+  "image": {
+    "fichier": "metier-developpeur.webp",
+    "alt": "Une personne écrit du code sur un ordinateur portable",
+    "auteur": "mizunokozuki",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/office-worker-using-a-computer-in-an-office-12902862/"
+  },
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

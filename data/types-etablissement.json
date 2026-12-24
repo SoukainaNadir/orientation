@@ -88,5 +88,23 @@
     "nom": "École militaire",
     "nom_complet": "École militaire",
     "couleur": "#5f6b3a"
+  },
+  {
+    "id": "ecole-art",
+    "nom": "École d'art",
+    "nom_complet": "École d'art",
+    "couleur": "#b13a6b"
+  },
+  {
+    "id": "institut-tourisme",
+    "nom": "Tourisme",
+    "nom_complet": "Institut de tourisme et d'hôtellerie",
+    "couleur": "#6b5a1e"
+  },
+  {
+    "id": "institut-sport",
+    "nom": "Sport",
+    "nom_complet": "Institut du sport",
+    "couleur": "#c0392b"
   }
 ]

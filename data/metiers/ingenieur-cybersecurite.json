@@ -70,7 +70,13 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
+  "image": {
+    "fichier": "metier-ingenieur-cybersecurite.webp",
+    "alt": "Des lignes de commande sur deux écrans dans une pièce sombre",
+    "auteur": "usehex",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/man-writing-a-code-on-a-computer-and-laptop-9553905/"
+  },
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

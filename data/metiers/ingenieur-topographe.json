@@ -55,7 +55,13 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
+  "image": {
+    "fichier": "metier-ingenieur-topographe.webp",
+    "alt": "Un niveau de chantier jaune posé dans un champ",
+    "auteur": "Muharrem Alper",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/telescope-on-tripod-on-field-20854824/"
+  },
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

@@ -61,7 +61,7 @@ Chaque lien est écrit une seule fois. L'application calcule le sens inverse.
 
 ## Vérifier une fiche
 
-1. Ouvrir `LIENS_A_VERIFIER.md` : sous chaque lien figurent les informations à contrôler.
+1. Ouvrir `LIENS_A_VERIFIER.md` : sous chaque lien figurent les informations à contrôler. Les points à regarder en premier viennent de `data/points-a-regarder.md`, à modifier à la main.
 2. Si tout est juste, modifier deux lignes dans la fiche :
 
    ```json

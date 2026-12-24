@@ -45,7 +45,13 @@
       "statut-education"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-conseiller-en-orientation.webp",
+    "alt": "Deux femmes discutent, l'une prend des notes",
+    "auteur": "shkrabaanthony",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-professor-talking-to-her-student-5306437/"
+  },
   "sources": [
     {
       "id": "statut-education",

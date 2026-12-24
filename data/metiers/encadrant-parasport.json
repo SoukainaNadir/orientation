@@ -2,7 +2,8 @@
   "id": "encadrant-parasport",
   "nom": "Encadrant en activité physique adaptée",
   "domaines": [
-    "sport"
+    "sport",
+    "sante"
   ],
   "moins_connu": true,
   "resume": "Rendre le sport accessible aux personnes malades, âgées ou en situation de handicap.",

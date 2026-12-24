@@ -118,7 +118,7 @@ for (const [titre, fiches] of [
 }
 writeFileSync(
   'LIENS_A_VERIFIER.md',
-  `# Liens à vérifier\n\nFichier généré par \`npm run catalogue\` : ne pas le modifier à la main.\nSous chaque lien figurent les informations à contrôler sur la page.\n\n${sections.join('\n').trim() || 'Toutes les fiches sont vérifiées.'}\n`,
+  `# Liens à vérifier\n\nFichier généré par \`npm run catalogue\` : ne pas le modifier à la main.\nSous chaque lien figurent les informations à contrôler sur la page.\n\n${readFileSync('data/points-a-regarder.md', 'utf8')}\n${sections.join('\n').trim() || 'Toutes les fiches sont vérifiées.'}\n`,
 );
 
 console.log(`${domaines.length} domaines, ${metiers.length} métiers, ${ecoles.length} écoles, ${concours.length} concours : fiches valides.`);

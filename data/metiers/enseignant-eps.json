@@ -2,7 +2,8 @@
   "id": "enseignant-eps",
   "nom": "Enseignant d'éducation physique et sportive",
   "domaines": [
-    "sport"
+    "sport",
+    "enseignement"
   ],
   "moins_connu": false,
   "resume": "Faire bouger et progresser des élèves, au collège ou au lycée.",

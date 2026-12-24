@@ -44,7 +44,13 @@
       "fmpm-guide"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-pharmacien.webp",
+    "alt": "Une personne de dos devant des étagères de médicaments",
+    "auteur": "ivan-s",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/back-view-of-a-pharmacist-standing-in-front-of-a-cabinet-full-of-medication-9629685/"
+  },
   "sources": [
     {
       "id": "loi-pharmacie",
