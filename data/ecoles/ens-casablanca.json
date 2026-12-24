@@ -1,0 +1,107 @@
+{
+  "id": "ens-casablanca",
+  "nom": "École normale supérieure de Casablanca",
+  "sigle": "ENS Casablanca",
+  "type": "ens",
+  "secteur": "public",
+  "ville": "casablanca",
+  "domaines": [
+    "enseignement"
+  ],
+  "presentation": "Une école publique de l'Université Hassan II. Ses licences d'éducation préparent au primaire ou au secondaire, dont physique-chimie, mathématiques et sport. L'annonce 2026-2027 porte sur une entrée en deuxième année.",
+  "pour_qui": "Pour toi si tu commences une licence et que l'enseignement t'attire après une première année.",
+  "lien_officiel": "https://www.enscasa.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.53925,
+      "lon": -7.65897
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "preinscription-2026"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "L'entrée en deuxième année dépend de la première année réussie. L'accès juste après le bac reste à confirmer."
+    },
+    "conditions": {
+      "valeur": "Pour l'entrée en deuxième année : Bac+1 dans la matière choisie (toutes filières pour le primaire et le sport) et 22 ans au maximum au 31 décembre 2026.",
+      "annee": "2026-2027",
+      "sources": [
+        "preinscription-2026"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licence d'éducation, primaire ou secondaire",
+      "diplome": {
+        "valeur": "Licence d'éducation",
+        "annee": "2026-2027",
+        "sources": [
+          "preinscription-2026"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2022-2023",
+        "sources": [
+          "brochure-2022"
+        ],
+        "note": "Durée nationale du cycle, première année comprise."
+      },
+      "metiers": [
+        "professeur-du-primaire",
+        "professeur-du-secondaire"
+      ],
+      "debouches": "Enseignement primaire ou secondaire, après le concours de recrutement."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "preinscription-2026",
+      "titre": "ENS Casablanca : pré-inscription en licence d'éducation 2026-2027",
+      "url": "https://www.enscasa.ac.ma/preinscription-licences/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "brochure-2022",
+      "titre": "Université Cadi Ayyad : brochure du cycle de licence en éducation 2022-2023 (PDF)",
+      "url": "https://www.uca.ma/public/files/docs/site-163-3987ccc1deb9bd7262436ca6923e6b61-371313667.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/140654867",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

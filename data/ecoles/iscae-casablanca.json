@@ -1,0 +1,103 @@
+{
+  "id": "iscae-casablanca",
+  "nom": "Institut supérieur de commerce et d'administration des entreprises de Casablanca",
+  "sigle": "ISCAE Casablanca",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "casablanca",
+  "domaines": [
+    "commerce-gestion"
+  ],
+  "presentation": "Un institut public spécialisé en gestion. Après le bac, on y prépare une licence en gestion, avec plusieurs langues, des stages en alternance et des séjours d'échange. La Grande École du groupe se prépare ensuite, après deux ans d'études.",
+  "pour_qui": "Pour toi si tu aimes les chiffres et les langues, et qu'un concours sélectif avec un oral ne te fait pas peur.",
+  "lien_officiel": "https://www.groupeiscae.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.52708,
+      "lon": -7.63811
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "licence"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "licence"
+      ],
+      "note": "Déduit de « baccalauréat scientifique »."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat scientifique ou économique, marocain ou équivalent. Ne pas dépasser 21 ans au 31 décembre de l'année du concours.",
+      "annee": null,
+      "sources": [
+        "licence"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Présélection sur les résultats du bac, sans seuil publié."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licence fondamentale en gestion",
+      "diplome": {
+        "valeur": "Licence fondamentale en gestion",
+        "annee": null,
+        "sources": [
+          "licence"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "licence"
+        ],
+        "note": "La page indique 6 semestres."
+      },
+      "metiers": [
+        "controleur-de-gestion",
+        "responsable-marketing"
+      ],
+      "debouches": "Poursuite en master dans une grande école ou une université."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "licence",
+      "titre": "Groupe ISCAE : licence fondamentale en gestion",
+      "url": "https://www.groupeiscae.ma/formations-academiqueslicence-fondamentale-en-gestion/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/515530193",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

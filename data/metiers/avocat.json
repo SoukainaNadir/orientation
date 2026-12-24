@@ -1,0 +1,72 @@
+{
+  "id": "avocat",
+  "nom": "Avocat",
+  "domaines": [
+    "droit"
+  ],
+  "moins_connu": false,
+  "resume": "Défendre et conseiller des personnes ou des entreprises.",
+  "quotidien": {
+    "valeur": [
+      "Plaider et représenter ses clients devant les tribunaux",
+      "Donner des conseils juridiques",
+      "Rédiger des actes",
+      "Aider à trouver un accord par la conciliation ou la médiation"
+    ],
+    "annee": null,
+    "sources": [
+      "loi-avocat"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Indépendance",
+      "Respect du secret professionnel",
+      "Envie de continuer à se former"
+    ],
+    "annee": null,
+    "sources": [
+      "loi-avocat"
+    ]
+  },
+  "debouches": {
+    "valeur": "Profession libre : seul, en association, en société d'avocats ou comme collaborateur dans un cabinet.",
+    "annee": null,
+    "sources": [
+      "loi-avocat"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La loi a changé en 2026 : il faut maintenant un master en droit pour passer le concours, et avoir entre 21 et 45 ans.",
+    "annee": "2026",
+    "sources": [
+      "loi-avocat"
+    ],
+    "note": "Loi récente : ses textes d'application sont à suivre."
+  },
+  "etudes": {
+    "valeur": "Master en droit, concours d'accès à l'Institut de formation des avocats, un an de formation, puis 24 mois de stage.",
+    "annee": "2026",
+    "sources": [
+      "loi-avocat"
+    ]
+  },
+  "image": {
+    "fichier": "metier-avocat.webp",
+    "alt": "Une balance de la justice et un marteau sur un bureau en bois",
+    "auteur": "Sora Shimazaki",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/justice-scales-and-gavel-on-wooden-surface-5668882/"
+  },
+  "sources": [
+    {
+      "id": "loi-avocat",
+      "titre": "Loi 66.23 sur la profession d'avocat, en arabe (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2026/09/22/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.26.75%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2066.23%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%AA%D9%86%D8%B8%D9%8A%D9%85%20%D9%85%D9%87%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9-1790070416475.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

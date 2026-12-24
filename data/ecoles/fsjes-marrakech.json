@@ -1,0 +1,97 @@
+{
+  "id": "fsjes-marrakech",
+  "nom": "Faculté des sciences juridiques, économiques et sociales de Marrakech",
+  "sigle": "FSJES Marrakech",
+  "type": "fsjes",
+  "secteur": "public",
+  "ville": "marrakech",
+  "domaines": [
+    "droit"
+  ],
+  "presentation": "Une faculté publique de l'Université Cadi Ayyad. Le droit s'y étudie en français ou en arabe, à raison de quatre modules par semestre.",
+  "pour_qui": "Pour toi si tu veux étudier le droit à Marrakech et que tu aimes comprendre et expliquer des règles.",
+  "lien_officiel": "https://fsjes.uca.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 31.66434,
+      "lon": -7.99934
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "Le lieu s'appelle « Faculté des sciences économiques et juridiques » sur OpenStreetMap : à confirmer."
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "conditions": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licence de droit, en français ou en arabe",
+      "diplome": {
+        "valeur": "Licence d'études fondamentales",
+        "annee": null,
+        "sources": [
+          "licence"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "licence"
+        ]
+      },
+      "metiers": [
+        "avocat",
+        "notaire",
+        "magistrat",
+        "huissier-de-justice"
+      ],
+      "debouches": "Justice, finances et entreprises, ou poursuite en master de droit privé ou public."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "licence",
+      "titre": "FSJES Marrakech : licence fondamentale",
+      "url": "http://www4.fsjes.uca.ma/?page_id=1229",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/127127590",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

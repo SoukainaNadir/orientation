@@ -1,0 +1,47 @@
+{
+  "id": "concours-iscae",
+  "nom": "Concours de la licence en gestion de l'ISCAE",
+  "ecoles": [
+    "iscae-casablanca"
+  ],
+  "lien_officiel": "https://www.groupeiscae.ma/",
+  "epreuves": {
+    "valeur": [
+      "Épreuve écrite",
+      "Épreuve orale"
+    ],
+    "annee": null,
+    "sources": [
+      "licence"
+    ]
+  },
+  "modalites": {
+    "valeur": "Présélection sur les résultats du bac, puis écrit et oral. En 2022, les frais de concours étaient de 500 dirhams, non remboursables.",
+    "annee": "2022-2023",
+    "sources": [
+      "licence",
+      "avis-2022"
+    ],
+    "note": "À confirmer dans l'avis de l'année."
+  },
+  "sessions": [],
+  "sources": [
+    {
+      "id": "licence",
+      "titre": "Groupe ISCAE : licence fondamentale en gestion",
+      "url": "https://www.groupeiscae.ma/formations-academiqueslicence-fondamentale-en-gestion/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "avis-2022",
+      "titre": "Groupe ISCAE : concours de la licence en gestion 2022-2023 (PDF)",
+      "url": "https://groupeiscae.ma/wp-content/uploads/2022/06/PRConcours-LFG-2022.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,81 @@
+{
+  "id": "expert-comptable",
+  "nom": "Expert-comptable",
+  "domaines": [
+    "commerce-gestion"
+  ],
+  "moins_connu": false,
+  "resume": "Contrôler les comptes des entreprises et les conseiller.",
+  "quotidien": {
+    "valeur": [
+      "Vérifier que les comptes d'une entreprise sont réguliers et sincères",
+      "Donner une opinion écrite sur des comptes",
+      "Conseiller sur des questions fiscales, juridiques ou d'organisation",
+      "Réaliser des missions demandées par la justice"
+    ],
+    "annee": null,
+    "sources": [
+      "code-devoirs"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Intégrité",
+      "Objectivité",
+      "Rigueur et soin",
+      "Indépendance",
+      "Discrétion"
+    ],
+    "annee": null,
+    "sources": [
+      "code-devoirs"
+    ]
+  },
+  "debouches": {
+    "valeur": "À son compte, en société d'expertise ou comme salarié d'un cabinet.",
+    "annee": null,
+    "sources": [
+      "code-devoirs"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Pour certifier les comptes d'une société, il faut être inscrit à l'Ordre des experts-comptables.",
+    "annee": null,
+    "sources": [
+      "iscae-expertise"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme national d'expert-comptable : après un diplôme de gestion admis (ISCAE ou ENCG par exemple), concours, 3 à 6 ans de cycle, stage de 3 ans et mémoire.",
+    "annee": null,
+    "sources": [
+      "iscae-expertise"
+    ],
+    "note": "Page sans date : à confirmer."
+  },
+  "image": {
+    "fichier": "metier-expert-comptable.webp",
+    "alt": "Une personne remplit des documents comptables, une calculatrice à côté",
+    "auteur": "Tima Miroshnichenko",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/an-accountant-s-workspace-6694492/"
+  },
+  "sources": [
+    {
+      "id": "code-devoirs",
+      "titre": "Code des devoirs professionnels des experts-comptables, décret 2-18-454 (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2025/10/23/D%C3%A9cret%20n%C2%B0%202-18-454%20rendant%20applicable%20le%20Code%20des%20devoirs%20professionnels%20de%20l'Ordre%20des%20experts%20comptables-1761228797433.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "iscae-expertise",
+      "titre": "Groupe ISCAE : cycle d'expertise comptable",
+      "url": "https://www.groupeiscae.ma/?p=431",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

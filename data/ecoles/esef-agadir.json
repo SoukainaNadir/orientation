@@ -1,0 +1,137 @@
+{
+  "id": "esef-agadir",
+  "nom": "École supérieure de l'éducation et de la formation d'Agadir",
+  "sigle": "ESEF Agadir",
+  "type": "esef",
+  "secteur": "public",
+  "ville": "agadir",
+  "domaines": [
+    "enseignement"
+  ],
+  "presentation": "Une école publique de l'Université Ibn Zohr qui prépare aux métiers de l'enseignement. Chaque semestre mêle la matière à enseigner, la pédagogie et l'action éducative. Huit licences sont proposées, dont physique-chimie et primaire.",
+  "pour_qui": "Pour toi si tu aimes expliquer, que tu as de la patience et envie de transmettre une matière.",
+  "lien_officiel": "https://esef.uiz.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 30.41115,
+      "lon": -9.54319
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "physique-chimie",
+        "primaire"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "La page demande un baccalauréat, sans citer les séries acceptées."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat ou diplôme équivalent, 21 ans au maximum. Étude du dossier, puis concours d'entrée.",
+      "annee": null,
+      "sources": [
+        "physique-chimie",
+        "primaire"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licence d'éducation, secondaire, physique et chimie",
+      "diplome": {
+        "valeur": "Licence d'éducation",
+        "annee": null,
+        "sources": [
+          "physique-chimie"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "physique-chimie"
+        ],
+        "note": "La page présente 6 semestres."
+      },
+      "metiers": [
+        "professeur-du-secondaire"
+      ],
+      "debouches": "Enseignement public ou privé, autres concours de l'éducation, master ou agrégation."
+    },
+    {
+      "nom": "Licence d'éducation, enseignement primaire",
+      "diplome": {
+        "valeur": "Licence d'éducation",
+        "annee": null,
+        "sources": [
+          "primaire"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2022-2023",
+        "sources": [
+          "brochure-2022"
+        ],
+        "note": "Durée nationale du cycle de licence en éducation."
+      },
+      "metiers": [
+        "professeur-du-primaire"
+      ],
+      "debouches": "Enseignement primaire public ou privé, autres concours de l'éducation, ou master."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "physique-chimie",
+      "titre": "ESEF Agadir : licence d'éducation, physique et chimie",
+      "url": "https://esef.uiz.ac.ma/en/education-license-secondary-teaching-physics-and-chemistry/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "primaire",
+      "titre": "ESEF Agadir : licence d'éducation, enseignement primaire",
+      "url": "https://esef.uiz.ac.ma/en/education-license-primary-teaching-primary-education/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "brochure-2022",
+      "titre": "Université Cadi Ayyad : brochure du cycle de licence en éducation 2022-2023 (PDF)",
+      "url": "https://www.uca.ma/public/files/docs/site-163-3987ccc1deb9bd7262436ca6923e6b61-371313667.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/1019708904",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
