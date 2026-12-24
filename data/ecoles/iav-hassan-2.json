@@ -88,7 +88,9 @@
           "brochure-agro"
         ]
       },
-      "metiers": [],
+      "metiers": [
+        "ingenieur-agronome"
+      ],
       "debouches": "Conseil agricole, agro-industrie, gestion des ressources naturelles, recherche et enseignement."
     }
   ],

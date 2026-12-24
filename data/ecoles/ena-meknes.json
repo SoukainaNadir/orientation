@@ -1,0 +1,125 @@
+{
+  "id": "ena-meknes",
+  "nom": "École nationale d'agriculture de Meknès",
+  "sigle": "ENA Meknès",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "meknes",
+  "domaines": [
+    "agronomie-veterinaire"
+  ],
+  "presentation": "Une école publique d'ingénieurs agronomes, accessible juste après le bac. Deux années préparatoires, puis trois années d'ingénieur avec sept filières : oliviers et vigne, élevage, protection des plantes, économie agricole, agroécologie et d'autres.",
+  "pour_qui": "Pour toi si tu aimes les SVT, que le terrain te plaît et que tu veux un diplôme d'ingénieur tourné vers le vivant.",
+  "lien_officiel": "https://www.enameknes.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.8428,
+      "lon": -5.47492
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "ena-admission"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "ena-admission"
+      ]
+    },
+    "conditions": {
+      "valeur": "Bac marocain de l'année en Sciences Physiques, SVT, Sciences mathématiques, Sciences agronomiques, ou bac professionnel Gestion des exploitations agricoles. 23 ans au maximum au 31 décembre 2026.",
+      "annee": "2026-2027",
+      "sources": [
+        "ena-admission"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Présélection sur l'examen national du bac ; le seuil dépend du type de bac et des places."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Ingénieur agronome",
+      "diplome": {
+        "valeur": "Ingénieur agronome",
+        "annee": null,
+        "sources": [
+          "ena-missions",
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "ena-missions",
+          "ena-formation",
+          "amci"
+        ]
+      },
+      "metiers": [
+        "ingenieur-agronome"
+      ],
+      "debouches": "Exploitations agricoles, conseil, agroalimentaire, développement rural, protection de l'environnement."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Le dossier de candidature au concours coûte 100 DH ; les frais de scolarité sont à vérifier."
+  },
+  "sources": [
+    {
+      "id": "ena-admission",
+      "titre": "ENA Meknès : admission avec un bac marocain",
+      "url": "https://www.enameknes.ac.ma/admission-candidats-marocains-avec-bac-national/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ena-missions",
+      "titre": "ENA Meknès : missions et statut",
+      "url": "https://www.enameknes.ac.ma/missions/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ena-formation",
+      "titre": "ENA Meknès : organisation de la formation",
+      "url": "https://www.enameknes.ac.ma/organisation-de-la-formation/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/1498079736",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

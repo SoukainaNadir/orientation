@@ -1,0 +1,136 @@
+{
+  "id": "fmd-rabat",
+  "nom": "Faculté de médecine dentaire de Rabat",
+  "sigle": "FMD Rabat",
+  "type": "fmd",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "sante"
+  ],
+  "presentation": "Une faculté publique de l'Université Mohammed V, consacrée aux dents et à la bouche. Les premières années mêlent sciences de base et travaux de précision, puis viennent les stages cliniques auprès des patients.",
+  "pour_qui": "Pour toi si tu aimes la biologie, que tu es à l'aise avec le travail manuel précis et que le contact avec les patients t'attire.",
+  "lien_officiel": "https://fmd.um5.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.98043,
+      "lon": -6.87046
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2019-2020",
+      "sources": [
+        "fmd-guide"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2019-2020",
+      "sources": [
+        "fmd-guide"
+      ],
+      "note": "Déduit de « Sciences expérimentales », qui regroupe la filière Sciences Physiques."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat Sciences expérimentales, Sciences mathématiques A ou B, ou Sciences agronomiques. Préinscription en ligne, présélection sur les notes du bac, puis épreuves écrites.",
+      "annee": "2019-2020",
+      "sources": [
+        "fmd-guide"
+      ],
+      "note": "Guide ancien : les règles du concours 2026-2027 sont à vérifier."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Médecine dentaire",
+      "diplome": {
+        "valeur": "Docteur en médecine dentaire",
+        "annee": null,
+        "sources": [
+          "fmd-guide",
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": "2025-2026",
+        "sources": [
+          "fmd-guide",
+          "amci"
+        ]
+      },
+      "metiers": [
+        "chirurgien-dentiste"
+      ],
+      "debouches": "Exercer comme dentiste, ou poursuivre vers une spécialité ou l'enseignement."
+    },
+    {
+      "nom": "Prothèse dentaire",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": "2019-2020",
+        "sources": [
+          "fmd-guide"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2019-2020",
+        "sources": [
+          "fmd-guide"
+        ]
+      },
+      "metiers": [],
+      "debouches": "Laboratoires de prothèse publics ou privés."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "fmd-guide",
+      "titre": "FMD Rabat : guide de l'étudiant 2019-2020 (PDF)",
+      "url": "https://fmd.um5.ac.ma/sites/fmd.um5.ac.ma/files/guide2020_0.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "annonce-2026",
+      "titre": "FMD Rabat : concours d'accès 2026-2027",
+      "url": "https://fmd.um5.ac.ma/?q=news%2Fconcours-dacc%C3%A8s-aux-facult%C3%A9s-de-m%C3%A9decine-de-pharmacie-et-de-m%C3%A9decine-dentaire-au-titre-de",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/482731506",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -2,7 +2,9 @@
   "id": "concours-medecine",
   "nom": "Concours commun médecine, pharmacie et médecine dentaire",
   "ecoles": [
-    "fmp-rabat"
+    "fmp-rabat",
+    "fmp-marrakech",
+    "fmd-rabat"
   ],
   "lien_officiel": "https://www.cursussup.gov.ma/",
   "epreuves": {

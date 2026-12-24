@@ -13,5 +13,15 @@
     "id": "rabat",
     "nom": "Rabat",
     "region": "Rabat-Salé-Kénitra"
+  },
+  {
+    "id": "meknes",
+    "nom": "Meknès",
+    "region": "Fès-Meknès"
+  },
+  {
+    "id": "sale",
+    "nom": "Salé",
+    "region": "Rabat-Salé-Kénitra"
   }
 ]
