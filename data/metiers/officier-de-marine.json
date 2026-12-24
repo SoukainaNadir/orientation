@@ -1,0 +1,87 @@
+{
+  "id": "officier-de-marine",
+  "nom": "Officier de marine",
+  "domaines": [
+    "militaire"
+  ],
+  "moins_connu": true,
+  "resume": "Naviguer, surveiller les côtes et diriger une équipe à bord.",
+  "quotidien": {
+    "valeur": [
+      "Surveiller la navigation au radar et calculer la route",
+      "Participer à la garde côtière et au secours en mer",
+      "Assurer des tours de garde à bord, appelés quarts",
+      "Prendre part aux manœuvres navales"
+    ],
+    "annee": null,
+    "sources": [
+      "map-marine-2021",
+      "map-ern"
+    ],
+    "note": "Source : MAP."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Frégates et autres unités de la Marine Royale, encadrement, enseignement et postes techniques.",
+    "annee": null,
+    "sources": [
+      "map-ern",
+      "map-marine-2020"
+    ],
+    "note": "Source : MAP."
+  },
+  "bon_a_savoir": {
+    "valeur": "L'École Royale Navale recrute des femmes officiers depuis 2014.",
+    "annee": null,
+    "sources": [
+      "map-marine-2020",
+      "map-marine-2021"
+    ],
+    "note": "Source : MAP."
+  },
+  "etudes": {
+    "valeur": "École Royale Navale de Casablanca : cycle ingénieur en 5 ans, ou cycle licence en 4 ans.",
+    "annee": null,
+    "sources": [
+      "map-ern"
+    ],
+    "note": "Source : MAP."
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "map-marine-2021",
+      "titre": "Agence MAP : les métiers de la Marine Royale (2021)",
+      "url": "https://www.mapnews.ma/fr/dossier/marine-royale-des-femmes-courage-%C3%A0-la-conqu%C3%AAte-du-grand-bleu",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "map-ern",
+      "titre": "Agence MAP : l'École Royale Navale de Casablanca",
+      "url": "https://www.mapexpress.ma/actualite/societe-et-regions/lecole-royale-navale-casablanca-femmes-barre/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "map-marine-2020",
+      "titre": "Agence MAP : Marine Royale, la formation des officiers (2020)",
+      "url": "https://www.mapexpress.ma/actualite/opinions-et-debats/marine-royale-les-femmes-manoeuvre/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "far",
+      "titre": "Forces Armées Royales : portail de recrutement",
+      "url": "https://recrutement.far.ma/Concours?categorieId=3",
+      "officielle": true,
+      "consulte_le": null
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

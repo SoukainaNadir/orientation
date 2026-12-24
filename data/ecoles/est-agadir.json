@@ -1,0 +1,96 @@
+{
+  "id": "est-agadir",
+  "nom": "École supérieure de technologie d'Agadir",
+  "sigle": "EST Agadir",
+  "type": "est",
+  "secteur": "public",
+  "ville": "agadir",
+  "domaines": [
+    "commerce-gestion"
+  ],
+  "presentation": "Une école publique qui propose des études courtes. En Techniques de management, on choisit en deuxième année entre comptabilité et finance, ou opérations internationales. La formation se termine par un projet et un stage.",
+  "pour_qui": "Pour toi si tu préfères une formation courte et concrète.",
+  "lien_officiel": "https://www.esta.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Position non trouvée sur OpenStreetMap."
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "La candidature passe par la plateforme nationale post-bac. Le mode de sélection reste à confirmer."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "dut-tm"
+      ]
+    },
+    "conditions": {
+      "valeur": "Baccalauréat Sciences physiques, Sciences de la vie et de la Terre, Sciences mathématiques, Sciences économiques ou Sciences de gestion comptable.",
+      "annee": null,
+      "sources": [
+        "dut-tm"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "DUT Techniques de management",
+      "diplome": {
+        "valeur": "Diplôme universitaire de technologie (DUT)",
+        "annee": "2025-2026",
+        "sources": [
+          "dut-tm",
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": "2025-2026",
+        "sources": [
+          "dut-tm",
+          "amci"
+        ]
+      },
+      "metiers": [
+        "conseiller-commercial"
+      ],
+      "debouches": "Comptabilité, analyse financière, trésorerie, assistance de direction ou affaires internationales, dans le public ou le privé."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "dut-tm",
+      "titre": "EST Agadir : DUT Techniques de management",
+      "url": "https://www.esta.ac.ma/?page_id=121",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

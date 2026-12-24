@@ -28,5 +28,65 @@
     "nom": "Institut",
     "nom_complet": "Institut spécialisé",
     "couleur": "#5b4a8a"
+  },
+  {
+    "id": "fsjes",
+    "nom": "FSJES",
+    "nom_complet": "Faculté des sciences juridiques, économiques et sociales",
+    "couleur": "#7a3f73"
+  },
+  {
+    "id": "esef",
+    "nom": "ESEF",
+    "nom_complet": "École supérieure de l'éducation et de la formation",
+    "couleur": "#2b7a62"
+  },
+  {
+    "id": "ens",
+    "nom": "ENS",
+    "nom_complet": "École normale supérieure",
+    "couleur": "#4f6b1f"
+  },
+  {
+    "id": "est",
+    "nom": "EST",
+    "nom_complet": "École supérieure de technologie",
+    "couleur": "#8a6410"
+  },
+  {
+    "id": "ensam",
+    "nom": "ENSAM",
+    "nom_complet": "École nationale supérieure d'arts et métiers",
+    "couleur": "#4a5a78"
+  },
+  {
+    "id": "fst",
+    "nom": "FST",
+    "nom_complet": "Faculté des sciences et techniques",
+    "couleur": "#3f7a4a"
+  },
+  {
+    "id": "ecole-ingenieurs",
+    "nom": "École d'ingénieurs",
+    "nom_complet": "Autre école d'ingénieurs",
+    "couleur": "#8a3f6b"
+  },
+  {
+    "id": "fmd",
+    "nom": "FMD",
+    "nom_complet": "Faculté de médecine dentaire",
+    "couleur": "#3f8fa8"
+  },
+  {
+    "id": "ispits",
+    "nom": "ISPITS",
+    "nom_complet": "Institut supérieur des professions infirmières et techniques de santé",
+    "couleur": "#2e8b6f"
+  },
+  {
+    "id": "ecole-militaire",
+    "nom": "École militaire",
+    "nom_complet": "École militaire",
+    "couleur": "#5f6b3a"
   }
 ]

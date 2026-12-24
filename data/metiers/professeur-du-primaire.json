@@ -1,0 +1,95 @@
+{
+  "id": "professeur-du-primaire",
+  "nom": "Professeur du primaire",
+  "domaines": [
+    "enseignement"
+  ],
+  "moins_connu": false,
+  "resume": "Apprendre aux enfants à lire, à compter et à comprendre le monde.",
+  "quotidien": {
+    "valeur": [
+      "Faire la classe dans plusieurs matières",
+      "Évaluer les progrès des élèves",
+      "Participer à l'organisation des examens scolaires"
+    ],
+    "annee": null,
+    "sources": [
+      "statut-education",
+      "primaire"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Aisance dans plusieurs matières",
+      "Capacité à s'adapter",
+      "Sens de l'éthique"
+    ],
+    "annee": null,
+    "sources": [
+      "primaire"
+    ],
+    "note": "Déduit des compétences visées par la licence de l'ESEF Agadir."
+  },
+  "debouches": {
+    "valeur": "Écoles primaires publiques ou privées.",
+    "annee": null,
+    "sources": [
+      "primaire"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On ne devient pas enseignant juste après la licence : il faut réussir un concours, puis suivre une année de formation dans un centre régional (CRMEF), avec des stages.",
+    "annee": null,
+    "sources": [
+      "decret-crmef"
+    ],
+    "note": "Texte modifié en 2024 : à confirmer."
+  },
+  "etudes": {
+    "valeur": "Licence d'éducation ou autre licence, concours, puis un an de formation dans un centre régional (CRMEF). En 2025, il fallait avoir 35 ans au maximum.",
+    "annee": "2025",
+    "sources": [
+      "decret-crmef",
+      "concours-2025"
+    ]
+  },
+  "image": {
+    "fichier": "metier-professeur-du-primaire.webp",
+    "alt": "Une adulte aide un enfant à écrire dans un cahier",
+    "auteur": "Ahmet Kurt",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/teacher-assisting-student-in-classroom-setting-35745336/"
+  },
+  "sources": [
+    {
+      "id": "statut-education",
+      "titre": "Décret 2.24.140, statut du personnel de l'Éducation nationale, en arabe (PDF)",
+      "url": "https://mmsp.gov.ma/sites/default/files/publications/Decret_N_2-24-140_29022024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "primaire",
+      "titre": "ESEF Agadir : licence d'éducation, enseignement primaire",
+      "url": "https://esef.uiz.ac.ma/en/education-license-primary-teaching-primary-education/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "decret-crmef",
+      "titre": "Décret 2-11-672 sur les CRMEF, version 2024, en arabe (PDF)",
+      "url": "https://crmef-ms.ac.ma/uploads/textes-reglementaires/decret-2-11-672-crmef-consolide-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "concours-2025",
+      "titre": "Maroc.ma : concours des enseignants, session de novembre 2025 (en arabe)",
+      "url": "https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D8%B1%D8%B4%D9%8A%D8%AD-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D9%88%D9%84%D9%88%D8%AC-%D8%B3%D9%84%D9%83-%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A3%D8%B7%D8%B1-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%B3-%D8%A8%D8%B1%D8%B3%D9%85-%D8%AF%D9%88%D8%B1%D8%A9-%D9%86%D9%88%D9%86%D8%A8%D8%B1-2025",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

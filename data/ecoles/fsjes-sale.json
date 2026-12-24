@@ -1,0 +1,114 @@
+{
+  "id": "fsjes-sale",
+  "nom": "Faculté des sciences juridiques, économiques et sociales de Salé",
+  "sigle": "FSJES Salé",
+  "type": "fsjes",
+  "secteur": "public",
+  "ville": "sale",
+  "domaines": [
+    "droit"
+  ],
+  "presentation": "Une faculté publique de l'Université Mohammed V de Rabat. Sa licence de droit en français commence par une base commune, puis propose une option en droit des affaires ou en droit public, avec un projet de fin d'études.",
+  "pour_qui": "Pour toi si tu veux étudier le droit en français et que tu aimes lire et rédiger.",
+  "lien_officiel": "https://fsjes-sale.um5.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Position non trouvée sur OpenStreetMap."
+  },
+  "acces": {
+    "mode": {
+      "valeur": "inscription directe",
+      "annee": null,
+      "sources": [
+        "droit-francais"
+      ],
+      "note": "La fiche de la licence indique un accès ouvert, sans sélection."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "droit-francais"
+      ],
+      "note": "Déduit de « baccalauréat toutes séries »."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat toutes séries ou diplôme équivalent. Pré-inscription en ligne, puis dépôt du dossier.",
+      "annee": "2025-2026",
+      "sources": [
+        "droit-francais",
+        "avis-2025"
+      ],
+      "note": "L'avis 2025-2026 concernait les bacs 2024 et 2025."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Accès sans sélection."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licence de droit en français",
+      "diplome": {
+        "valeur": "Licence d'études fondamentales en droit",
+        "annee": null,
+        "sources": [
+          "droit-francais"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "droit-francais",
+          "amci"
+        ],
+        "note": "La fiche répartit les cours sur 6 semestres."
+      },
+      "metiers": [
+        "avocat",
+        "notaire",
+        "magistrat",
+        "huissier-de-justice"
+      ],
+      "debouches": "Administration, organisations nationales et internationales, professions libérales, entreprises, ou poursuite en master."
+    }
+  ],
+  "frais": {
+    "valeur": "100 dirhams d'assurance à l'inscription.",
+    "annee": "2025-2026",
+    "sources": [
+      "avis-2025"
+    ]
+  },
+  "sources": [
+    {
+      "id": "droit-francais",
+      "titre": "FSJES Salé : licence de droit en français (PDF)",
+      "url": "https://fsjes-sale.um5.ac.ma/sites/default/files/Droit%20en%20fran%C3%A7ait.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "avis-2025",
+      "titre": "FSJES Salé : avis d'inscription 2025-2026 (PDF)",
+      "url": "https://fsjes-sale.um5.ac.ma/sites/default/files/AVIS%20INSCRIPTION%202025%202026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

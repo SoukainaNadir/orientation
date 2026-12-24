@@ -1,0 +1,81 @@
+{
+  "id": "magistrat",
+  "nom": "Magistrat",
+  "domaines": [
+    "droit"
+  ],
+  "moins_connu": false,
+  "resume": "Rendre la justice comme juge, ou défendre l'intérêt de la société au parquet.",
+  "quotidien": {
+    "valeur": [
+      "Au siège : appliquer la loi de façon impartiale et rendre des décisions",
+      "Au parquet : veiller à l'application de la loi",
+      "Travailler dans un tribunal, une cour d'appel ou à la Cour de cassation",
+      "Continuer à se former pendant toute la carrière"
+    ],
+    "annee": null,
+    "sources": [
+      "statut-magistrats"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Impartialité",
+      "Indépendance",
+      "Intégrité",
+      "Réserve"
+    ],
+    "annee": null,
+    "sources": [
+      "statut-magistrats"
+    ]
+  },
+  "debouches": {
+    "valeur": "Tribunaux, cours d'appel et Cour de cassation, au siège ou au parquet.",
+    "annee": null,
+    "sources": [
+      "statut-magistrats"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Un magistrat ne peut pas adhérer à un parti politique ou à un syndicat, ni avoir une autre activité professionnelle.",
+    "annee": null,
+    "sources": [
+      "statut-magistrats"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme universitaire, concours des attachés de justice (45 ans au maximum), formation à l'Institut supérieur de la magistrature, puis examen final.",
+    "annee": null,
+    "sources": [
+      "statut-magistrats",
+      "reglement-ism"
+    ],
+    "note": "Le diplôme exact et la durée de la formation restent à vérifier."
+  },
+  "image": {
+    "fichier": "metier-magistrat.webp",
+    "alt": "Une personne écrit sur un document, un marteau de juge devant elle",
+    "auteur": "KATRIN BOLOVTSOVA",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/judge-signing-on-the-papers-6077447/"
+  },
+  "sources": [
+    {
+      "id": "statut-magistrats",
+      "titre": "Loi organique 106-13 sur le statut des magistrats (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/12/20/Dahir%20n%C2%B0%201-16-41%20portant%20promulgation%20de%20la%20loi%20organique%20n%C2%B0%20106-13%20portant%20statut%20des%20magistrats-1734703993053.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "reglement-ism",
+      "titre": "Institut supérieur de la magistrature : règlement intérieur (PDF)",
+      "url": "https://ism.ma/wp-content/uploads/2023/01/reglement_fr.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

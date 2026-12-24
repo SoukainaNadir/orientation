@@ -1,0 +1,75 @@
+{
+  "id": "infirmier",
+  "nom": "Infirmier",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": false,
+  "resume": "Soigner, surveiller et accompagner les patients au quotidien.",
+  "quotidien": {
+    "valeur": [
+      "Évaluer l'état du patient et poser un diagnostic infirmier",
+      "Préparer et suivre un projet de soins",
+      "Accompagner le patient dans ses soins de tous les jours",
+      "Expliquer les bons gestes et encadrer les stagiaires"
+    ],
+    "annee": null,
+    "sources": [
+      "ispits-soins"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Secteur public (services de l'État, collectivités, établissements publics) ou privé, à son compte ou comme salarié.",
+    "annee": null,
+    "sources": [
+      "avant-projet-infirmier"
+    ],
+    "note": "D'après l'avant-projet de loi 43-13. Le texte définitif est à vérifier."
+  },
+  "bon_a_savoir": {
+    "valeur": "Il existe plusieurs options : soins généraux, anesthésie-réanimation, santé mentale, urgences et soins intensifs, santé communautaire, néonatologie.",
+    "annee": null,
+    "sources": [
+      "ispits-soins"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence en sciences infirmières dans un ISPITS, en 3 ans.",
+    "annee": "2025-2026",
+    "sources": [
+      "ispits-soins",
+      "amci"
+    ]
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "ispits-soins",
+      "titre": "ISPITS, ministère de la Santé : soins infirmiers",
+      "url": "http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "avant-projet-infirmier",
+      "titre": "Avant-projet de loi 43-13 sur les professions infirmières (Secrétariat général du gouvernement, PDF)",
+      "url": "https://www.sgg.gov.ma/portals/0/AvantProjet/54/Avp_loi_43.13_Fr.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

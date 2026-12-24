@@ -1,0 +1,112 @@
+{
+  "id": "fsjes-rabat-souissi",
+  "nom": "Faculté des sciences juridiques, économiques et sociales de Souissi",
+  "sigle": "FSJES Souissi",
+  "type": "fsjes",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "droit"
+  ],
+  "presentation": "Une faculté publique de l'Université Mohammed V de Rabat. Le droit s'y étudie en français ou en arabe. On y apprend la culture juridique, la méthode de recherche et les langues.",
+  "pour_qui": "Pour toi si tu aimes lire, argumenter et comprendre les règles, et que le travail en autonomie te convient.",
+  "lien_officiel": "https://www.um5.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.98732,
+      "lon": -6.86454
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "inscription directe",
+      "annee": "2019-2020",
+      "sources": [
+        "guide"
+      ],
+      "note": "Guide ancien : à confirmer pour la prochaine rentrée."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2019-2020",
+      "sources": [
+        "guide"
+      ],
+      "note": "Déduit de « baccalauréat ou diplôme équivalent », sans série précisée."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat ou diplôme équivalent. L'inscription dépend du lieu : Yacoub El Mansour à Rabat et la préfecture de Skhirat-Témara.",
+      "annee": "2019-2020",
+      "sources": [
+        "guide"
+      ],
+      "note": "Le secteur géographique a pu changer."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licence de droit, en français ou en arabe",
+      "diplome": {
+        "valeur": "Licence fondamentale",
+        "annee": "2019-2020",
+        "sources": [
+          "guide"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "avocat",
+        "notaire",
+        "magistrat",
+        "huissier-de-justice"
+      ],
+      "debouches": "Administrations et collectivités locales, professions juridiques et judiciaires, secteur privé, ou poursuite en master."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "guide",
+      "titre": "FSJES Souissi : guide 2019-2020 (PDF)",
+      "url": "https://www.um5.ac.ma/um5/sites/default/files/docs/academique/Livret%20FSJES-Souissi.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/152609311",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

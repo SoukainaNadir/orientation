@@ -1,0 +1,69 @@
+{
+  "id": "concours-inau",
+  "nom": "Concours d'accès à l'INAU (DINAU)",
+  "ecoles": [
+    "inau-rabat"
+  ],
+  "lien_officiel": "https://inau.ac.ma/",
+  "epreuves": {
+    "valeur": [
+      "Épreuve écrite"
+    ],
+    "annee": "2026-2027",
+    "sources": [
+      "ecrit-2026"
+    ],
+    "note": "Le contenu de l'épreuve est à vérifier dans l'avis de concours."
+  },
+  "modalites": {
+    "valeur": "Présélection, puis épreuve écrite pour les personnes convoquées.",
+    "annee": "2026-2027",
+    "sources": [
+      "concours-2026",
+      "ecrit-2026"
+    ]
+  },
+  "sessions": [
+    {
+      "annee": "2026",
+      "etapes": [
+        {
+          "type": "écrit",
+          "debut": {
+            "valeur": "2026-09-06",
+            "annee": "2026-2027",
+            "sources": [
+              "ecrit-2026"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-09-06",
+            "annee": "2026-2027",
+            "sources": [
+              "ecrit-2026"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "concours-2026",
+      "titre": "INAU : concours 2026-2027, présélection",
+      "url": "https://inau.ac.ma/concours-de-linau-2026/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ecrit-2026",
+      "titre": "INAU : concours DINAU 2026, épreuves écrites",
+      "url": "https://inau.ac.ma/concours-dinau-2026-epreuves-ecrites/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

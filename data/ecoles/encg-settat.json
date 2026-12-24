@@ -1,0 +1,136 @@
+{
+  "id": "encg-settat",
+  "nom": "École nationale de commerce et de gestion de Settat",
+  "sigle": "ENCG Settat",
+  "type": "encg",
+  "secteur": "public",
+  "ville": "settat",
+  "domaines": [
+    "commerce-gestion"
+  ],
+  "presentation": "Une école publique de l'Université Hassan Ier, créée en 1994. On suit d'abord une base commune, puis on choisit une option : finance, audit, ressources humaines, logistique, marketing, communication ou commerce international.",
+  "pour_qui": "Pour toi si tu veux découvrir toute la gestion avant de choisir une spécialité.",
+  "lien_officiel": "https://encg-settat.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.03358,
+      "lon": -7.61659
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "encg-tanger",
+        "encg-marrakech"
+      ],
+      "note": "Le TAFEM est commun aux ENCG."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "encg-marrakech"
+      ],
+      "note": "D'après un document de l'ENCG Marrakech, sans date, qui cite la filière PC."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat Sciences expérimentales, Sciences mathématiques, Sciences économiques, gestion comptable ou bac professionnel de gestion. Présélection sur les notes du bac, puis test écrit (TAFEM).",
+      "annee": null,
+      "sources": [
+        "encg-marrakech"
+      ],
+      "note": "Règles communes aux ENCG : à confirmer dans l'avis de l'année."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Le seuil de présélection varie selon la filière du bac."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Diplôme de l'ENCG",
+      "diplome": {
+        "valeur": "Diplôme de l'ENCG",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": "2025-2026",
+        "sources": [
+          "formation",
+          "amci"
+        ],
+        "note": "La page de l'école indique 10 semestres."
+      },
+      "metiers": [
+        "controleur-de-gestion",
+        "responsable-marketing",
+        "conseiller-commercial"
+      ],
+      "debouches": "Postes de cadre en marketing, commerce, finance ou audit."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "encg-tanger",
+      "titre": "ENCG Tanger : diplôme de l'ENCG et accès",
+      "url": "https://encgt.ma/diplome-de-lencg/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "universite",
+      "titre": "Université Hassan Ier : ENCG de Settat",
+      "url": "https://www.uh1.ac.ma/composantes/sciences-juridiques-politiques-economiques-et-de-gestion/ecole-nationale-de-commerce-et-de-gestion-de-settat/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "encg-marrakech",
+      "titre": "ENCG Marrakech : conditions d'accès, TAFEM et TAFSEM (PDF)",
+      "url": "https://www.uca.ma/public/files/docs/site-158-4ea1895e76441128dd0a323af0766bf2-452054704.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "formation",
+      "titre": "ENCG Settat : formation initiale",
+      "url": "https://encg-settat.ma/formation-initiale",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/292378419",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

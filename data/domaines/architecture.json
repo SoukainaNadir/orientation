@@ -12,9 +12,15 @@
     ]
   },
   "matieres_utiles": {
-    "valeur": null,
+    "valeur": [
+      "Dessin",
+      "Expression écrite"
+    ],
     "annee": null,
-    "sources": []
+    "sources": [
+      "ena-agadir-admission"
+    ],
+    "note": "Ce sont les épreuves du concours des ENA. La présélection se fait sur les notes du régional et du bac."
   },
   "debouches": {
     "valeur": "Architecte indépendant, salarié ou associé dans une société, fonctionnaire de l'État ou d'une collectivité, enseignant.",
@@ -43,6 +49,13 @@
       "id": "loi-architecte",
       "titre": "Loi 016-89 sur la profession d'architecte (ministère de la Justice)",
       "url": "https://adala.justice.gov.ma/api/uploads/2024/10/21/192122~1.PDF-1729501843306.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ena-agadir-admission",
+      "titre": "ENA Agadir : admission",
+      "url": "https://enaagadir.ac.ma/admission/",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }

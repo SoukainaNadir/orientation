@@ -1,0 +1,40 @@
+{
+  "id": "concours-ispits",
+  "nom": "Concours d'accès aux ISPITS",
+  "ecoles": [
+    "ispits-rabat"
+  ],
+  "lien_officiel": "http://ispits.sante.gov.ma/Admission/Pages/default.aspx",
+  "epreuves": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "modalites": {
+    "valeur": "Présélection électronique sur les notes du bac (75 % examen national, 25 % examen régional), puis des épreuves.",
+    "annee": "2025-2026",
+    "sources": [
+      "ispits-communique"
+    ]
+  },
+  "sessions": [],
+  "sources": [
+    {
+      "id": "ispits-communique",
+      "titre": "Maroc.ma : communiqué du ministère de la Santé sur le concours des ISPITS (2025)",
+      "url": "https://www.maroc.ma/fr/actualites/concours-dacces-aux-ispits-le-ministere-de-la-sante-affirme-son-engagement-pour-lequite-et",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ispits-admission",
+      "titre": "ISPITS : admission",
+      "url": "http://ispits.sante.gov.ma/Admission/Pages/default.aspx",
+      "officielle": true,
+      "consulte_le": null
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

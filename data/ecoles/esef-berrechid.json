@@ -1,0 +1,140 @@
+{
+  "id": "esef-berrechid",
+  "nom": "École supérieure de l'éducation et de la formation de Berrechid",
+  "sigle": "ESEF Berrechid",
+  "type": "esef",
+  "secteur": "public",
+  "ville": "berrechid",
+  "domaines": [
+    "enseignement"
+  ],
+  "presentation": "Une école publique de l'Université Hassan Ier. Elle prépare à enseigner au primaire, ou au secondaire en physique-chimie, mathématiques, sciences de la vie et de la Terre ou français.",
+  "pour_qui": "Pour toi si tu te vois devant une classe et que tu veux des stages en milieu scolaire dès la licence.",
+  "lien_officiel": "https://www-esef.uh1.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.25852,
+      "lon": -7.58576
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "primaire-berrechid",
+        "presentation"
+      ],
+      "note": "Présélection sur dossier, puis entretien oral."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "physique-chimie-berrechid"
+      ],
+      "note": "Déduit de « baccalauréat scientifique », pour la licence de physique-chimie."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat ou diplôme équivalent, et baccalauréat scientifique pour la physique-chimie. Sélection sur dossier, puis entretien.",
+      "annee": null,
+      "sources": [
+        "presentation",
+        "physique-chimie-berrechid"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licence d'éducation, secondaire, sciences physiques et chimiques",
+      "diplome": {
+        "valeur": "Licence d'éducation",
+        "annee": null,
+        "sources": [
+          "presentation",
+          "physique-chimie-berrechid"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "presentation"
+        ]
+      },
+      "metiers": [
+        "professeur-du-secondaire"
+      ],
+      "debouches": "Concours de recrutement en physique-chimie, ou poursuite en master."
+    },
+    {
+      "nom": "Licence d'éducation, enseignement primaire",
+      "diplome": {
+        "valeur": "Licence d'éducation",
+        "annee": null,
+        "sources": [
+          "presentation",
+          "primaire-berrechid"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "presentation"
+        ]
+      },
+      "metiers": [
+        "professeur-du-primaire"
+      ],
+      "debouches": "Enseignement primaire public ou privé, ou poursuite en master."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "primaire-berrechid",
+      "titre": "ESEF Berrechid : enseignement primaire",
+      "url": "https://www-esef.uh1.ac.ma/?p=717",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "presentation",
+      "titre": "ESEF Berrechid : présentation",
+      "url": "https://www-esef.uh1.ac.ma/?page_id=692",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "physique-chimie-berrechid",
+      "titre": "ESEF Berrechid : enseignement secondaire, sciences physiques et chimiques",
+      "url": "https://www-esef.uh1.ac.ma/?p=757",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/1301400037",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

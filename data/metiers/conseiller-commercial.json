@@ -1,0 +1,82 @@
+{
+  "id": "conseiller-commercial",
+  "nom": "Conseiller commercial",
+  "domaines": [
+    "commerce-gestion"
+  ],
+  "moins_connu": false,
+  "resume": "Accueillir des clients, comprendre leur besoin et leur vendre une solution.",
+  "quotidien": {
+    "valeur": [
+      "Chercher de nouveaux clients",
+      "Présenter et vendre les produits",
+      "Gérer un portefeuille de clients",
+      "Assurer le suivi après la vente"
+    ],
+    "annee": null,
+    "sources": [
+      "al-omrane-commercial"
+    ],
+    "note": "D'après un poste chez Al Omrane, dans l'immobilier. Les tâches varient selon l'employeur."
+  },
+  "qualites": {
+    "valeur": [
+      "Écoute et communication",
+      "Force de persuasion",
+      "Réactivité",
+      "Respect des engagements",
+      "Sens des responsabilités"
+    ],
+    "annee": null,
+    "sources": [
+      "al-omrane-commercial"
+    ]
+  },
+  "debouches": {
+    "valeur": "Entreprises qui vendent des produits ou des services, dans le public ou le privé.",
+    "annee": null,
+    "sources": [
+      "dut-tm"
+    ],
+    "note": "Déduit des débouchés de l'EST Agadir et de l'annonce d'Al Omrane."
+  },
+  "bon_a_savoir": {
+    "valeur": "Le travail suit des objectifs de vente. Al Omrane demandait aussi 2 ans d'expérience et d'accepter de changer de ville.",
+    "annee": null,
+    "sources": [
+      "al-omrane-commercial"
+    ]
+  },
+  "etudes": {
+    "valeur": "Bac+2 ou Bac+3 en commerce, marketing ou gestion, pour ce poste.",
+    "annee": null,
+    "sources": [
+      "al-omrane-commercial"
+    ]
+  },
+  "image": {
+    "fichier": "metier-conseiller-commercial.webp",
+    "alt": "Deux personnes se serrent la main devant un tableau",
+    "auteur": "Alena Darmel",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/people-having-a-handshake-7710082/"
+  },
+  "sources": [
+    {
+      "id": "al-omrane-commercial",
+      "titre": "Al Omrane Tanger-Tétouan-Al Hoceïma : poste en conseil commercial",
+      "url": "https://www.alomrane.gov.ma/Carrieres/Avis-de-recrutement-01-conseiller-commercial-h-f-a-la-societe-al-omrane-tanger-tetouan-al-hoceima",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "dut-tm",
+      "titre": "EST Agadir : DUT Techniques de management",
+      "url": "https://www.esta.ac.ma/?page_id=121",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,149 @@
+{
+  "id": "fmp-marrakech",
+  "nom": "Faculté de médecine et de pharmacie de Marrakech",
+  "sigle": "FMP Marrakech",
+  "type": "fmp",
+  "secteur": "public",
+  "ville": "marrakech",
+  "domaines": [
+    "sante"
+  ],
+  "presentation": "Une faculté publique de l'Université Cadi Ayyad. Elle forme en médecine et en pharmacie, avec des stages dès l'été qui suit la première année.",
+  "pour_qui": "Pour toi si tu aimes la biologie et la chimie, et que des études longues avec beaucoup de stages te conviennent.",
+  "lien_officiel": "https://fmpm.uca.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 31.64235,
+      "lon": -8.013
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "fmpm-med",
+        "fmpm-pharma"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "fmpm-med",
+        "fmpm-pharma"
+      ],
+      "note": "Déduit de « Sciences expérimentales », qui regroupe la filière Sciences Physiques."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat Sciences expérimentales, Sciences mathématiques A ou B, Sciences agronomiques, ou diplôme équivalent.",
+      "annee": null,
+      "sources": [
+        "fmpm-med",
+        "fmpm-pharma"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Médecine",
+      "diplome": {
+        "valeur": "Doctorat en médecine",
+        "annee": null,
+        "sources": [
+          "fmpm-med",
+          "fmpm-guide"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": "2024",
+        "sources": [
+          "fmpm-guide"
+        ],
+        "note": "6 ans d'études, puis la soutenance de la thèse. Le répertoire de l'AMCI indique 7 ans."
+      },
+      "metiers": [
+        "medecin-generaliste"
+      ],
+      "debouches": "Exercer la médecine générale, ou préparer une spécialité."
+    },
+    {
+      "nom": "Pharmacie",
+      "diplome": {
+        "valeur": "Doctorat en pharmacie",
+        "annee": null,
+        "sources": [
+          "fmpm-pharma",
+          "fmpm-guide"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": "2024",
+        "sources": [
+          "fmpm-guide"
+        ],
+        "note": "6 ans d'études, puis la soutenance de la thèse."
+      },
+      "metiers": [
+        "pharmacien"
+      ],
+      "debouches": "Officine ou établissement pharmaceutique."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "fmpm-med",
+      "titre": "FMP Marrakech : formation initiale en médecine",
+      "url": "https://fmpm.uca.ma/?page_id=7283",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "fmpm-pharma",
+      "titre": "FMP Marrakech : formation initiale en pharmacie",
+      "url": "https://fmpm.uca.ma/?page_id=7489",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "fmpm-guide",
+      "titre": "FMP Marrakech : guide de l'étudiant 2024 (PDF)",
+      "url": "https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/328962592",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

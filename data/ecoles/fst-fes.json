@@ -1,0 +1,119 @@
+{
+  "id": "fst-fes",
+  "nom": "Faculté des sciences et techniques de Fès",
+  "sigle": "FST Fès",
+  "type": "fst",
+  "secteur": "public",
+  "ville": "fes",
+  "domaines": [
+    "ingenierie",
+    "informatique"
+  ],
+  "presentation": "Une faculté publique de l'Université Sidi Mohamed Ben Abdellah, à accès sélectif. Les études commencent par un tronc commun de deux ans, suivi d'une spécialité. On peut s'arrêter à la licence, ou continuer en master ou en cycle ingénieur.",
+  "pour_qui": "Pour toi si tu aimes les sciences et que tu préfères choisir ta spécialité après deux ans plutôt que tout de suite après le bac.",
+  "lien_officiel": "https://fst-usmba.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap."
+  },
+  "acces": {
+    "mode": {
+      "valeur": "sélection sur dossier",
+      "annee": null,
+      "sources": [
+        "formation"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2025-2026",
+      "sources": [
+        "guide"
+      ],
+      "note": "Déduit de « bacheliers scientifiques »."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat scientifique ou diplôme équivalent. Pré-inscription en ligne, puis étude du dossier. Le guide prévoit aussi la possibilité d'un test ou d'un concours.",
+      "annee": "2025-2026",
+      "sources": [
+        "formation",
+        "guide"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licence en sciences et techniques",
+      "diplome": {
+        "valeur": "Licence en sciences et techniques (LST)",
+        "annee": "2025-2026",
+        "sources": [
+          "guide"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "guide"
+        ]
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Spécialités citées par la faculté : génie industriel, conception mécanique, systèmes embarqués, informatique (génie informatique, cybersécurité), mathématiques, chimie, biologie, environnement."
+    },
+    {
+      "nom": "Cycle d'ingénieur",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "formation"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "À confirmer auprès de la faculté."
+      },
+      "metiers": [
+        "ingenieur-genie-civil",
+        "ingenieur-industriel"
+      ],
+      "debouches": "Accès après deux années préparatoires, par le concours national commun ou par le concours de la faculté. Le guide cite notamment le génie civil et le génie mécanique."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "guide",
+      "titre": "FST Fès : guide de l'étudiant 2025 (PDF)",
+      "url": "https://fst-usmba.ac.ma/framework/uploads/2025/10/Guide-etudiant_FST_Fes_2025.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "formation",
+      "titre": "FST Fès : formation initiale",
+      "url": "https://fst-usmba.ac.ma/formation-initiale/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
