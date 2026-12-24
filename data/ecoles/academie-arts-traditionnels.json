@@ -1,0 +1,118 @@
+{
+  "id": "academie-arts-traditionnels",
+  "nom": "Académie des arts traditionnels",
+  "sigle": "AAT",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "casablanca",
+  "domaines": [
+    "arts-design"
+  ],
+  "presentation": "L'école de la Fondation de la Mosquée Hassan II forme des maîtres artisans : plâtre, zellige, pierre, bijouterie, ferronnerie, bois, cuir, tissage et calligraphie. La moitié du temps se passe à l'atelier.",
+  "pour_qui": "Pour toi si tu aimes travailler de tes mains autant que les sciences, et que le patrimoine marocain te parle. On y entre après un bac+2.",
+  "lien_officiel": "https://www.aat.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.60822,
+      "lon": -7.63247
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "Position de la mosquée Hassan II, adresse de l'académie."
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "aat-acces"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "sous conditions",
+      "annee": null,
+      "sources": [
+        "aat-acces"
+      ],
+      "note": "Bac scientifique ou technique, plus un bac+2, sauf pour la calligraphie."
+    },
+    "conditions": {
+      "valeur": "Nationalité marocaine, 25 ans au plus, bac scientifique ou technique et diplôme de technicien spécialisé, DUT ou BTS. Présélection sur notes, écrits de mathématiques, physique, chimie, français et dessin, puis entretien. Calligraphie : 18 à 30 ans, niveau bac.",
+      "annee": null,
+      "sources": [
+        "aat-acces"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Neuf filières d'art traditionnel, plus la calligraphie",
+      "diplome": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "aat-formation"
+        ],
+        "note": "Trois ans après le bac+2 pour les filières techniques."
+      },
+      "metiers": [
+        "artisan-d-art"
+      ],
+      "debouches": "Maître artisan à la tête de son atelier."
+    }
+  ],
+  "frais": {
+    "valeur": "Formation gratuite, avec une bourse de 3 000 dirhams par mois.",
+    "annee": null,
+    "sources": [
+      "aat-preinscription",
+      "aat-acces"
+    ],
+    "note": "Pages non datées ou de 2019 : à confirmer."
+  },
+  "sources": [
+    {
+      "id": "aat-acces",
+      "titre": "Académie des arts traditionnels : conditions d'accès",
+      "url": "https://www.aat.ac.ma/fr/admissions/conditions-d%E2%80%99acc%C3%A8s",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "aat-formation",
+      "titre": "Académie des arts traditionnels : formation initiale",
+      "url": "https://www.aat.ac.ma/fr/formations/formation-initiale",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "aat-preinscription",
+      "titre": "Académie des arts traditionnels : pré-inscription",
+      "url": "https://www.aat.ac.ma/fr/pre-inscription",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/relation/12679400",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

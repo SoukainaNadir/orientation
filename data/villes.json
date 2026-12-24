@@ -20,6 +20,11 @@
     "region": "Fès-Meknès"
   },
   {
+    "id": "kenitra",
+    "nom": "Kénitra",
+    "region": "Rabat-Salé-Kénitra"
+  },
+  {
     "id": "marrakech",
     "nom": "Marrakech",
     "region": "Marrakech-Safi"
@@ -28,6 +33,11 @@
     "id": "meknes",
     "nom": "Meknès",
     "region": "Fès-Meknès"
+  },
+  {
+    "id": "ouarzazate",
+    "nom": "Ouarzazate",
+    "region": "Drâa-Tafilalet"
   },
   {
     "id": "oujda",
@@ -48,5 +58,15 @@
     "id": "settat",
     "nom": "Settat",
     "region": "Casablanca-Settat"
+  },
+  {
+    "id": "tanger",
+    "nom": "Tanger",
+    "region": "Tanger-Tétouan-Al Hoceïma"
+  },
+  {
+    "id": "tetouan",
+    "nom": "Tétouan",
+    "region": "Tanger-Tétouan-Al Hoceïma"
   }
 ]

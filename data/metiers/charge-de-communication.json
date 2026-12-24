@@ -1,0 +1,89 @@
+{
+  "id": "charge-de-communication",
+  "nom": "Chargé de communication",
+  "domaines": [
+    "communication-medias"
+  ],
+  "moins_connu": false,
+  "resume": "Faire connaître une organisation et parler en son nom.",
+  "quotidien": {
+    "valeur": [
+      "Concevoir une stratégie de communication",
+      "Vérifier et choisir les informations à diffuser",
+      "Rédiger des messages adaptés",
+      "Rester en contact avec les partenaires et les médias"
+    ],
+    "annee": null,
+    "sources": [
+      "uir"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Aisance relationnelle",
+      "Analyse et synthèse",
+      "Ouverture d'esprit",
+      "Adaptation"
+    ],
+    "annee": null,
+    "sources": [
+      "finances"
+    ],
+    "note": "Qualités demandées pour un poste de chef de service au ministère des Finances."
+  },
+  "debouches": {
+    "valeur": "Entreprises, administrations, agences de communication, relations publiques, événementiel, marketing digital.",
+    "annee": null,
+    "sources": [
+      "uir",
+      "isic",
+      "finances"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Les ministères ont aussi leurs services de communication, avec des notes internes, un site web et des communiqués à produire.",
+    "annee": null,
+    "sources": [
+      "finances"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence en information et communication de l'ISIC, en 3 ans.",
+    "annee": null,
+    "sources": [
+      "isic"
+    ]
+  },
+  "image": {
+    "fichier": "metier-charge-de-communication.webp",
+    "alt": "Une équipe discute devant un tableau couvert de notes colorées",
+    "auteur": "walls-io",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-meeting-in-an-office-17713866/"
+  },
+  "sources": [
+    {
+      "id": "uir",
+      "titre": "Université internationale de Rabat : licence en communication et médias",
+      "url": "https://www.uir.ac.ma/fr/pole/communication-et-medias/licences",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "finances",
+      "titre": "Ministère des Finances : fiche du service de la communication (PDF)",
+      "url": "https://www.finances.gov.ma/Lists/Postes%20des%20AC/Attachments/881/SERVICE%20DE%20LA%20COMMUNICATION.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "isic",
+      "titre": "ISIC : licence en information et communication",
+      "url": "https://isic.ac.ma/fr/licence-en-information-et-communication/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

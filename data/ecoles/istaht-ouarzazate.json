@@ -1,0 +1,142 @@
+{
+  "id": "istaht-ouarzazate",
+  "nom": "Institut spécialisé de technologie appliquée hôtelière et touristique de Ouarzazate",
+  "sigle": "ISTAHT Ouarzazate",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "ouarzazate",
+  "domaines": [
+    "tourisme-hotellerie"
+  ],
+  "presentation": "Un institut public du ministère du Tourisme. Il propose notamment une filière de guide des espaces naturels, la cuisine marocaine et le tourisme en ligne.",
+  "pour_qui": "Pour toi si tu aimes la nature, le terroir et la cuisine marocaine, et que tu veux vite un métier concret.",
+  "lien_officiel": null,
+  "coordonnees": {
+    "valeur": {
+      "lat": 30.92194,
+      "lon": -6.90959
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2025-2026",
+      "sources": [
+        "istaht-2025"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2025-2026",
+      "sources": [
+        "istaht-2025"
+      ],
+      "note": "Bac de toutes séries pour le niveau technicien spécialisé."
+    },
+    "conditions": {
+      "valeur": "Technicien spécialisé : baccalauréat de toutes séries. Technicien : avoir terminé la 2e année du bac. Moins de 30 ans au début de la formation.",
+      "annee": "2025-2026",
+      "sources": [
+        "istaht-2025"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Guide des espaces naturels",
+      "diplome": {
+        "valeur": "Technicien spécialisé",
+        "annee": "2025-2026",
+        "sources": [
+          "istaht-2025"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "metiers": [
+        "guide-de-tourisme"
+      ],
+      "debouches": "Accompagner des randonnées et des excursions, après agrément."
+    },
+    {
+      "nom": "Cuisine marocaine traditionnelle",
+      "diplome": {
+        "valeur": "Technicien spécialisé",
+        "annee": "2025-2026",
+        "sources": [
+          "istaht-2025"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "metiers": [
+        "cuisinier"
+      ],
+      "debouches": "Cuisine d'hôtel et de restaurant."
+    },
+    {
+      "nom": "Marketing, e-tourisme et gestion",
+      "diplome": {
+        "valeur": "Technicien spécialisé",
+        "annee": "2025-2026",
+        "sources": [
+          "istaht-2025"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "metiers": [],
+      "debouches": "Marketing hôtelier, réputation en ligne, contrôle de l'exploitation."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Le ministère annonce l'hébergement et la restauration gratuits. Les autres frais restent à vérifier."
+  },
+  "sources": [
+    {
+      "id": "istaht-2025",
+      "titre": "Ministère du Tourisme : concours des instituts hôteliers 2025-2026 (PDF)",
+      "url": "https://mtaess.gov.ma/wp-content/uploads/2025/06/ANNONCE-DU-CONCOURS-DACCES-au-EFPHT-AU-TITRE-DE-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "istaht-ministere",
+      "titre": "Ministère du Tourisme : formation professionnelle (PDF, 2023)",
+      "url": "https://mtaess.gov.ma/wp-content/uploads/2023/05/Formation-Professionnelle.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/399133477",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

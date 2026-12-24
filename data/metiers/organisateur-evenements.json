@@ -1,0 +1,87 @@
+{
+  "id": "organisateur-evenements",
+  "nom": "Organisateur d'événements",
+  "domaines": [
+    "tourisme-hotellerie",
+    "communication-medias"
+  ],
+  "moins_connu": true,
+  "resume": "Monter un congrès, un festival ou un mariage, de l'idée au jour J.",
+  "quotidien": {
+    "valeur": [
+      "Concevoir l'événement",
+      "Organiser le matériel et la logistique",
+      "Réunir congrès, festivals, mariages ou rencontres d'entreprise"
+    ],
+    "annee": null,
+    "sources": [
+      "istaht-evenementiel",
+      "ofppt-tourisme"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Créativité",
+      "Sens de l'organisation",
+      "Attention aux clients"
+    ],
+    "annee": null,
+    "sources": [
+      "ofppt-tourisme"
+    ]
+  },
+  "debouches": {
+    "valeur": "Chef de projet événementiel, promotion et vente d'événements, responsable des banquets.",
+    "annee": null,
+    "sources": [
+      "istaht-evenementiel"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La formation de Tanger prévoit 600 heures de stage sur deux ans.",
+    "annee": null,
+    "sources": [
+      "istaht-evenementiel"
+    ]
+  },
+  "etudes": {
+    "valeur": "Tourisme d'affaires et événementiel à l'ISTAHT de Tanger, en 2 ans après le bac.",
+    "annee": null,
+    "sources": [
+      "istaht-evenementiel",
+      "istaht-2025"
+    ]
+  },
+  "image": {
+    "fichier": "metier-organisateur-evenements.webp",
+    "alt": "Une salle prête pour une réception, avec des rangées de chaises blanches",
+    "auteur": "Samuel Peter",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/elegant-indoor-event-space-with-chairs-setup-31107348/"
+  },
+  "sources": [
+    {
+      "id": "istaht-evenementiel",
+      "titre": "ISTAHT Tanger : tourisme d'affaires et événementiel",
+      "url": "https://istahttanger.ma/tourisme-daffaires-et-evenementiel/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ofppt-tourisme",
+      "titre": "OFPPT : brochure tourisme, hôtellerie, restauration 2021 (PDF)",
+      "url": "https://www.ofppt.ma/sites/default/files/2021-09/Brochure-THR.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "istaht-2025",
+      "titre": "Ministère du Tourisme : concours des instituts hôteliers 2025-2026 (PDF)",
+      "url": "https://mtaess.gov.ma/wp-content/uploads/2025/06/ANNONCE-DU-CONCOURS-DACCES-au-EFPHT-AU-TITRE-DE-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

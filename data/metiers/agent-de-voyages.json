@@ -1,0 +1,101 @@
+{
+  "id": "agent-de-voyages",
+  "nom": "Agent de voyages",
+  "domaines": [
+    "tourisme-hotellerie"
+  ],
+  "moins_connu": false,
+  "resume": "Conseiller des voyageurs et construire leur séjour.",
+  "quotidien": {
+    "valeur": [
+      "Conseiller les clients et vendre des séjours",
+      "Définir avec eux un budget",
+      "Travailler avec des sites et des applications de réservation"
+    ],
+    "annee": null,
+    "sources": [
+      "ofppt-tourisme",
+      "ofppt-hotellerie"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Langues étrangères",
+      "Qualité du service",
+      "Aisance avec le numérique"
+    ],
+    "annee": null,
+    "sources": [
+      "ofppt-hotellerie"
+    ]
+  },
+  "debouches": {
+    "valeur": "Agences de voyages et voyagistes : réservations, création de produits, puis responsable d'agence.",
+    "annee": "2010-2011",
+    "sources": [
+      "isitt"
+    ],
+    "note": "Page ancienne : à confirmer."
+  },
+  "bon_a_savoir": {
+    "valeur": "Pour ouvrir sa propre agence, il faut une licence délivrée par le ministère du Tourisme.",
+    "annee": null,
+    "sources": [
+      "ministere-agents"
+    ]
+  },
+  "etudes": {
+    "valeur": "Cycle normal de l'ISITT de Tanger, en 3 ans, ou technicien spécialisé dans le tourisme.",
+    "annee": null,
+    "sources": [
+      "amci",
+      "ofppt-hotellerie"
+    ]
+  },
+  "image": {
+    "fichier": "metier-agent-de-voyages.webp",
+    "alt": "Une personne avec un sac à dos montre un plan de ville au comptoir d'accueil",
+    "auteur": "cottonbro",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/tourist-pointing-on-map-5137963/"
+  },
+  "sources": [
+    {
+      "id": "ofppt-tourisme",
+      "titre": "OFPPT : brochure tourisme, hôtellerie, restauration 2021 (PDF)",
+      "url": "https://www.ofppt.ma/sites/default/files/2021-09/Brochure-THR.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ofppt-hotellerie",
+      "titre": "OFPPT : brochure tourisme et hôtellerie 2020 (PDF)",
+      "url": "https://www.ofppt.ma/sites/default/files/2020-10/BROCHURE-Tourisme-Hotellerie-10x21.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "isitt",
+      "titre": "ISITT Tanger : cycle normal",
+      "url": "https://www.isitt.ma/index.php/formations/cycle-normal",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ministere-agents",
+      "titre": "Ministère du Tourisme : agents de voyages",
+      "url": "https://mtaess.gov.ma/fr/tourisme/metiers-tourisme/agents-de-voyages/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

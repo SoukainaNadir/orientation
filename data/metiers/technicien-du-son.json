@@ -1,0 +1,103 @@
+{
+  "id": "technicien-du-son",
+  "nom": "Technicien du son",
+  "domaines": [
+    "communication-medias"
+  ],
+  "moins_connu": false,
+  "resume": "Capter, régler et mélanger les sons d'un film, d'une émission ou d'un spectacle.",
+  "quotidien": {
+    "valeur": [
+      "Faire la prise de son",
+      "Sonoriser un lieu",
+      "Monter le son",
+      "Mixer"
+    ],
+    "annee": null,
+    "sources": [
+      "ofppt-audiovisuel"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Organisation",
+      "Esprit d'équipe",
+      "Autonomie",
+      "Écoute",
+      "Résistance au stress"
+    ],
+    "annee": null,
+    "sources": [
+      "ofppt-audiovisuel"
+    ],
+    "note": "Qualités citées pour l'ensemble de l'audiovisuel."
+  },
+  "debouches": {
+    "valeur": "Audiovisuel et cinéma.",
+    "annee": null,
+    "sources": [
+      "ministere-instituts"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Une carte professionnelle existe aussi pour les techniciens des spectacles vivants et enregistrés.",
+    "annee": null,
+    "sources": [
+      "loi-artiste"
+    ]
+  },
+  "etudes": {
+    "valeur": "Technicien spécialisé en audiovisuel, option son, en 2 ans. L'ISMAC de Rabat forme aussi au son.",
+    "annee": null,
+    "sources": [
+      "amci",
+      "ministere-ismac"
+    ]
+  },
+  "image": {
+    "fichier": "metier-technicien-du-son.webp",
+    "alt": "Une main règle les curseurs d'une table de mixage",
+    "auteur": "anna-pou",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/hand-of-a-person-using-a-sound-mixer-8132724/"
+  },
+  "sources": [
+    {
+      "id": "ofppt-audiovisuel",
+      "titre": "OFPPT : brochure audiovisuel et cinéma (PDF)",
+      "url": "https://www.ofppt.ma/sites/default/files/2020-12/Brochure-Audio-Visuel-et-Cinema-def.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ministere-instituts",
+      "titre": "Ministère de la Communication : organismes sous tutelle",
+      "url": "https://mjcs.gov.ma/fr/departements/communication/organismes-sous-tutelle/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "loi-artiste",
+      "titre": "Loi 68-16 sur l'artiste et les métiers artistiques (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/27/Artiste%20et%20m%C3%A9tiers%20artistiques-1711542119027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ministere-ismac",
+      "titre": "Ministère de la Communication : nouveau directeur de l'ISMAC (2019)",
+      "url": "https://mjcs.gov.ma/fr/installation-du-nouveau-directeur-de-linstitut-superieur-des-metiers-de-laudiovisuel-et-du-cinema/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,85 @@
+{
+  "id": "esba-casablanca",
+  "nom": "École supérieure des beaux-arts de Casablanca",
+  "sigle": "ESBA",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "casablanca",
+  "domaines": [
+    "arts-design"
+  ],
+  "presentation": "L'école d'art de la ville de Casablanca, école municipale depuis 1950. Ses filières : arts plastiques, design d'intérieur et design publicitaire.",
+  "pour_qui": "Pour toi si tu veux créer des images ou aménager des espaces, dans une petite école.",
+  "lien_officiel": null,
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2020",
+      "sources": [
+        "casablanca"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2020",
+      "sources": [
+        "casablanca"
+      ],
+      "note": "La page cite le baccalauréat sans préciser la série : à confirmer."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat, entre 17 et 25 ans.",
+      "annee": "2020",
+      "sources": [
+        "casablanca"
+      ],
+      "note": "Article de la ville daté de décembre 2020 : à confirmer."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Arts plastiques, design d'intérieur ou design publicitaire",
+      "diplome": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "metiers": [
+        "designer-graphique"
+      ],
+      "debouches": "À vérifier : aucune source officielle trouvée."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "casablanca",
+      "titre": "Ville de Casablanca : l'enseignement de la musique et des beaux-arts",
+      "url": "https://www.casablancacity.ma/fr/actualite/779/casablanca-ville-denseignement-de-la-musique-de-lart-et-des-beaux-arts",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

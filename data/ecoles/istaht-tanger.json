@@ -1,0 +1,172 @@
+{
+  "id": "istaht-tanger",
+  "nom": "Institut spécialisé de technologie appliquée hôtelière et touristique de Tanger",
+  "sigle": "ISTAHT Tanger",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "tanger",
+  "domaines": [
+    "tourisme-hotellerie"
+  ],
+  "presentation": "Un institut public du ministère du Tourisme, créé en 1966. On apprend dans son hôtel et ses restaurants d'application, puis en stage. Il loge une partie des stagiaires.",
+  "pour_qui": "Pour toi si tu préfères apprendre en faisant, dans l'accueil, l'organisation ou la cuisine.",
+  "lien_officiel": "https://istahttanger.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "istaht-2025",
+        "istaht-2026"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "istaht-2026"
+      ],
+      "note": "Bac de toutes séries pour le niveau technicien spécialisé."
+    },
+    "conditions": {
+      "valeur": "Technicien spécialisé : baccalauréat de toutes séries. Technicien : avoir terminé la 2e année du bac. Moins de 30 ans au 6 octobre 2026.",
+      "annee": "2026-2027",
+      "sources": [
+        "istaht-2026"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Hôtellerie internationale et de luxe",
+      "diplome": {
+        "valeur": "Technicien spécialisé",
+        "annee": null,
+        "sources": [
+          "istaht-luxe"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "istaht-luxe"
+        ]
+      },
+      "metiers": [],
+      "debouches": "Assistant manager, attaché commercial, superviseur, chef d'équipe."
+    },
+    {
+      "nom": "Tourisme d'affaires et événementiel",
+      "diplome": {
+        "valeur": "Technicien spécialisé",
+        "annee": null,
+        "sources": [
+          "istaht-evenementiel"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "istaht-evenementiel"
+        ]
+      },
+      "metiers": [
+        "organisateur-evenements"
+      ],
+      "debouches": "Chef de projet événementiel, promotion et vente d'événements, banquets."
+    },
+    {
+      "nom": "Cuisine",
+      "diplome": {
+        "valeur": "Technicien",
+        "annee": "2025-2026",
+        "sources": [
+          "istaht-2025"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "istaht-cuisine"
+        ]
+      },
+      "metiers": [
+        "cuisinier"
+      ],
+      "debouches": "Commis, cuisinier, chef à domicile, traiteur."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Le ministère annonce l'hébergement et la restauration gratuits. Les autres frais restent à vérifier."
+  },
+  "sources": [
+    {
+      "id": "istaht-2025",
+      "titre": "Ministère du Tourisme : concours des instituts hôteliers 2025-2026 (PDF)",
+      "url": "https://mtaess.gov.ma/wp-content/uploads/2025/06/ANNONCE-DU-CONCOURS-DACCES-au-EFPHT-AU-TITRE-DE-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "istaht-2026",
+      "titre": "ISTAHT Tanger : avis de concours 2026-2027",
+      "url": "https://istahttanger.ma/avis-de-concours-2026-2027/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "istaht-luxe",
+      "titre": "ISTAHT Tanger : hôtellerie internationale et de luxe",
+      "url": "https://istahttanger.ma/index.php/hotellerie-internationale-et-de-luxe/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "istaht-evenementiel",
+      "titre": "ISTAHT Tanger : tourisme d'affaires et événementiel",
+      "url": "https://istahttanger.ma/tourisme-daffaires-et-evenementiel/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "istaht-cuisine",
+      "titre": "ISTAHT Tanger : cuisine",
+      "url": "https://istahttanger.ma/index.php/cuisine/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "istaht-institut",
+      "titre": "ISTAHT Tanger : présentation de l'institut",
+      "url": "https://istahttanger.ma/index.php/a-propos-de-linstitut/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "istaht-ministere",
+      "titre": "Ministère du Tourisme : formation professionnelle (PDF, 2023)",
+      "url": "https://mtaess.gov.ma/wp-content/uploads/2023/05/Formation-Professionnelle.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

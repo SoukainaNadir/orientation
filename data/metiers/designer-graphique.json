@@ -1,0 +1,103 @@
+{
+  "id": "designer-graphique",
+  "nom": "Designer graphique",
+  "domaines": [
+    "arts-design"
+  ],
+  "moins_connu": false,
+  "resume": "Créer des images et des mises en page qui font passer une idée.",
+  "quotidien": {
+    "valeur": [
+      "Concevoir des supports de communication",
+      "Réaliser la maquette et la mise en page",
+      "Traiter les textes et les images",
+      "Produire aussi pour l'écran : vidéo, site web, diaporama"
+    ],
+    "annee": null,
+    "sources": [
+      "ofppt-graphisme"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Créativité",
+      "Rigueur",
+      "Esprit d'équipe",
+      "Observation et écoute"
+    ],
+    "annee": null,
+    "sources": [
+      "ofppt-arts-graphiques"
+    ],
+    "note": "Qualités citées pour l'ensemble des arts graphiques."
+  },
+  "debouches": {
+    "valeur": "Publicité, illustration, web design, animation, cinéma et télévision.",
+    "annee": null,
+    "sources": [
+      "inba"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La loi marocaine range les graphistes parmi les arts plastiques et visuels, un domaine où existe une carte professionnelle d'artiste.",
+    "annee": null,
+    "sources": [
+      "loi-artiste"
+    ]
+  },
+  "etudes": {
+    "valeur": "Filière design de l'INBA de Tétouan, sur concours, ou formation de technicien spécialisé en infographie.",
+    "annee": null,
+    "sources": [
+      "inba",
+      "inba-admission",
+      "ofppt-graphisme"
+    ]
+  },
+  "image": {
+    "fichier": "metier-designer-graphique.webp",
+    "alt": "Une main dessine au stylet sur une tablette graphique",
+    "auteur": "kawerodriguess",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/graphic-designer-drawing-on-tablet-16313504/"
+  },
+  "sources": [
+    {
+      "id": "ofppt-graphisme",
+      "titre": "OFPPT : dépliant arts graphiques (PDF)",
+      "url": "https://www.ofppt.ma/sites/default/files/publications/Depliant_OFPPT_Arts_Graphiques.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ofppt-arts-graphiques",
+      "titre": "OFPPT : brochure du secteur arts graphiques (PDF)",
+      "url": "https://www.ofppt.ma/sites/default/files/2021-09/Brochure-secteur-arts-graphiques.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "inba",
+      "titre": "INBA Tétouan : présentation",
+      "url": "https://inba.ma/index.php/presentation/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "loi-artiste",
+      "titre": "Loi 68-16 sur l'artiste et les métiers artistiques (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/27/Artiste%20et%20m%C3%A9tiers%20artistiques-1711542119027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "inba-admission",
+      "titre": "INBA Tétouan : admission",
+      "url": "https://inba.ma/index.php/admission/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

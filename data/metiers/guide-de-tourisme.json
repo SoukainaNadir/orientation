@@ -1,0 +1,81 @@
+{
+  "id": "guide-de-tourisme",
+  "nom": "Guide de tourisme",
+  "domaines": [
+    "tourisme-hotellerie"
+  ],
+  "moins_connu": false,
+  "resume": "Accompagner des voyageurs et leur faire découvrir le Maroc.",
+  "quotidien": {
+    "valeur": [
+      "Accompagner les touristes en ville, sur les sites ou en randonnée",
+      "Raconter l'histoire, la géographie et la culture",
+      "Veiller à leur sécurité"
+    ],
+    "annee": null,
+    "sources": [
+      "loi-guide",
+      "ministere-guides"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "À son compte, dans une société de guides, ou comme salarié d'une entreprise touristique.",
+    "annee": null,
+    "sources": [
+      "loi-guide"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Il faut un agrément : nationalité marocaine, 18 ans au moins, aptitude physique et formation. On choisit entre villes et circuits, ou espaces naturels.",
+    "annee": null,
+    "sources": [
+      "loi-guide"
+    ],
+    "note": "Loi de 2012, modifiée depuis : à confirmer."
+  },
+  "etudes": {
+    "valeur": "La loi demande une formation, précisée par décret. L'ISTAHT de Ouarzazate a une filière de guide des espaces naturels.",
+    "annee": null,
+    "sources": [
+      "loi-guide",
+      "istaht-2025"
+    ]
+  },
+  "image": {
+    "fichier": "metier-guide-de-tourisme.webp",
+    "alt": "Une guide montre une image à un groupe de visiteurs au milieu des dunes",
+    "auteur": "Raphael Loquellano",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/tourists-with-a-tour-guide-17087507/"
+  },
+  "sources": [
+    {
+      "id": "loi-guide",
+      "titre": "Loi 05-12 sur les guides de tourisme (PDF)",
+      "url": "https://mtaess.gov.ma/wp-content/uploads/2022/04/dahir_guides_loi_05_12_bo_6088_fr.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ministere-guides",
+      "titre": "Ministère du Tourisme : guides de tourisme",
+      "url": "https://mtaess.gov.ma/fr/tourisme/metiers-tourisme/guides-de-tourisme/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "istaht-2025",
+      "titre": "Ministère du Tourisme : concours des instituts hôteliers 2025-2026 (PDF)",
+      "url": "https://mtaess.gov.ma/wp-content/uploads/2025/06/ANNONCE-DU-CONCOURS-DACCES-au-EFPHT-AU-TITRE-DE-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

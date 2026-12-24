@@ -1,0 +1,79 @@
+{
+  "id": "comedien",
+  "nom": "Comédien",
+  "domaines": [
+    "arts-design"
+  ],
+  "moins_connu": false,
+  "resume": "Donner vie à un personnage, sur scène ou à l'écran.",
+  "quotidien": {
+    "valeur": [
+      "Travailler le corps et la voix",
+      "Jouer sur scène",
+      "Jouer devant une caméra ou au micro"
+    ],
+    "annee": null,
+    "sources": [
+      "isadac-interpretation"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Contrat permanent, contrats courts d'un projet à l'autre, ou activité à son compte.",
+    "annee": null,
+    "sources": [
+      "loi-artiste"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le contrat de travail d'un artiste doit être écrit, et une carte professionnelle existe.",
+    "annee": null,
+    "sources": [
+      "loi-artiste"
+    ]
+  },
+  "etudes": {
+    "valeur": "Département d'interprétation de l'ISADAC, à Rabat, sur concours après le bac.",
+    "annee": null,
+    "sources": [
+      "isadac-interpretation",
+      "isadac-procedure"
+    ]
+  },
+  "image": {
+    "fichier": "metier-comedien.webp",
+    "alt": "Une troupe répète une scène, textes à la main",
+    "auteur": "cottonbro",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/group-of-people-having-a-meeting-6896221/"
+  },
+  "sources": [
+    {
+      "id": "isadac-interpretation",
+      "titre": "ISADAC : département Arts dramatiques",
+      "url": "https://isadac.ma/motDirDepInterpretation.html",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "loi-artiste",
+      "titre": "Loi 68-16 sur l'artiste et les métiers artistiques (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/27/Artiste%20et%20m%C3%A9tiers%20artistiques-1711542119027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "isadac-procedure",
+      "titre": "ISADAC : procédure d'inscription au concours (PDF)",
+      "url": "https://isadac.ma/assets/docs/procedure.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

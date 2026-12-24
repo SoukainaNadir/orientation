@@ -1,0 +1,101 @@
+{
+  "id": "ismac-rabat",
+  "nom": "Institut supérieur des métiers de l'audiovisuel et du cinéma",
+  "sigle": "ISMAC",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "communication-medias"
+  ],
+  "presentation": "L'institut public du cinéma et de l'audiovisuel, créé en 2012. On s'y forme à l'image, au son, à la réalisation ou à la production.",
+  "pour_qui": "Pour toi si tu veux fabriquer des films ou des émissions, et que la technique t'attire autant que l'histoire à raconter.",
+  "lien_officiel": null,
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.97928,
+      "lon": -6.86989
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "conditions": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Image, son, réalisation ou production",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": "2019",
+        "sources": [
+          "ministere-ismac"
+        ],
+        "note": "Le ministère cite un cycle licence et un cycle master."
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "metiers": [
+        "technicien-du-son"
+      ],
+      "debouches": "Métiers de l'image, du son, de la réalisation et de la production."
+    }
+  ],
+  "frais": {
+    "valeur": "Enseignement gratuit.",
+    "annee": null,
+    "sources": [
+      "ministere-instituts"
+    ]
+  },
+  "sources": [
+    {
+      "id": "ministere-ismac",
+      "titre": "Ministère de la Communication : nouveau directeur de l'ISMAC (2019)",
+      "url": "https://mjcs.gov.ma/fr/installation-du-nouveau-directeur-de-linstitut-superieur-des-metiers-de-laudiovisuel-et-du-cinema/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ministere-instituts",
+      "titre": "Ministère de la Communication : organismes sous tutelle",
+      "url": "https://mjcs.gov.ma/fr/departements/communication/organismes-sous-tutelle/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/node/9456950560",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

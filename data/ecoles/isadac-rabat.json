@@ -1,0 +1,177 @@
+{
+  "id": "isadac-rabat",
+  "nom": "Institut supérieur d'art dramatique et d'animation culturelle",
+  "sigle": "ISADAC",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "arts-design"
+  ],
+  "presentation": "L'institut public du théâtre, fondé en 1985. Trois départements : interprétation, scénographie et animation culturelle, avec des cours, de la pratique et des spectacles.",
+  "pour_qui": "Pour toi si la scène t'attire, devant le public ou en coulisses, et que tu aimes créer en groupe.",
+  "lien_officiel": "https://isadac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.00513,
+      "lon": -6.86032
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "isadac-procedure",
+        "isadac-scenographie"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2025-2026",
+      "sources": [
+        "amci"
+      ],
+      "note": "Bac de toutes séries. Répertoire destiné aux candidats étrangers : à confirmer pour un bac marocain."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat. Inscription en ligne avec photo, carte d'identité, copie du bac et certificat médical, puis convocation au concours.",
+      "annee": null,
+      "sources": [
+        "isadac-procedure"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Le répertoire de l'AMCI cite une mention au bac et un âge maximal de 22 ans, pour les candidats étrangers."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Interprétation",
+      "diplome": {
+        "valeur": "Diplôme du cycle normal de l'ISADAC",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ],
+        "note": "L'institut passe au système licence-master : intitulé à confirmer."
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "Les sources ne concordent pas : 4 ans selon l'AMCI, 3 ans selon le département Scénographie depuis la réforme."
+      },
+      "metiers": [
+        "comedien"
+      ],
+      "debouches": "Jeu sur scène, devant la caméra ou au micro."
+    },
+    {
+      "nom": "Scénographie",
+      "diplome": {
+        "valeur": "Diplôme du cycle normal de l'ISADAC",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ],
+        "note": "L'institut passe au système licence-master : intitulé à confirmer."
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "Les sources ne concordent pas : 4 ans selon l'AMCI, 3 ans selon le département Scénographie depuis la réforme."
+      },
+      "metiers": [
+        "scenographe"
+      ],
+      "debouches": "Théâtre, cinéma, télévision, scénographie d'événements et d'expositions."
+    },
+    {
+      "nom": "Animation culturelle",
+      "diplome": {
+        "valeur": "Diplôme du cycle normal de l'ISADAC",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ],
+        "note": "L'institut passe au système licence-master : intitulé à confirmer."
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "Les sources ne concordent pas : 4 ans selon l'AMCI, 3 ans selon le département Scénographie depuis la réforme."
+      },
+      "metiers": [],
+      "debouches": "Gestion de produits culturels, organisation de festivals, communication."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "isadac-procedure",
+      "titre": "ISADAC : procédure d'inscription au concours (PDF)",
+      "url": "https://isadac.ma/assets/docs/procedure.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "isadac-scenographie",
+      "titre": "ISADAC : département Scénographie",
+      "url": "https://isadac.ma/motDirDepScenographie.html",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "isadac",
+      "titre": "ISADAC : site officiel",
+      "url": "https://isadac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "isadac-interpretation",
+      "titre": "ISADAC : département Arts dramatiques",
+      "url": "https://isadac.ma/motDirDepInterpretation.html",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "isadac-animation",
+      "titre": "ISADAC : département Animation culturelle",
+      "url": "https://isadac.ma/motDirDepAnimationCulturelle.html",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/1559409455",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

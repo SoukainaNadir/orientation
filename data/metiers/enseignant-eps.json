@@ -1,0 +1,64 @@
+{
+  "id": "enseignant-eps",
+  "nom": "Enseignant d'éducation physique et sportive",
+  "domaines": [
+    "sport"
+  ],
+  "moins_connu": false,
+  "resume": "Faire bouger et progresser des élèves, au collège ou au lycée.",
+  "quotidien": {
+    "valeur": [
+      "Enseigner les techniques et les règles des sports",
+      "Animer une séance, un match ou un événement",
+      "Gérer les activités sportives de l'établissement"
+    ],
+    "annee": null,
+    "sources": [
+      "eps"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Collèges et lycées, publics ou privés.",
+    "annee": null,
+    "sources": [
+      "eps"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La licence ne suffit pas : elle prépare au concours des centres régionaux des métiers de l'éducation et de la formation.",
+    "annee": null,
+    "sources": [
+      "eps"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence d'éducation, spécialité éducation physique et sportive, en six semestres.",
+    "annee": null,
+    "sources": [
+      "eps"
+    ]
+  },
+  "image": {
+    "fichier": "metier-enseignant-eps.webp",
+    "alt": "Un professeur prend des notes devant des élèves alignés dans un gymnase",
+    "auteur": "cottonbro",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/coach-and-children-standing-at-the-gym-7207550/"
+  },
+  "sources": [
+    {
+      "id": "eps",
+      "titre": "Université Cadi Ayyad : licence d'éducation, éducation physique et sportive",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/enseignement-secondaire-education-physique-et-sportivele-eps",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

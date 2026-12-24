@@ -1,0 +1,96 @@
+{
+  "id": "irfc-sale",
+  "nom": "Institut royal de formation des cadres",
+  "sigle": "IRFC",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "sale",
+  "domaines": [
+    "sport"
+  ],
+  "presentation": "Un institut public installé au Centre national des sports Moulay Rachid. Il forme à l'entraînement sportif, et aussi aux métiers de l'enfance.",
+  "pour_qui": "Pour toi si tu veux entraîner et encadrer des sportifs, dans un lieu consacré au sport.",
+  "lien_officiel": "https://irfc.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2025-2026",
+      "sources": [
+        "amci"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2025-2026",
+      "sources": [
+        "amci"
+      ],
+      "note": "Bac de toutes séries. Répertoire destiné aux candidats étrangers : à confirmer pour un bac marocain."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat de toutes séries, maîtrise de l'arabe et du français, 22 ans au plus. Sélection du dossier, puis concours.",
+      "annee": "2025-2026",
+      "sources": [
+        "amci"
+      ],
+      "note": "Répertoire destiné aux candidats étrangers : à confirmer pour un bac marocain."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Entraînement sportif",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "entraineur-sportif"
+      ],
+      "debouches": "Encadrement et entraînement sportif."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "irfc",
+      "titre": "IRFC : site officiel",
+      "url": "https://irfc.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

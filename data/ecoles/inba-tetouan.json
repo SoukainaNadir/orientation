@@ -1,0 +1,114 @@
+{
+  "id": "inba-tetouan",
+  "nom": "Institut national des beaux-arts de Tétouan",
+  "sigle": "INBA",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "tetouan",
+  "domaines": [
+    "arts-design"
+  ],
+  "presentation": "Un institut public d'art, établissement d'enseignement supérieur depuis 1993. On y choisit entre arts plastiques, design et arts narratifs visuels (dessin, scénario, photographie, animation, cinéma).",
+  "pour_qui": "Pour toi si tu dessines, photographies ou inventes des histoires en images, et que tu aimes travailler en atelier.",
+  "lien_officiel": "https://inba.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 35.5711,
+      "lon": -5.38354
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "inba-admission"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "inba-admission"
+      ],
+      "note": "Le site accepte toutes les séries de bac."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat de toute série ou diplôme équivalent. Épreuves pratiques et théoriques : aptitude artistique, culture générale et motivation.",
+      "annee": null,
+      "sources": [
+        "inba-admission"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Le répertoire de l'AMCI cite une mention au bac et un dossier artistique, pour les candidats étrangers."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Arts plastiques, design ou arts narratifs visuels",
+      "diplome": {
+        "valeur": "Diplôme de l'INBA",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "Les sources ne concordent pas : 3 ou 4 ans selon les pages de l'institut, 2 à 4 ans selon l'AMCI."
+      },
+      "metiers": [
+        "designer-graphique"
+      ],
+      "debouches": "Publicité, cinéma, télévision, photographie, illustration, web design, animation, architecture d'intérieur, enseignement."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "inba-admission",
+      "titre": "INBA Tétouan : admission",
+      "url": "https://inba.ma/index.php/admission/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "inba",
+      "titre": "INBA Tétouan : présentation",
+      "url": "https://inba.ma/index.php/presentation/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/node/2193213685",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

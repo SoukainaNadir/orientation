@@ -1,0 +1,72 @@
+{
+  "id": "scenographe",
+  "nom": "Scénographe",
+  "domaines": [
+    "arts-design"
+  ],
+  "moins_connu": true,
+  "resume": "Imaginer l'espace, les décors et la lumière d'un spectacle ou d'une exposition.",
+  "quotidien": {
+    "valeur": [
+      "Concevoir des décors",
+      "Travailler les costumes et l'éclairage",
+      "Imaginer des dispositifs pour la scène",
+      "Aménager des espaces d'exposition"
+    ],
+    "annee": null,
+    "sources": [
+      "isadac-scenographie"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Théâtre, cinéma, télévision, événements et expositions.",
+    "annee": null,
+    "sources": [
+      "isadac-scenographie"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La loi marocaine reconnaît le scénographe comme un auteur, au même titre que le metteur en scène.",
+    "annee": null,
+    "sources": [
+      "loi-artiste"
+    ]
+  },
+  "etudes": {
+    "valeur": "Département Scénographie de l'ISADAC, à Rabat, sur concours après le bac.",
+    "annee": null,
+    "sources": [
+      "isadac-scenographie"
+    ]
+  },
+  "image": {
+    "fichier": "metier-scenographe.webp",
+    "alt": "Une scène de théâtre vide et éclairée, face aux rangées de sièges rouges",
+    "auteur": "samlin",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/illuminated-stage-of-an-empty-theater-19658083/"
+  },
+  "sources": [
+    {
+      "id": "isadac-scenographie",
+      "titre": "ISADAC : département Scénographie",
+      "url": "https://isadac.ma/motDirDepScenographie.html",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "loi-artiste",
+      "titre": "Loi 68-16 sur l'artiste et les métiers artistiques (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/27/Artiste%20et%20m%C3%A9tiers%20artistiques-1711542119027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
