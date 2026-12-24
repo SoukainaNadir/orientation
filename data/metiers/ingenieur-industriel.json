@@ -1,0 +1,83 @@
+{
+  "id": "ingenieur-industriel",
+  "nom": "Ingénieur en génie industriel",
+  "domaines": [
+    "ingenierie"
+  ],
+  "moins_connu": true,
+  "resume": "Organiser une usine pour produire mieux, sans gaspillage et en sécurité.",
+  "quotidien": {
+    "valeur": [
+      "Encadrer une équipe de production",
+      "Coordonner les étapes de fabrication",
+      "Améliorer la qualité, les coûts et les délais",
+      "Organiser la maintenance et la logistique"
+    ],
+    "annee": null,
+    "sources": [
+      "ensam-gsi",
+      "ensa-safi"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Prise de décision",
+      "Négociation",
+      "Communication",
+      "Gestion de projet"
+    ],
+    "annee": null,
+    "sources": [
+      "ensa-safi"
+    ],
+    "note": "D'après les compétences visées par la formation de l'ENSA Safi."
+  },
+  "debouches": {
+    "valeur": "Production, maintenance, qualité, logistique ou conseil, par exemple dans l'automobile, l'aéronautique, l'agroalimentaire, la pharmacie ou l'énergie.",
+    "annee": null,
+    "sources": [
+      "ensam-gsi",
+      "ensa-jadida"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "C'est un métier au croisement de la technique et de la gestion : la formation comprend aussi du management et du droit des affaires.",
+    "annee": null,
+    "sources": [
+      "ensam-gsi"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur d'État. À l'ENSAM Casablanca, la filière dure 3 ans après deux années préparatoires ou un bac+2.",
+    "annee": null,
+    "sources": [
+      "ensam-gsi"
+    ]
+  },
+  "sources": [
+    {
+      "id": "ensam-gsi",
+      "titre": "ENSAM Casablanca : génie des systèmes industriels",
+      "url": "https://www.ensam-casa.ma/filieres/details?id=15",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ensa-safi",
+      "titre": "ENSA Safi : génie industriel (PDF)",
+      "url": "https://ensas.uca.ma/contenu/filieres/new/indus.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ensa-jadida",
+      "titre": "ENSA El Jadida : formation initiale et débouchés",
+      "url": "https://www.ensaj.ucd.ac.ma/formation-initiale-2/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

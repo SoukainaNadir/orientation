@@ -1,0 +1,105 @@
+{
+  "id": "ena-agadir",
+  "nom": "École nationale d'architecture d'Agadir",
+  "sigle": "ENA Agadir",
+  "type": "ena",
+  "secteur": "public",
+  "ville": "agadir",
+  "domaines": [
+    "architecture"
+  ],
+  "presentation": "Une école publique qui forme des architectes, avec une attention aux paysages, au climat et aux cultures du Sud. On y apprend en atelier, en petits groupes, avec trois stages d'un mois.",
+  "pour_qui": "Pour toi si tu aimes dessiner et imaginer des lieux, et que tu veux étudier dans le Sud du Maroc.",
+  "lien_officiel": "https://enaagadir.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap."
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "admission"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "admission"
+      ],
+      "note": "Déduit de « sciences expérimentales »."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional. Moins de 25 ans à la date du concours. Présélection sur les notes du régional et du bac.",
+      "annee": null,
+      "sources": [
+        "admission"
+      ],
+      "note": "D'autres ENA indiquent moins de 22 ans : limite d'âge à confirmer dans l'avis de l'année."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'architecte",
+      "diplome": {
+        "valeur": "Diplôme national d'architecte",
+        "annee": null,
+        "sources": [
+          "formation"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": null,
+        "sources": [
+          "formation"
+        ],
+        "note": "Douze semestres."
+      },
+      "metiers": [
+        "architecte"
+      ],
+      "debouches": "Architecte. Les stages se font sur un chantier, en agence et dans un établissement public d'urbanisme."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "admission",
+      "titre": "ENA Agadir : admission",
+      "url": "https://enaagadir.ac.ma/admission/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "formation",
+      "titre": "ENA Agadir : la formation",
+      "url": "https://enaagadir.ac.ma/la-formation/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "a-propos",
+      "titre": "ENA Agadir : à propos",
+      "url": "https://enaagadir.ac.ma/a-propos/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

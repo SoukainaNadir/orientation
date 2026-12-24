@@ -1,0 +1,90 @@
+{
+  "id": "ingenieur-genie-civil",
+  "nom": "Ingénieur en génie civil",
+  "domaines": [
+    "ingenierie"
+  ],
+  "moins_connu": false,
+  "resume": "Étudier et faire construire des bâtiments, des routes ou des ponts.",
+  "quotidien": {
+    "valeur": [
+      "Concevoir les plans et les structures des ouvrages",
+      "Faire les études techniques et financières",
+      "Suivre l'avancement du chantier",
+      "Coordonner les personnes qui participent au projet",
+      "Veiller à la qualité, à la sécurité et aux délais"
+    ],
+    "annee": null,
+    "sources": [
+      "uir"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Rigueur",
+      "Esprit logique",
+      "Organisation",
+      "Esprit d'équipe",
+      "Résistance au stress"
+    ],
+    "annee": null,
+    "sources": [
+      "uir"
+    ]
+  },
+  "debouches": {
+    "valeur": "Entreprises du BTP, bureaux d'études, sociétés de contrôle technique, administrations, collectivités locales et cabinets de conseil.",
+    "annee": null,
+    "sources": [
+      "ensa-jadida"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le métier ne se passe pas que sur les chantiers : le calcul des structures se fait surtout au bureau, avec quelques visites sur place.",
+    "annee": null,
+    "sources": [
+      "upm"
+    ]
+  },
+  "etudes": {
+    "valeur": "Bac + 5, en école d'ingénieurs. Par exemple, l'ENSA de Tétouan propose les options bâtiment et travaux publics, et ouvrages d'art.",
+    "annee": null,
+    "sources": [
+      "uir",
+      "ensa-tetouan"
+    ]
+  },
+  "sources": [
+    {
+      "id": "uir",
+      "titre": "Université internationale de Rabat : ingénieur génie civil",
+      "url": "https://tawjihi.uir.ac.ma/fr/metiers/ingenieur/ingenieur-genie-civil",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "upm",
+      "titre": "Université privée de Marrakech : métiers du génie civil",
+      "url": "https://upm.ac.ma/explorez-les-metiers-metiers-en-genie-civil/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ensa-jadida",
+      "titre": "ENSA El Jadida : formation initiale et débouchés",
+      "url": "https://www.ensaj.ucd.ac.ma/formation-initiale-2/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ensa-tetouan",
+      "titre": "ENSA Tétouan : filière génie civil",
+      "url": "https://www.uae.ac.ma/formations/ensate/genie-civil-options-1-batiment-et-travaux-publics-2-ouvrages-dart",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

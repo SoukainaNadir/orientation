@@ -12,9 +12,15 @@
     ]
   },
   "matieres_utiles": {
-    "valeur": null,
+    "valeur": [
+      "Mathématiques",
+      "Langues"
+    ],
     "annee": null,
-    "sources": []
+    "sources": [
+      "est-casa"
+    ],
+    "note": "Ce sont deux des modules du premier semestre du DUT Génie informatique de l'EST Casablanca."
   },
   "debouches": {
     "valeur": "Développeur, data analyst, ingénieur big data, administrateur de bases de données ou consultant, dans l'industrie et les services, publics et privés.",
@@ -24,9 +30,11 @@
     ]
   },
   "idee_recue": {
-    "valeur": null,
+    "valeur": "On ne passe pas tout son temps à coder : langues, communication, gestion, projets et stages font aussi partie du programme.",
     "annee": null,
-    "sources": []
+    "sources": [
+      "est-casa"
+    ]
   },
   "image": null,
   "sources": [
@@ -34,6 +42,13 @@
       "id": "ensa-safi-info",
       "titre": "ENSA Safi : filières informatique et données (PDF)",
       "url": "https://ensas.uca.ma/contenu/filieres/new/info.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "est-casa",
+      "titre": "EST Casablanca : génie informatique",
+      "url": "https://www.est-uh2c.ac.ma/formation/formation-initiale/g%C3%A9nie-informatique-2/",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }

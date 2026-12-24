@@ -1,0 +1,61 @@
+{
+  "id": "ingenieur-topographe",
+  "nom": "Ingénieur topographe",
+  "domaines": [
+    "ingenierie",
+    "architecture"
+  ],
+  "moins_connu": true,
+  "resume": "Mesurer le terrain pour en faire des plans, des cartes et des données fiables.",
+  "quotidien": {
+    "valeur": [
+      "Collecter des mesures sur le terrain",
+      "Traiter ces données et produire des cartes numériques",
+      "Travailler sur le cadastre et l'expertise foncière",
+      "Utiliser des images aériennes ou satellites"
+    ],
+    "annee": null,
+    "sources": [
+      "iav"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Public et semi-public : urbanisme, habitat, équipement, agriculture. Privé : bureaux d'études, travaux topographiques, logiciels, télécommunications.",
+    "annee": null,
+    "sources": [
+      "iav"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le métier mêle terrain et ordinateur : la formation comprend la télédétection, la photogrammétrie et les systèmes d'information géographique.",
+    "annee": null,
+    "sources": [
+      "iav"
+    ]
+  },
+  "etudes": {
+    "valeur": "Cinq ans après le bac à l'IAV Hassan II : deux ans de cycle préparatoire, un concours, puis trois ans de cycle ingénieur.",
+    "annee": null,
+    "sources": [
+      "iav"
+    ],
+    "note": "Document mis en ligne en 2020 : organisation à confirmer."
+  },
+  "sources": [
+    {
+      "id": "iav",
+      "titre": "IAV Hassan II : école des sciences géomatiques et de l'ingénierie topographique (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/2020-06/SGIT.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

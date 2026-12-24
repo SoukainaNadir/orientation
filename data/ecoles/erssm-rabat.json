@@ -1,0 +1,119 @@
+{
+  "id": "erssm-rabat",
+  "nom": "École Royale du Service de Santé Militaire",
+  "sigle": "ERSSM",
+  "type": "ecole-militaire",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "militaire",
+    "sante"
+  ],
+  "presentation": "L'école qui forme les médecins, pharmaciens, dentistes et vétérinaires des Forces Armées Royales (source : MAP). Sa ville, Rabat, est à vérifier : aucune page officielle ouverte ne donne son adresse.",
+  "pour_qui": "Pour toi si la santé t'attire autant que l'engagement militaire.",
+  "lien_officiel": null,
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Aucune position fiable trouvée."
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Les conditions sont à vérifier sur le portail de recrutement des Forces Armées Royales."
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Les conditions sont à vérifier sur le portail de recrutement des Forces Armées Royales."
+    },
+    "conditions": {
+      "valeur": "L'école établit elle-même la liste des élèves militaires qui s'inscrivent à la faculté de médecine dentaire de Rabat, selon ses propres critères.",
+      "annee": "2019-2020",
+      "sources": [
+        "fmd-guide"
+      ],
+      "note": "Les critères sont à vérifier."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Officiers de santé : médecine, pharmacie, médecine dentaire, vétérinaire",
+      "diplome": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "metiers": [
+        "medecin-militaire"
+      ],
+      "debouches": "Service de santé des Forces Armées Royales, Gendarmerie Royale, hôpitaux de campagne."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "map-archane",
+      "titre": "Agence MAP : hommage au médecin général Archane, ancien directeur de l'école",
+      "url": "https://www.mapnews.ma/fr/actualites/r%C3%A9gional/fun%C3%A9railles-%C3%A9mouvantes-de-feu-moulay-driss-archane-m%C3%A9decin-g%C3%A9n%C3%A9ral-de-division",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "map-medecin-gendarme",
+      "titre": "Agence MAP : médecin à la Gendarmerie Royale (2021)",
+      "url": "http://www.mapexpress.ma/actualite/societe-et-regions/femme-medecin-gendarme-rigueur-militaire-devotion-face-pandemie/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "map-medaghri",
+      "titre": "Agence MAP : une médecin-colonel à la tête d'un hôpital de l'ONU (2018)",
+      "url": "https://www.mapexpress.ma/actualite/opinions-et-debats/medecin-colonel-olaya-medaghri-une-representante-de-la-gent-feminine-des-far-aux-commandes-dune-structure-medicale-au-sein-dune-mission-de-lonu/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "fmd-guide",
+      "titre": "FMD Rabat : guide de l'étudiant 2019-2020 (PDF)",
+      "url": "https://fmd.um5.ac.ma/sites/fmd.um5.ac.ma/files/guide2020_0.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "maroc-ma",
+      "titre": "Maroc.ma : allocution royale aux lauréats des écoles militaires",
+      "url": "https://maroc.ma/fr/discours-messages-royaux/lallocution-de-sm-le-roi-mohammed-vi-lors-de-la-ceremonie-de-prestation-de-serment-par-les-officiers",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "far",
+      "titre": "Forces Armées Royales : portail de recrutement",
+      "url": "https://recrutement.far.ma/Concours?categorieId=3",
+      "officielle": true,
+      "consulte_le": null
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

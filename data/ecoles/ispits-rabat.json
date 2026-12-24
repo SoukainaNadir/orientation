@@ -1,0 +1,135 @@
+{
+  "id": "ispits-rabat",
+  "nom": "Institut supérieur des professions infirmières et techniques de santé de Rabat",
+  "sigle": "ISPITS Rabat",
+  "type": "ispits",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "sante"
+  ],
+  "presentation": "Un institut public du ministère de la Santé. Il fait partie d'un réseau présent dans tout le pays, qui forme aux soins infirmiers et aux techniques de santé.",
+  "pour_qui": "Pour toi si tu veux soigner et accompagner les patients au quotidien, avec des études plus courtes que la médecine.",
+  "lien_officiel": "http://ispits.sante.gov.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.99648,
+      "lon": -6.86336
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2025-2026",
+      "sources": [
+        "ispits-communique"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "La page officielle d'admission n'a pas pu être ouverte."
+    },
+    "conditions": {
+      "valeur": "Présélection sur les notes du bac : 75 % pour l'examen national, 25 % pour l'examen régional. L'institut est attribué selon la filière choisie et la direction provinciale où le bac a été obtenu.",
+      "annee": "2025-2026",
+      "sources": [
+        "ispits-communique"
+      ],
+      "note": "Les séries de bac acceptées et l'âge limite sont à vérifier."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Le ministère indique qu'il change selon la spécialité et l'institut."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Soins infirmiers",
+      "diplome": {
+        "valeur": "Licence en sciences infirmières",
+        "annee": null,
+        "sources": [
+          "ispits-soins"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "infirmier"
+      ],
+      "debouches": "Soins généraux ou spécialisés, selon l'option. Les options ouvertes à Rabat sont à vérifier."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "ispits-communique",
+      "titre": "Maroc.ma : communiqué du ministère de la Santé sur le concours des ISPITS (2025)",
+      "url": "https://www.maroc.ma/fr/actualites/concours-dacces-aux-ispits-le-ministere-de-la-sante-affirme-son-engagement-pour-lequite-et",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ispits-soins",
+      "titre": "ISPITS, ministère de la Santé : soins infirmiers",
+      "url": "http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ispits-ministere",
+      "titre": "Ministère de la Santé : présentation des ISPITS",
+      "url": "https://www.sante.gov.ma/Pages/Org%20sous-tutelle/ISPITS.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ispits-admission",
+      "titre": "ISPITS : admission",
+      "url": "http://ispits.sante.gov.ma/Admission/Pages/default.aspx",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "ispits-rabat-page",
+      "titre": "ISPITS de Rabat",
+      "url": "http://ispits.sante.gov.ma/RABAT/Pages/Rabat.aspx",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/1207715420",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

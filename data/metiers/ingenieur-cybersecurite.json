@@ -1,0 +1,76 @@
+{
+  "id": "ingenieur-cybersecurite",
+  "nom": "Ingénieur en cybersécurité",
+  "domaines": [
+    "informatique"
+  ],
+  "moins_connu": true,
+  "resume": "Protéger les données et les systèmes informatiques contre les attaques.",
+  "quotidien": {
+    "valeur": [
+      "Évaluer les risques informatiques d'une organisation",
+      "Mener des tests d'intrusion et des audits de sécurité",
+      "Analyser des logiciels malveillants",
+      "Mettre en place une stratégie de protection"
+    ],
+    "annee": null,
+    "sources": [
+      "ensa-tanger"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Dans le public et le privé : administration de la sécurité, architecture de sécurité, cryptologie, conseil, audit ou gestion de projet.",
+    "annee": null,
+    "sources": [
+      "ensa-jadida"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La technique ne suffit pas : protéger des données demande aussi de connaître les normes et les règles juridiques.",
+    "annee": null,
+    "sources": [
+      "ensa-tanger"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur, par exemple dans les filières cybersécurité de l'ENSA de Tanger, de l'ENSA d'El Jadida ou de l'ENSIAS.",
+    "annee": null,
+    "sources": [
+      "ensa-tanger",
+      "ensa-jadida",
+      "ensias"
+    ],
+    "note": "Ce n'est pas le seul chemin possible."
+  },
+  "sources": [
+    {
+      "id": "ensa-tanger",
+      "titre": "ENSA Tanger : filière cybersécurité",
+      "url": "https://ensat.ac.ma/Portail/gcys/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ensa-jadida",
+      "titre": "ENSA El Jadida : formation initiale et débouchés",
+      "url": "https://www.ensaj.ucd.ac.ma/formation-initiale-2/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ensias",
+      "titre": "ENSIAS : grande école d'ingénieurs",
+      "url": "https://ensias.um5.ac.ma/article/grande-ecole-ding%C3%A9nieurs",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

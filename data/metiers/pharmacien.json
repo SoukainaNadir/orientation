@@ -1,0 +1,66 @@
+{
+  "id": "pharmacien",
+  "nom": "Pharmacien",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": false,
+  "resume": "Délivrer les médicaments et conseiller les patients.",
+  "quotidien": {
+    "valeur": [
+      "Analyser l'ordonnance avant de délivrer un médicament",
+      "Expliquer comment bien utiliser le traitement",
+      "Conseiller sur les médicaments sans ordonnance",
+      "Préparer certains médicaments et assurer des gardes"
+    ],
+    "annee": null,
+    "sources": [
+      "loi-pharmacie"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Officine, réserve de médicaments d'une clinique ou établissement pharmaceutique.",
+    "annee": null,
+    "sources": [
+      "loi-pharmacie"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Pour ouvrir une officine, il faut une autorisation et l'inscription à l'Ordre des pharmaciens. Les horaires et les gardes sont fixés localement.",
+    "annee": null,
+    "sources": [
+      "loi-pharmacie"
+    ]
+  },
+  "etudes": {
+    "valeur": "Doctorat en pharmacie : 6 ans d'études, puis une thèse.",
+    "annee": "2024",
+    "sources": [
+      "fmpm-guide"
+    ]
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "loi-pharmacie",
+      "titre": "Loi 17-04, code du médicament et de la pharmacie (ministère de la Santé, PDF)",
+      "url": "https://www.sante.gov.ma/Reglementation/MedPharma/Documents/loi%20n%C2%B0%2017-04%20(fr).pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "fmpm-guide",
+      "titre": "FMP Marrakech : guide de l'étudiant 2024 (PDF)",
+      "url": "https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

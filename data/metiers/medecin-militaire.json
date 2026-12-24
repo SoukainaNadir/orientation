@@ -1,0 +1,95 @@
+{
+  "id": "medecin-militaire",
+  "nom": "Médecin militaire",
+  "domaines": [
+    "militaire",
+    "sante"
+  ],
+  "moins_connu": true,
+  "resume": "Soigner les militaires et leurs familles, au Maroc et en mission.",
+  "quotidien": {
+    "valeur": [
+      "Assurer la prévention, le traitement et le suivi des patients",
+      "Faire de la médecine du travail pour les militaires",
+      "Sensibiliser les unités et organiser la vaccination",
+      "Partir parfois en mission, par exemple dans un hôpital de l'ONU"
+    ],
+    "annee": null,
+    "sources": [
+      "map-medecin-gendarme",
+      "map-medaghri"
+    ],
+    "note": "Source : MAP."
+  },
+  "qualites": {
+    "valeur": [
+      "Sens de l'organisation",
+      "Esprit d'équipe",
+      "Rigueur"
+    ],
+    "annee": null,
+    "sources": [
+      "map-medaghri"
+    ],
+    "note": "Source : MAP."
+  },
+  "debouches": {
+    "valeur": "Forces Armées Royales, Gendarmerie Royale, hôpitaux de campagne.",
+    "annee": null,
+    "sources": [
+      "map-medecin-gendarme",
+      "map-medaghri"
+    ],
+    "note": "Source : MAP."
+  },
+  "bon_a_savoir": {
+    "valeur": "L'école forme aussi des pharmaciens, des dentistes et des vétérinaires militaires.",
+    "annee": null,
+    "sources": [
+      "map-archane"
+    ],
+    "note": "Source : MAP."
+  },
+  "etudes": {
+    "valeur": "École Royale du Service de Santé Militaire.",
+    "annee": null,
+    "sources": [
+      "map-medecin-gendarme",
+      "map-archane"
+    ],
+    "note": "La durée et les conditions d'accès sont à vérifier. Source : MAP."
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "map-medecin-gendarme",
+      "titre": "Agence MAP : médecin à la Gendarmerie Royale (2021)",
+      "url": "http://www.mapexpress.ma/actualite/societe-et-regions/femme-medecin-gendarme-rigueur-militaire-devotion-face-pandemie/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "map-medaghri",
+      "titre": "Agence MAP : une médecin-colonel à la tête d'un hôpital de l'ONU (2018)",
+      "url": "https://www.mapexpress.ma/actualite/opinions-et-debats/medecin-colonel-olaya-medaghri-une-representante-de-la-gent-feminine-des-far-aux-commandes-dune-structure-medicale-au-sein-dune-mission-de-lonu/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "map-archane",
+      "titre": "Agence MAP : hommage au médecin général Archane, ancien directeur de l'école",
+      "url": "https://www.mapnews.ma/fr/actualites/r%C3%A9gional/fun%C3%A9railles-%C3%A9mouvantes-de-feu-moulay-driss-archane-m%C3%A9decin-g%C3%A9n%C3%A9ral-de-division",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "far",
+      "titre": "Forces Armées Royales : portail de recrutement",
+      "url": "https://recrutement.far.ma/Concours?categorieId=3",
+      "officielle": true,
+      "consulte_le": null
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
