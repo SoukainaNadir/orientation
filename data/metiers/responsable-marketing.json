@@ -1,0 +1,82 @@
+{
+  "id": "responsable-marketing",
+  "nom": "Responsable marketing",
+  "domaines": [
+    "commerce-gestion"
+  ],
+  "moins_connu": false,
+  "resume": "Comprendre ce que veulent les clients et faire connaître un produit.",
+  "quotidien": {
+    "valeur": [
+      "Suivre le marché et les concurrents",
+      "Piloter des études marketing",
+      "Préparer et évaluer des actions de promotion",
+      "Animer une équipe et suivre les résultats"
+    ],
+    "annee": null,
+    "sources": [
+      "al-omrane-marketing"
+    ],
+    "note": "D'après un poste de direction chez Al Omrane. Les tâches varient selon l'employeur."
+  },
+  "qualites": {
+    "valeur": [
+      "Aisance dans les relations",
+      "Écoute",
+      "Créativité",
+      "Capacités d'analyse et de synthèse",
+      "Force de persuasion"
+    ],
+    "annee": null,
+    "sources": [
+      "al-omrane-marketing"
+    ]
+  },
+  "debouches": {
+    "valeur": "Entreprises publiques ou privées. Al Omrane, par exemple, recrute dans ce domaine.",
+    "annee": null,
+    "sources": [
+      "al-omrane-marketing"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "C'est un poste à responsabilité : pour la direction, Al Omrane demandait 10 ans d'expérience. On commence donc par un poste plus junior.",
+    "annee": null,
+    "sources": [
+      "al-omrane-marketing"
+    ]
+  },
+  "etudes": {
+    "valeur": "Pour ce poste de direction, Bac+4 au minimum en commerce ou marketing. Les ENCG ont une option Marketing et action commerciale.",
+    "annee": null,
+    "sources": [
+      "al-omrane-marketing",
+      "formation"
+    ]
+  },
+  "image": {
+    "fichier": "metier-responsable-marketing.webp",
+    "alt": "Une personne présente un tableau couvert de notes à son équipe",
+    "auteur": "Alena Darmel",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/photo-of-a-woman-pointing-at-a-whiteboard-with-sticky-notes-7710049/"
+  },
+  "sources": [
+    {
+      "id": "al-omrane-marketing",
+      "titre": "Al Omrane Marrakech-Safi : poste en direction commerciale et marketing",
+      "url": "https://alomrane.gov.ma/Carrieres/01-directeur-commercial-et-marketing-a-la-societe-al-omrane-marrakech-safi",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "formation",
+      "titre": "ENCG Settat : formation initiale",
+      "url": "https://encg-settat.ma/formation-initiale",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

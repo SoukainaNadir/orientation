@@ -1,0 +1,49 @@
+{
+  "id": "concours-licence-education",
+  "nom": "Concours des licences d'éducation (ESEF)",
+  "ecoles": [
+    "esef-agadir",
+    "esef-berrechid"
+  ],
+  "lien_officiel": "https://www.cursussup.gov.ma/",
+  "epreuves": {
+    "valeur": [
+      "Étude du dossier",
+      "Entretien oral"
+    ],
+    "annee": null,
+    "sources": [
+      "presentation",
+      "brochure-2022"
+    ]
+  },
+  "modalites": {
+    "valeur": "Présélection sur dossier, puis entretien. En 2022, le dossier comptait pour 60 % et l'oral pour 40 %.",
+    "annee": "2022-2023",
+    "sources": [
+      "brochure-2022",
+      "presentation"
+    ],
+    "note": "À confirmer dans l'avis de l'année."
+  },
+  "sessions": [],
+  "sources": [
+    {
+      "id": "presentation",
+      "titre": "ESEF Berrechid : présentation",
+      "url": "https://www-esef.uh1.ac.ma/?page_id=692",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "brochure-2022",
+      "titre": "Université Cadi Ayyad : brochure du cycle de licence en éducation 2022-2023 (PDF)",
+      "url": "https://www.uca.ma/public/files/docs/site-163-3987ccc1deb9bd7262436ca6923e6b61-371313667.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

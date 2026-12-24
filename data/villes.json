@@ -5,6 +5,11 @@
     "region": "Souss-Massa"
   },
   {
+    "id": "berrechid",
+    "nom": "Berrechid",
+    "region": "Casablanca-Settat"
+  },
+  {
     "id": "casablanca",
     "nom": "Casablanca",
     "region": "Casablanca-Settat"
@@ -38,5 +43,10 @@
     "id": "sale",
     "nom": "Salé",
     "region": "Rabat-Salé-Kénitra"
+  },
+  {
+    "id": "settat",
+    "nom": "Settat",
+    "region": "Casablanca-Settat"
   }
 ]

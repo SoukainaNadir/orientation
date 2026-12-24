@@ -1,0 +1,65 @@
+{
+  "id": "enseignant-chercheur",
+  "nom": "Enseignant-chercheur",
+  "domaines": [
+    "enseignement"
+  ],
+  "moins_connu": false,
+  "resume": "Enseigner à l'université et faire avancer la recherche.",
+  "quotidien": {
+    "valeur": [
+      "Donner des cours et des travaux pratiques",
+      "Mener des recherches et publier les résultats",
+      "Encadrer des thèses et des projets de fin d'études",
+      "Évaluer et conseiller les étudiants"
+    ],
+    "annee": null,
+    "sources": [
+      "statut-chercheurs"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Universités et autres établissements d'enseignement supérieur.",
+    "annee": null,
+    "sources": [
+      "statut-chercheurs"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On commence comme maître de conférences, avec 2 ans de stage avant la titularisation. La limite d'âge à l'entrée est de 45 ans.",
+    "annee": null,
+    "sources": [
+      "statut-chercheurs"
+    ]
+  },
+  "etudes": {
+    "valeur": "Doctorat, puis concours de recrutement.",
+    "annee": null,
+    "sources": [
+      "statut-chercheurs"
+    ]
+  },
+  "image": {
+    "fichier": "metier-enseignant-chercheur.webp",
+    "alt": "Un étudiant discute avec un professeur dans un amphithéâtre",
+    "auteur": "Yan Krukau",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/professor-and-students-in-the-lecture-hall-8199142/"
+  },
+  "sources": [
+    {
+      "id": "statut-chercheurs",
+      "titre": "Décret 2-23-545, statut des enseignants-chercheurs (en arabe)",
+      "url": "https://bdj.mmsp.gov.ma/Ar/Document/10585-D%C3%A9cret-n-2-23-545-du-15-moharrem-1445-2-ao%C3%BBt-202.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,135 @@
+{
+  "id": "fsjes-ain-sebaa",
+  "nom": "Faculté des sciences juridiques, économiques et sociales Aïn Sebaâ",
+  "sigle": "FSJES Aïn Sebaâ",
+  "type": "fsjes",
+  "secteur": "public",
+  "ville": "casablanca",
+  "domaines": [
+    "droit"
+  ],
+  "presentation": "Une faculté publique de l'Université Hassan II de Casablanca. En première année, elle a ouvert des troncs communs en droit privé et en droit public, et une licence en droit des affaires avec sélection.",
+  "pour_qui": "Pour toi si tu hésites entre le droit et le monde de l'entreprise.",
+  "lien_officiel": "https://fsjesas.univh2c.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.59333,
+      "lon": -7.53145
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Droit des affaires : dossier, entretien et parfois écrit (annonce de 2024). Pour les troncs communs, le mode reste à confirmer."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2025-2026",
+      "sources": [
+        "precandidature-2025"
+      ],
+      "note": "Déduit de « baccalauréat », sans série précisée."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat. Pré-inscription en ligne, puis dépôt du dossier à la faculté.",
+      "annee": "2025-2026",
+      "sources": [
+        "precandidature-2025"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Troncs communs de droit privé et de droit public",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "avocat",
+        "notaire",
+        "magistrat",
+        "huissier-de-justice"
+      ],
+      "debouches": "À vérifier auprès de la faculté."
+    },
+    {
+      "nom": "Licence Droit des affaires",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": "2024-2025",
+        "sources": [
+          "droit-affaires"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "metiers": [
+        "avocat"
+      ],
+      "debouches": "À vérifier auprès de la faculté."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "precandidature-2025",
+      "titre": "FSJES Aïn Sebaâ : pré-candidatures en 1re année 2025 (PDF)",
+      "url": "https://fsjesas.univh2c.ma/wp-content/uploads/2025/08/OUVERTURE-DES-PRE-CANDIDATURES-EN-LIGNE-1-ere-annee-TC-1.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "droit-affaires",
+      "titre": "FSJES Aïn Sebaâ : candidature à la licence Droit des affaires (2024)",
+      "url": "https://fsjesas.univh2c.ma/candidature-pour-lacces-a-la-premiere-annee-de-la-licence-droit-des-affaires/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/285573275",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

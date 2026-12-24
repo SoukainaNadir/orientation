@@ -2,7 +2,8 @@
   "id": "tafem",
   "nom": "TAFEM, le concours des ENCG",
   "ecoles": [
-    "encg-casablanca"
+    "encg-casablanca",
+    "encg-settat"
   ],
   "lien_officiel": "https://www.cursussup.gov.ma/",
   "epreuves": {

@@ -30,6 +30,30 @@
     "couleur": "#5b4a8a"
   },
   {
+    "id": "fsjes",
+    "nom": "FSJES",
+    "nom_complet": "Faculté des sciences juridiques, économiques et sociales",
+    "couleur": "#7a3f73"
+  },
+  {
+    "id": "esef",
+    "nom": "ESEF",
+    "nom_complet": "École supérieure de l'éducation et de la formation",
+    "couleur": "#2b7a62"
+  },
+  {
+    "id": "ens",
+    "nom": "ENS",
+    "nom_complet": "École normale supérieure",
+    "couleur": "#4f6b1f"
+  },
+  {
+    "id": "est",
+    "nom": "EST",
+    "nom_complet": "École supérieure de technologie",
+    "couleur": "#8a6410"
+  },
+  {
     "id": "ensam",
     "nom": "ENSAM",
     "nom_complet": "École nationale supérieure d'arts et métiers",
@@ -40,12 +64,6 @@
     "nom": "FST",
     "nom_complet": "Faculté des sciences et techniques",
     "couleur": "#3f7a4a"
-  },
-  {
-    "id": "est",
-    "nom": "EST",
-    "nom_complet": "École supérieure de technologie",
-    "couleur": "#8a5a12"
   },
   {
     "id": "ecole-ingenieurs",

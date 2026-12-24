@@ -1,0 +1,67 @@
+{
+  "id": "conseiller-en-orientation",
+  "nom": "Conseiller en orientation",
+  "domaines": [
+    "enseignement"
+  ],
+  "moins_connu": true,
+  "resume": "Aider les élèves à construire leur projet et à choisir leurs études.",
+  "quotidien": {
+    "valeur": [
+      "Suivre le parcours et le projet personnel des élèves",
+      "Informer les élèves et les familles sur les études et les métiers",
+      "Participer au suivi des résultats",
+      "Encadrer des activités liées à l'orientation"
+    ],
+    "annee": null,
+    "sources": [
+      "statut-education"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Fonction publique, au ministère de l'Éducation nationale.",
+    "annee": null,
+    "sources": [
+      "statut-education"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Ce n'est pas un premier métier : l'accès au centre de formation demande au moins six ans de service dans l'Éducation nationale.",
+    "annee": null,
+    "sources": [
+      "cope"
+    ]
+  },
+  "etudes": {
+    "valeur": "Devenir d'abord enseignant ou spécialiste de l'éducation, puis réussir le concours du Centre d'orientation et de planification de l'éducation, à Rabat.",
+    "annee": null,
+    "sources": [
+      "cope",
+      "statut-education"
+    ]
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "statut-education",
+      "titre": "Décret 2.24.140, statut du personnel de l'Éducation nationale, en arabe (PDF)",
+      "url": "https://mmsp.gov.ma/sites/default/files/publications/Decret_N_2-24-140_29022024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "cope",
+      "titre": "Centre d'orientation et de planification de l'éducation : accès (en arabe)",
+      "url": "https://cope.ma/%D8%A7%D9%84%D9%88%D9%84%D9%88%D8%AC-%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

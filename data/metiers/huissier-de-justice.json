@@ -1,0 +1,65 @@
+{
+  "id": "huissier-de-justice",
+  "nom": "Huissier de justice",
+  "domaines": [
+    "droit"
+  ],
+  "moins_connu": true,
+  "resume": "Remettre les actes de justice et faire appliquer les décisions des tribunaux.",
+  "quotidien": {
+    "valeur": [
+      "Remettre des convocations et des actes de justice",
+      "Faire des constats sur place, sans donner son avis",
+      "Faire exécuter les décisions des tribunaux",
+      "Rédiger des procès-verbaux, par exemple de ventes aux enchères"
+    ],
+    "annee": null,
+    "sources": [
+      "ministere"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Profession judiciaire, exercée sous le contrôle du président du tribunal de première instance.",
+    "annee": null,
+    "sources": [
+      "ministere"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On ne peut pas exercer en même temps un commerce, un emploi salarié ou un métier comme avocat ou notaire, sauf exceptions.",
+    "annee": null,
+    "sources": [
+      "ministere"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence en droit ou en charia, concours (entre 21 et 45 ans), stage, puis examen de fin de stage.",
+    "annee": null,
+    "sources": [
+      "ministere"
+    ]
+  },
+  "image": {
+    "fichier": "metier-huissier-de-justice.webp",
+    "alt": "Une main cherche une enveloppe parmi des dossiers",
+    "auteur": "cottonbro studio",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-person-holding-brown-envelope-6636326/"
+  },
+  "sources": [
+    {
+      "id": "ministere",
+      "titre": "Ministère de la Justice : les huissiers de justice (en arabe)",
+      "url": "https://justice.gov.ma/%D8%A7%D9%84%D9%85%D9%81%D9%88%D8%B6%D9%88%D9%86-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A6%D9%8A%D9%88%D9%86/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

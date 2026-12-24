@@ -24,9 +24,11 @@
     ]
   },
   "idee_recue": {
-    "valeur": null,
+    "valeur": "Ce n'est pas réservé aux bacs littéraires : à Salé, la licence de droit en français accepte toutes les séries.",
     "annee": null,
-    "sources": []
+    "sources": [
+      "droit-francais"
+    ]
   },
   "image": null,
   "sources": [
@@ -34,6 +36,13 @@
       "id": "fsjes-souissi",
       "titre": "FSJES Souissi : guide 2019-2020 (PDF)",
       "url": "https://www.um5.ac.ma/um5/sites/default/files/docs/academique/Livret%20FSJES-Souissi.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "droit-francais",
+      "titre": "FSJES Salé : licence de droit en français (PDF)",
+      "url": "https://fsjes-sale.um5.ac.ma/sites/default/files/Droit%20en%20fran%C3%A7ait.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }

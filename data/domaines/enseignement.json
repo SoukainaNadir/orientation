@@ -24,9 +24,11 @@
     ]
   },
   "idee_recue": {
-    "valeur": null,
+    "valeur": "La licence d'éducation ne suffit pas pour enseigner dans le public : il faut ensuite un concours et un an de formation.",
     "annee": null,
-    "sources": []
+    "sources": [
+      "decret-crmef"
+    ]
   },
   "image": null,
   "sources": [
@@ -34,6 +36,13 @@
       "id": "esef-agadir",
       "titre": "ESEF Agadir : licence d'éducation, sciences de la vie et de la Terre",
       "url": "https://esef.uiz.ac.ma/en/education-license-secondary-teaching-life-and-earth-sciences/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "decret-crmef",
+      "titre": "Décret 2-11-672 sur les CRMEF, version 2024, en arabe (PDF)",
+      "url": "https://crmef-ms.ac.ma/uploads/textes-reglementaires/decret-2-11-672-crmef-consolide-2024.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }
