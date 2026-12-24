@@ -4,26 +4,52 @@
   "icone": "megaphone",
   "couleur": "#b0472f",
   "resume": "Informer, raconter et faire passer un message.",
-  "etudes": "L'écriture, l'actualité, l'image, le son, le web et les langues.",
-  "matieres_utiles": [
-    "Français",
-    "Arabe",
-    "Anglais"
-  ],
-  "idee_recue": "On ne passe pas forcément à la télévision : beaucoup de métiers se font en coulisses.",
+  "etudes": {
+    "valeur": "Les techniques du journalisme, de la communication et du numérique, l'enquête, le reportage et la rédaction.",
+    "annee": null,
+    "sources": [
+      "isic"
+    ]
+  },
+  "matieres_utiles": {
+    "valeur": [
+      "Arabe",
+      "Français",
+      "Une troisième langue"
+    ],
+    "annee": "2026-2027",
+    "sources": [
+      "isic-avis"
+    ],
+    "note": "Ce sont les notes de langues demandées par l'ISIC."
+  },
+  "debouches": {
+    "valeur": "Presse écrite, radio, télévision et presse électronique ; communication, relations publiques, agences de communication.",
+    "annee": null,
+    "sources": [
+      "isic"
+    ]
+  },
+  "idee_recue": {
+    "valeur": "On ne passe pas forcément à l'antenne : secrétaire de rédaction, producteur ou concepteur-rédacteur travaillent en coulisses.",
+    "annee": null,
+    "sources": [
+      "isic"
+    ]
+  },
   "image": null,
   "sources": [
     {
-      "id": "amci",
-      "titre": "AMCI : répertoire des établissements 2025-2026",
-      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "id": "isic",
+      "titre": "ISIC : licence en information et communication",
+      "url": "https://isic.ac.ma/fr/licence-en-information-et-communication/",
       "officielle": true,
       "consulte_le": "2026-12-24"
     },
     {
-      "id": "onisep-secteurs",
-      "titre": "Onisep (France) : panorama des secteurs professionnels",
-      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "id": "isic-avis",
+      "titre": "ISIC : avis de concours 2026-2027 (PDF)",
+      "url": "https://isic.ac.ma/wp-content/uploads/2026/05/Avis-concours-dacces-les-3-cycles-de-formation_2026-2027.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }

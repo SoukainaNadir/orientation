@@ -4,26 +4,38 @@
   "icone": "palette",
   "couleur": "#b13a6b",
   "resume": "Créer des images, des objets, des espaces ou des spectacles.",
-  "etudes": "Le dessin, le graphisme, la couleur, l'histoire de l'art et les outils numériques, surtout par des projets.",
-  "matieres_utiles": [
-    "Arts",
-    "Langues",
-    "Informatique"
-  ],
-  "idee_recue": "Créer ne veut pas dire travailler seul : les designers répondent souvent aux besoins d'une équipe ou d'un client.",
+  "etudes": {
+    "valeur": "Trois filières à l'INBA de Tétouan : arts plastiques, design et arts narratifs visuels, avec des cours, des ateliers et des expositions.",
+    "annee": null,
+    "sources": [
+      "inba"
+    ]
+  },
+  "matieres_utiles": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Publicité, cinéma, télévision, photographie, illustration, web design, animation, architecture d'intérieur, enseignement.",
+    "annee": null,
+    "sources": [
+      "inba"
+    ]
+  },
+  "idee_recue": {
+    "valeur": "Le design ne se limite pas aux images : il comprend aussi l'architecture d'intérieur et la création d'objets.",
+    "annee": null,
+    "sources": [
+      "inba"
+    ]
+  },
   "image": null,
   "sources": [
     {
-      "id": "amci",
-      "titre": "AMCI : répertoire des établissements 2025-2026",
-      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "onisep-secteurs",
-      "titre": "Onisep (France) : panorama des secteurs professionnels",
-      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "id": "inba",
+      "titre": "INBA Tétouan : présentation",
+      "url": "https://inba.ma/index.php/presentation/",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }

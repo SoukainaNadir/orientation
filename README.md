@@ -46,7 +46,7 @@ Les seuils, frais, dates, durées et conditions s'écrivent ainsi :
 - `sources` : les `id` des sources de la fiche qui donnent cette valeur.
 - `note` : facultatif, une précision affichée sous la valeur.
 
-Une valeur est refusée si elle ne repose pas sur au moins une source officielle consultée. Seules les coordonnées peuvent venir d'une source non officielle consultée, comme OpenStreetMap. Une source a `"consulte_le": null` tant que sa page n'a pas été ouverte.
+Toutes les sources sont des sites officiels marocains (`.ac.ma`, `.gov.ma`, `.ma`) : une autre adresse est refusée. Une valeur est refusée si aucune de ses sources n'a été consultée. Sans équivalent marocain, laisser `null`. Une source a `"consulte_le": null` tant que sa page n'a pas été ouverte.
 
 ### Où écrire les liens entre fiches
 

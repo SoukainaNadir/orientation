@@ -6,41 +6,50 @@
   ],
   "moins_connu": false,
   "resume": "Chercher, vérifier et raconter l'information.",
-  "quotidien": [
-    "Se documenter et interroger des témoins",
-    "Recouper les sources et choisir un angle",
-    "Écrire un article ou monter un reportage",
-    "Préparer des contenus pour le web"
-  ],
-  "qualites": [
-    "Curiosité",
-    "Esprit critique",
-    "Aisance à l'écrit et à l'oral"
-  ],
-  "bon_a_savoir": "L'actualité n'attend pas : on travaille parfois le week-end ou le soir.",
+  "quotidien": {
+    "valeur": [
+      "Mener des enquêtes et des reportages",
+      "Se documenter, analyser et faire la synthèse",
+      "Rédiger pour la presse écrite, audiovisuelle ou électronique"
+    ],
+    "annee": null,
+    "sources": [
+      "isic"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Analyse",
+      "Synthèse",
+      "Rédaction"
+    ],
+    "annee": null,
+    "sources": [
+      "isic"
+    ]
+  },
+  "debouches": {
+    "valeur": "Presse écrite, presse électronique, radio, télévision ou agence de presse, comme salarié ou indépendant.",
+    "annee": null,
+    "sources": [
+      "isic",
+      "statut-journaliste"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La carte de presse, valable un an, atteste la qualité de journaliste professionnel. Le repos hebdomadaire et les jours fériés peuvent être pris par roulement.",
+    "annee": null,
+    "sources": [
+      "statut-journaliste"
+    ]
+  },
   "etudes": {
     "valeur": "Licence en information et communication, en 3 ans.",
     "annee": null,
     "sources": [
-      "licence"
+      "isic"
     ]
   },
-  "sources": [
-    {
-      "id": "onisep",
-      "titre": "Onisep (France) : journaliste",
-      "url": "https://www.onisep.fr/ressources/univers-metier/metiers/journaliste",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "licence",
-      "titre": "ISIC : licence en information et communication",
-      "url": "https://isic.ac.ma/fr/licence-en-information-et-communication/",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    }
-  ],
   "image": {
     "fichier": "metier-journaliste.webp",
     "alt": "Des journalistes tendent leurs micros vers une femme qui répond à une interview",
@@ -48,6 +57,22 @@
     "licence": "licence Pexels",
     "url_source": "https://www.pexels.com/photo/female-spokesperson-giving-press-interview-outdoors-33317197/"
   },
+  "sources": [
+    {
+      "id": "isic",
+      "titre": "ISIC : licence en information et communication",
+      "url": "https://isic.ac.ma/fr/licence-en-information-et-communication/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "statut-journaliste",
+      "titre": "Statut des journalistes professionnels (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/27/Statut%20des%20journalistes%20professionels-1711531873789.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

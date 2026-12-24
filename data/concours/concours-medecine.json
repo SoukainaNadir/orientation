@@ -14,7 +14,7 @@
     "valeur": null,
     "annee": null,
     "sources": [],
-    "note": "La presse a publié des informations pour 2026. Elles restent à confirmer sur une page officielle."
+    "note": "Les pages officielles n'ont pas encore pu être lues."
   },
   "sessions": [],
   "sources": [
@@ -31,13 +31,6 @@
       "url": "https://www.enssup.gov.ma/en/concours-commun-d-acces-aux-formations-de-medecine-medecine-dentaire-et-pharmacie",
       "officielle": true,
       "consulte_le": null
-    },
-    {
-      "id": "presse",
-      "titre": "Le Matin : concours de médecine 2026",
-      "url": "https://lematin.ma/enseignement/concours-medecine-2026-plus-de-7000-places-ouvertes-au-maroc/351395",
-      "officielle": false,
-      "consulte_le": "2026-12-24"
     }
   ],
   "image": null,

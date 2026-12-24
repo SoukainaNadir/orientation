@@ -13,14 +13,9 @@
   "pour_qui": "Pour toi si tu aimes les maths et la physique et que tu veux faire de l'ingénierie sans passer par une classe préparatoire séparée.",
   "lien_officiel": "https://ensa-marrakech.uca.ma/",
   "coordonnees": {
-    "valeur": {
-      "lat": 31.64727,
-      "lon": -8.02061
-    },
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "osm"
-    ]
+    "sources": []
   },
   "acces": {
     "mode": {
@@ -109,13 +104,6 @@
       "titre": "ENSA Safi : cycle préparatoire (PDF)",
       "url": "https://ensas.uca.ma/contenu/filieres/new/cp.pdf",
       "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "osm",
-      "titre": "OpenStreetMap : position de l'école",
-      "url": "https://www.openstreetmap.org/way/317572788",
-      "officielle": false,
       "consulte_le": "2026-12-24"
     }
   ],

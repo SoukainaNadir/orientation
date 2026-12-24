@@ -4,19 +4,56 @@
   "icone": "cog",
   "couleur": "#4a5a78",
   "resume": "Résoudre des problèmes concrets avec les sciences et la technique.",
-  "etudes": "Les mathématiques, la physique, puis une spécialité : industrie, énergie, électronique, télécoms, mécanique.",
-  "matieres_utiles": [
-    "Mathématiques",
-    "Physique-chimie",
-    "Langues"
-  ],
-  "idee_recue": "Un ingénieur ne fait pas que des calculs : il travaille en équipe et gère des projets.",
+  "etudes": {
+    "valeur": "Un cycle préparatoire, puis une spécialité. À l'ENSA Marrakech : informatique, industrie et logistique, réseaux, électronique embarquée, biomédical, finance, mécatronique.",
+    "annee": null,
+    "sources": [
+      "ensa-filieres"
+    ]
+  },
+  "matieres_utiles": {
+    "valeur": [
+      "Mathématiques",
+      "Physique"
+    ],
+    "annee": "2026-2027",
+    "sources": [
+      "ensa-consignes"
+    ],
+    "note": "Ce sont les deux épreuves du concours ENSA."
+  },
+  "debouches": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "idee_recue": {
+    "valeur": "Il n'y a pas que des calculs : la gestion de projet, l'entrepreneuriat et l'anglais font aussi partie du programme.",
+    "annee": null,
+    "sources": [
+      "ensa-safi-info"
+    ]
+  },
   "image": null,
   "sources": [
     {
-      "id": "onisep-secteurs",
-      "titre": "Onisep (France) : panorama des secteurs professionnels",
-      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "id": "ensa-filieres",
+      "titre": "ENSA Marrakech : formation initiale et filières",
+      "url": "https://ensa-marrakech.uca.ma/en/training/initial-training/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ensa-consignes",
+      "titre": "ENSA Marrakech : consignes du concours 2026-2027 (PDF)",
+      "url": "https://ensa-marrakech.uca.ma/wp-content/uploads/2026/07/Consignes_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ensa-safi-info",
+      "titre": "ENSA Safi : filières informatique et données (PDF)",
+      "url": "https://ensas.uca.ma/contenu/filieres/new/info.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }

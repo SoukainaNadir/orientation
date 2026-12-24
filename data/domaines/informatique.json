@@ -4,19 +4,36 @@
   "icone": "laptop",
   "couleur": "#2f5fb3",
   "resume": "Concevoir des logiciels, des réseaux et des systèmes qui exploitent les données.",
-  "etudes": "La programmation, les mathématiques, les réseaux, la sécurité et l'analyse de données.",
-  "matieres_utiles": [
-    "Mathématiques",
-    "Physique",
-    "Anglais"
-  ],
-  "idee_recue": "Il n'est pas nécessaire de savoir déjà programmer pour commencer.",
+  "etudes": {
+    "valeur": "Les mathématiques, la programmation, les bases de données, les réseaux, la sécurité et l'intelligence artificielle.",
+    "annee": null,
+    "sources": [
+      "ensa-safi-info"
+    ]
+  },
+  "matieres_utiles": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Développeur, data analyst, ingénieur big data, administrateur de bases de données ou consultant, dans l'industrie et les services, publics et privés.",
+    "annee": null,
+    "sources": [
+      "ensa-safi-info"
+    ]
+  },
+  "idee_recue": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
   "image": null,
   "sources": [
     {
-      "id": "onisep-secteurs",
-      "titre": "Onisep (France) : panorama des secteurs professionnels",
-      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "id": "ensa-safi-info",
+      "titre": "ENSA Safi : filières informatique et données (PDF)",
+      "url": "https://ensas.uca.ma/contenu/filieres/new/info.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }

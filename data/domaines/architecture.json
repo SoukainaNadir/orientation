@@ -4,26 +4,45 @@
   "icone": "drafting-compass",
   "couleur": "#a3552b",
   "resume": "Imaginer des bâtiments et des villes agréables à vivre.",
-  "etudes": "Le dessin, le projet en atelier, l'histoire de l'art, la construction et l'urbanisme.",
-  "matieres_utiles": [
-    "Mathématiques",
-    "Physique",
-    "Arts et dessin"
-  ],
-  "idee_recue": "Il ne suffit pas de savoir dessiner : l'observation, l'organisation et la technique comptent autant.",
+  "etudes": {
+    "valeur": "Le projet en atelier, l'urbanisme, le dessin et l'expression visuelle, les sciences et techniques, les sciences humaines et les langues.",
+    "annee": null,
+    "sources": [
+      "ena-agadir"
+    ]
+  },
+  "matieres_utiles": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Architecte indépendant, salarié ou associé dans une société, fonctionnaire de l'État ou d'une collectivité, enseignant.",
+    "annee": null,
+    "sources": [
+      "loi-architecte"
+    ]
+  },
+  "idee_recue": {
+    "valeur": "Le dessin ne suffit pas : on étudie aussi les sciences, l'urbanisme et les sciences humaines.",
+    "annee": null,
+    "sources": [
+      "ena-agadir"
+    ]
+  },
   "image": null,
   "sources": [
     {
-      "id": "amci",
-      "titre": "AMCI : répertoire des établissements 2025-2026",
-      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "id": "ena-agadir",
+      "titre": "ENA Agadir : la formation",
+      "url": "https://enaagadir.ac.ma/la-formation/",
       "officielle": true,
       "consulte_le": "2026-12-24"
     },
     {
-      "id": "onisep-secteurs",
-      "titre": "Onisep (France) : panorama des secteurs professionnels",
-      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "id": "loi-architecte",
+      "titre": "Loi 016-89 sur la profession d'architecte (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/10/21/192122~1.PDF-1729501843306.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }

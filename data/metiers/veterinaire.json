@@ -6,18 +6,38 @@
   ],
   "moins_connu": false,
   "resume": "Soigner les animaux et veiller à la santé des élevages.",
-  "quotidien": [
-    "Soigner et opérer des animaux de compagnie",
-    "Conseiller les éleveurs et suivre leurs animaux",
-    "Contrôler la sécurité sanitaire",
-    "Rassurer et conseiller les propriétaires"
-  ],
-  "qualites": [
-    "Sens de l'observation",
-    "Habileté",
-    "Résistance physique"
-  ],
-  "bon_a_savoir": "On décide souvent vite, et les urgences peuvent tomber à toute heure.",
+  "quotidien": {
+    "valeur": [
+      "Examiner l'animal et poser un diagnostic",
+      "Prescrire un traitement, soigner et parfois opérer",
+      "Participer à la lutte contre les maladies contagieuses des animaux, avec un mandat de l'État"
+    ],
+    "annee": null,
+    "sources": [
+      "loi-veterinaire",
+      "mandat"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Cabinet privé, élevages, ONSSA, abattoirs municipaux, armée, industrie pharmaceutique, enseignement et recherche.",
+    "annee": null,
+    "sources": [
+      "iav-veterinaire",
+      "brochure-veto"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Pour exercer dans le privé, il faut être inscrit à l'Ordre national des vétérinaires.",
+    "annee": null,
+    "sources": [
+      "loi-veterinaire"
+    ]
+  },
   "etudes": {
     "valeur": "Diplôme de docteur vétérinaire, en 6 ans.",
     "annee": "2025-2026",
@@ -25,11 +45,39 @@
       "amci"
     ]
   },
+  "image": {
+    "fichier": "metier-veterinaire.webp",
+    "alt": "Un vétérinaire examine un chien sur une table avec une assistante",
+    "auteur": "Mikhail Nilov",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-doctor-looking-the-dog-7470754/"
+  },
   "sources": [
     {
-      "id": "onisep",
-      "titre": "Onisep (France) : vétérinaire",
-      "url": "https://www.onisep.fr/ressources/univers-metier/metiers/veterinaire",
+      "id": "loi-veterinaire",
+      "titre": "Loi 21-80 sur l'exercice de la médecine vétérinaire (ONSSA)",
+      "url": "https://www.onssa.gov.ma/wp-content/uploads/2021/11/LOI.21-80.FR.c1.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "mandat",
+      "titre": "ONSSA : mandat sanitaire",
+      "url": "https://www.onssa.gov.ma/animal-health/health-warrant-and-prophylaxis-contract/health-mandat/?lang=en",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "iav-veterinaire",
+      "titre": "IAV Hassan II : médecine vétérinaire",
+      "url": "https://iav.ac.ma/fr/medecine-veterinaire",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "brochure-veto",
+      "titre": "IAV Hassan II : brochure médecine vétérinaire (PDF)",
+      "url": "https://www.iav.ac.ma/sites/default/files/2020-06/M%C3%A9decine-v%C3%A9t%C3%A9rinaire-Brochure.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
     },
@@ -41,13 +89,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": {
-    "fichier": "metier-veterinaire.webp",
-    "alt": "Un vétérinaire examine un chien sur une table avec une assistante",
-    "auteur": "Mikhail Nilov",
-    "licence": "licence Pexels",
-    "url_source": "https://www.pexels.com/photo/a-doctor-looking-the-dog-7470754/"
-  },
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

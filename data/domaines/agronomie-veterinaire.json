@@ -4,26 +4,55 @@
   "icone": "sprout",
   "couleur": "#4d7c2a",
   "resume": "Produire mieux, nourrir, soigner les animaux et protéger la nature.",
-  "etudes": "La biologie, la chimie, les sols, les plantes, l'élevage et la santé animale, avec beaucoup de travail sur le terrain.",
-  "matieres_utiles": [
-    "SVT",
-    "Physique-chimie",
-    "Mathématiques"
-  ],
-  "idee_recue": "On ne travaille pas forcément dans une ferme : il y a aussi des laboratoires, des bureaux d'études et des entreprises.",
+  "etudes": {
+    "valeur": "En agronomie : productions végétale et animale, ressources naturelles, développement rural, halieutique. En vétérinaire : biologie, hygiène, santé publique et clinique.",
+    "annee": null,
+    "sources": [
+      "brochure-agro",
+      "brochure-veto"
+    ]
+  },
+  "matieres_utiles": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Conseil agricole, agro-industrie, protection de l'environnement, recherche, ONG. Pour les vétérinaires : cabinet privé, ONSSA, abattoirs municipaux, élevages, laboratoires.",
+    "annee": null,
+    "sources": [
+      "brochure-agro",
+      "brochure-veto",
+      "iav-veterinaire"
+    ]
+  },
+  "idee_recue": {
+    "valeur": "On ne travaille pas forcément dans une ferme : l'agro-industrie, la recherche et les services commerciaux recrutent aussi.",
+    "annee": null,
+    "sources": [
+      "brochure-agro"
+    ]
+  },
   "image": null,
   "sources": [
     {
-      "id": "amci",
-      "titre": "AMCI : répertoire des établissements 2025-2026",
-      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "id": "brochure-agro",
+      "titre": "IAV Hassan II : brochure agronomie (PDF)",
+      "url": "https://www.iav.ac.ma/sites/default/files/2020-06/Brochure%20Agronomie%20%281%29.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
     },
     {
-      "id": "onisep-secteurs",
-      "titre": "Onisep (France) : panorama des secteurs professionnels",
-      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "id": "brochure-veto",
+      "titre": "IAV Hassan II : brochure médecine vétérinaire (PDF)",
+      "url": "https://www.iav.ac.ma/sites/default/files/2020-06/M%C3%A9decine-v%C3%A9t%C3%A9rinaire-Brochure.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "iav-veterinaire",
+      "titre": "IAV Hassan II : médecine vétérinaire",
+      "url": "https://iav.ac.ma/fr/medecine-veterinaire",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }

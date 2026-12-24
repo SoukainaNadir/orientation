@@ -109,6 +109,17 @@ export function Donnee<T>({ nom, info, afficher }: { nom: string; info: Info<T>;
   );
 }
 
+/** Un texte ou une liste sourcés, hors tableau de données. */
+export function Texte<T>({ info, afficher }: { info: Info<T>; afficher?: (v: T) => ReactNode }) {
+  return (
+    <>
+      {info.valeur === null ? <AVerifier /> : afficher ? afficher(info.valeur) : <p>{String(info.valeur)}</p>}
+      {info.valeur !== null && info.annee && <p className="mt-2 text-sm text-doux">Information pour {info.annee}.</p>}
+      {info.note && <p className="mt-2 text-sm text-doux">{info.note}</p>}
+    </>
+  );
+}
+
 export const Donnees = ({ children }: { children: ReactNode }) => (
   <dl className="rounded-2xl bg-white px-4 py-1">{children}</dl>
 );
@@ -130,7 +141,7 @@ export function Sources({ fiche }: { fiche: { sources: Source[]; statut_verifica
               <ExternalLink aria-label="(nouvel onglet)" className="mt-1 size-4 shrink-0" />
             </a>
             <p className="mt-0.5 text-sm text-doux">
-              {s.officielle ? 'Source officielle' : 'Source non officielle'}
+              Source officielle marocaine
               {s.consulte_le ? `, consultée le ${enDate(s.consulte_le)}` : ', page pas encore consultée'}
             </p>
           </li>

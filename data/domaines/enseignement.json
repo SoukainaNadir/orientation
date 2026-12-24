@@ -4,18 +4,36 @@
   "icone": "book-open",
   "couleur": "#2b7a62",
   "resume": "Transmettre des connaissances et accompagner des élèves.",
-  "etudes": "Une ou plusieurs matières, la pédagogie et la psychologie de l'enfant ou de l'adolescent.",
-  "matieres_utiles": [
-    "La matière à enseigner",
-    "Langues"
-  ],
-  "idee_recue": "Le travail ne s'arrête pas aux heures de cours : il faut préparer, corriger et suivre les élèves.",
+  "etudes": {
+    "valeur": "La matière à enseigner, les sciences de l'éducation, la didactique, l'animation de classe et la déontologie du métier.",
+    "annee": null,
+    "sources": [
+      "esef-agadir"
+    ]
+  },
+  "matieres_utiles": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Enseignement dans le public ou le privé, autres concours liés à l'éducation, ou poursuite en master.",
+    "annee": null,
+    "sources": [
+      "esef-agadir"
+    ]
+  },
+  "idee_recue": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
   "image": null,
   "sources": [
     {
-      "id": "onisep-secteurs",
-      "titre": "Onisep (France) : panorama des secteurs professionnels",
-      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "id": "esef-agadir",
+      "titre": "ESEF Agadir : licence d'éducation, sciences de la vie et de la Terre",
+      "url": "https://esef.uiz.ac.ma/en/education-license-secondary-teaching-life-and-earth-sciences/",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }

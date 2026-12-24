@@ -4,21 +4,56 @@
   "icone": "shield",
   "couleur": "#5f6b3a",
   "resume": "Servir son pays dans l'armée, la marine, l'aviation ou un corps technique.",
-  "etudes": "Une formation militaire et sportive, associée à des études scientifiques, techniques ou juridiques.",
-  "matieres_utiles": [
-    "Sport",
-    "Mathématiques",
-    "Langues"
-  ],
-  "idee_recue": "Tous les postes ne sont pas des postes de combat : il existe aussi des ingénieurs, des médecins et des techniciens.",
+  "etudes": {
+    "valeur": "À l'École Mohammadia d'Ingénieurs : une instruction militaire théorique, technique et pratique et du sport, en plus de la formation d'ingénieur.",
+    "annee": null,
+    "sources": [
+      "emi"
+    ],
+    "note": "Le programme des autres écoles militaires est à vérifier auprès des Forces Armées Royales."
+  },
+  "matieres_utiles": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Officier après une école militaire : Académie Royale Militaire, École Royale de l'Air, École Royale Navale, école du service de santé, Gendarmerie Royale. L'École Mohammadia mène au grade d'officier de réserve.",
+    "annee": null,
+    "sources": [
+      "maroc-ma",
+      "emi"
+    ]
+  },
+  "idee_recue": {
+    "valeur": "Tout ne se passe pas au combat : il existe aussi une école militaire pour les services de santé.",
+    "annee": null,
+    "sources": [
+      "maroc-ma"
+    ]
+  },
   "image": null,
   "sources": [
     {
-      "id": "onisep-secteurs",
-      "titre": "Onisep (France) : panorama des secteurs professionnels",
-      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "id": "emi",
+      "titre": "École Mohammadia d'Ingénieurs : formation militaire",
+      "url": "https://www.emi.ac.ma/formation/formation-militaire/",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "maroc-ma",
+      "titre": "Maroc.ma : allocution royale aux lauréats des écoles militaires",
+      "url": "https://maroc.ma/fr/discours-messages-royaux/lallocution-de-sm-le-roi-mohammed-vi-lors-de-la-ceremonie-de-prestation-de-serment-par-les-officiers",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "far",
+      "titre": "Forces Armées Royales : portail de recrutement",
+      "url": "https://recrutement.far.ma/Concours?categorieId=3",
+      "officielle": true,
+      "consulte_le": null
     }
   ],
   "statut_verification": "à vérifier",

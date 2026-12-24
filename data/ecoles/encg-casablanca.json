@@ -12,14 +12,9 @@
   "pour_qui": "Pour toi si tu aimes organiser, convaincre ou manier les chiffres, et que l'entreprise t'attire.",
   "lien_officiel": "https://www.encgcasa.ma/",
   "coordonnees": {
-    "valeur": {
-      "lat": 33.59293,
-      "lon": -7.53269
-    },
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "osm"
-    ]
+    "sources": []
   },
   "acces": {
     "mode": {
@@ -108,13 +103,6 @@
       "titre": "AMCI : répertoire des établissements 2025-2026",
       "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
       "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "osm",
-      "titre": "OpenStreetMap : position de l'école",
-      "url": "https://www.openstreetmap.org/way/422448530",
-      "officielle": false,
       "consulte_le": "2026-12-24"
     }
   ],

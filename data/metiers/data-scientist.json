@@ -7,18 +7,44 @@
   ],
   "moins_connu": true,
   "resume": "Faire parler de grandes quantités de données pour aider à décider.",
-  "quotidien": [
-    "Rassembler et nettoyer des données",
-    "Créer des modèles et des algorithmes",
-    "Présenter les résultats avec des graphiques",
-    "Échanger avec les équipes pour comprendre leurs besoins"
-  ],
-  "qualites": [
-    "Goût des maths",
-    "Méthode",
-    "Pédagogie"
-  ],
-  "bon_a_savoir": "On passe beaucoup de temps sur ordinateur, et l'anglais technique est indispensable.",
+  "quotidien": {
+    "valeur": [
+      "Collecter et préparer de grandes quantités de données",
+      "Construire des modèles de prédiction",
+      "Visualiser les données et expliquer les résultats",
+      "Développer des applications d'intelligence artificielle"
+    ],
+    "annee": null,
+    "sources": [
+      "insea"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Maths et statistiques",
+      "Informatique",
+      "Communication"
+    ],
+    "annee": null,
+    "sources": [
+      "insea"
+    ],
+    "note": "D'après les matières de la formation de l'INSEA."
+  },
+  "debouches": {
+    "valeur": "Industrie, services et grandes entreprises, dans le public et le privé.",
+    "annee": null,
+    "sources": [
+      "ensa-safi-info"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le métier a des voisins proches : data analyst, ingénieur big data, data architect.",
+    "annee": null,
+    "sources": [
+      "insea"
+    ]
+  },
   "etudes": {
     "valeur": "Diplôme d'ingénieur d'État en 5 ans, par exemple dans une filière data science et intelligence artificielle.",
     "annee": null,
@@ -28,11 +54,25 @@
     ],
     "note": "Ce n'est pas le seul chemin possible."
   },
+  "image": {
+    "fichier": "metier-data-scientist.webp",
+    "alt": "Un ordinateur portable affiche des tableaux de bord et des graphiques",
+    "auteur": "Lukas Blazek",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/close-up-photo-of-gray-laptop-577210/"
+  },
   "sources": [
     {
-      "id": "onisep",
-      "titre": "Onisep (France) : data scientist",
-      "url": "https://www.onisep.fr/ressources/univers-metier/metiers/data-scientist-expert-en-megadonnees",
+      "id": "insea",
+      "titre": "INSEA : filière data science (PDF)",
+      "url": "https://insea.ac.ma/files/DS_fiche_description_2022.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ensa-safi-info",
+      "titre": "ENSA Safi : filières informatique et données (PDF)",
+      "url": "https://ensas.uca.ma/contenu/filieres/new/info.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
     },
@@ -51,13 +91,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": {
-    "fichier": "metier-data-scientist.webp",
-    "alt": "Un ordinateur portable affiche des tableaux de bord et des graphiques",
-    "auteur": "Lukas Blazek",
-    "licence": "licence Pexels",
-    "url_source": "https://www.pexels.com/photo/close-up-photo-of-gray-laptop-577210/"
-  },
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

@@ -12,14 +12,9 @@
   "pour_qui": "Pour toi si tu aimes dessiner, observer les lieux et imaginer des espaces, avec une base scientifique.",
   "lien_officiel": "https://www.enarabat.ac.ma/",
   "coordonnees": {
-    "valeur": {
-      "lat": 33.98691,
-      "lon": -6.86154
-    },
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "osm"
-    ]
+    "sources": []
   },
   "acces": {
     "mode": {
@@ -38,12 +33,12 @@
       "note": "Déduit de « baccalauréat scientifique »."
     },
     "conditions": {
-      "valeur": "Baccalauréat scientifique, technique ou économique, marocain ou étranger. Présélection sur la moyenne du bac.",
+      "valeur": "Baccalauréat scientifique, technique ou économique, marocain ou étranger. Moins de 22 ans à la date du concours. Présélection sur la moyenne du bac.",
       "annee": null,
       "sources": [
         "acces"
       ],
-      "note": "Une limite d'âge existe, mais elle diffère selon les documents trouvés : à vérifier."
+      "note": "Limite d'âge à confirmer dans l'avis de l'année."
     },
     "seuil": {
       "valeur": null,
@@ -73,7 +68,7 @@
       "metiers": [
         "architecte"
       ],
-      "debouches": "Architecte en agence, en bureau d'études ou dans l'administration."
+      "debouches": "Architecte indépendant, salarié ou associé, ou dans le secteur public."
     }
   ],
   "frais": {
@@ -111,10 +106,10 @@
       "consulte_le": "2026-12-24"
     },
     {
-      "id": "osm",
-      "titre": "OpenStreetMap : position de l'école",
-      "url": "https://www.openstreetmap.org/node/13517101215",
-      "officielle": false,
+      "id": "loi-architecte",
+      "titre": "Loi 016-89 sur la profession d'architecte (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/10/21/192122~1.PDF-1729501843306.pdf",
+      "officielle": true,
       "consulte_le": "2026-12-24"
     }
   ],

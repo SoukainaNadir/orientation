@@ -14,7 +14,7 @@
     "sources": [
       "acces"
     ],
-    "note": "Une copie de l'avis 2026 décrit un QCM et une épreuve de dessin, sans oral : à vérifier."
+    "note": "À confirmer dans l'avis de l'année."
   },
   "modalites": {
     "valeur": "Présélection sur la moyenne du bac, écrit pour les présélectionnés, puis entretien.",
@@ -38,13 +38,6 @@
       "url": "https://www.concoursena.ma",
       "officielle": true,
       "consulte_le": null
-    },
-    {
-      "id": "avis-copie",
-      "titre": "Copie de l'avis du concours ENA 2026 sur un site d'orientation (PDF)",
-      "url": "https://www.tawjih.info/2026/ena.pdf",
-      "officielle": false,
-      "consulte_le": "2026-12-24"
     }
   ],
   "image": null,

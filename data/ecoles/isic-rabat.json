@@ -12,14 +12,9 @@
   "pour_qui": "Pour toi si tu suis l'actualité, que tu aimes écrire et que tu es à l'aise en langues.",
   "lien_officiel": "https://isic.ac.ma/",
   "coordonnees": {
-    "valeur": {
-      "lat": 33.98324,
-      "lon": -6.86472
-    },
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "osm"
-    ]
+    "sources": []
   },
   "acces": {
     "mode": {
@@ -93,13 +88,6 @@
       "titre": "ISIC : avis des concours d'accès 2026-2027 (PDF)",
       "url": "https://isic.ac.ma/wp-content/uploads/2026/05/Avis-concours-dacces-les-3-cycles-de-formation_2026-2027.pdf",
       "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "osm",
-      "titre": "OpenStreetMap : position de l'école",
-      "url": "https://www.openstreetmap.org/way/877468770",
-      "officielle": false,
       "consulte_le": "2026-12-24"
     }
   ],

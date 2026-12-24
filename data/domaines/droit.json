@@ -4,26 +4,36 @@
   "icone": "scale",
   "couleur": "#5b4a8a",
   "resume": "Comprendre les règles de la société et défendre des droits.",
-  "etudes": "Le droit public, le droit privé, la méthode pour analyser un cas et l'argumentation écrite.",
-  "matieres_utiles": [
-    "Arabe",
-    "Français",
-    "Histoire-géographie"
-  ],
-  "idee_recue": "Le droit ne se résume pas à apprendre par cœur : il faut surtout raisonner et rédiger.",
+  "etudes": {
+    "valeur": "Une culture juridique générale, la méthode de recherche et les langues. En arabe, la spécialisation commence au cinquième semestre.",
+    "annee": "2019-2020",
+    "sources": [
+      "fsjes-souissi"
+    ]
+  },
+  "matieres_utiles": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Administrations et collectivités locales, professions juridiques et judiciaires, entreprises, ou poursuite en master.",
+    "annee": "2019-2020",
+    "sources": [
+      "fsjes-souissi"
+    ]
+  },
+  "idee_recue": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
   "image": null,
   "sources": [
     {
-      "id": "amci",
-      "titre": "AMCI : répertoire des établissements 2025-2026",
-      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "onisep-secteurs",
-      "titre": "Onisep (France) : panorama des secteurs professionnels",
-      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "id": "fsjes-souissi",
+      "titre": "FSJES Souissi : guide 2019-2020 (PDF)",
+      "url": "https://www.um5.ac.ma/um5/sites/default/files/docs/academique/Livret%20FSJES-Souissi.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }

@@ -78,8 +78,7 @@ export default function Carte() {
             {choisie && <MiniFiche ecole={choisie} fermer={() => choisir(null)} />}
           </div>
           <p className="px-5 pt-2 text-sm text-doux">
-            Positions relevées dans OpenStreetMap, à vérifier.
-            {sansPosition > 0 && ` ${sansPosition} école${sansPosition > 1 ? 's' : ''} sans position.`}
+            {sansPosition > 0 && `Position à vérifier pour ${sansPosition} école${sansPosition > 1 ? 's' : ''}, sans repère sur la carte.`}
           </p>
         </Secours>
       )}

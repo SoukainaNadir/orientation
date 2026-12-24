@@ -4,26 +4,44 @@
   "icone": "luggage",
   "couleur": "#8a6414",
   "resume": "Accueillir des voyageurs et organiser leur séjour.",
-  "etudes": "Les langues, la gestion, l'accueil, la géographie, la cuisine ou la réception selon la spécialité.",
-  "matieres_utiles": [
-    "Langues",
-    "Géographie",
-    "Économie"
-  ],
-  "idee_recue": "Ce ne sont pas que des emplois de saison : on peut aussi diriger un hôtel ou une agence.",
+  "etudes": {
+    "valeur": "En tourisme : agences de voyages, marketing, droit, géographie et histoire du Maroc. En hôtellerie : cuisine, hébergement, restauration, gestion des coûts.",
+    "annee": "2010-2011",
+    "sources": [
+      "isitt"
+    ],
+    "note": "Page ancienne : programme à confirmer."
+  },
+  "matieres_utiles": {
+    "valeur": [
+      "Français"
+    ],
+    "annee": "2010-2011",
+    "sources": [
+      "isitt"
+    ],
+    "note": "L'ISITT demandait une moyenne minimale en français."
+  },
+  "debouches": {
+    "valeur": "Agences de voyages, voyagistes, villages de vacances, tourisme d'affaires, hôtels et restaurants.",
+    "annee": "2010-2011",
+    "sources": [
+      "isitt"
+    ]
+  },
+  "idee_recue": {
+    "valeur": "On peut évoluer vers le marketing, la finance ou les ressources humaines.",
+    "annee": "2010-2011",
+    "sources": [
+      "isitt"
+    ]
+  },
   "image": null,
   "sources": [
     {
-      "id": "amci",
-      "titre": "AMCI : répertoire des établissements 2025-2026",
-      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "onisep-secteurs",
-      "titre": "Onisep (France) : panorama des secteurs professionnels",
-      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "id": "isitt",
+      "titre": "ISITT Tanger : cycle normal",
+      "url": "https://www.isitt.ma/index.php/formations/cycle-normal",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }

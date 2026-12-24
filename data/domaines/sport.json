@@ -4,26 +4,38 @@
   "icone": "dumbbell",
   "couleur": "#b5611a",
   "resume": "Entraîner, enseigner, organiser ou soigner autour du sport.",
-  "etudes": "L'anatomie, la physiologie, l'entraînement, la pédagogie et la pratique de plusieurs sports.",
-  "matieres_utiles": [
-    "Sport",
-    "SVT",
-    "Langues"
-  ],
-  "idee_recue": "Il n'est pas nécessaire d'être un champion : beaucoup de métiers reposent sur l'encadrement et l'organisation.",
+  "etudes": {
+    "valeur": "L'entraînement dans plusieurs sports, l'anatomie, la physiologie, la biomécanique, la psychologie, l'informatique et les langues.",
+    "annee": null,
+    "sources": [
+      "i2s"
+    ]
+  },
+  "matieres_utiles": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Animateur sportif, préparateur physique, enseignant d'EPS, conseiller technique auprès de fédérations, chargé de projets sportifs dans une ONG.",
+    "annee": null,
+    "sources": [
+      "i2s"
+    ]
+  },
+  "idee_recue": {
+    "valeur": "Il n'y a pas que la compétition : clubs, associations, loisirs et remise en forme ont aussi besoin d'encadrement.",
+    "annee": null,
+    "sources": [
+      "i2s"
+    ]
+  },
   "image": null,
   "sources": [
     {
-      "id": "amci",
-      "titre": "AMCI : répertoire des établissements 2025-2026",
-      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "onisep-secteurs",
-      "titre": "Onisep (France) : panorama des secteurs professionnels",
-      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "id": "i2s",
+      "titre": "Institut des Sciences du Sport de Settat : licence entraînement sportif",
+      "url": "https://www.i2s.uh1.ac.ma/LES",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }

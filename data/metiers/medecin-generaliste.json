@@ -6,18 +6,38 @@
   ],
   "moins_connu": false,
   "resume": "Écouter, examiner et soigner des patients de tous les âges.",
-  "quotidien": [
-    "Recevoir des patients, de l'enfant à la personne âgée",
-    "Examiner, poser un diagnostic et prescrire un traitement",
-    "Orienter vers un spécialiste si besoin",
-    "Faire de la prévention : bilans, dépistages, vaccins"
-  ],
-  "qualites": [
-    "Sens de l'écoute",
-    "Sang-froid",
-    "Endurance"
-  ],
-  "bon_a_savoir": "Les journées sont longues, avec parfois des gardes la nuit ou le week-end.",
+  "quotidien": {
+    "valeur": [
+      "Poser un diagnostic et prescrire des examens ou un traitement",
+      "Expliquer au patient sa maladie, les options et leur coût",
+      "Tenir à jour le dossier de chaque patient",
+      "Participer à la prévention et à l'éducation sanitaire"
+    ],
+    "annee": null,
+    "sources": [
+      "code-deontologie"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Secteur public (services de l'État, collectivités, établissements publics) ou privé (cabinet seul ou en groupe, clinique, visites à domicile).",
+    "annee": null,
+    "sources": [
+      "loi-medecine"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Il faut être inscrit à l'Ordre national des médecins pour exercer. Le secret médical est obligatoire et la formation continue aussi.",
+    "annee": null,
+    "sources": [
+      "loi-medecine",
+      "code-deontologie"
+    ]
+  },
   "etudes": {
     "valeur": "Doctorat en médecine, en 7 ans.",
     "annee": null,
@@ -25,11 +45,25 @@
       "formation"
     ]
   },
+  "image": {
+    "fichier": "metier-medecin-generaliste.webp",
+    "alt": "Une médecin écoute le dos d'une patiente avec un stéthoscope",
+    "auteur": "Thirdman",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/photo-of-doctor-checking-on-her-patient-5327584/"
+  },
   "sources": [
     {
-      "id": "onisep",
-      "titre": "Onisep (France) : médecin généraliste",
-      "url": "https://www.onisep.fr/ressources/univers-metier/metiers/medecin-generaliste",
+      "id": "code-deontologie",
+      "titre": "Code de déontologie médicale, décret 2-21-225 (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2025/10/03/D%C3%A9cret%20n%C2%B0%202-21-225%20relatif%20au%20Code%20de%20d%C3%A9ontologie%20de%20la%20profession%20m%C3%A9dicale-1759483963529.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "loi-medecine",
+      "titre": "Loi 131-13 sur l'exercice de la médecine (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/22/la%20loi%20relative%20%C3%A0%20l'exercice%20de%20la%20m%C3%A9decine-1711117195702.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
     },
@@ -41,13 +75,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": {
-    "fichier": "metier-medecin-generaliste.webp",
-    "alt": "Une médecin écoute le dos d'une patiente avec un stéthoscope",
-    "auteur": "Thirdman",
-    "licence": "licence Pexels",
-    "url_source": "https://www.pexels.com/photo/photo-of-doctor-checking-on-her-patient-5327584/"
-  },
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

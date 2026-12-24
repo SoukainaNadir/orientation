@@ -4,26 +4,53 @@
   "icone": "chart-column",
   "couleur": "#1f6f8b",
   "resume": "Faire vivre une entreprise : vendre, compter, organiser, diriger.",
-  "etudes": "L'économie, la comptabilité, le marketing, la finance, les ressources humaines et les langues.",
-  "matieres_utiles": [
-    "Mathématiques",
-    "Langues",
-    "Économie"
-  ],
-  "idee_recue": "Ce n'est pas réservé aux bacs économiques : des écoles recrutent aussi des bacs scientifiques.",
+  "etudes": {
+    "valeur": "Le management, les outils quantitatifs, l'économie, le droit, le marketing et la gestion, puis une option.",
+    "annee": null,
+    "sources": [
+      "encg-diplome"
+    ]
+  },
+  "matieres_utiles": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Cadre en entreprise ou dans l'administration, création d'entreprise. Avec l'option audit et contrôle de gestion : auditeur, contrôleur de gestion, responsable financier, consultant.",
+    "annee": null,
+    "sources": [
+      "encg-diplome",
+      "encg-kenitra"
+    ]
+  },
+  "idee_recue": {
+    "valeur": "Ce n'est pas réservé aux bacs économiques : l'ENCG accepte aussi des bacs scientifiques.",
+    "annee": "2019-2020",
+    "sources": [
+      "encg-admission"
+    ]
+  },
   "image": null,
   "sources": [
     {
-      "id": "amci",
-      "titre": "AMCI : répertoire des établissements 2025-2026",
-      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "id": "encg-diplome",
+      "titre": "ENCG Casablanca : diplôme de l'ENCG",
+      "url": "https://www.encgcasa.ma/formation/dipl%C3%B4me-de-lencg/",
       "officielle": true,
       "consulte_le": "2026-12-24"
     },
     {
-      "id": "onisep-secteurs",
-      "titre": "Onisep (France) : panorama des secteurs professionnels",
-      "url": "https://www.onisep.fr/metier/decouvrir-le-monde-professionnel",
+      "id": "encg-kenitra",
+      "titre": "ENCG Kénitra : audit et contrôle de gestion",
+      "url": "http://encg.uit.ac.ma/acg/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "encg-admission",
+      "titre": "ENCG Casablanca : admission",
+      "url": "https://www.encgcasa.ma/etudiant/admission-%C3%A0-lencg/",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }

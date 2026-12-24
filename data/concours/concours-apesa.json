@@ -14,7 +14,7 @@
     "valeur": null,
     "annee": null,
     "sources": [],
-    "note": "Une copie de l'avis 2026 est à contrôler sur le site officiel."
+    "note": "L'avis officiel de l'IAV n'a pas encore pu être lu."
   },
   "sessions": [
     {
@@ -54,13 +54,6 @@
       "url": "https://www.iav.ac.ma/fr/concours-dacces-lapesa-2026-2027",
       "officielle": true,
       "consulte_le": null
-    },
-    {
-      "id": "avis-copie",
-      "titre": "Copie de l'avis APESA 2026 sur un site d'orientation (PDF)",
-      "url": "https://tawjih.info/2026/apesa.pdf",
-      "officielle": false,
-      "consulte_le": "2026-12-24"
     }
   ],
   "image": null,

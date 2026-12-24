@@ -3,13 +3,15 @@ import { z } from 'zod';
 const identifiant = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'identifiant en minuscules, chiffres et tirets');
 const jour = z.iso.date();
 const adresse = z.url({ protocol: /^https?$/ });
+/** Les informations viennent uniquement de sites marocains (.ma, dont .ac.ma et .gov.ma). */
+const adresseMarocaine = z.url({ protocol: /^https?$/, hostname: /\.ma$/, error: 'une source doit être un site marocain (.ma)' });
 
 /** `consulte_le` vaut null quand la page n'a pas encore pu être ouverte. */
 export const source = z.strictObject({
   id: identifiant,
   titre: z.string().min(1),
-  url: adresse,
-  officielle: z.boolean(),
+  url: adresseMarocaine,
+  officielle: z.literal(true, 'une source doit être officielle'),
   consulte_le: jour.nullable(),
 });
 
@@ -55,7 +57,6 @@ function controler<T extends z.ZodType<Verifiable>>(schema: T) {
     const erreur = (message: string) => ctx.addIssue({ code: 'custom', message });
     const verifiee = fiche.statut_verification === 'vérifié';
     if (verifiee !== (fiche.verifie_le !== null)) erreur('« vérifié » et `verifie_le` vont ensemble');
-    if (verifiee && !fiche.sources.some((s) => s.officielle)) erreur('« vérifié » demande une source officielle');
 
     const parId = new Map(fiche.sources.map((s) => [s.id, s]));
     if (parId.size !== fiche.sources.length) erreur('deux sources portent le même identifiant');
@@ -66,11 +67,8 @@ function controler<T extends z.ZodType<Verifiable>>(schema: T) {
         const { valeur, sources } = noeud as { valeur: unknown; sources: string[] };
         const citees = sources.map((id) => parId.get(id));
         sources.forEach((id, i) => citees[i] || erreur(`source inconnue : ${id}`));
-        // Les coordonnées viennent souvent d'OpenStreetMap : une source consultée suffit.
-        const position = valeur !== null && typeof valeur === 'object' && 'lat' in valeur;
-        if (position && !citees.some((s) => s?.consulte_le)) erreur('coordonnées sans source consultée');
-        if (valeur !== null && !position && !citees.some((s) => s?.officielle && s.consulte_le))
-          erreur(`« ${String(valeur)} » ne repose sur aucune source officielle consultée`);
+        if (valeur !== null && !citees.some((s) => s?.consulte_le))
+          erreur(`« ${typeof valeur === 'object' ? JSON.stringify(valeur) : String(valeur)} » ne repose sur aucune source consultée`);
         return;
       }
       Object.values(noeud).forEach(parcourir);
@@ -85,9 +83,10 @@ export const domaine = controler(
     icone: z.string(),
     couleur: z.string().regex(/^#[0-9a-f]{6}$/),
     resume: z.string(),
-    etudes: z.string(),
-    matieres_utiles: z.array(z.string()),
-    idee_recue: z.string(),
+    etudes: info(z.string()),
+    matieres_utiles: info(z.array(z.string()).min(1)),
+    debouches: info(z.string()),
+    idee_recue: info(z.string()),
   }),
 );
 
@@ -97,9 +96,10 @@ export const metier = controler(
     domaines: z.array(identifiant).min(1),
     moins_connu: z.boolean(),
     resume: z.string(),
-    quotidien: z.array(z.string()).min(1),
-    qualites: z.array(z.string()).min(1),
-    bon_a_savoir: z.string(),
+    quotidien: info(z.array(z.string()).min(1)),
+    qualites: info(z.array(z.string()).min(1)),
+    debouches: info(z.string()),
+    bon_a_savoir: info(z.string()),
     etudes: info(z.string()),
   }),
 );
@@ -114,7 +114,7 @@ export const ecole = controler(
     domaines: z.array(identifiant).min(1),
     presentation: z.string(),
     pour_qui: z.string(),
-    lien_officiel: adresse.nullable(),
+    lien_officiel: adresseMarocaine.nullable(),
     // Bornes larges autour du Maroc : elles repèrent une latitude et une longitude inversées.
     coordonnees: info(z.strictObject({ lat: z.number().min(20).max(36.5), lon: z.number().min(-18).max(-0.5) })),
     acces: z.strictObject({
@@ -142,7 +142,7 @@ export const concours = controler(
   z.strictObject({
     ...commun,
     ecoles: z.array(identifiant).min(1),
-    lien_officiel: adresse.nullable(),
+    lien_officiel: adresseMarocaine.nullable(),
     epreuves: info(z.array(z.string()).min(1)),
     modalites: info(z.string()),
     sessions: z.array(

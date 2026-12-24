@@ -12,14 +12,9 @@
   "pour_qui": "Pour toi si tu aimes la biologie, le contact humain et que des études longues ne te font pas peur.",
   "lien_officiel": "https://fmp.um5.ac.ma/",
   "coordonnees": {
-    "valeur": {
-      "lat": 33.98423,
-      "lon": -6.85704
-    },
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "osm"
-    ]
+    "sources": []
   },
   "acces": {
     "mode": {
@@ -46,8 +41,7 @@
     "seuil": {
       "valeur": null,
       "annee": null,
-      "sources": [],
-      "note": "Un seuil a été annoncé dans la presse pour 2026-2027. La note officielle reste à trouver."
+      "sources": []
     }
   },
   "formations": [
@@ -70,7 +64,7 @@
       "metiers": [
         "medecin-generaliste"
       ],
-      "debouches": "Exercer comme médecin généraliste, ou se présenter ensuite aux concours pour se spécialiser."
+      "debouches": "Exercer la médecine générale, dans le secteur public ou privé."
     },
     {
       "nom": "Pharmacie",
@@ -89,7 +83,7 @@
         ]
       },
       "metiers": [],
-      "debouches": "Pharmacie, laboratoires et industrie du médicament."
+      "debouches": "à vérifier"
     }
   ],
   "frais": {
@@ -120,10 +114,10 @@
       "consulte_le": null
     },
     {
-      "id": "osm",
-      "titre": "OpenStreetMap : position de l'école",
-      "url": "https://www.openstreetmap.org/way/152610309",
-      "officielle": false,
+      "id": "loi-medecine",
+      "titre": "Loi 131-13 sur l'exercice de la médecine (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/22/la%20loi%20relative%20%C3%A0%20l'exercice%20de%20la%20m%C3%A9decine-1711117195702.pdf",
+      "officielle": true,
       "consulte_le": "2026-12-24"
     }
   ],

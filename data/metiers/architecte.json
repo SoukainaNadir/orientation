@@ -6,18 +6,38 @@
   ],
   "moins_connu": false,
   "resume": "Concevoir des bâtiments et suivre leur construction.",
-  "quotidien": [
-    "Étudier la demande d'un client et la faisabilité du projet",
-    "Dessiner les plans sur ordinateur",
-    "Préparer les demandes de permis de construire",
-    "Suivre le chantier jusqu'à la livraison"
-  ],
-  "qualites": [
-    "Créativité",
-    "Organisation",
-    "Pédagogie"
-  ],
-  "bon_a_savoir": "Les projets changent souvent en cours de route, et on se déplace beaucoup.",
+  "quotidien": {
+    "valeur": [
+      "Concevoir des bâtiments et des lotissements",
+      "Établir les plans",
+      "Superviser l'exécution des plans",
+      "Vérifier les calculs des entrepreneurs, si le client le demande"
+    ],
+    "annee": null,
+    "sources": [
+      "loi-architecte"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "À son compte, comme salarié, comme associé d'une société d'architectes, dans l'administration, une collectivité, un établissement public, ou dans l'enseignement.",
+    "annee": null,
+    "sources": [
+      "loi-architecte"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Après le diplôme, la loi prévoit un stage de deux ans et une autorisation, puis l'inscription à l'Ordre national des architectes.",
+    "annee": null,
+    "sources": [
+      "loi-architecte"
+    ],
+    "note": "Texte mis à jour en 2016 : vérifier s'il a changé depuis."
+  },
   "etudes": {
     "valeur": "Diplôme d'architecte, en 6 ans.",
     "annee": "2025-2026",
@@ -25,11 +45,18 @@
       "amci"
     ]
   },
+  "image": {
+    "fichier": "metier-architecte.webp",
+    "alt": "Des mains tracent un plan de bâtiment à la règle",
+    "auteur": "Tima Miroshnichenko",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-person-working-on-a-project-6614837/"
+  },
   "sources": [
     {
-      "id": "onisep",
-      "titre": "Onisep (France) : architecte",
-      "url": "https://www.onisep.fr/ressources/univers-metier/metiers/architecte",
+      "id": "loi-architecte",
+      "titre": "Loi 016-89 sur la profession d'architecte (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/10/21/192122~1.PDF-1729501843306.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
     },
@@ -41,13 +68,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": {
-    "fichier": "metier-architecte.webp",
-    "alt": "Des mains tracent un plan de bâtiment à la règle",
-    "auteur": "Tima Miroshnichenko",
-    "licence": "licence Pexels",
-    "url_source": "https://www.pexels.com/photo/a-person-working-on-a-project-6614837/"
-  },
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

@@ -99,8 +99,7 @@ for (const [titre, fiches] of [
   for (const f of restantes) {
     sections.push(`### ${f.nom}\n`);
     for (const src of f.sources) {
-      const marques = [!src.officielle && 'non officiel', !src.consulte_le && 'page pas encore ouverte'].filter(Boolean);
-      sections.push(`- [ ] [${src.titre}](${src.url})${marques.length ? ` (${marques.join(', ')})` : ''}`);
+      sections.push(`- [ ] [${src.titre}](${src.url})${src.consulte_le ? '' : ' (page pas encore ouverte)'}`);
       for (const v of valeursPour(f, src.id)) sections.push(`  - ${v}`);
     }
     sections.push('');
