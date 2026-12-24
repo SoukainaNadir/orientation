@@ -3,11 +3,11 @@
 Sous chaque lien figurent les informations à contrôler sur la page.
 Ce fichier couvre les fiches ajoutées ou modifiées dans ce lot. Il pourra être supprimé une fois `LIENS_A_VERIFIER.md` régénéré.
 
-## Changements à faire dans les fichiers partagés
+## Ajouts dans les fichiers partagés
 
-Sans ces ajouts, `npm run catalogue` refuse les nouvelles écoles. Si un autre lot a déjà ajouté une entrée, garder une seule fois chaque `id`.
+Ces entrées sont déjà sur la branche de ce lot, car la construction en a besoin. À la fusion avec les autres lots, garder une seule fois chaque `id`.
 
-À ajouter dans `data/types-etablissement.json` :
+Dans `data/types-etablissement.json` :
 
 ```json
 [
@@ -38,7 +38,7 @@ Sans ces ajouts, `npm run catalogue` refuse les nouvelles écoles. Si un autre l
 ]
 ```
 
-À ajouter dans `data/villes.json` :
+Dans `data/villes.json` :
 
 ```json
 [
@@ -65,7 +65,7 @@ Sans ces ajouts, `npm run catalogue` refuse les nouvelles écoles. Si un autre l
 ]
 ```
 
-Puis lancer `npm run catalogue` pour régénérer `LIENS_A_VERIFIER.md`.
+Après la fusion, lancer `npm run catalogue` pour régénérer `LIENS_A_VERIFIER.md`.
 
 ## Écoles
 

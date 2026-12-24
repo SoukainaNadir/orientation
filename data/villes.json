@@ -13,5 +13,25 @@
     "id": "rabat",
     "nom": "Rabat",
     "region": "Rabat-Salé-Kénitra"
+  },
+  {
+    "id": "agadir",
+    "nom": "Agadir",
+    "region": "Souss-Massa"
+  },
+  {
+    "id": "berrechid",
+    "nom": "Berrechid",
+    "region": "Casablanca-Settat"
+  },
+  {
+    "id": "sale",
+    "nom": "Salé",
+    "region": "Rabat-Salé-Kénitra"
+  },
+  {
+    "id": "settat",
+    "nom": "Settat",
+    "region": "Casablanca-Settat"
   }
 ]
