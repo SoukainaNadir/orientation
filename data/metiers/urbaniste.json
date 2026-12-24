@@ -1,0 +1,82 @@
+{
+  "id": "urbaniste",
+  "nom": "Urbaniste",
+  "domaines": [
+    "architecture"
+  ],
+  "moins_connu": true,
+  "resume": "Organiser le développement des villes et des territoires.",
+  "quotidien": {
+    "valeur": [
+      "Préparer les plans qui fixent ce qu'on peut construire et où",
+      "Mener des études sur un quartier, les déplacements ou le patrimoine",
+      "Étudier des demandes de construction ou de lotissement",
+      "Monter et piloter des projets avec les partenaires du territoire"
+    ],
+    "annee": null,
+    "sources": [
+      "agence-tanger",
+      "formation"
+    ],
+    "note": "D'après les missions de l'Agence urbaine de Tanger et le profil décrit par l'INAU."
+  },
+  "qualites": {
+    "valeur": [
+      "Communication",
+      "Conduite de projet",
+      "Travail avec des partenaires variés"
+    ],
+    "annee": null,
+    "sources": [
+      "formation"
+    ],
+    "note": "D'après le profil décrit par l'INAU."
+  },
+  "debouches": {
+    "valeur": "Agences urbaines, bureaux d'études, inspections régionales de l'urbanisme, collectivités territoriales, ministères et organismes internationaux.",
+    "annee": null,
+    "sources": [
+      "flyer"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On peut y venir après d'autres études : l'INAU accueille en master des profils variés, comme le droit, l'économie, la géographie, l'architecture ou le génie civil.",
+    "annee": null,
+    "sources": [
+      "flyer"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme de l'INAU en 5 ans après le bac, ou master spécialisé en 2 ans après une licence, un diplôme d'architecte ou d'ingénieur.",
+    "annee": null,
+    "sources": [
+      "flyer"
+    ]
+  },
+  "sources": [
+    {
+      "id": "flyer",
+      "titre": "INAU : cursus académique (PDF)",
+      "url": "https://inau.ac.ma/wp-content/uploads/2020/06/Flyer-cursus-INAU.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "formation",
+      "titre": "INAU : la formation académique",
+      "url": "https://inau.ac.ma/la-formation-academique-a-linau/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "agence-tanger",
+      "titre": "Agence urbaine de Tanger : notre métier",
+      "url": "https://aut.gov.ma/metier",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

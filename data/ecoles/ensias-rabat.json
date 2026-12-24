@@ -1,0 +1,112 @@
+{
+  "id": "ensias-rabat",
+  "nom": "École nationale supérieure d'informatique et d'analyse des systèmes",
+  "sigle": "ENSIAS",
+  "type": "ecole-ingenieurs",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "informatique"
+  ],
+  "presentation": "Une école d'ingénieurs publique de l'Université Mohammed V, spécialisée dans l'informatique et créée en 1992. On n'y entre pas juste après le bac, mais après environ deux ans d'études, surtout depuis les classes préparatoires.",
+  "pour_qui": "Pour toi si l'informatique t'attire et que tu es d'accord pour passer d'abord par une classe préparatoire, une faculté ou un DUT.",
+  "lien_officiel": "https://ensias.um5.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.98418,
+      "lon": -6.86759
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "annonce"
+      ],
+      "note": "Pour les titulaires d'un DEUG, d'un DEUST ou d'un DUT."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "sous conditions",
+      "annee": "2026-2027",
+      "sources": [
+        "annonce"
+      ],
+      "note": "Pas d'entrée directe : il faut d'abord un diplôme de niveau bac+2."
+    },
+    "conditions": {
+      "valeur": "Après une classe préparatoire, ou avec un DEUG ou DEUST (mathématiques, informatique, physique) ou un DUT en informatique. Pour ces diplômes : mention Assez bien obtenue en deux ans, ou Bien en trois ans, et moins de 22 ans au 31 décembre 2026.",
+      "annee": "2026-2027",
+      "sources": [
+        "ecole",
+        "annonce"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "ecole"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "ecole"
+        ],
+        "note": "Trois ans après un bac+2."
+      },
+      "metiers": [
+        "developpeur",
+        "ingenieur-cybersecurite",
+        "data-scientist"
+      ],
+      "debouches": "Filières citées par l'école : génie logiciel, sécurité des systèmes d'information, intelligence artificielle, business intelligence, web et mobile, systèmes embarqués, e-logistique, finance."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "ecole",
+      "titre": "ENSIAS : grande école d'ingénieurs",
+      "url": "https://ensias.um5.ac.ma/article/grande-ecole-ding%C3%A9nieurs",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "annonce",
+      "titre": "ENSIAS : annonce du concours 2026-2027 (PDF)",
+      "url": "https://ensias.um5.ac.ma/sites/ensias.um5.ac.ma/files/Annonce%20concours%202026-2027_VF.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/989241123",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

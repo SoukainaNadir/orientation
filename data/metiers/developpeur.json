@@ -1,0 +1,84 @@
+{
+  "id": "developpeur",
+  "nom": "Développeur web, mobile et logiciel",
+  "domaines": [
+    "informatique"
+  ],
+  "moins_connu": false,
+  "resume": "Créer des sites, des applications et des logiciels, et les faire évoluer.",
+  "quotidien": {
+    "valeur": [
+      "Définir le projet et les besoins avec le client",
+      "Concevoir l'architecture technique",
+      "Programmer, tester et corriger",
+      "Faire évoluer l'application",
+      "Former les personnes qui vont l'utiliser"
+    ],
+    "annee": null,
+    "sources": [
+      "uir-web",
+      "uir-info"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Curiosité",
+      "Rigueur",
+      "Autonomie",
+      "Esprit d'équipe",
+      "Créativité"
+    ],
+    "annee": null,
+    "sources": [
+      "uir-web"
+    ]
+  },
+  "debouches": {
+    "valeur": "Entreprises de toutes tailles, publiques ou privées, dans la finance, l'informatique ou la grande distribution, par exemple.",
+    "annee": null,
+    "sources": [
+      "est-casa"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Écrire du code n'est qu'une partie du travail : il faut aussi écouter le client, expliquer ses choix et suivre les nouvelles technologies.",
+    "annee": null,
+    "sources": [
+      "uir-web"
+    ]
+  },
+  "etudes": {
+    "valeur": "Plusieurs chemins : un DUT Génie informatique, par exemple à l'EST Casablanca, ou un diplôme d'ingénieur (bac + 5).",
+    "annee": null,
+    "sources": [
+      "est-casa",
+      "uir-web"
+    ]
+  },
+  "sources": [
+    {
+      "id": "uir-web",
+      "titre": "Université internationale de Rabat : ingénieur développement web et mobile",
+      "url": "https://tawjihi.uir.ac.ma/fr/metiers/ingenieur/ingenieur-developpement-web-mobile",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "uir-info",
+      "titre": "Université internationale de Rabat : ingénieur informatique",
+      "url": "https://tawjihi.uir.ac.ma/fr/metiers/ingenieur/ingenieur-informatique",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "est-casa",
+      "titre": "EST Casablanca : génie informatique",
+      "url": "https://www.est-uh2c.ac.ma/formation/formation-initiale/g%C3%A9nie-informatique-2/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

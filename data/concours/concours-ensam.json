@@ -1,0 +1,34 @@
+{
+  "id": "concours-ensam",
+  "nom": "Concours commun des ENSAM",
+  "ecoles": [
+    "ensam-casablanca"
+  ],
+  "lien_officiel": "https://www.cursussup.gov.ma/",
+  "epreuves": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Matières à confirmer dans l'avis de l'année."
+  },
+  "modalites": {
+    "valeur": "Présélection, puis concours pour les candidatures retenues.",
+    "annee": null,
+    "sources": [
+      "prepa"
+    ]
+  },
+  "sessions": [],
+  "sources": [
+    {
+      "id": "prepa",
+      "titre": "ENSAM Casablanca : deux années préparatoires",
+      "url": "https://ensam-casa.ma/filieres/details?id=47",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

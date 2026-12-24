@@ -2,28 +2,54 @@
   "id": "concours-ena",
   "nom": "Concours des écoles nationales d'architecture",
   "ecoles": [
-    "ena-rabat"
+    "ena-rabat",
+    "ena-agadir",
+    "ena-oujda"
   ],
   "lien_officiel": "https://www.concoursena.ma",
   "epreuves": {
     "valeur": [
-      "Épreuve écrite",
-      "Entretien oral devant un jury"
+      "Expression écrite (QCM)",
+      "Dessin et expression graphique"
     ],
     "annee": null,
     "sources": [
-      "acces"
+      "agadir",
+      "oujda"
     ],
-    "note": "À confirmer dans l'avis de l'année."
+    "note": "L'ENA Rabat mentionne aussi un entretien oral. À confirmer dans l'avis de l'année."
   },
   "modalites": {
-    "valeur": "Présélection sur la moyenne du bac, écrit pour les présélectionnés, puis entretien.",
+    "valeur": "Présélection sur les notes de l'examen régional et du baccalauréat, puis épreuves pour les candidatures présélectionnées.",
     "annee": null,
     "sources": [
-      "acces"
+      "agadir",
+      "oujda"
     ]
   },
-  "sessions": [],
+  "sessions": [
+    {
+      "annee": "2026",
+      "etapes": [
+        {
+          "type": "inscription",
+          "debut": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          },
+          "fin": {
+            "valeur": "2026-07-13",
+            "annee": "2026-2027",
+            "sources": [
+              "cloture"
+            ],
+            "note": "Clôture à 14h30."
+          }
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "id": "acces",
@@ -38,6 +64,27 @@
       "url": "https://www.concoursena.ma",
       "officielle": true,
       "consulte_le": null
+    },
+    {
+      "id": "agadir",
+      "titre": "ENA Agadir : admission",
+      "url": "https://enaagadir.ac.ma/admission/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "oujda",
+      "titre": "ENA Oujda : admission",
+      "url": "https://www.enaoujda.ac.ma/formation/admission",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "cloture",
+      "titre": "ENA Agadir : clôture des pré-inscriptions 2026-2027",
+      "url": "https://enaagadir.ac.ma/2026/07/13/cloture-des-pre-inscriptions-en-ligne-2026-2027/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
     }
   ],
   "image": null,

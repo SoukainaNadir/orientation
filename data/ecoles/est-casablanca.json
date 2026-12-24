@@ -1,0 +1,136 @@
+{
+  "id": "est-casablanca",
+  "nom": "École supérieure de technologie de Casablanca",
+  "sigle": "EST Casablanca",
+  "type": "est",
+  "secteur": "public",
+  "ville": "casablanca",
+  "domaines": [
+    "informatique",
+    "ingenierie"
+  ],
+  "presentation": "Une école publique de l'Université Hassan II, créée en 1986. Elle forme en deux ans, avec des stages en entreprise, à des métiers techniques, mais aussi à la gestion et à la finance.",
+  "pour_qui": "Pour toi si tu veux des études courtes et concrètes, avec la possibilité de travailler ou de continuer ensuite.",
+  "lien_officiel": "https://www.est-uh2c.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.54141,
+      "lon": -7.6553
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "sélection sur dossier",
+      "annee": null,
+      "sources": [
+        "presentation"
+      ],
+      "note": "Présélection sur les notes du baccalauréat."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "genie-info"
+      ],
+      "note": "Déduit de « sciences expérimentales », pour le DUT Génie informatique."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat scientifique, technique ou tertiaire selon la filière. 22 ans au plus au 31 décembre de l'année du concours.",
+      "annee": null,
+      "sources": [
+        "presentation"
+      ],
+      "note": "Page non datée : limite d'âge à confirmer dans l'avis de l'année."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "DUT Génie informatique",
+      "diplome": {
+        "valeur": "Diplôme universitaire de technologie (DUT)",
+        "annee": "2026-2027",
+        "sources": [
+          "dut-2026"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "presentation"
+        ]
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Développement de logiciels, administration de systèmes, de réseaux ou de bases de données, ou poursuite d'études."
+    },
+    {
+      "nom": "DUT industriels : génie mécanique, génie électrique, génie des procédés",
+      "diplome": {
+        "valeur": "Diplôme universitaire de technologie (DUT)",
+        "annee": "2026-2027",
+        "sources": [
+          "dut-2026"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "presentation"
+        ]
+      },
+      "metiers": [],
+      "debouches": "L'école forme des techniciens supérieurs polyvalents."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "presentation",
+      "titre": "EST Casablanca : présentation",
+      "url": "https://www.est-uh2c.ac.ma/estc/pr%C3%A9sentation/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "genie-info",
+      "titre": "EST Casablanca : génie informatique",
+      "url": "https://www.est-uh2c.ac.ma/formation/formation-initiale/g%C3%A9nie-informatique-2/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "dut-2026",
+      "titre": "EST Casablanca : avis aux bacheliers en liste d'attente 2026-2027 (PDF)",
+      "url": "https://www.est-uh2c.ac.ma/media/documents/Avis_aux_bacheliers_des_Listes_d_attentes_publi%C3%A9__26-27.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/140654869",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
