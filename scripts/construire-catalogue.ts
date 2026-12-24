@@ -40,6 +40,7 @@ const concours = lireDossier('concours', s.concours);
 const types = lire('data/types-etablissement.json', z.array(s.typeEtablissement)) ?? [];
 const villes = lire('data/villes.json', z.array(s.ville)) ?? [];
 const checklist = lire('data/checklist.json', s.checklist);
+const questionnaire = lire('data/questionnaire.json', s.questionnaire);
 
 function relier(origine: string, champ: string, ids: string[], cibles: { id: string }[]) {
   for (const id of ids) if (!cibles.some((c) => c.id === id)) erreurs.push(`${origine} : ${champ} inconnu : ${id}`);
@@ -60,12 +61,22 @@ if (checklist) {
     relier(`checklist ${e.id}`, 'source', e.sources, checklist.sources);
 }
 
-if (erreurs.length > 0 || !checklist) {
+if (questionnaire) {
+  const options = questionnaire.questions.flatMap((q) => q.options);
+  // Les réponses sont enregistrées par id d'option.
+  if (new Set(options.map((o) => o.id)).size !== options.length) erreurs.push('data/questionnaire.json : deux réponses portent le même id');
+  for (const o of options) relier(`questionnaire ${o.id}`, 'domaine', o.domaines, domaines);
+  const attirantes = questionnaire.questions.filter((q) => q.sens === 'attire').flatMap((q) => q.options);
+  for (const d of domaines)
+    if (!attirantes.some((o) => o.domaines.includes(d.id))) erreurs.push(`data/questionnaire.json : aucune réponse ne mène à ${d.id}`);
+}
+
+if (erreurs.length > 0 || !checklist || !questionnaire) {
   console.error(`${erreurs.length} erreur(s) dans les fiches :\n- ${erreurs.join('\n- ')}`);
   process.exit(1);
 }
 
-const catalogue: s.Catalogue = { domaines, metiers, ecoles, concours, types, villes, checklist };
+const catalogue: s.Catalogue = { domaines, metiers, ecoles, concours, types, villes, checklist, questionnaire };
 mkdirSync('src/genere', { recursive: true });
 // Espaces insécables avant « : ; ? ! » et dans les guillemets, pour éviter une ponctuation seule en début de ligne.
 const texte = JSON.stringify(catalogue).replace(/ (?=[:;?!»])|(?<=«) /g, '\u00a0');

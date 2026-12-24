@@ -49,6 +49,15 @@ export function Accueil() {
         </Link>
       </Section>
 
+      <Section titre="Questionnaire découverte">
+        <Link to="/questionnaire" className="block rounded-2xl bg-white p-4">
+          <span className="font-semibold">{suivi.reponses.length ? 'Revoir mes pistes' : 'Qu\'est-ce qui pourrait te plaire ?'}</span>
+          <span className="mt-1 block text-doux">
+            {suivi.reponses.length ? 'Tu peux changer tes réponses quand tu veux.' : 'Dix questions, moins de dix minutes, aucune mauvaise réponse.'}
+          </span>
+        </Link>
+      </Section>
+
       <Section titre="Prochaines échéances">
         {echeances.length === 0 ? (
           <Bientot>Aucune date officielle à venir pour le moment. Elles apparaîtront ici dès leur publication.</Bientot>
@@ -65,6 +74,7 @@ export function Accueil() {
             ))}
           </Pile>
         )}
+        <Link to="/agenda" className="mt-3 inline-flex min-h-11 items-center font-medium text-majorelle">Voir tout l'agenda</Link>
       </Section>
 
       {semaine && (

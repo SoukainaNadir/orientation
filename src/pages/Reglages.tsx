@@ -20,7 +20,7 @@ export function Reglages() {
   return (
     <>
       <div className="bg-majorelle px-5 py-1 text-white"><Retour /></div>
-      <Titre sous="Ta liste, tes notes et tes cases cochées restent sur ce téléphone. Personne d'autre ne les voit.">Réglages</Titre>
+      <Titre sous="Ta liste, tes notes, tes cases cochées et tes réponses restent sur ce téléphone. Personne d'autre ne les voit.">Réglages</Titre>
       <Section titre="Sauvegarder">
         <p>Garde une copie dans un fichier. Elle permet de tout retrouver si tu changes de téléphone.</p>
         <button type="button" onClick={sauvegarder} className="mt-4 min-h-12 rounded-full bg-majorelle px-6 font-semibold text-white">
@@ -46,7 +46,7 @@ export function Reglages() {
         </label>
         {enAttente !== null && (
           <div className="mt-4 rounded-2xl bg-white p-4">
-            <p className="font-medium">Remplacer la liste, les notes et les cases actuelles ?</p>
+            <p className="font-medium">Remplacer la liste, les notes, les cases et les réponses actuelles ?</p>
             <div className="mt-3 flex gap-3">
               <button
                 type="button"

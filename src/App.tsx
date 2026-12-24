@@ -1,7 +1,8 @@
-import { Compass, House, ListChecks, Map, Star } from 'lucide-react';
+import { CalendarDays, Compass, House, Map, Star } from 'lucide-react';
 import { lazy, Suspense, useEffect } from 'react';
-import { NavLink, Route, Routes, useLocation, useNavigationType } from 'react-router';
+import { Link, Route, Routes, useLocation, useNavigationType } from 'react-router';
 import { Accueil } from './pages/Accueil.tsx';
+import { Agenda } from './pages/Agenda.tsx';
 import { Comparateur } from './pages/Comparateur.tsx';
 import { Checklist } from './pages/Checklist.tsx';
 import { FicheConcours } from './pages/FicheConcours.tsx';
@@ -12,6 +13,7 @@ import { Explorer } from './pages/Explorer.tsx';
 import { Introuvable } from './pages/Introuvable.tsx';
 import { ListeEcoles, ListeMetiers } from './pages/Listes.tsx';
 import { MaListe } from './pages/MaListe.tsx';
+import { Questionnaire } from './pages/Questionnaire.tsx';
 import { Reglages } from './pages/Reglages.tsx';
 import { useErreurSauvegarde } from './suivi/suivi.ts';
 
@@ -22,7 +24,7 @@ const onglets = [
   { vers: '/explorer', nom: 'Explorer', Icone: Compass },
   { vers: '/carte', nom: 'Carte', Icone: Map },
   { vers: '/ma-liste', nom: 'Ma liste', Icone: Star },
-  { vers: '/checklist', nom: 'Checklist', Icone: ListChecks },
+  { vers: '/agenda', nom: 'Agenda', Icone: CalendarDays },
 ];
 
 function RemonterEnHaut() {
@@ -36,6 +38,9 @@ function RemonterEnHaut() {
 
 export function App() {
   const erreur = useErreurSauvegarde();
+  const { pathname } = useLocation();
+  // La checklist est la seconde page de l'onglet Agenda.
+  const ongletActif = pathname === '/checklist' ? '/agenda' : pathname;
   return (
     <div className="mx-auto min-h-dvh max-w-2xl pb-[calc(5.5rem+env(safe-area-inset-bottom))]">
       <RemonterEnHaut />
@@ -57,6 +62,8 @@ export function App() {
           <Route path="/carte" element={<Suspense fallback={<p className="p-5 text-doux">Chargement</p>}><Carte /></Suspense>} />
           <Route path="/comparateur" element={<Comparateur />} />
           <Route path="/ma-liste" element={<MaListe />} />
+          <Route path="/agenda" element={<Agenda />} />
+          <Route path="/questionnaire/:etape?" element={<Questionnaire />} />
           <Route path="/checklist" element={<Checklist />} />
           <Route path="/reglages" element={<Reglages />} />
           <Route path="*" element={<Introuvable />} />
@@ -69,16 +76,16 @@ export function App() {
         <ul className="mx-auto flex max-w-2xl">
           {onglets.map(({ vers, nom, Icone }) => (
             <li key={vers} className="flex-1">
-              <NavLink
+              <Link
                 to={vers}
-                end={vers === '/'}
+                aria-current={ongletActif === vers ? 'page' : undefined}
                 className="group flex flex-col items-center gap-1 pt-2 pb-2.5 text-xs font-medium text-doux aria-[current=page]:text-majorelle"
               >
                 <span className="rounded-full px-4 py-1 group-aria-[current=page]:bg-majorelle-clair">
                   <Icone aria-hidden className="size-5" />
                 </span>
                 {nom}
-              </NavLink>
+              </Link>
             </li>
           ))}
         </ul>

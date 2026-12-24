@@ -190,12 +190,36 @@ export const checklist = controler(
   }),
 );
 
+export const questionnaire = z.strictObject({
+  questions: z
+    .array(
+      z.strictObject({
+        id: identifiant,
+        texte: z.string().min(1),
+        sens: z.enum(['attire', 'rebute']),
+        options: z
+          .array(
+            z.strictObject({
+              id: identifiant,
+              texte: z.string().min(1),
+              /** Complète « Tu as dit… » sur la page des pistes. */
+              raison: z.string().min(1),
+              domaines: z.array(identifiant).min(1),
+            }),
+          )
+          .min(2),
+      }),
+    )
+    .min(1),
+});
+
 export type Source = z.infer<typeof source>;
 export type Domaine = z.infer<typeof domaine>;
 export type Metier = z.infer<typeof metier>;
 export type Ecole = z.infer<typeof ecole>;
 export type Concours = z.infer<typeof concours>;
 export type Checklist = z.infer<typeof checklist>;
+export type Questionnaire = z.infer<typeof questionnaire>;
 export type Info<T> = { valeur: T | null; annee: string | null; sources: string[]; note?: string };
 
 export type Catalogue = {
@@ -206,4 +230,5 @@ export type Catalogue = {
   types: z.infer<typeof typeEtablissement>[];
   villes: z.infer<typeof ville>[];
   checklist: Checklist;
+  questionnaire: Questionnaire;
 };

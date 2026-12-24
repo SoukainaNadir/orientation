@@ -8,11 +8,13 @@ const schema = z.object({
   version: z.literal(1),
   ecoles: z.record(z.string(), z.object({ statut: z.enum(STATUTS), note: z.string(), ajoute_le: z.string() })),
   coches: z.array(z.string()),
+  // Absent des sauvegardes faites avant l'arrivée du questionnaire.
+  reponses: z.array(z.string()).default([]),
 });
 export type Suivi = z.infer<typeof schema>;
 
 const CLE = 'mon-orientation';
-const vide: Suivi = { version: 1, ecoles: {}, coches: [] };
+const vide: Suivi = { version: 1, ecoles: {}, coches: [], reponses: [] };
 
 function charger(): Suivi {
   try {
@@ -81,6 +83,13 @@ export function basculerCoche(id: string) {
   const coches = etat.coches.includes(id) ? etat.coches.filter((c) => c !== id) : [...etat.coches, id];
   enregistrer({ ...etat, coches });
 }
+
+export function basculerReponse(id: string) {
+  const reponses = etat.reponses.includes(id) ? etat.reponses.filter((r) => r !== id) : [...etat.reponses, id];
+  enregistrer({ ...etat, reponses });
+}
+
+export const effacerReponses = () => enregistrer({ ...etat, reponses: [] });
 
 export const exporter = () => JSON.stringify(etat, null, 2);
 

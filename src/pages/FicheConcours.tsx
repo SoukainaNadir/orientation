@@ -1,23 +1,9 @@
 import { ExternalLink } from 'lucide-react';
 import { useParams } from 'react-router';
-import { AVerifier, DatesIndicatives, Bandeau, Bientot, Donnee, Donnees, enDate, LigneEcole, Pile, Section, Sources } from '../composants/base.tsx';
-import { aujourdhui, concours, domaines, ecoles, trouver } from '../modele/catalogue.ts';
-import type { Concours } from '../modele/schemas.ts';
+import { AVerifier, DatesIndicatives, Bandeau, Bientot, Donnee, Donnees, LigneEcole, Pile, Section, Sources } from '../composants/base.tsx';
+import { concours, domaines, ecoles, trouver } from '../modele/catalogue.ts';
+import { estPassee, periode } from '../modele/etapes.ts';
 import { Introuvable } from './Introuvable.tsx';
-
-type Etape = Concours['sessions'][number]['etapes'][number];
-
-function periode({ debut, fin }: Etape) {
-  if (debut.valeur && fin.valeur && debut.valeur !== fin.valeur) return `Du ${enDate(debut.valeur)} au ${enDate(fin.valeur)}`;
-  if (debut.valeur) return enDate(debut.valeur);
-  if (fin.valeur) return `Jusqu'au ${enDate(fin.valeur)}`;
-  return null;
-}
-
-const estPassee = (etapes: Etape[]) => {
-  const dates = etapes.flatMap((e) => e.fin.valeur ?? e.debut.valeur ?? []);
-  return dates.length > 0 && dates.every((d) => d < aujourdhui());
-};
 
 export function FicheConcours() {
   const fiche = concours.get(useParams().id ?? '');

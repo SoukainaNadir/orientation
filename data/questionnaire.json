@@ -1,0 +1,772 @@
+{
+  "questions": [
+    {
+      "id": "matieres",
+      "texte": "Quelles matières te plaisent ?",
+      "sens": "attire",
+      "options": [
+        {
+          "id": "maths",
+          "texte": "Les maths",
+          "raison": "aimer les maths",
+          "domaines": [
+            "architecture",
+            "commerce-gestion",
+            "informatique",
+            "ingenierie"
+          ]
+        },
+        {
+          "id": "physique",
+          "texte": "La physique",
+          "raison": "aimer la physique",
+          "domaines": [
+            "architecture",
+            "ingenierie",
+            "militaire"
+          ]
+        },
+        {
+          "id": "chimie",
+          "texte": "La chimie",
+          "raison": "aimer la chimie",
+          "domaines": [
+            "agronomie-veterinaire",
+            "ingenierie",
+            "sante"
+          ]
+        },
+        {
+          "id": "svt",
+          "texte": "Les SVT",
+          "raison": "aimer les SVT",
+          "domaines": [
+            "agronomie-veterinaire",
+            "sante",
+            "sport"
+          ]
+        },
+        {
+          "id": "francais",
+          "texte": "Le français",
+          "raison": "aimer le français",
+          "domaines": [
+            "arts-design",
+            "communication-medias",
+            "droit",
+            "enseignement"
+          ]
+        },
+        {
+          "id": "arabe",
+          "texte": "L'arabe",
+          "raison": "aimer l'arabe",
+          "domaines": [
+            "communication-medias",
+            "droit",
+            "enseignement"
+          ]
+        },
+        {
+          "id": "langues",
+          "texte": "L'anglais et les autres langues",
+          "raison": "aimer les langues",
+          "domaines": [
+            "commerce-gestion",
+            "communication-medias",
+            "enseignement",
+            "tourisme-hotellerie"
+          ]
+        },
+        {
+          "id": "histoire-geo",
+          "texte": "L'histoire et la géographie",
+          "raison": "aimer l'histoire et la géographie",
+          "domaines": [
+            "architecture",
+            "droit",
+            "enseignement",
+            "tourisme-hotellerie"
+          ]
+        },
+        {
+          "id": "eps",
+          "texte": "Le sport",
+          "raison": "aimer le sport au lycée",
+          "domaines": [
+            "militaire",
+            "sport"
+          ]
+        },
+        {
+          "id": "dessin",
+          "texte": "Le dessin",
+          "raison": "aimer le dessin",
+          "domaines": [
+            "architecture",
+            "arts-design"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "activites",
+      "texte": "Qu'est-ce que tu fais avec plaisir ?",
+      "sens": "attire",
+      "options": [
+        {
+          "id": "expliquer",
+          "texte": "Expliquer quelque chose à quelqu'un",
+          "raison": "aimer expliquer",
+          "domaines": [
+            "communication-medias",
+            "enseignement",
+            "sante"
+          ]
+        },
+        {
+          "id": "fabriquer",
+          "texte": "Monter, réparer, fabriquer",
+          "raison": "aimer fabriquer",
+          "domaines": [
+            "architecture",
+            "arts-design",
+            "ingenierie"
+          ]
+        },
+        {
+          "id": "ecrire",
+          "texte": "Écrire ou raconter",
+          "raison": "aimer écrire",
+          "domaines": [
+            "arts-design",
+            "communication-medias",
+            "droit"
+          ]
+        },
+        {
+          "id": "organiser",
+          "texte": "Organiser une sortie ou un projet",
+          "raison": "aimer organiser",
+          "domaines": [
+            "commerce-gestion",
+            "sport",
+            "tourisme-hotellerie"
+          ]
+        },
+        {
+          "id": "bouger",
+          "texte": "Bouger, faire du sport",
+          "raison": "aimer bouger",
+          "domaines": [
+            "militaire",
+            "sport",
+            "tourisme-hotellerie"
+          ]
+        },
+        {
+          "id": "programmer",
+          "texte": "Bidouiller sur un ordinateur",
+          "raison": "aimer l'informatique",
+          "domaines": [
+            "arts-design",
+            "informatique",
+            "ingenierie"
+          ]
+        },
+        {
+          "id": "animaux",
+          "texte": "M'occuper d'animaux ou de plantes",
+          "raison": "aimer les animaux ou les plantes",
+          "domaines": [
+            "agronomie-veterinaire"
+          ]
+        },
+        {
+          "id": "debattre",
+          "texte": "Débattre, défendre une idée",
+          "raison": "aimer débattre",
+          "domaines": [
+            "commerce-gestion",
+            "communication-medias",
+            "droit"
+          ]
+        },
+        {
+          "id": "photo",
+          "texte": "Dessiner, filmer, prendre des photos",
+          "raison": "aimer créer des images",
+          "domaines": [
+            "architecture",
+            "arts-design",
+            "communication-medias"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "problemes",
+      "texte": "Quel genre de problème aimerais-tu résoudre ?",
+      "sens": "attire",
+      "options": [
+        {
+          "id": "soigner",
+          "texte": "Aider une personne malade",
+          "raison": "vouloir aider les malades",
+          "domaines": [
+            "militaire",
+            "sante"
+          ]
+        },
+        {
+          "id": "injustice",
+          "texte": "Réparer une injustice",
+          "raison": "vouloir réparer des injustices",
+          "domaines": [
+            "communication-medias",
+            "droit"
+          ]
+        },
+        {
+          "id": "technique",
+          "texte": "Faire marcher une machine ou un système",
+          "raison": "vouloir résoudre des problèmes techniques",
+          "domaines": [
+            "informatique",
+            "ingenierie",
+            "militaire"
+          ]
+        },
+        {
+          "id": "logique",
+          "texte": "Trouver la solution d'une énigme logique",
+          "raison": "aimer les énigmes logiques",
+          "domaines": [
+            "commerce-gestion",
+            "droit",
+            "informatique",
+            "ingenierie"
+          ]
+        },
+        {
+          "id": "ville",
+          "texte": "Rendre un lieu plus beau ou plus pratique",
+          "raison": "vouloir améliorer les lieux",
+          "domaines": [
+            "architecture",
+            "arts-design",
+            "tourisme-hotellerie"
+          ]
+        },
+        {
+          "id": "apprendre",
+          "texte": "Aider quelqu'un à progresser",
+          "raison": "vouloir aider les autres à progresser",
+          "domaines": [
+            "enseignement",
+            "sante",
+            "sport"
+          ]
+        },
+        {
+          "id": "nourrir",
+          "texte": "Mieux produire et protéger la nature",
+          "raison": "vouloir protéger la nature",
+          "domaines": [
+            "agronomie-veterinaire",
+            "ingenierie"
+          ]
+        },
+        {
+          "id": "entreprise",
+          "texte": "Faire grandir une entreprise",
+          "raison": "vouloir faire grandir une entreprise",
+          "domaines": [
+            "commerce-gestion",
+            "informatique",
+            "tourisme-hotellerie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lieu",
+      "texte": "Où t'imagines-tu travailler ?",
+      "sens": "attire",
+      "options": [
+        {
+          "id": "hopital",
+          "texte": "Dans un hôpital ou un cabinet",
+          "raison": "te voir dans un hôpital ou un cabinet",
+          "domaines": [
+            "sante"
+          ]
+        },
+        {
+          "id": "bureau",
+          "texte": "Dans un bureau",
+          "raison": "te voir dans un bureau",
+          "domaines": [
+            "commerce-gestion",
+            "communication-medias",
+            "droit",
+            "informatique",
+            "ingenierie"
+          ]
+        },
+        {
+          "id": "dehors",
+          "texte": "Dehors, sur le terrain",
+          "raison": "te voir sur le terrain",
+          "domaines": [
+            "agronomie-veterinaire",
+            "architecture",
+            "militaire",
+            "sport"
+          ]
+        },
+        {
+          "id": "atelier",
+          "texte": "Dans un atelier ou un studio",
+          "raison": "te voir dans un atelier ou un studio",
+          "domaines": [
+            "architecture",
+            "arts-design",
+            "communication-medias"
+          ]
+        },
+        {
+          "id": "ecole",
+          "texte": "Dans une école",
+          "raison": "te voir dans une école",
+          "domaines": [
+            "enseignement",
+            "sport"
+          ]
+        },
+        {
+          "id": "labo",
+          "texte": "Dans un laboratoire",
+          "raison": "te voir dans un laboratoire",
+          "domaines": [
+            "agronomie-veterinaire",
+            "ingenierie",
+            "sante"
+          ]
+        },
+        {
+          "id": "voyage",
+          "texte": "Dans des endroits différents",
+          "raison": "vouloir changer souvent d'endroit",
+          "domaines": [
+            "communication-medias",
+            "militaire",
+            "tourisme-hotellerie"
+          ]
+        },
+        {
+          "id": "maison",
+          "texte": "En partie à la maison",
+          "raison": "vouloir travailler en partie à la maison",
+          "domaines": [
+            "arts-design",
+            "communication-medias",
+            "informatique"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "texte": "Avec qui aimerais-tu passer tes journées ?",
+      "sens": "attire",
+      "options": [
+        {
+          "id": "patients",
+          "texte": "Des personnes à soigner ou à accompagner",
+          "raison": "vouloir accompagner des personnes",
+          "domaines": [
+            "enseignement",
+            "sante",
+            "sport"
+          ]
+        },
+        {
+          "id": "enfants",
+          "texte": "Des enfants ou des adolescents",
+          "raison": "vouloir travailler avec des jeunes",
+          "domaines": [
+            "enseignement",
+            "sante",
+            "sport"
+          ]
+        },
+        {
+          "id": "clients",
+          "texte": "Des clients ou des visiteurs",
+          "raison": "aimer accueillir des gens",
+          "domaines": [
+            "architecture",
+            "commerce-gestion",
+            "tourisme-hotellerie"
+          ]
+        },
+        {
+          "id": "equipe",
+          "texte": "Une équipe soudée",
+          "raison": "aimer le travail en équipe",
+          "domaines": [
+            "ingenierie",
+            "militaire",
+            "sport",
+            "tourisme-hotellerie"
+          ]
+        },
+        {
+          "id": "seul",
+          "texte": "Souvent en solo, au calme",
+          "raison": "aimer travailler au calme",
+          "domaines": [
+            "arts-design",
+            "droit",
+            "informatique"
+          ]
+        },
+        {
+          "id": "public",
+          "texte": "Un public à informer",
+          "raison": "vouloir t'adresser à un public",
+          "domaines": [
+            "communication-medias",
+            "enseignement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rythme",
+      "texte": "Quel rythme te plairait ?",
+      "sens": "attire",
+      "options": [
+        {
+          "id": "regulier",
+          "texte": "Des journées régulières",
+          "raison": "préférer des journées régulières",
+          "domaines": [
+            "commerce-gestion",
+            "droit",
+            "enseignement",
+            "informatique"
+          ]
+        },
+        {
+          "id": "imprevu",
+          "texte": "Des journées imprévisibles",
+          "raison": "aimer l'imprévu",
+          "domaines": [
+            "communication-medias",
+            "militaire",
+            "sante",
+            "tourisme-hotellerie"
+          ]
+        },
+        {
+          "id": "projets",
+          "texte": "De longs projets, étape par étape",
+          "raison": "aimer les longs projets",
+          "domaines": [
+            "architecture",
+            "arts-design",
+            "informatique",
+            "ingenierie"
+          ]
+        },
+        {
+          "id": "saisons",
+          "texte": "Un travail qui suit la nature et les saisons",
+          "raison": "aimer suivre les saisons",
+          "domaines": [
+            "agronomie-veterinaire"
+          ]
+        },
+        {
+          "id": "cadre",
+          "texte": "Un cadre clair, avec des règles",
+          "raison": "aimer un cadre clair",
+          "domaines": [
+            "droit",
+            "militaire"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "important",
+      "texte": "Qu'est-ce qui compte le plus pour toi ?",
+      "sens": "attire",
+      "options": [
+        {
+          "id": "utile",
+          "texte": "Me sentir utile aux autres",
+          "raison": "vouloir te sentir utile",
+          "domaines": [
+            "droit",
+            "enseignement",
+            "militaire",
+            "sante"
+          ]
+        },
+        {
+          "id": "creer",
+          "texte": "Créer quelque chose de nouveau",
+          "raison": "vouloir créer",
+          "domaines": [
+            "architecture",
+            "arts-design",
+            "informatique",
+            "ingenierie"
+          ]
+        },
+        {
+          "id": "responsabilites",
+          "texte": "Prendre des responsabilités",
+          "raison": "vouloir des responsabilités",
+          "domaines": [
+            "commerce-gestion",
+            "droit",
+            "militaire"
+          ]
+        },
+        {
+          "id": "nature",
+          "texte": "Agir pour la nature",
+          "raison": "vouloir agir pour la nature",
+          "domaines": [
+            "agronomie-veterinaire"
+          ]
+        },
+        {
+          "id": "decouvrir",
+          "texte": "Découvrir des gens et des cultures",
+          "raison": "vouloir découvrir des cultures",
+          "domaines": [
+            "communication-medias",
+            "tourisme-hotellerie"
+          ]
+        },
+        {
+          "id": "sante-forme",
+          "texte": "Rester en mouvement et en forme",
+          "raison": "vouloir rester en mouvement",
+          "domaines": [
+            "militaire",
+            "sport"
+          ]
+        },
+        {
+          "id": "comprendre",
+          "texte": "Comprendre comment les choses marchent",
+          "raison": "vouloir comprendre comment les choses marchent",
+          "domaines": [
+            "agronomie-veterinaire",
+            "informatique",
+            "ingenierie",
+            "sante"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etudes",
+      "texte": "Quelle façon d'apprendre te convient ?",
+      "sens": "attire",
+      "options": [
+        {
+          "id": "pratique",
+          "texte": "En faisant, avec des stages",
+          "raison": "aimer apprendre par la pratique",
+          "domaines": [
+            "agronomie-veterinaire",
+            "sante",
+            "sport",
+            "tourisme-hotellerie"
+          ]
+        },
+        {
+          "id": "theorie",
+          "texte": "En réfléchissant sur des idées",
+          "raison": "aimer réfléchir sur des idées",
+          "domaines": [
+            "droit",
+            "enseignement",
+            "ingenierie"
+          ]
+        },
+        {
+          "id": "atelier-projet",
+          "texte": "Par des projets à rendre",
+          "raison": "aimer apprendre par projets",
+          "domaines": [
+            "architecture",
+            "arts-design",
+            "communication-medias",
+            "informatique",
+            "ingenierie"
+          ]
+        },
+        {
+          "id": "entrainement",
+          "texte": "En m'entraînant beaucoup",
+          "raison": "aimer t'entraîner",
+          "domaines": [
+            "militaire",
+            "sport"
+          ]
+        },
+        {
+          "id": "groupe",
+          "texte": "En groupe, en discutant",
+          "raison": "aimer apprendre en groupe",
+          "domaines": [
+            "commerce-gestion",
+            "communication-medias",
+            "enseignement",
+            "tourisme-hotellerie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evite",
+      "texte": "Qu'est-ce que tu préfères éviter ?",
+      "sens": "rebute",
+      "options": [
+        {
+          "id": "sang",
+          "texte": "Voir du sang",
+          "raison": "préférer éviter la vue du sang",
+          "domaines": [
+            "agronomie-veterinaire",
+            "sante"
+          ]
+        },
+        {
+          "id": "beaucoup-maths",
+          "texte": "Faire beaucoup de maths",
+          "raison": "préférer éviter les maths",
+          "domaines": [
+            "commerce-gestion",
+            "informatique",
+            "ingenierie"
+          ]
+        },
+        {
+          "id": "parler-public",
+          "texte": "Parler devant un groupe",
+          "raison": "préférer éviter de parler devant un groupe",
+          "domaines": [
+            "communication-medias",
+            "droit",
+            "enseignement",
+            "tourisme-hotellerie"
+          ]
+        },
+        {
+          "id": "ecran",
+          "texte": "Rester longtemps devant un écran",
+          "raison": "préférer éviter les écrans",
+          "domaines": [
+            "arts-design",
+            "communication-medias",
+            "informatique"
+          ]
+        },
+        {
+          "id": "assis",
+          "texte": "Rester sur une chaise toute la journée",
+          "raison": "préférer bouger plutôt que rester sur une chaise",
+          "domaines": [
+            "commerce-gestion",
+            "droit",
+            "informatique"
+          ]
+        },
+        {
+          "id": "ecrire-long",
+          "texte": "Lire et rédiger de longs textes",
+          "raison": "préférer éviter les longs textes",
+          "domaines": [
+            "communication-medias",
+            "droit"
+          ]
+        },
+        {
+          "id": "ordres",
+          "texte": "Suivre une discipline stricte",
+          "raison": "préférer éviter une discipline stricte",
+          "domaines": [
+            "militaire"
+          ]
+        },
+        {
+          "id": "effort",
+          "texte": "Faire de gros efforts physiques",
+          "raison": "préférer éviter les gros efforts physiques",
+          "domaines": [
+            "agronomie-veterinaire",
+            "militaire",
+            "sport"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contraintes",
+      "texte": "Et dans l'organisation, qu'est-ce qui te gênerait ?",
+      "sens": "rebute",
+      "options": [
+        {
+          "id": "nuit",
+          "texte": "Travailler parfois la nuit ou le week-end",
+          "raison": "préférer éviter la nuit et le week-end",
+          "domaines": [
+            "communication-medias",
+            "militaire",
+            "sante",
+            "tourisme-hotellerie"
+          ]
+        },
+        {
+          "id": "longues-etudes",
+          "texte": "Faire de longues études",
+          "raison": "préférer des études plus courtes",
+          "domaines": [
+            "agronomie-veterinaire",
+            "architecture",
+            "sante"
+          ]
+        },
+        {
+          "id": "deplacements",
+          "texte": "Me déplacer souvent",
+          "raison": "préférer éviter les déplacements",
+          "domaines": [
+            "agronomie-veterinaire",
+            "communication-medias",
+            "militaire",
+            "tourisme-hotellerie"
+          ]
+        },
+        {
+          "id": "concurrence",
+          "texte": "Vivre de projets sans revenu régulier",
+          "raison": "préférer un revenu régulier",
+          "domaines": [
+            "arts-design",
+            "communication-medias"
+          ]
+        }
+      ]
+    }
+  ]
+}

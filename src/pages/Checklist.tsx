@@ -1,4 +1,4 @@
-import { Section, Sources, Titre } from '../composants/base.tsx';
+import { OngletsAgenda, Section, Sources, Titre } from '../composants/base.tsx';
 import { catalogue } from '../modele/catalogue.ts';
 import { basculerCoche, useSuivi } from '../suivi/suivi.ts';
 
@@ -8,6 +8,7 @@ export function Checklist() {
   return (
     <>
       <Titre sous="Avance à ton rythme, une case à la fois.">Checklist</Titre>
+      <OngletsAgenda />
       {checklist.groupes.map((g) => (
         <Section key={g.id} titre={g.titre}>
           {g.note && <p className="mb-3 text-sm text-doux">{g.note}</p>}

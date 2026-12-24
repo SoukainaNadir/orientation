@@ -1,6 +1,6 @@
 import { ArrowLeft, ChevronRight, ExternalLink } from 'lucide-react';
 import type { ReactNode } from 'react';
-import { Link, useNavigate } from 'react-router';
+import { Link, NavLink, useNavigate } from 'react-router';
 import { domaines, types, villes } from '../modele/catalogue.ts';
 import type { Domaine, Ecole, Info, Metier, Source } from '../modele/schemas.ts';
 import { useSuivi } from '../suivi/suivi.ts';
@@ -83,7 +83,7 @@ export function Bandeau({ fiche, domaine, surtitre, titre, action }: {
 }
 
 export const AVerifier = () => (
-  <span className="inline-block rounded-md bg-safran-clair px-2 py-0.5 text-sm font-medium text-safran-fonce">À vérifier</span>
+  <span className="inline-block whitespace-nowrap rounded-md bg-safran-clair px-2 py-0.5 text-sm font-medium text-safran-fonce">À vérifier</span>
 );
 
 export const DatesIndicatives = ({ annee }: { annee: string }) => (
@@ -187,6 +187,21 @@ export function LigneEcole({ ecole }: { ecole: Ecole }) {
 
 export const LigneMetier = ({ metier }: { metier: Metier }) => (
   <LigneFiche vers={`/metiers/${metier.id}`} titre={metier.nom} sous={metier.resume} domaine={domaines.get(metier.domaines[0]!)} />
+);
+
+export const OngletsAgenda = () => (
+  <nav aria-label="Agenda" className="mx-5 mb-2 grid grid-cols-2 gap-1 rounded-full bg-majorelle-clair p-1">
+    {[['/agenda', 'Concours'], ['/checklist', 'Checklist']].map(([vers, nom]) => (
+      <NavLink
+        key={vers}
+        to={vers!}
+        replace
+        className="grid min-h-11 place-items-center rounded-full font-medium aria-[current=page]:bg-white aria-[current=page]:text-majorelle"
+      >
+        {nom}
+      </NavLink>
+    ))}
+  </nav>
 );
 
 export const Pile = ({ children }: { children: ReactNode }) => <div className="grid gap-2">{children}</div>;

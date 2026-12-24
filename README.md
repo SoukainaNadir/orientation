@@ -79,6 +79,10 @@ Chaque session porte son `annee`. Dès que toutes ses dates sont passées, l'app
 
 Le fond de carte vient d'[OpenFreeMap](https://openfreemap.org), avec les données d'OpenStreetMap. Son adresse est dans `src/modele/reglages.ts`. Sans connexion, la liste filtrée des écoles remplace la carte.
 
+## Questionnaire
+
+`data/questionnaire.json` contient les questions. Chaque réponse cite les domaines qu'elle suggère et une `raison`, qui complète « Tu as dit… ». Une question `"sens": "rebute"` n'écarte aucun domaine : elle ajoute seulement un point à regarder. Ne pas changer l'`id` d'une réponse, il est enregistré sur le téléphone. Chaque domaine doit être suggéré par au moins une réponse.
+
 ## Images
 
 Uniquement des images libres de droits (Unsplash, Pexels, Wikimedia), placées dans `public/images/` et décrites dans la fiche :
