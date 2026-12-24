@@ -18,7 +18,8 @@
     "sources": [
       "map-medecin-gendarme",
       "map-medaghri"
-    ]
+    ],
+    "note": "Source : MAP."
   },
   "qualites": {
     "valeur": [
@@ -29,7 +30,8 @@
     "annee": null,
     "sources": [
       "map-medaghri"
-    ]
+    ],
+    "note": "Source : MAP."
   },
   "debouches": {
     "valeur": "Forces Armées Royales, Gendarmerie Royale, hôpitaux de campagne.",
@@ -37,14 +39,16 @@
     "sources": [
       "map-medecin-gendarme",
       "map-medaghri"
-    ]
+    ],
+    "note": "Source : MAP."
   },
   "bon_a_savoir": {
     "valeur": "L'école forme aussi des pharmaciens, des dentistes et des vétérinaires militaires.",
     "annee": null,
     "sources": [
       "map-archane"
-    ]
+    ],
+    "note": "Source : MAP."
   },
   "etudes": {
     "valeur": "École Royale du Service de Santé Militaire.",
@@ -53,7 +57,7 @@
       "map-medecin-gendarme",
       "map-archane"
     ],
-    "note": "La durée et les conditions d'accès sont à vérifier."
+    "note": "La durée et les conditions d'accès sont à vérifier. Source : MAP."
   },
   "image": null,
   "sources": [

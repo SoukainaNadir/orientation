@@ -17,7 +17,8 @@
     "sources": [
       "map-marine-2021",
       "map-ern"
-    ]
+    ],
+    "note": "Source : MAP."
   },
   "qualites": {
     "valeur": null,
@@ -30,7 +31,8 @@
     "sources": [
       "map-ern",
       "map-marine-2020"
-    ]
+    ],
+    "note": "Source : MAP."
   },
   "bon_a_savoir": {
     "valeur": "L'École Royale Navale recrute des femmes officiers depuis 2014.",
@@ -38,14 +40,16 @@
     "sources": [
       "map-marine-2020",
       "map-marine-2021"
-    ]
+    ],
+    "note": "Source : MAP."
   },
   "etudes": {
     "valeur": "École Royale Navale de Casablanca : cycle ingénieur en 5 ans, ou cycle licence en 4 ans.",
     "annee": null,
     "sources": [
       "map-ern"
-    ]
+    ],
+    "note": "Source : MAP."
   },
   "image": null,
   "sources": [

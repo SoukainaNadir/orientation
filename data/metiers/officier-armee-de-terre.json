@@ -23,14 +23,16 @@
     "sources": [
       "map-arm-terre",
       "map-arm-2022"
-    ]
+    ],
+    "note": "Source : MAP."
   },
   "bon_a_savoir": {
     "valeur": "Le cycle d'élèves officiers de l'armée de terre est ouvert aux femmes depuis 2019.",
     "annee": null,
     "sources": [
       "map-arm-2022"
-    ]
+    ],
+    "note": "Source : MAP."
   },
   "etudes": {
     "valeur": "Académie Royale Militaire de Meknès, en 4 ans.",
@@ -38,7 +40,8 @@
     "sources": [
       "map-arm-2022",
       "map-arm-terre"
-    ]
+    ],
+    "note": "Source : MAP."
   },
   "image": null,
   "sources": [

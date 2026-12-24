@@ -1,6 +1,6 @@
 # Liens à vérifier : Santé, Militaire, Agronomie et vétérinaire
 
-Sous chaque lien figurent les informations à contrôler sur la page. « Page pas encore ouverte » : le site n'a pas répondu, rien n'en a été repris.
+Les liens « Agence MAP » mènent à l’agence de presse publique marocaine (source : MAP). Sous chaque lien figurent les informations à contrôler sur la page. « Page pas encore ouverte » : le site n'a pas répondu, rien n'en a été repris.
 
 ## Santé
 

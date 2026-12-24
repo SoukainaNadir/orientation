@@ -27,7 +27,8 @@
       "annee": null,
       "sources": [
         "map-arm-terre"
-      ]
+      ],
+      "note": "Source : MAP."
     },
     "bac_sciences_physiques": {
       "valeur": null,
@@ -42,7 +43,7 @@
         "map-arm-2022",
         "map-arm-terre"
       ],
-      "note": "Les séries de bac, l'âge et la taille demandés sont à vérifier."
+      "note": "Les séries de bac, l'âge et la taille demandés sont à vérifier. Source : MAP."
     },
     "seuil": {
       "valeur": null,
@@ -65,7 +66,8 @@
         "sources": [
           "map-arm-2022",
           "map-arm-terre"
-        ]
+        ],
+        "note": "Source : MAP."
       },
       "metiers": [
         "officier-armee-de-terre"

@@ -16,7 +16,8 @@
     "annee": null,
     "sources": [
       "map-pilotes"
-    ]
+    ],
+    "note": "Source : MAP."
   },
   "qualites": {
     "valeur": [
@@ -27,14 +28,16 @@
     "annee": null,
     "sources": [
       "map-pilotes"
-    ]
+    ],
+    "note": "Source : MAP."
   },
   "debouches": {
     "valeur": "Forces Royales Air : copilote, commandant de bord ou instructeur.",
     "annee": null,
     "sources": [
       "map-pilotes"
-    ]
+    ],
+    "note": "Source : MAP."
   },
   "bon_a_savoir": {
     "valeur": "La même école forme aussi des ingénieurs qui veillent sur l'entretien des avions, dont les Canadair contre les feux de forêt.",
@@ -42,7 +45,8 @@
     "sources": [
       "map-maintenance",
       "map-pilotes"
-    ]
+    ],
+    "note": "Source : MAP."
   },
   "etudes": {
     "valeur": "École Royale de l'Air. Certains pilotes y obtiennent aussi un diplôme d'ingénieur.",
@@ -50,7 +54,7 @@
     "sources": [
       "map-pilotes"
     ],
-    "note": "La durée et les conditions d'accès sont à vérifier."
+    "note": "La durée et les conditions d'accès sont à vérifier. Source : MAP."
   },
   "image": null,
   "sources": [

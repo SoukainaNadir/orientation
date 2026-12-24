@@ -40,7 +40,7 @@
       "sources": [
         "map-ern"
       ],
-      "note": "Les séries de bac, l'âge et les épreuves sont à vérifier."
+      "note": "Les séries de bac, l'âge et les épreuves sont à vérifier. Source : MAP."
     },
     "seuil": {
       "valeur": null,
@@ -57,7 +57,8 @@
         "sources": [
           "map-ern",
           "map-marine-2020"
-        ]
+        ],
+        "note": "Source : MAP."
       },
       "duree_annees": {
         "valeur": 5,
@@ -65,7 +66,7 @@
         "sources": [
           "map-ern"
         ],
-        "note": "2 ans de cycle préparatoire, puis 3 ans de spécialité."
+        "note": "2 ans de cycle préparatoire, puis 3 ans de spécialité. Source : MAP."
       },
       "metiers": [
         "officier-de-marine"
@@ -80,14 +81,16 @@
         "sources": [
           "map-ern",
           "map-marine-2020"
-        ]
+        ],
+        "note": "Source : MAP."
       },
       "duree_annees": {
         "valeur": 4,
         "annee": null,
         "sources": [
           "map-ern"
-        ]
+        ],
+        "note": "Source : MAP."
       },
       "metiers": [
         "officier-de-marine"
