@@ -1,0 +1,113 @@
+{
+  "id": "ena-oujda",
+  "nom": "École nationale d'architecture d'Oujda",
+  "sigle": "ENA Oujda",
+  "type": "ena",
+  "secteur": "public",
+  "ville": "oujda",
+  "domaines": [
+    "architecture"
+  ],
+  "presentation": "Une école publique d'architecture fondée en 2019. Le cursus mêle le projet, l'histoire, la philosophie, l'ingénierie et l'infographie, avec trois stages obligatoires d'un mois.",
+  "pour_qui": "Pour toi si l'architecture t'attire et que tu veux étudier dans l'Oriental, dans une école récente.",
+  "lien_officiel": "https://www.enaoujda.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap."
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "admission"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "admission"
+      ],
+      "note": "Déduit de « baccalauréat scientifique »."
+    },
+    "conditions": {
+      "valeur": "Nationalité marocaine, moins de 22 ans à la date du concours, baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional et à l'examen national. Présélection sur ces notes.",
+      "annee": null,
+      "sources": [
+        "admission"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'architecte",
+      "diplome": {
+        "valeur": "Diplôme national d'architecte",
+        "annee": null,
+        "sources": [
+          "pedagogie"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": null,
+        "sources": [
+          "pedagogie"
+        ],
+        "note": "Douze semestres."
+      },
+      "metiers": [
+        "architecte"
+      ],
+      "debouches": "Architecte. Les stages se font sur un chantier, en agence privée et dans un établissement public."
+    }
+  ],
+  "frais": {
+    "valeur": "Frais de concours : 100 DH. Frais de scolarité : à vérifier.",
+    "annee": "2026-2027",
+    "sources": [
+      "accueil"
+    ]
+  },
+  "sources": [
+    {
+      "id": "accueil",
+      "titre": "ENA Oujda : accueil et inscriptions 2026-2027",
+      "url": "https://www.enaoujda.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "admission",
+      "titre": "ENA Oujda : admission",
+      "url": "https://www.enaoujda.ac.ma/formation/admission",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "pedagogie",
+      "titre": "ENA Oujda : pédagogie",
+      "url": "https://www.enaoujda.ac.ma/formation/p%C3%A9dagogie",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "stages",
+      "titre": "ENA Oujda : stages",
+      "url": "https://www.enaoujda.ac.ma/formation/stages",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

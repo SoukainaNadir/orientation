@@ -23,9 +23,11 @@
     "note": "Ce sont les deux épreuves du concours ENSA."
   },
   "debouches": {
-    "valeur": null,
+    "valeur": "Bureaux d'études, production, qualité, maintenance, logistique ou conseil, dans l'industrie, le bâtiment et les travaux publics, les services et l'administration.",
     "annee": null,
-    "sources": []
+    "sources": [
+      "ensa-jadida"
+    ]
   },
   "idee_recue": {
     "valeur": "Il n'y a pas que des calculs : la gestion de projet, l'entrepreneuriat et l'anglais font aussi partie du programme.",
@@ -54,6 +56,13 @@
       "id": "ensa-safi-info",
       "titre": "ENSA Safi : filières informatique et données (PDF)",
       "url": "https://ensas.uca.ma/contenu/filieres/new/info.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ensa-jadida",
+      "titre": "ENSA El Jadida : formation initiale et débouchés",
+      "url": "https://www.ensaj.ucd.ac.ma/formation-initiale-2/",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }

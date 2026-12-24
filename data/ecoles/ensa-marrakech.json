@@ -72,7 +72,10 @@
         ]
       },
       "metiers": [
-        "data-scientist"
+        "data-scientist",
+        "ingenieur-industriel",
+        "ingenieur-cybersecurite",
+        "developpeur"
       ],
       "debouches": "Spécialités citées par l'école : informatique, cyberdéfense et télécoms, industrie et logistique, réseaux, électronique embarquée, data science et IA, biomédical, finance, mécatronique."
     }

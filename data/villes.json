@@ -1,8 +1,18 @@
 [
   {
+    "id": "agadir",
+    "nom": "Agadir",
+    "region": "Souss-Massa"
+  },
+  {
     "id": "casablanca",
     "nom": "Casablanca",
     "region": "Casablanca-Settat"
+  },
+  {
+    "id": "fes",
+    "nom": "Fès",
+    "region": "Fès-Meknès"
   },
   {
     "id": "marrakech",
@@ -10,14 +20,19 @@
     "region": "Marrakech-Safi"
   },
   {
-    "id": "rabat",
-    "nom": "Rabat",
-    "region": "Rabat-Salé-Kénitra"
-  },
-  {
     "id": "meknes",
     "nom": "Meknès",
     "region": "Fès-Meknès"
+  },
+  {
+    "id": "oujda",
+    "nom": "Oujda",
+    "region": "Oriental"
+  },
+  {
+    "id": "rabat",
+    "nom": "Rabat",
+    "region": "Rabat-Salé-Kénitra"
   },
   {
     "id": "sale",

@@ -1,0 +1,116 @@
+{
+  "id": "ensam-casablanca",
+  "nom": "École nationale supérieure d'arts et métiers de Casablanca",
+  "sigle": "ENSAM Casablanca",
+  "type": "ensam",
+  "secteur": "public",
+  "ville": "casablanca",
+  "domaines": [
+    "ingenierie"
+  ],
+  "presentation": "Une école d'ingénieurs publique de l'Université Hassan II, créée en 2010 et accessible juste après le bac. Deux années préparatoires intégrées, puis trois années de cycle ingénieur, avec trois stages obligatoires.",
+  "pour_qui": "Pour toi si tu aimes comprendre comment fonctionnent les machines et les usines, et que tu veux entrer dans une école d'ingénieurs dès le bac.",
+  "lien_officiel": "https://www.ensam-casa.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.5594,
+      "lon": -7.56616
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "prepa"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "prepa"
+      ],
+      "note": "« Sciences physiques » figure dans la liste des bacs admis."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat scientifique ou technique : sciences mathématiques A ou B, sciences physiques, SVT, sciences et technologies électriques ou mécaniques, ou bac professionnel. Présélection, puis concours.",
+      "annee": null,
+      "sources": [
+        "prepa"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur (années préparatoires intégrées comprises)",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "reglement"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "reglement",
+          "presentation"
+        ]
+      },
+      "metiers": [
+        "ingenieur-industriel",
+        "ingenieur-cybersecurite"
+      ],
+      "debouches": "Spécialités citées par l'école : systèmes industriels, systèmes mécaniques, électromécanique, IA et génie informatique, cybersécurité et cloud, mécatronique pour l'automobile et l'aéronautique, systèmes électriques intelligents."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "presentation",
+      "titre": "ENSAM Casablanca : présentation",
+      "url": "https://ensam-casa.ma/presentation",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "prepa",
+      "titre": "ENSAM Casablanca : deux années préparatoires",
+      "url": "https://ensam-casa.ma/filieres/details?id=47",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "reglement",
+      "titre": "ENSAM Casablanca : règlement des études (PDF)",
+      "url": "https://ensam-casa.ma/assets/pj/R%C3%A8glement-des-Etudes-ENSAM-Casa_1760444220_68ee3f3c8dcb5.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/node/6575655585",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

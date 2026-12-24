@@ -1,0 +1,125 @@
+{
+  "id": "inau-rabat",
+  "nom": "Institut national d'aménagement et d'urbanisme",
+  "sigle": "INAU",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "architecture"
+  ],
+  "presentation": "L'institut public qui forme aux métiers de l'urbanisme : penser les quartiers, les villes et les territoires plutôt qu'un seul bâtiment. Le diplôme en cinq ans, ouvert après le bac, existe depuis 2018-2019.",
+  "pour_qui": "Pour toi si tu t'intéresses à la façon dont une ville s'organise : logements, transports, espaces publics, environnement.",
+  "lien_officiel": "https://inau.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.98741,
+      "lon": -6.86099
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "flyer",
+        "concours-2026"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "flyer"
+      ],
+      "note": "« Sciences physiques » figure dans la liste des bacs admis."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat en sciences physiques, sciences mathématiques, SVT, sciences agronomiques, sciences économiques ou arts appliqués, ou diplôme équivalent. Présélection, puis épreuve écrite.",
+      "annee": null,
+      "sources": [
+        "flyer",
+        "concours-2026",
+        "ecrit-2026"
+      ],
+      "note": "Liste des bacs tirée d'un document de 2020 : à confirmer dans l'avis de l'année."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Diplôme de l'INAU (DINAU)",
+      "diplome": {
+        "valeur": "Diplôme de l'Institut national d'aménagement et d'urbanisme",
+        "annee": null,
+        "sources": [
+          "flyer"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "flyer"
+        ]
+      },
+      "metiers": [
+        "urbaniste"
+      ],
+      "debouches": "Agences urbaines, bureaux d'études, inspections régionales de l'urbanisme, collectivités territoriales, ministères, organismes internationaux."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "flyer",
+      "titre": "INAU : cursus académique (PDF)",
+      "url": "https://inau.ac.ma/wp-content/uploads/2020/06/Flyer-cursus-INAU.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "formation",
+      "titre": "INAU : la formation académique",
+      "url": "https://inau.ac.ma/la-formation-academique-a-linau/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "concours-2026",
+      "titre": "INAU : concours 2026-2027, présélection",
+      "url": "https://inau.ac.ma/concours-de-linau-2026/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ecrit-2026",
+      "titre": "INAU : concours DINAU 2026, épreuves écrites",
+      "url": "https://inau.ac.ma/concours-dinau-2026-epreuves-ecrites/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/node/13517101216",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
