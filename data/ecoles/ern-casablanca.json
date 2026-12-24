@@ -1,0 +1,143 @@
+{
+  "id": "ern-casablanca",
+  "nom": "École Royale Navale de Casablanca",
+  "sigle": "ERN",
+  "type": "ecole-militaire",
+  "secteur": "public",
+  "ville": "casablanca",
+  "domaines": [
+    "militaire"
+  ],
+  "presentation": "L'école des officiers de la Marine Royale. On y apprend la navigation, les radars, les télécommunications et l'énergie, avec des simulateurs et des embarquements sur les frégates.",
+  "pour_qui": "Pour toi si tu aimes la physique, la technique et la mer, et que partir en mission loin de chez toi ne te fait pas peur.",
+  "lien_officiel": null,
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.6056,
+      "lon": -7.62517
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Les conditions sont à vérifier sur le portail de recrutement des Forces Armées Royales."
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Les conditions sont à vérifier sur le portail de recrutement des Forces Armées Royales."
+    },
+    "conditions": {
+      "valeur": "Après le baccalauréat.",
+      "annee": null,
+      "sources": [
+        "map-ern"
+      ],
+      "note": "Les séries de bac, l'âge et les épreuves sont à vérifier."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle ingénieur",
+      "diplome": {
+        "valeur": "Ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "map-ern",
+          "map-marine-2020"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "map-ern"
+        ],
+        "note": "2 ans de cycle préparatoire, puis 3 ans de spécialité."
+      },
+      "metiers": [
+        "officier-de-marine"
+      ],
+      "debouches": "Chef de service à bord des frégates, radars, navigation, systèmes énergétiques."
+    },
+    {
+      "nom": "Cycle licence",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "map-ern",
+          "map-marine-2020"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 4,
+        "annee": null,
+        "sources": [
+          "map-ern"
+        ]
+      },
+      "metiers": [
+        "officier-de-marine"
+      ],
+      "debouches": "Officier dans les unités de la Marine Royale."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "map-ern",
+      "titre": "Agence MAP : l'École Royale Navale de Casablanca",
+      "url": "https://www.mapexpress.ma/actualite/societe-et-regions/lecole-royale-navale-casablanca-femmes-barre/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "map-marine-2020",
+      "titre": "Agence MAP : Marine Royale, la formation des officiers (2020)",
+      "url": "https://www.mapexpress.ma/actualite/opinions-et-debats/marine-royale-les-femmes-manoeuvre/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "maroc-ma",
+      "titre": "Maroc.ma : allocution royale aux lauréats des écoles militaires",
+      "url": "https://maroc.ma/fr/discours-messages-royaux/lallocution-de-sm-le-roi-mohammed-vi-lors-de-la-ceremonie-de-prestation-de-serment-par-les-officiers",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "far",
+      "titre": "Forces Armées Royales : portail de recrutement",
+      "url": "https://recrutement.far.ma/Concours?categorieId=3",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/591899001",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

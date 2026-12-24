@@ -1,0 +1,81 @@
+{
+  "id": "pilote-militaire",
+  "nom": "Pilote militaire",
+  "domaines": [
+    "militaire"
+  ],
+  "moins_connu": true,
+  "resume": "Piloter un avion des Forces Royales Air pour des missions très variées.",
+  "quotidien": {
+    "valeur": [
+      "Transporter du matériel et des personnes",
+      "Larguer du matériel ou des parachutistes",
+      "Participer à l'opération Al-Ghait, qui cherche à provoquer la pluie",
+      "Former les jeunes pilotes, avec l'expérience"
+    ],
+    "annee": null,
+    "sources": [
+      "map-pilotes"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Rigueur",
+      "Discipline",
+      "Persévérance"
+    ],
+    "annee": null,
+    "sources": [
+      "map-pilotes"
+    ]
+  },
+  "debouches": {
+    "valeur": "Forces Royales Air : copilote, commandant de bord ou instructeur.",
+    "annee": null,
+    "sources": [
+      "map-pilotes"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La même école forme aussi des ingénieurs qui veillent sur l'entretien des avions, dont les Canadair contre les feux de forêt.",
+    "annee": null,
+    "sources": [
+      "map-maintenance",
+      "map-pilotes"
+    ]
+  },
+  "etudes": {
+    "valeur": "École Royale de l'Air. Certains pilotes y obtiennent aussi un diplôme d'ingénieur.",
+    "annee": null,
+    "sources": [
+      "map-pilotes"
+    ],
+    "note": "La durée et les conditions d'accès sont à vérifier."
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "map-pilotes",
+      "titre": "Agence MAP : pilotes des Forces Royales Air",
+      "url": "https://www.mapnews.ma/fr/actualites/social/femmes-pilotes-des-forces-royales-air-ce-choix-entre-le-c%C5%93ur-et-la-raison",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "map-maintenance",
+      "titre": "Agence MAP : la maintenance des avions des Forces Royales Air",
+      "url": "https://www.mapnews.ma/fr/dossier/le-commandant-hayat-ababsa-la-maintenance-des-avions-entre-de-bonnes-mains",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "far",
+      "titre": "Forces Armées Royales : portail de recrutement",
+      "url": "https://recrutement.far.ma/Concours?categorieId=3",
+      "officielle": true,
+      "consulte_le": null
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,93 @@
+{
+  "id": "concours-ena-meknes",
+  "nom": "Concours d'accès à l'ENA Meknès",
+  "ecoles": [
+    "ena-meknes"
+  ],
+  "lien_officiel": "https://www.enameknes.ac.ma/admission/",
+  "epreuves": {
+    "valeur": [
+      "Mathématiques",
+      "Physique-chimie",
+      "SVT"
+    ],
+    "annee": "2026-2027",
+    "sources": [
+      "ena-admission"
+    ]
+  },
+  "modalites": {
+    "valeur": "Préinscription en ligne et 100 DH de frais de dossier, présélection sur l'examen national du bac, puis un test écrit de 3 heures.",
+    "annee": "2026-2027",
+    "sources": [
+      "ena-admission"
+    ]
+  },
+  "sessions": [
+    {
+      "annee": "2026",
+      "etapes": [
+        {
+          "type": "inscription",
+          "debut": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          },
+          "fin": {
+            "valeur": "2026-07-15",
+            "annee": "2026-2027",
+            "sources": [
+              "ena-voies"
+            ]
+          }
+        },
+        {
+          "type": "écrit",
+          "debut": {
+            "valeur": "2026-07-23",
+            "annee": "2026-2027",
+            "sources": [
+              "ena-test",
+              "ena-voies"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-07-23",
+            "annee": "2026-2027",
+            "sources": [
+              "ena-test",
+              "ena-voies"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ena-admission",
+      "titre": "ENA Meknès : admission avec un bac marocain",
+      "url": "https://www.enameknes.ac.ma/admission-candidats-marocains-avec-bac-national/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ena-voies",
+      "titre": "ENA Meknès : modalités d'admission",
+      "url": "https://www.enameknes.ac.ma/admission/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ena-test",
+      "titre": "ENA Meknès : test d'entrée en 1ère année 2026-2027",
+      "url": "https://www.enameknes.ac.ma/test-dentree-en-1ere-annee-de-lecole-nationale-dagriculture-de-meknes-pour-lannee-academique-2026-2027/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

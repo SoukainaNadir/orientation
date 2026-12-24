@@ -87,8 +87,10 @@
           "amci"
         ]
       },
-      "metiers": [],
-      "debouches": "à vérifier"
+      "metiers": [
+        "pharmacien"
+      ],
+      "debouches": "Officine ou établissement pharmaceutique."
     }
   ],
   "frais": {
@@ -122,6 +124,13 @@
       "id": "loi-medecine",
       "titre": "Loi 131-13 sur l'exercice de la médecine (ministère de la Justice)",
       "url": "https://adala.justice.gov.ma/api/uploads/2024/03/22/la%20loi%20relative%20%C3%A0%20l'exercice%20de%20la%20m%C3%A9decine-1711117195702.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "loi-pharmacie",
+      "titre": "Loi 17-04, code du médicament et de la pharmacie (ministère de la Santé, PDF)",
+      "url": "https://www.sante.gov.ma/Reglementation/MedPharma/Documents/loi%20n%C2%B0%2017-04%20(fr).pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
     },

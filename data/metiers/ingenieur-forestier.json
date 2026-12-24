@@ -1,0 +1,84 @@
+{
+  "id": "ingenieur-forestier",
+  "nom": "Ingénieur des Eaux et Forêts",
+  "domaines": [
+    "agronomie-veterinaire"
+  ],
+  "moins_connu": true,
+  "resume": "Protéger les forêts, les sols et la faune, et organiser leur gestion.",
+  "quotidien": {
+    "valeur": [
+      "Préparer l'aménagement et la conservation des forêts",
+      "Participer à la gestion des parcs et réserves naturelles",
+      "Travailler à la lutte contre la désertification",
+      "Suivre la chasse et la pêche en eau douce"
+    ],
+    "annee": null,
+    "sources": [
+      "eaux-forets"
+    ],
+    "note": "Déduit des missions de l'administration des Eaux et Forêts."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Surtout l'administration des Eaux et Forêts, dont l'ENFI a formé l'essentiel des ingénieurs.",
+    "annee": null,
+    "sources": [
+      "enfi-missions",
+      "enfi-ecole"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Les études comprennent une formation militaire, qui donne le grade d'officier de réserve.",
+    "annee": null,
+    "sources": [
+      "enfi-missions",
+      "enfi-formation"
+    ]
+  },
+  "etudes": {
+    "valeur": "École nationale forestière d'ingénieurs à Salé : 6 ans, dont un premier cycle à l'IAV Hassan II et à l'ENA de Meknès.",
+    "annee": null,
+    "sources": [
+      "enfi-formation"
+    ],
+    "note": "Durée à confirmer."
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "eaux-forets",
+      "titre": "Eaux et Forêts : missions de l'administration",
+      "url": "http://www.eauxetforets.gov.ma/Presentation/Institution/Pages/Institution.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "enfi-missions",
+      "titre": "ENFI : missions",
+      "url": "https://enfi.ac.ma/mission-vision/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "enfi-ecole",
+      "titre": "ENFI : présentation de l'école",
+      "url": "https://enfi.ac.ma/ecole/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "enfi-formation",
+      "titre": "ENFI : formation",
+      "url": "https://enfi.ac.ma/formation/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

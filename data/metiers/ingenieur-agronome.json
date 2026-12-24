@@ -1,0 +1,82 @@
+{
+  "id": "ingenieur-agronome",
+  "nom": "Ingénieur agronome",
+  "domaines": [
+    "agronomie-veterinaire"
+  ],
+  "moins_connu": false,
+  "resume": "Aider l'agriculture à produire mieux, en respectant l'eau et les sols.",
+  "quotidien": {
+    "valeur": [
+      "Étudier le fonctionnement et les résultats d'une exploitation",
+      "Proposer des méthodes de culture durables",
+      "Conseiller les agriculteurs et les coopératives",
+      "Suivre la production, la qualité ou les achats dans une entreprise"
+    ],
+    "annee": null,
+    "sources": [
+      "iav-vegetal",
+      "onca"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Ministère de l'Agriculture, conseil agricole, Crédit Agricole, OCP, agro-industrie, bureaux d'études, enseignement et recherche.",
+    "annee": null,
+    "sources": [
+      "iav-vegetal"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Une partie du travail peut se faire au bureau : commerce, marketing, logistique ou qualité.",
+    "annee": null,
+    "sources": [
+      "iav-vegetal"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur agronome en 5 ans, à l'IAV Hassan II ou à l'ENA de Meknès.",
+    "annee": "2025-2026",
+    "sources": [
+      "amci",
+      "ena-missions"
+    ]
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "iav-vegetal",
+      "titre": "IAV Hassan II : filière production végétale (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/2020-06/production-v%C3%A9g%C3%A9tale.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "onca",
+      "titre": "Office national du conseil agricole : missions",
+      "url": "https://www.onca.gov.ma/fr/missions-de-lonca",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ena-missions",
+      "titre": "ENA Meknès : missions et statut",
+      "url": "https://www.enameknes.ac.ma/missions/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

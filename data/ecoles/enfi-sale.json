@@ -1,0 +1,127 @@
+{
+  "id": "enfi-sale",
+  "nom": "École nationale forestière d'ingénieurs",
+  "sigle": "ENFI",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "sale",
+  "domaines": [
+    "agronomie-veterinaire"
+  ],
+  "presentation": "Une école publique installée à Salé, qui forme les ingénieurs des Eaux et Forêts. Elle a formé l'essentiel des ingénieurs forestiers du pays, avec beaucoup de stages et une formation militaire.",
+  "pour_qui": "Pour toi si tu aimes la nature, la biologie et les cartes, et que travailler dehors t'attire.",
+  "lien_officiel": "https://enfi.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.04232,
+      "lon": -6.79876
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "conditions": {
+      "valeur": "Le premier cycle de deux ans se fait à l'IAV Hassan II et à l'ENA de Meknès, avant l'entrée à l'ENFI.",
+      "annee": null,
+      "sources": [
+        "enfi-formation",
+        "iav-prepa"
+      ],
+      "note": "Il faut donc d'abord réussir l'accès à l'une de ces écoles. À confirmer auprès de l'ENFI."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Ingénieur des Eaux et Forêts",
+      "diplome": {
+        "valeur": "Ingénieur des Eaux et Forêts",
+        "annee": null,
+        "sources": [
+          "enfi-histoire"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": null,
+        "sources": [
+          "enfi-formation",
+          "enfi-histoire"
+        ],
+        "note": "Trois cycles de deux ans, premier cycle compris. À confirmer : les autres écoles d'agronomie annoncent 5 ans."
+      },
+      "metiers": [
+        "ingenieur-forestier"
+      ],
+      "debouches": "Administration des Eaux et Forêts, parcs nationaux, études et recherche."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "enfi-formation",
+      "titre": "ENFI : formation",
+      "url": "https://enfi.ac.ma/formation/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "enfi-ecole",
+      "titre": "ENFI : présentation de l'école",
+      "url": "https://enfi.ac.ma/ecole/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "enfi-histoire",
+      "titre": "ENFI : histoire",
+      "url": "https://enfi.ac.ma/ecole/company-history/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "enfi-missions",
+      "titre": "ENFI : missions",
+      "url": "https://enfi.ac.ma/mission-vision/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "iav-prepa",
+      "titre": "IAV Hassan II : cycle préparatoire",
+      "url": "https://iav.ac.ma/fr/cycle-preparatoire",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/315869687",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

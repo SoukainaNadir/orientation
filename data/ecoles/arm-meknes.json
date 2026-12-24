@@ -1,0 +1,121 @@
+{
+  "id": "arm-meknes",
+  "nom": "Académie Royale Militaire de Meknès",
+  "sigle": "ARM",
+  "type": "ecole-militaire",
+  "secteur": "public",
+  "ville": "meknes",
+  "domaines": [
+    "militaire"
+  ],
+  "presentation": "L'école des officiers de l'armée de terre. La formation repose sur trois piliers : l'enseignement supérieur, l'instruction militaire et le sport.",
+  "pour_qui": "Pour toi si tu cherches une vie collective et cadrée, que tu aimes le sport et que commander une équipe t'attire.",
+  "lien_officiel": null,
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.87539,
+      "lon": -5.5529
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "map-arm-terre"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Les conditions sont à vérifier sur le portail de recrutement des Forces Armées Royales."
+    },
+    "conditions": {
+      "valeur": "Épreuves physiques, psychologiques et intellectuelles, ouvertes aux femmes comme aux hommes.",
+      "annee": "2022",
+      "sources": [
+        "map-arm-2022",
+        "map-arm-terre"
+      ],
+      "note": "Les séries de bac, l'âge et la taille demandés sont à vérifier."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle des élèves officiers",
+      "diplome": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "Une licence est citée pour une élève de 2e année ; le diplôme de sortie est à vérifier."
+      },
+      "duree_annees": {
+        "valeur": 4,
+        "annee": "2022",
+        "sources": [
+          "map-arm-2022",
+          "map-arm-terre"
+        ]
+      },
+      "metiers": [
+        "officier-armee-de-terre"
+      ],
+      "debouches": "Infanterie, artillerie, arme blindée et autres unités des Forces Armées Royales."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "map-arm-2022",
+      "titre": "Agence MAP : l'Académie Royale Militaire de Meknès (2022)",
+      "url": "https://www.mapnews.ma/fr/dossier/arm-de-mekn%C3%A8s-ces-futures-officiers-f%C3%A9minins-des-far-au-service-de-la-patrie",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "map-arm-terre",
+      "titre": "Agence MAP : le cycle d'élèves officiers de l'armée de terre",
+      "url": "https://www.mapnews.ma/fr/dossier/%C3%A9l%C3%A8ves-officiers-femmes-de-l%E2%80%99arm%C3%A9e-de-terre%E2%80%A6la-fiert%C3%A9-d%E2%80%99int%C3%A9grer-une-institution",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "maroc-ma",
+      "titre": "Maroc.ma : allocution royale aux lauréats des écoles militaires",
+      "url": "https://maroc.ma/fr/discours-messages-royaux/lallocution-de-sm-le-roi-mohammed-vi-lors-de-la-ceremonie-de-prestation-de-serment-par-les-officiers",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "far",
+      "titre": "Forces Armées Royales : portail de recrutement",
+      "url": "https://recrutement.far.ma/Concours?categorieId=3",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/307409761",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
