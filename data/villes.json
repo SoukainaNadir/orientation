@@ -13,5 +13,20 @@
     "id": "rabat",
     "nom": "Rabat",
     "region": "Rabat-Salé-Kénitra"
+  },
+  {
+    "id": "agadir",
+    "nom": "Agadir",
+    "region": "Souss-Massa"
+  },
+  {
+    "id": "fes",
+    "nom": "Fès",
+    "region": "Fès-Meknès"
+  },
+  {
+    "id": "oujda",
+    "nom": "Oujda",
+    "region": "Oriental"
   }
 ]

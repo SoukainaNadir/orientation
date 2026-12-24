@@ -15,30 +15,11 @@ Aucune source marocaine lisible n'a donné ces informations. L'application affic
 - Limite d'âge des ENA : moins de 25 ans selon Agadir, moins de 22 ans selon Rabat et Oujda.
 - Qualités utiles : ingénieur topographe et ingénieur en cybersécurité.
 
-## Changements à faire dans les fichiers partagés
+## Fichiers partagés
 
-Sans eux, le contrôle des fiches signale des types et des villes inconnus.
-
-Dans `data/types-etablissement.json` :
-
-```json
-{ "id": "ensam", "nom": "ENSAM", "nom_complet": "École nationale supérieure d'arts et métiers", "couleur": "#4a5a78" },
-{ "id": "fst", "nom": "FST", "nom_complet": "Faculté des sciences et techniques", "couleur": "#3f7a4a" },
-{ "id": "est", "nom": "EST", "nom_complet": "École supérieure de technologie", "couleur": "#8a5a12" },
-{ "id": "ecole-ingenieurs", "nom": "École d'ingénieurs", "nom_complet": "Autre école d'ingénieurs", "couleur": "#8a3f6b" }
-```
-
-Dans `data/villes.json` :
-
-```json
-{ "id": "agadir", "nom": "Agadir", "region": "Souss-Massa" },
-{ "id": "fes", "nom": "Fès", "region": "Fès-Meknès" },
-{ "id": "oujda", "nom": "Oujda", "region": "Oriental" }
-```
-
-Dans `data/ecoles/iav-hassan-2.json` (autre lot) : relier la formation de topographie au métier `ingenieur-topographe`.
-
-Ensuite, `npm run catalogue` régénère `LIENS_A_VERIFIER.md`.
+- Ajoutés dans cette branche, car les fiches en ont besoin : les types `ensam`, `fst`, `est` et `ecole-ingenieurs`, et les villes `agadir`, `fes` et `oujda`. D'autres lots peuvent ajouter les mêmes : garder une seule entrée par `id`.
+- À faire à la fusion : dans `data/ecoles/iav-hassan-2.json` (autre lot), relier la formation de topographie au métier `ingenieur-topographe`.
+- À faire à la fusion : lancer `npm run catalogue` pour régénérer `LIENS_A_VERIFIER.md`.
 
 ## Écoles
 

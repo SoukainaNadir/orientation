@@ -28,5 +28,29 @@
     "nom": "Institut",
     "nom_complet": "Institut spécialisé",
     "couleur": "#5b4a8a"
+  },
+  {
+    "id": "ensam",
+    "nom": "ENSAM",
+    "nom_complet": "École nationale supérieure d'arts et métiers",
+    "couleur": "#4a5a78"
+  },
+  {
+    "id": "fst",
+    "nom": "FST",
+    "nom_complet": "Faculté des sciences et techniques",
+    "couleur": "#3f7a4a"
+  },
+  {
+    "id": "est",
+    "nom": "EST",
+    "nom_complet": "École supérieure de technologie",
+    "couleur": "#8a5a12"
+  },
+  {
+    "id": "ecole-ingenieurs",
+    "nom": "École d'ingénieurs",
+    "nom_complet": "Autre école d'ingénieurs",
+    "couleur": "#8a3f6b"
   }
 ]
