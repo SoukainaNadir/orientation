@@ -19,6 +19,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / diplome : Diplôme d'architecte
   - formations / duree annees : 6
 - [ ] [Loi 016-89 sur la profession d'architecte (ministère de la Justice)](https://adala.justice.gov.ma/api/uploads/2024/10/21/192122~1.PDF-1729501843306.pdf)
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/13517101215)
+  - coordonnees : 33.98691, -6.86154
 
 ### École nationale de commerce et de gestion de Casablanca
 
@@ -32,6 +34,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - acces / mode : concours
 - [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
   - formations / duree annees : 5
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/422448530)
+  - coordonnees : 33.59293, -7.53269
 
 ### École nationale des sciences appliquées de Marrakech
 
@@ -45,6 +49,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat scientifique ou technique, avec une présélection nationale.
   - formations / diplome : Diplôme d'ingénieur d'État
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/317572788)
+  - coordonnees : 31.64727, -8.02061
 
 ### Faculté de médecine et de pharmacie de Rabat
 
@@ -58,6 +64,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 6
 - [ ] [FMP Rabat : annonce du concours d'accès 2026-2027](https://fmp.um5.ac.ma/node/annoncecoucours20262026) (page pas encore ouverte)
 - [ ] [Loi 131-13 sur l'exercice de la médecine (ministère de la Justice)](https://adala.justice.gov.ma/api/uploads/2024/03/22/la%20loi%20relative%20%C3%A0%20l'exercice%20de%20la%20m%C3%A9decine-1711117195702.pdf)
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/152610309)
+  - coordonnees : 33.98423, -6.85704
 
 ### Institut agronomique et vétérinaire Hassan II
 
@@ -74,6 +82,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / diplome : Ingénieur agronome
   - formations / duree annees : 5
 - [ ] [IAV Hassan II : avis du concours d'accès à l'APESA 2026-2027](https://www.iav.ac.ma/fr/concours-dacces-lapesa-2026-2027) (page pas encore ouverte)
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1085659597)
+  - coordonnees : 33.97619, -6.86601
 
 ### Institut supérieur de l'information et de la communication
 
@@ -85,6 +95,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat 2025 ou 2026, toutes séries. Avoir entre 17 et 25 ans au 31 décembre 2026.
   - acces / seuil : 14/20 de moyenne générale au bac, et 14/20 en arabe, en français et en troisième langue.
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/877468770)
+  - coordonnees : 33.98324, -6.86472
 
 ## Concours
 

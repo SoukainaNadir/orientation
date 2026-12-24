@@ -12,9 +12,14 @@
   "pour_qui": "Pour toi si tu aimes dessiner, observer les lieux et imaginer des espaces, avec une base scientifique.",
   "lien_officiel": "https://www.enarabat.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 33.98691,
+      "lon": -6.86154
+    },
     "annee": null,
-    "sources": []
+    "sources": [
+      "osm"
+    ]
   },
   "acces": {
     "mode": {
@@ -110,6 +115,13 @@
       "titre": "Loi 016-89 sur la profession d'architecte (ministère de la Justice)",
       "url": "https://adala.justice.gov.ma/api/uploads/2024/10/21/192122~1.PDF-1729501843306.pdf",
       "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/node/13517101215",
+      "officielle": false,
       "consulte_le": "2026-12-24"
     }
   ],

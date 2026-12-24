@@ -6,14 +6,19 @@ const adresse = z.url({ protocol: /^https?$/ });
 /** Les informations viennent uniquement de sites marocains (.ma, dont .ac.ma et .gov.ma). */
 const adresseMarocaine = z.url({ protocol: /^https?$/, hostname: /\.ma$/, error: 'une source doit être un site marocain (.ma)' });
 
+/** Seule exception : OpenStreetMap, non officiel, pour la position des écoles. */
+const estOsm = (url: string) => new URL(url).hostname === 'www.openstreetmap.org';
+
 /** `consulte_le` vaut null quand la page n'a pas encore pu être ouverte. */
-export const source = z.strictObject({
-  id: identifiant,
-  titre: z.string().min(1),
-  url: adresseMarocaine,
-  officielle: z.literal(true, 'une source doit être officielle'),
-  consulte_le: jour.nullable(),
-});
+export const source = z
+  .strictObject({
+    id: identifiant,
+    titre: z.string().min(1),
+    url: z.union([adresseMarocaine, adresse.refine(estOsm)], 'une source doit être un site marocain (.ma)'),
+    officielle: z.boolean(),
+    consulte_le: jour.nullable(),
+  })
+  .refine((s) => s.officielle !== estOsm(s.url), 'toute source est officielle, sauf OpenStreetMap');
 
 /** Donnée sensible : `valeur: null` s'affiche « à vérifier ». */
 const info = <T extends z.ZodType>(valeur: T) =>
@@ -67,6 +72,8 @@ function controler<T extends z.ZodType<Verifiable>>(schema: T) {
         const { valeur, sources } = noeud as { valeur: unknown; sources: string[] };
         const citees = sources.map((id) => parId.get(id));
         sources.forEach((id, i) => citees[i] || erreur(`source inconnue : ${id}`));
+        const position = valeur !== null && typeof valeur === 'object' && 'lat' in valeur;
+        if (!position && citees.some((s) => s && !s.officielle)) erreur('OpenStreetMap ne sert que pour la position des écoles');
         if (valeur !== null && !citees.some((s) => s?.consulte_le))
           erreur(`« ${typeof valeur === 'object' ? JSON.stringify(valeur) : String(valeur)} » ne repose sur aucune source consultée`);
         return;

@@ -141,7 +141,7 @@ export function Sources({ fiche }: { fiche: { sources: Source[]; statut_verifica
               <ExternalLink aria-label="(nouvel onglet)" className="mt-1 size-4 shrink-0" />
             </a>
             <p className="mt-0.5 text-sm text-doux">
-              Source officielle marocaine
+              {s.officielle ? 'Source officielle marocaine' : 'Source non officielle, pour la position seulement'}
               {s.consulte_le ? `, consultée le ${enDate(s.consulte_le)}` : ', page pas encore consultée'}
             </p>
           </li>

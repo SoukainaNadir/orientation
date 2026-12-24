@@ -12,9 +12,14 @@
   "pour_qui": "Pour toi si tu aimes la biologie, les animaux ou la nature, et que le travail de terrain te plaît.",
   "lien_officiel": "https://iav.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 33.97619,
+      "lon": -6.86601
+    },
     "annee": null,
-    "sources": []
+    "sources": [
+      "osm"
+    ]
   },
   "acces": {
     "mode": {
@@ -127,6 +132,13 @@
       "url": "https://www.iav.ac.ma/fr/concours-dacces-lapesa-2026-2027",
       "officielle": true,
       "consulte_le": null
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/1085659597",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
     }
   ],
   "image": null,
