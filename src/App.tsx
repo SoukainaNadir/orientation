@@ -1,7 +1,8 @@
-import { Compass, House, ListChecks, Star } from 'lucide-react';
-import { useEffect } from 'react';
+import { Compass, House, ListChecks, Map, Star } from 'lucide-react';
+import { lazy, Suspense, useEffect } from 'react';
 import { NavLink, Route, Routes, useLocation, useNavigationType } from 'react-router';
 import { Accueil } from './pages/Accueil.tsx';
+import { Comparateur } from './pages/Comparateur.tsx';
 import { Checklist } from './pages/Checklist.tsx';
 import { FicheConcours } from './pages/FicheConcours.tsx';
 import { FicheDomaine } from './pages/FicheDomaine.tsx';
@@ -14,9 +15,12 @@ import { MaListe } from './pages/MaListe.tsx';
 import { Reglages } from './pages/Reglages.tsx';
 import { useErreurSauvegarde } from './suivi/suivi.ts';
 
+const Carte = lazy(() => import('./pages/Carte.tsx'));
+
 const onglets = [
   { vers: '/', nom: 'Accueil', Icone: House },
   { vers: '/explorer', nom: 'Explorer', Icone: Compass },
+  { vers: '/carte', nom: 'Carte', Icone: Map },
   { vers: '/ma-liste', nom: 'Ma liste', Icone: Star },
   { vers: '/checklist', nom: 'Checklist', Icone: ListChecks },
 ];
@@ -50,6 +54,8 @@ export function App() {
           <Route path="/ecoles" element={<ListeEcoles />} />
           <Route path="/ecoles/:id" element={<FicheEcole />} />
           <Route path="/concours/:id" element={<FicheConcours />} />
+          <Route path="/carte" element={<Suspense fallback={<p className="p-5 text-doux">Chargement</p>}><Carte /></Suspense>} />
+          <Route path="/comparateur" element={<Comparateur />} />
           <Route path="/ma-liste" element={<MaListe />} />
           <Route path="/checklist" element={<Checklist />} />
           <Route path="/reglages" element={<Reglages />} />

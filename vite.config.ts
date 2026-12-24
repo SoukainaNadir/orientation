@@ -27,7 +27,18 @@ export default defineConfig({
           { src: 'icones/icone-masque-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
-      workbox: { globPatterns: ['**/*.{js,css,html,svg,png,jpg,webp,woff2}'] },
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,svg,png,jpg,webp,woff2}'],
+        // Le moteur de carte (1,5 Mo) ne sert qu'avec une connexion : il n'est pas téléchargé à l'installation.
+        globIgnores: ['**/maplibre-*', '**/MoteurCarte-*'],
+        runtimeCaching: [
+          {
+            urlPattern: ({ sameOrigin, url }) => sameOrigin && /\/assets\/(maplibre|MoteurCarte)-/.test(url.pathname),
+            handler: 'CacheFirst',
+            options: { cacheName: 'moteur-carte', expiration: { maxEntries: 8 } },
+          },
+        ],
+      },
     }),
   ],
 });

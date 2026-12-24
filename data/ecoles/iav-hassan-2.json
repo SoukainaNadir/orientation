@@ -12,9 +12,14 @@
   "pour_qui": "Pour toi si tu aimes la biologie, les animaux ou la nature, et que le travail de terrain te plaît.",
   "lien_officiel": "https://iav.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 33.97619,
+      "lon": -6.86601
+    },
     "annee": null,
-    "sources": []
+    "sources": [
+      "osm"
+    ]
   },
   "acces": {
     "mode": {
@@ -132,6 +137,13 @@
       "id": "avis-copie",
       "titre": "Copie de l'avis APESA 2026 sur un site d'orientation (PDF)",
       "url": "https://tawjih.info/2026/apesa.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/1085659597",
       "officielle": false,
       "consulte_le": "2026-12-24"
     }

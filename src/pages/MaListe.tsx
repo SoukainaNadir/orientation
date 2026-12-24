@@ -27,6 +27,11 @@ export function MaListe() {
   return (
     <>
       <Titre sous="Tout reste sur ce téléphone.">Ma liste</Titre>
+      {liste.length > 1 && (
+        <Link to="/comparateur?liste=oui" className="mx-5 mb-5 inline-flex min-h-12 items-center rounded-full bg-majorelle px-6 font-semibold text-white">
+          Comparer ces écoles
+        </Link>
+      )}
       {STATUTS.map((statut) => {
         const groupe = liste.filter((l) => l.statut === statut);
         if (groupe.length === 0) return null;

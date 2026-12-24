@@ -62,6 +62,7 @@ export function Explorer() {
             <Pile>
               <LigneFiche vers="/metiers" titre="Tous les métiers" sous={`${catalogue.metiers.length} fiches`} />
               <LigneFiche vers="/metiers?moins-connus" titre="Métiers moins connus" sous="Pour élargir tes idées" />
+              <LigneFiche vers="/comparateur" titre="Comparer les écoles" sous="Un tableau à filtrer et à trier" />
               <LigneFiche vers="/ecoles" titre="Toutes les écoles" sous={`${catalogue.ecoles.length} fiches`} />
             </Pile>
           </Section>

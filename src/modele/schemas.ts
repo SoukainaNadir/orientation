@@ -66,7 +66,10 @@ function controler<T extends z.ZodType<Verifiable>>(schema: T) {
         const { valeur, sources } = noeud as { valeur: unknown; sources: string[] };
         const citees = sources.map((id) => parId.get(id));
         sources.forEach((id, i) => citees[i] || erreur(`source inconnue : ${id}`));
-        if (valeur !== null && !citees.some((s) => s?.officielle && s.consulte_le))
+        // Les coordonnées viennent souvent d'OpenStreetMap : une source consultée suffit.
+        const position = valeur !== null && typeof valeur === 'object' && 'lat' in valeur;
+        if (position && !citees.some((s) => s?.consulte_le)) erreur('coordonnées sans source consultée');
+        if (valeur !== null && !position && !citees.some((s) => s?.officielle && s.consulte_le))
           erreur(`« ${String(valeur)} » ne repose sur aucune source officielle consultée`);
         return;
       }

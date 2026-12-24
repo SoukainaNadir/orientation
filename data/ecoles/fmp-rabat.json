@@ -12,9 +12,14 @@
   "pour_qui": "Pour toi si tu aimes la biologie, le contact humain et que des études longues ne te font pas peur.",
   "lien_officiel": "https://fmp.um5.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 33.98423,
+      "lon": -6.85704
+    },
     "annee": null,
-    "sources": []
+    "sources": [
+      "osm"
+    ]
   },
   "acces": {
     "mode": {
@@ -113,6 +118,13 @@
       "url": "https://fmp.um5.ac.ma/node/annoncecoucours20262026",
       "officielle": true,
       "consulte_le": null
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/152610309",
+      "officielle": false,
+      "consulte_le": "2026-12-24"
     }
   ],
   "image": null,

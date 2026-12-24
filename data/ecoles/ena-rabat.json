@@ -12,9 +12,14 @@
   "pour_qui": "Pour toi si tu aimes dessiner, observer les lieux et imaginer des espaces, avec une base scientifique.",
   "lien_officiel": "https://www.enarabat.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 33.98691,
+      "lon": -6.86154
+    },
     "annee": null,
-    "sources": []
+    "sources": [
+      "osm"
+    ]
   },
   "acces": {
     "mode": {
@@ -103,6 +108,13 @@
       "titre": "AMCI : répertoire des établissements 2025-2026",
       "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
       "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/node/13517101215",
+      "officielle": false,
       "consulte_le": "2026-12-24"
     }
   ],

@@ -1,6 +1,6 @@
 import { ExternalLink } from 'lucide-react';
 import { useParams } from 'react-router';
-import { AVerifier, Bandeau, Bientot, Donnee, Donnees, enDate, LigneEcole, Pile, Section, Sources } from '../composants/base.tsx';
+import { AVerifier, DatesIndicatives, Bandeau, Bientot, Donnee, Donnees, enDate, LigneEcole, Pile, Section, Sources } from '../composants/base.tsx';
 import { aujourdhui, concours, domaines, ecoles, trouver } from '../modele/catalogue.ts';
 import type { Concours } from '../modele/schemas.ts';
 import { Introuvable } from './Introuvable.tsx';
@@ -41,7 +41,7 @@ export function FicheConcours() {
         {fiche.sessions.map((s) => (
           <div key={s.annee} className="mb-3 rounded-2xl bg-white px-4 py-3">
             <h3 className="font-semibold">Session {s.annee}</h3>
-            {estPassee(s.etapes) && <p className="text-sm text-doux">Cette session est passée. Ses dates servent de repère : celles de la prochaine seront différentes.</p>}
+            {estPassee(s.etapes) && <DatesIndicatives annee={s.annee} />}
             <dl className="mt-1">
               {s.etapes.map((e) => (
                 <div key={e.type} className="flex flex-wrap justify-between gap-x-4 border-t border-trait py-2.5">

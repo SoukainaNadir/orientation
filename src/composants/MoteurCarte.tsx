@@ -1,0 +1,136 @@
+import { AttributionControl, GeoJSONSource, LngLatBounds, Map as Carte, NavigationControl, setWorkerUrl } from 'maplibre-gl';
+import adresseWorker from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
+import 'maplibre-gl/dist/maplibre-gl.css';
+import { useEffect, useRef } from 'react';
+import { types } from '../modele/catalogue.ts';
+import { STYLE_CARTE } from '../modele/reglages.ts';
+import type { Ecole } from '../modele/schemas.ts';
+
+setWorkerUrl(new URL(adresseWorker, import.meta.url).href);
+
+type Props = { ecoles: Ecole[]; choisie: string | null; choisir: (id: string | null) => void; enPanne: () => void };
+
+const enGeoJSON = (ecoles: Ecole[]) => ({
+  type: 'FeatureCollection' as const,
+  features: ecoles.flatMap((e) => {
+    const c = e.coordonnees.valeur;
+    if (!c) return [];
+    return [{
+      type: 'Feature' as const,
+      geometry: { type: 'Point' as const, coordinates: [c.lon, c.lat] },
+      properties: { id: e.id, nom: e.sigle ?? e.nom, couleur: types.get(e.type)?.couleur ?? '#3338a8' },
+    }];
+  }),
+});
+
+function cadrer(carte: Carte, ecoles: Ecole[]) {
+  const points = ecoles.flatMap((e) => e.coordonnees.valeur ?? []);
+  if (points.length === 0) return;
+  const bornes = new LngLatBounds();
+  points.forEach((c) => bornes.extend([c.lon, c.lat]));
+  carte.fitBounds(bornes, { padding: 56, maxZoom: 13, duration: 500 });
+}
+
+export default function MoteurCarte({ ecoles, choisie, choisir, enPanne }: Props) {
+  const cadre = useRef<HTMLDivElement>(null);
+  const carteRef = useRef<Carte | null>(null);
+  const actuel = useRef({ ecoles, choisie, choisir, enPanne });
+  actuel.current = { ecoles, choisie, choisir, enPanne };
+
+  useEffect(() => {
+    let carte: Carte;
+    try {
+      carte = new Carte({
+        container: cadre.current!,
+        style: STYLE_CARTE,
+        center: [-7, 32.5],
+        zoom: 4.8,
+        attributionControl: false,
+        dragRotate: false,
+        pitchWithRotate: false,
+      });
+    } catch {
+      // WebGL indisponible sur ce téléphone.
+      actuel.current.enPanne();
+      return;
+    }
+    carteRef.current = carte;
+    carte.touchZoomRotate.disableRotation();
+    carte.addControl(new AttributionControl({ compact: false }));
+    carte.addControl(new NavigationControl({ showCompass: false }), 'top-right');
+
+    let pret = false;
+    carte.on('error', () => {
+      if (!pret) actuel.current.enPanne();
+    });
+    carte.on('load', () => {
+      pret = true;
+      // Noms de lieux en français quand OpenStreetMap les connaît.
+      for (const couche of carte.getStyle().layers) {
+        if (couche.type === 'symbol' && JSON.stringify(couche.layout?.['text-field'] ?? '').includes('name'))
+          carte.setLayoutProperty(couche.id, 'text-field', ['coalesce', ['get', 'name:fr'], ['get', 'name:latin'], ['get', 'name']]);
+      }
+      carte.addSource('ecoles', { type: 'geojson', data: enGeoJSON(actuel.current.ecoles), cluster: true, clusterRadius: 42, clusterMaxZoom: 13 });
+      carte.addLayer({
+        id: 'groupes', type: 'circle', source: 'ecoles', filter: ['has', 'point_count'],
+        paint: { 'circle-color': '#1d2145', 'circle-radius': 20, 'circle-stroke-width': 3, 'circle-stroke-color': '#ffffff' },
+      });
+      carte.addLayer({
+        id: 'groupes-nombre', type: 'symbol', source: 'ecoles', filter: ['has', 'point_count'],
+        layout: { 'text-field': ['get', 'point_count_abbreviated'], 'text-font': ['Noto Sans Bold'], 'text-size': 15, 'text-allow-overlap': true },
+        paint: { 'text-color': '#ffffff' },
+      });
+      carte.addLayer({
+        id: 'ecoles', type: 'circle', source: 'ecoles', filter: ['!', ['has', 'point_count']],
+        paint: { 'circle-color': ['get', 'couleur'], 'circle-radius': 11, 'circle-stroke-width': 3, 'circle-stroke-color': '#ffffff' },
+      });
+      carte.addLayer({
+        id: 'ecole-choisie', type: 'circle', source: 'ecoles', filter: ['==', ['get', 'id'], actuel.current.choisie ?? ''],
+        paint: { 'circle-color': ['get', 'couleur'], 'circle-radius': 15, 'circle-stroke-width': 4, 'circle-stroke-color': '#f4b942' },
+      });
+      carte.addLayer({
+        id: 'ecoles-noms', type: 'symbol', source: 'ecoles', filter: ['!', ['has', 'point_count']],
+        layout: { 'text-field': ['get', 'nom'], 'text-font': ['Noto Sans Bold'], 'text-size': 13, 'text-offset': [0, 1.3], 'text-anchor': 'top' },
+        paint: { 'text-color': '#1d2145', 'text-halo-color': '#ffffff', 'text-halo-width': 2 },
+      });
+      const depart = actuel.current.ecoles.find((e) => e.id === actuel.current.choisie)?.coordonnees.valeur;
+      if (depart) carte.jumpTo({ center: [depart.lon, depart.lat], zoom: 14.5 });
+      else cadrer(carte, actuel.current.ecoles);
+      cadre.current?.setAttribute('data-prete', '');
+    });
+
+    carte.on('click', async (e) => {
+      // Zone élargie : un doigt est moins précis qu'une souris.
+      const { x, y } = e.point;
+      const touche = carte.getLayer('ecoles')
+        ? carte.queryRenderedFeatures([[x - 12, y - 12], [x + 12, y + 12]], { layers: ['groupes', 'ecoles'] })[0]
+        : undefined;
+      if (!touche) return actuel.current.choisir(null);
+      if (touche.layer.id === 'ecoles') return actuel.current.choisir(String(touche.properties.id));
+      const zoom = await carte.getSource<GeoJSONSource>('ecoles')!.getClusterExpansionZoom(touche.properties.cluster_id);
+      const centre = (touche.geometry as { coordinates: [number, number] }).coordinates;
+      carte.easeTo({ center: centre, zoom: zoom + 0.3 });
+    });
+
+    return () => {
+      carteRef.current = null;
+      carte.remove();
+    };
+  }, []);
+
+  const cle = ecoles.map((e) => e.id).join();
+  useEffect(() => {
+    const carte = carteRef.current;
+    const source = carte?.getSource<GeoJSONSource>('ecoles');
+    if (!carte || !source) return;
+    source.setData(enGeoJSON(actuel.current.ecoles));
+    if (!actuel.current.choisie) cadrer(carte, actuel.current.ecoles);
+  }, [cle]);
+
+  useEffect(() => {
+    const carte = carteRef.current;
+    if (carte?.getLayer('ecole-choisie')) carte.setFilter('ecole-choisie', ['==', ['get', 'id'], choisie ?? '']);
+  }, [choisie]);
+
+  return <div ref={cadre} className="size-full" />;
+}

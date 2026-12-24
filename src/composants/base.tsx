@@ -86,6 +86,12 @@ export const AVerifier = () => (
   <span className="inline-block rounded-md bg-safran-clair px-2 py-0.5 text-sm font-medium text-safran-fonce">À vérifier</span>
 );
 
+export const DatesIndicatives = ({ annee }: { annee: string }) => (
+  <p className="my-2 inline-block rounded-md bg-safran-clair px-2 py-0.5 text-sm font-medium text-safran-fonce">
+    Dates {annee}, à titre indicatif
+  </p>
+);
+
 export function Donnee<T>({ nom, info, afficher }: { nom: string; info: Info<T>; afficher?: (v: T) => ReactNode }) {
   return (
     <div className="border-b border-trait py-3 last:border-0">

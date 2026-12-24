@@ -1,5 +1,5 @@
-import { ExternalLink, Star } from 'lucide-react';
-import { useParams } from 'react-router';
+import { ExternalLink, MapPin, Star } from 'lucide-react';
+import { Link, useParams } from 'react-router';
 import { Bandeau, Bientot, Donnee, Donnees, LigneFiche, LigneMetier, Pile, Section, Sources } from '../composants/base.tsx';
 import { concoursDeLEcole, domaines, ecoles, metiersDeLEcole, types, villes } from '../modele/catalogue.ts';
 import { ajouterEcole, modifierEcole, retirerEcole, STATUTS, useSuivi, type Statut } from '../suivi/suivi.ts';
@@ -38,6 +38,11 @@ export function FicheEcole() {
       <p className="px-5 pt-5 text-doux">
         {ville?.nom} ({ville?.region}), établissement {ecole.secteur}
       </p>
+      {ecole.coordonnees.valeur && (
+        <Link to={`/carte?ecole=${ecole.id}`} className="mx-5 mt-1 inline-flex min-h-11 items-center gap-2 font-medium text-majorelle">
+          <MapPin aria-hidden className="size-5" /> Voir sur la carte
+        </Link>
+      )}
 
       {suivie && (
         <Section titre="Mon suivi">

@@ -46,7 +46,7 @@ Les seuils, frais, dates, durées et conditions s'écrivent ainsi :
 - `sources` : les `id` des sources de la fiche qui donnent cette valeur.
 - `note` : facultatif, une précision affichée sous la valeur.
 
-Une valeur est refusée si elle ne repose pas sur au moins une source officielle consultée. Une source a `"consulte_le": null` tant que sa page n'a pas été ouverte.
+Une valeur est refusée si elle ne repose pas sur au moins une source officielle consultée. Seules les coordonnées peuvent venir d'une source non officielle consultée, comme OpenStreetMap. Une source a `"consulte_le": null` tant que sa page n'a pas été ouverte.
 
 ### Où écrire les liens entre fiches
 
@@ -70,6 +70,14 @@ Chaque lien est écrit une seule fois. L'application calcule le sens inverse.
    ```
 
 3. Si une donnée sourcée change plus tard, remettre `"à vérifier"` et `null`.
+
+### Dates des concours
+
+Chaque session porte son `annee`. Dès que toutes ses dates sont passées, l'application affiche « Dates 2026, à titre indicatif ». Pour la session suivante, ajouter une entrée dans `sessions` sans effacer l'ancienne.
+
+## Carte
+
+Le fond de carte vient d'[OpenFreeMap](https://openfreemap.org), avec les données d'OpenStreetMap. Son adresse est dans `src/modele/reglages.ts`. Sans connexion, la liste filtrée des écoles remplace la carte.
 
 ## Images
 
