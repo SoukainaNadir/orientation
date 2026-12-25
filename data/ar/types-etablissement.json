@@ -1,0 +1,74 @@
+{
+  "ensa": {
+    "nom": "ENSA",
+    "nom_complet": "المدرسة الوطنية للعلوم التطبيقية"
+  },
+  "fmp": {
+    "nom": "FMP",
+    "nom_complet": "كلية الطب والصيدلة"
+  },
+  "encg": {
+    "nom": "ENCG",
+    "nom_complet": "المدرسة الوطنية للتجارة والتسيير"
+  },
+  "ena": {
+    "nom": "ENA",
+    "nom_complet": "المدرسة الوطنية للهندسة المعمارية"
+  },
+  "institut-specialise": {
+    "nom": "معهد",
+    "nom_complet": "معهد متخصص"
+  },
+  "fsjes": {
+    "nom": "FSJES",
+    "nom_complet": "كلية العلوم القانونية والاقتصادية والاجتماعية"
+  },
+  "esef": {
+    "nom": "ESEF",
+    "nom_complet": "المدرسة العليا للتربية والتكوين"
+  },
+  "ens": {
+    "nom": "ENS",
+    "nom_complet": "المدرسة العليا للأساتذة"
+  },
+  "est": {
+    "nom": "EST",
+    "nom_complet": "المدرسة العليا للتكنولوجيا"
+  },
+  "ensam": {
+    "nom": "ENSAM",
+    "nom_complet": "المدرسة الوطنية العليا للفنون والمهن"
+  },
+  "fst": {
+    "nom": "FST",
+    "nom_complet": "كلية العلوم والتقنيات"
+  },
+  "ecole-ingenieurs": {
+    "nom": "مدرسة مهندسين",
+    "nom_complet": "مدرسة أخرى للمهندسين"
+  },
+  "fmd": {
+    "nom": "FMD",
+    "nom_complet": "كلية طب الأسنان"
+  },
+  "ispits": {
+    "nom": "ISPITS",
+    "nom_complet": "المعهد العالي للمهن التمريضية وتقنيات الصحة"
+  },
+  "ecole-militaire": {
+    "nom": "مدرسة عسكرية",
+    "nom_complet": "مدرسة عسكرية"
+  },
+  "ecole-art": {
+    "nom": "مدرسة فنون",
+    "nom_complet": "مدرسة فنون"
+  },
+  "institut-tourisme": {
+    "nom": "السياحة",
+    "nom_complet": "معهد السياحة والفندقة"
+  },
+  "institut-sport": {
+    "nom": "الرياضة",
+    "nom_complet": "معهد الرياضة"
+  }
+}

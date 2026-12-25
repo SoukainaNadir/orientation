@@ -1,6 +1,7 @@
 {
   "id": "concours-ispits",
   "nom": "Concours d'accès aux ISPITS",
+  "en_gros": "C'est l'examen à passer pour entrer dans un ISPITS, l'école des soins infirmiers. On regarde d'abord tes notes du bac. Si elles suffisent, tu passes ensuite des épreuves.",
   "ecoles": [
     "ispits-rabat"
   ],

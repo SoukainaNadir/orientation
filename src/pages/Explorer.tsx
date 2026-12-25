@@ -2,6 +2,7 @@ import { Search } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router';
 import { Bientot, LigneEcole, LigneFiche, LigneMetier, Pile, Section, Titre } from '../composants/base.tsx';
 import { IconeDomaine } from '../composants/icones.tsx';
+import { compter, t } from '../langue/langue.ts';
 import { catalogue, rechercher } from '../modele/catalogue.ts';
 
 export function Explorer() {
@@ -12,34 +13,34 @@ export function Explorer() {
 
   return (
     <>
-      <Titre sous="Tous les domaines, par ordre alphabétique.">Explorer</Titre>
+      <Titre sous={t('Tous les domaines, par ordre alphabétique.')}>{t('Explorer')}</Titre>
       <div className="px-5 pb-3">
         <label className="flex items-center gap-3 rounded-full border border-trait bg-white px-4 focus-within:border-majorelle">
           <Search aria-hidden className="size-5 shrink-0 text-doux" />
-          <span className="sr-only">Rechercher</span>
+          <span className="sr-only">{t('Rechercher')}</span>
           <input
             type="search"
             value={requete}
             onChange={(e) => changer(e.target.value ? { q: e.target.value } : {}, { replace: true })}
-            placeholder="Un métier, une école, une ville"
+            placeholder={t('Un métier, une école, une ville')}
             className="h-12 w-full bg-transparent text-base outline-none placeholder:text-doux"
           />
         </label>
       </div>
 
       {vide && (
-        <div className="px-5 py-3"><Bientot>Rien pour « {requete} » pour le moment. Essaie un mot plus court.</Bientot></div>
+        <div className="px-5 py-3"><Bientot>{t('Rien pour « {requete} » pour le moment. Essaie un mot plus court.', { requete })}</Bientot></div>
       )}
       {resultats && resultats.domaines.length > 0 && (
-        <Section titre="Domaines">
+        <Section titre={t('Domaines')}>
           <Pile>{resultats.domaines.map((d) => <LigneFiche key={d.id} vers={`/domaines/${d.id}`} titre={d.nom} sous={d.resume} domaine={d} />)}</Pile>
         </Section>
       )}
       {resultats && resultats.metiers.length > 0 && (
-        <Section titre="Métiers"><Pile>{resultats.metiers.map((m) => <LigneMetier key={m.id} metier={m} />)}</Pile></Section>
+        <Section titre={t('Métiers')}><Pile>{resultats.metiers.map((m) => <LigneMetier key={m.id} metier={m} />)}</Pile></Section>
       )}
       {resultats && resultats.ecoles.length > 0 && (
-        <Section titre="Écoles"><Pile>{resultats.ecoles.map((e) => <LigneEcole key={e.id} ecole={e} />)}</Pile></Section>
+        <Section titre={t('Écoles')}><Pile>{resultats.ecoles.map((e) => <LigneEcole key={e.id} ecole={e} />)}</Pile></Section>
       )}
 
       {!resultats && (
@@ -58,12 +59,14 @@ export function Explorer() {
               </li>
             ))}
           </ul>
-          <Section titre="Autres entrées">
+          <Section titre={t('Autres entrées')}>
             <Pile>
-              <LigneFiche vers="/metiers" titre="Tous les métiers" sous={`${catalogue.metiers.length} fiches`} />
-              <LigneFiche vers="/metiers?moins-connus" titre="Métiers moins connus" sous="Pour élargir tes idées" />
-              <LigneFiche vers="/comparateur" titre="Comparer les écoles" sous="Un tableau à filtrer et à trier" />
-              <LigneFiche vers="/ecoles" titre="Toutes les écoles" sous={`${catalogue.ecoles.length} fiches`} />
+              <LigneFiche vers="/apres-le-bac" titre={t('Comment ça marche après le bac au Maroc')} sous={t("Les grandes voies et les étapes pour s'inscrire")} />
+              <LigneFiche vers="/glossaire" titre={t('Glossaire')} sous={t('Les mots des études, expliqués simplement')} />
+              <LigneFiche vers="/metiers" titre={t('Tous les métiers')} sous={compter(catalogue.metiers.length, 'fiche')} />
+              <LigneFiche vers="/metiers?moins-connus" titre={t('Métiers moins connus')} sous={t('Pour élargir tes idées')} />
+              <LigneFiche vers="/comparateur" titre={t('Comparer les écoles')} sous={t('Un tableau à filtrer et à trier')} />
+              <LigneFiche vers="/ecoles" titre={t('Toutes les écoles')} sous={compter(catalogue.ecoles.length, 'fiche')} />
             </Pile>
           </Section>
         </>

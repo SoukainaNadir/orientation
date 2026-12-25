@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router';
 import { AVerifier, Bientot, DatesIndicatives, OngletsAgenda, Pile, Section, Titre } from '../composants/base.tsx';
+import { majuscule, t, virgule } from '../langue/langue.ts';
 import { catalogue, ecoles, trouver } from '../modele/catalogue.ts';
 import { estDatee, estPassee, periode, type Etape } from '../modele/etapes.ts';
 import type { Concours } from '../modele/schemas.ts';
@@ -10,7 +11,7 @@ type Session = { concours: Concours; annee: string; etapes: Etape[] };
 
 const premiere = (s: Session) => s.etapes.flatMap((e) => e.debut.valeur ?? e.fin.valeur ?? []).sort()[0] ?? '';
 const parDate = (a: Session, b: Session) => premiere(a).localeCompare(premiere(b));
-const nomsEcoles = (c: Concours) => trouver(ecoles, c.ecoles).map((e) => e.sigle ?? e.nom).join(', ');
+const nomsEcoles = (c: Concours) => trouver(ecoles, c.ecoles).map((e) => e.sigle ?? e.nom).join(virgule);
 
 export function Agenda() {
   const suivi = useSuivi();
@@ -23,28 +24,28 @@ export function Agenda() {
 
   return (
     <>
-      <Titre sous="Les dates viennent des avis officiels. Vérifie toujours sur le site de l'école.">Agenda</Titre>
+      <Titre sous={t("Les dates viennent des avis officiels. Vérifie toujours sur le site de l'école.")}>{t('Agenda')}</Titre>
       <OngletsAgenda />
       <label className="mx-5 flex min-h-12 items-center gap-3">
         <input type="checkbox" checked={maListe} onChange={(e) => setMaListe(e.target.checked)} className="size-6 accent-majorelle" />
-        Seulement les écoles de ma liste
+        {t('Seulement les écoles de ma liste')}
       </label>
 
       {visibles.length === 0 ? (
-        <div className="px-5 py-4"><Bientot>Aucun concours pour les écoles de ta liste.</Bientot></div>
+        <div className="px-5 py-4"><Bientot>{t('Aucun concours pour les écoles de ta liste.')}</Bientot></div>
       ) : (
-        <Section titre="À venir">
-          {aVenir.length ? <Pile>{aVenir.map(carte)}</Pile> : <Bientot>Aucune date officielle à venir pour le moment. Elles apparaîtront ici dès leur publication.</Bientot>}
+        <Section titre={t('À venir')}>
+          {aVenir.length ? <Pile>{aVenir.map(carte)}</Pile> : <Bientot>{t('Aucune date officielle à venir pour le moment. Elles apparaîtront ici dès leur publication.')}</Bientot>}
         </Section>
       )}
       {passees.length > 0 && (
-        <Section titre="Dates passées">
-          <p className="mb-3 text-doux">Elles donnent une idée de la période. Les prochaines peuvent changer.</p>
+        <Section titre={t('Dates passées')}>
+          <p className="mb-3 text-doux">{t('Elles donnent une idée de la période. Les prochaines peuvent changer.')}</p>
           <Pile>{passees.map(carte)}</Pile>
         </Section>
       )}
       {sansDate.length > 0 && (
-        <Section titre="Sans date officielle">
+        <Section titre={t('Sans date officielle')}>
           <Pile>
             {sansDate.map((c) => (
               <Link key={c.id} to={`/concours/${c.id}`} className="flex items-center justify-between gap-3 rounded-2xl bg-white p-4">
@@ -70,7 +71,7 @@ const carte = (s: Session) => (
     <dl className="mt-1">
       {s.etapes.map((e) => (
         <div key={e.type} className="flex flex-wrap justify-between gap-x-4 border-t border-trait py-2">
-          <dt className="text-doux first-letter:uppercase">{e.type}</dt>
+          <dt className="text-doux">{majuscule(t(e.type))}</dt>
           <dd className="font-medium">{periode(e) ?? <AVerifier />}</dd>
         </div>
       ))}

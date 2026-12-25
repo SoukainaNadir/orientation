@@ -1014,12 +1014,14 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Infirmier
 
 - [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - annees etudes : 3, 3
   - quotidien : Évaluer l'état du patient et poser un diagnostic infirmier, Préparer et suivre un projet de soins, Accompagner le patient dans ses soins de tous les jours, Expliquer les bons gestes et encadrer les stagiaires
   - bon a savoir : Il existe plusieurs options : soins généraux, anesthésie-réanimation, santé mentale, urgences et soins intensifs, santé communautaire, néonatologie.
   - etudes : Licence en sciences infirmières dans un ISPITS, en 3 ans.
 - [ ] [Avant-projet de loi 43-13 sur les professions infirmières (Secrétariat général du gouvernement, PDF)](https://www.sgg.gov.ma/portals/0/AvantProjet/54/Avp_loi_43.13_Fr.pdf)
   - debouches : Secteur public (services de l'État, collectivités, établissements publics) ou privé, à son compte ou comme salarié.
 - [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - annees etudes : 3, 3
   - etudes : Licence en sciences infirmières dans un ISPITS, en 3 ans.
 
 ### Ingénieur agronome
@@ -1432,6 +1434,141 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - matieres utiles : Français
   - debouches : Agences de voyages, voyagistes, villages de vacances, tourisme d'affaires, hôtels et restaurants.
   - idee recue : On peut évoluer vers le marketing, la finance ou les ressources humaines.
+
+## Après le bac
+
+### Comment ça marche après le bac au Maroc
+
+- [ ] [Université Moulay Ismaïl : rapport sur l'éducation de qualité (accès ouvert et accès régulé, DUT)](https://iro.umi.ac.ma/wp-content/uploads/2021/10/ODD-4-A1-Rapport-QualitA%C2%A9-Education-UMI.pdf)
+  - voies / acces : Ouvert à toutes les personnes qui ont le bac, dans la limite des places.
+  - voies / acces : Sélection sur dossier, sur concours, ou les deux. Pour les ENSA et les FST, la candidature se fait sur la plateforme nationale CursusSup.
+  - voies / acces : Accès régulé : l'EST choisit parmi les candidatures.
+  - voies / duree : 2 ans.
+  - diplomes / annees : 2, 2
+  - etapes / texte : Si tu es dans la liste, tu passes les épreuves : un écrit, et parfois un oral. Certaines écoles s'arrêtent au dossier, sans concours.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - voies / duree : 3 ans pour la licence, en six semestres.
+  - voies / ensuite : Un master en deux ans, puis un doctorat.
+  - diplomes / annees : 3, 3
+  - diplomes / annees : 5, 5
+  - diplomes / annees : 8, 8
+- [ ] [ENSA Kénitra : accès à l'école](https://ensa.uit.ac.ma/ensa-access/)
+  - voies / acces : Sélection sur dossier, sur concours, ou les deux. Pour les ENSA et les FST, la candidature se fait sur la plateforme nationale CursusSup.
+  - etapes / texte : Pour les ENSA et les FST, tout se passe sur le site CursusSup, pendant quelques semaines seulement. D'autres écoles ont leur propre site. Exemple : les FST en 2026, du 31 juillet au 23 août.
+- [ ] [FST Tanger : accès à la première année de licence 2026-2027](https://fstt.uae.ac.ma/concours-dacces-a-la-1%CA%B3%E1%B5%89-annee-licence-en-sciences-et-techniques-lst-annee-universitaire-2026-2027/)
+  - voies / acces : Sélection sur dossier, sur concours, ou les deux. Pour les ENSA et les FST, la candidature se fait sur la plateforme nationale CursusSup.
+  - etapes / texte : Pour les ENSA et les FST, tout se passe sur le site CursusSup, pendant quelques semaines seulement. D'autres écoles ont leur propre site. Exemple : les FST en 2026, du 31 juillet au 23 août.
+- [ ] [ENSA Marrakech : présentation de l'établissement](https://ensa-marrakech.uca.ma/en/school/presentation-of-the-institution/)
+  - voies / duree : 5 ans pour un diplôme d'ingénieur ou de l'ENCG, 7 ans pour la médecine.
+  - voies / ensuite : Un métier dès le diplôme, ou la suite des études. Chaque fiche d'école le précise.
+  - diplomes / annees : 5, 5
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - voies / duree : 5 ans pour un diplôme d'ingénieur ou de l'ENCG, 7 ans pour la médecine.
+  - voies / duree : 2 ans.
+  - voies / duree : 3 ans pour une licence en soins infirmiers, 6 ans pour l'architecture.
+  - diplomes / annees : 2, 2
+  - diplomes / annees : 5, 5
+  - diplomes / annees : 6, 6
+  - diplomes / annees : 6, 6
+  - diplomes / annees : 7, 7
+- [ ] [FMP Rabat : formation au diplôme de docteur en médecine (PDF)](https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf)
+  - voies / duree : 5 ans pour un diplôme d'ingénieur ou de l'ENCG, 7 ans pour la médecine.
+  - diplomes / annees : 7, 7
+- [ ] [Classes préparatoires : accès aux CPGE publiques](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - voies / acces : Sur dossier. Bac marocain de l'année avec au moins la mention Assez bien, et 21 ans au maximum au 31 décembre.
+  - etapes / texte : Avant tout, vérifie que ton bac est accepté, et s'il y a un âge maximum. Exemple : 21 ans pour les classes préparatoires.
+- [ ] [Classes préparatoires : rapport de rentrée 2025-2026 (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - voies / duree : 2 ans.
+  - voies / ensuite : Une école d'ingénieurs avec le Concours national commun, ou une école de commerce avec un autre concours.
+- [ ] [OFPPT : guide 2023, conditions d'accès (PDF)](https://www.ofppt.ma/sites/default/files/publications/EXE-Guides%20CS-A4%202023.pdf)
+  - voies / acces : Bac ou équivalent, et 30 ans au maximum au 1er septembre, pour le niveau technicien spécialisé à l'OFPPT.
+- [ ] [ISTAHT Tanger : tourisme d'affaires et événementiel, technicien spécialisé](https://istahttanger.ma/tourisme-daffaires-et-evenementiel/)
+  - voies / duree : 2 ans, par exemple à l'ISTAHT de Tanger.
+  - diplomes / annees : 2, 2
+- [ ] [ENA Rabat : modalités d'accès](https://www.enarabat.ac.ma/modalite-dacces-modalite-dacces/)
+  - voies / acces : Souvent un concours, propre à l'école ou commun à plusieurs. Par exemple pour l'architecture, les ISPITS et l'ISCAE.
+- [ ] [Maroc.ma : communiqué du ministère de la Santé sur le concours des ISPITS (2025)](https://www.maroc.ma/fr/actualites/concours-dacces-aux-ispits-le-ministere-de-la-sante-affirme-son-engagement-pour-lequite-et)
+  - voies / acces : Souvent un concours, propre à l'école ou commun à plusieurs. Par exemple pour l'architecture, les ISPITS et l'ISCAE.
+  - etapes / texte : Plusieurs écoles calculent une note avec ton bac : souvent 75 % pour l'examen national et 25 % pour l'examen régional. Il faut dépasser le seuil pour passer à la suite.
+- [ ] [Groupe ISCAE : licence fondamentale en gestion](https://www.groupeiscae.ma/formations-academiqueslicence-fondamentale-en-gestion/)
+  - voies / acces : Souvent un concours, propre à l'école ou commun à plusieurs. Par exemple pour l'architecture, les ISPITS et l'ISCAE.
+- [ ] [Agence MAP : le cycle d'élèves officiers de l'armée de terre](https://www.mapnews.ma/fr/dossier/%C3%A9l%C3%A8ves-officiers-femmes-de-l%E2%80%99arm%C3%A9e-de-terre%E2%80%A6la-fiert%C3%A9-d%E2%80%99int%C3%A9grer-une-institution)
+  - voies / acces : Un concours, avec des épreuves physiques, psychologiques et intellectuelles.
+  - voies / duree : 4 ans pour l'armée de terre.
+  - voies / ensuite : Officier dans l'armée.
+- [ ] [École supérieure de Kénitra (ENSC) : note de présélection 2025 (PDF)](https://ensc.uit.ac.ma/wp-content/uploads/2025/07/Note-de-preselection.pdf)
+  - etapes / texte : Plusieurs écoles calculent une note avec ton bac : souvent 75 % pour l'examen national et 25 % pour l'examen régional. Il faut dépasser le seuil pour passer à la suite.
+- [ ] [ENSA Marrakech : consignes du concours commun 2026-2027 (PDF)](https://ensa-marrakech.uca.ma/wp-content/uploads/2026/07/Consignes_2026_2027.pdf)
+  - etapes / texte : Si tu es dans la liste, tu passes les épreuves : un écrit, et parfois un oral. Certaines écoles s'arrêtent au dossier, sans concours.
+- [ ] [Ministère de l'Éducation nationale : présentation du BTS](https://e-bts.men.gov.ma/Fr/BTS/Pages/presentation.aspx) (page pas encore ouverte)
+- [ ] [Ministère de l'Éducation nationale : conditions d'accès au BTS](https://e-bts.men.gov.ma/Fr/Candidature/Pages/Conditions-dacces.aspx) (page pas encore ouverte)
+
+## Glossaire
+
+### Définitions
+
+- [ ] [Université Moulay Ismaïl : rapport sur l'éducation de qualité (accès ouvert et accès régulé, DUT)](https://iro.umi.ac.ma/wp-content/uploads/2021/10/ODD-4-A1-Rapport-QualitA%C2%A9-Education-UMI.pdf)
+  - termes / Accès ouvert : On peut s'inscrire dès qu'on a le bac, sans concours, dans la limite des places. C'est le cas de beaucoup de facultés : sciences, lettres, droit et économie.
+  - termes / Accès régulé : Il ne suffit pas d'avoir le bac : l'école choisit parmi les candidatures, sur dossier, sur concours, ou les deux. Exemples : ENSA, ENCG, FST, EST.
+  - termes / DUT : Diplôme universitaire de technologie. Deux ans après le bac, dans une EST, avec beaucoup de pratique.
+  - termes / ENS : École normale supérieure. Elle prépare aux métiers de l'enseignement. Elle choisit parmi les candidatures.
+  - termes / EST : École supérieure de technologie. On y prépare un DUT en deux ans. Rien à voir avec l'est, le point cardinal !
+  - termes / FSJES : Faculté des sciences juridiques, économiques et sociales : le droit, l'économie et la gestion à l'université.
+  - termes / FST : Faculté des sciences et techniques. Une faculté publique à accès régulé : deux ans de base commune, puis une spécialité.
+- [ ] [Ministère de l'Éducation nationale : présentation du BTS](https://e-bts.men.gov.ma/Fr/BTS/Pages/presentation.aspx) (page pas encore ouverte)
+  - termes / BTS : Brevet de technicien supérieur. Un diplôme court et concret, préparé après le bac. La durée et les conditions sont à vérifier sur le site du ministère.
+- [ ] [Classes préparatoires : rapport de rentrée 2025-2026 (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - termes / Concours national commun (CNC) : Le concours passé après les classes préparatoires pour entrer dans une grande école d'ingénieurs au Maroc.
+  - termes / CPGE (classes préparatoires) : Classes préparatoires aux grandes écoles. Deux années de cours intenses après le bac, pour préparer les concours des écoles d'ingénieurs ou de commerce.
+- [ ] [FST Tanger : accès à la première année de licence 2026-2027](https://fstt.uae.ac.ma/concours-dacces-a-la-1%CA%B3%E1%B5%89-annee-licence-en-sciences-et-techniques-lst-annee-universitaire-2026-2027/)
+  - termes / CursusSup : Le site du ministère où l'on dépose sa candidature pour des écoles publiques à accès régulé, comme les ENSA ou les FST. Adresse : www.cursussup.gov.ma.
+- [ ] [ENSA Kénitra : accès à l'école](https://ensa.uit.ac.ma/ensa-access/)
+  - termes / CursusSup : Le site du ministère où l'on dépose sa candidature pour des écoles publiques à accès régulé, comme les ENSA ou les FST. Adresse : www.cursussup.gov.ma.
+- [ ] [ENSA Marrakech : présentation de l'établissement](https://ensa-marrakech.uca.ma/en/school/presentation-of-the-institution/)
+  - termes / Cycle préparatoire intégré : Les deux premières années d'une école d'ingénieurs qui recrute juste après le bac, comme l'ENSA. On prépare la suite sans changer d'école.
+  - termes / ENSA : École nationale des sciences appliquées. Une école publique d'ingénieurs, en cinq ans : deux années préparatoires, puis trois années d'ingénieur.
+  - termes / Diplôme d'ingénieur d'État : Le diplôme public d'ingénieur, obtenu cinq ans après le bac.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - termes / Doctorat : Le diplôme le plus élevé. Après un master, on fait de la recherche pendant au moins trois ans : cela fait au moins huit ans après le bac. En médecine et en pharmacie, le mot désigne le diplôme de fin d'études.
+  - termes / Licence : Le premier grand diplôme de l'université : trois ans après le bac, en six semestres.
+  - termes / Master : Deux ans d'études après la licence, donc cinq ans après le bac. On s'y spécialise.
+- [ ] [FMP Rabat : formation au diplôme de docteur en médecine (PDF)](https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf)
+  - termes / Doctorat : Le diplôme le plus élevé. Après un master, on fait de la recherche pendant au moins trois ans : cela fait au moins huit ans après le bac. En médecine et en pharmacie, le mot désigne le diplôme de fin d'études.
+  - termes / FMP : Faculté de médecine et de pharmacie. Sept ans d'études pour la médecine, six pour la pharmacie.
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - termes / DUT : Diplôme universitaire de technologie. Deux ans après le bac, dans une EST, avec beaucoup de pratique.
+  - termes / ENCG : École nationale de commerce et de gestion. Une école publique, sur concours, en cinq ans après le bac.
+  - termes / EST : École supérieure de technologie. On y prépare un DUT en deux ans. Rien à voir avec l'est, le point cardinal !
+  - termes / FMD : Faculté de médecine dentaire. Elle forme les dentistes, en six ans.
+  - termes / FMP : Faculté de médecine et de pharmacie. Sept ans d'études pour la médecine, six pour la pharmacie.
+- [ ] [ENA Rabat : modalités d'accès](https://www.enarabat.ac.ma/modalite-dacces-modalite-dacces/)
+  - termes / ENA : École nationale d'architecture : elle forme les architectes. Attention, l'École nationale d'agriculture de Meknès porte le même sigle.
+- [ ] [ENCG Tanger : diplôme de l'ENCG et accès](https://encgt.ma/diplome-de-lencg/)
+  - termes / ENCG : École nationale de commerce et de gestion. Une école publique, sur concours, en cinq ans après le bac.
+  - termes / TAFEM : Le concours pour entrer dans les ENCG après le bac.
+- [ ] [ENSAM Casablanca : présentation](https://ensam-casa.ma/presentation)
+  - termes / ENSAM : École nationale supérieure d'arts et métiers. Malgré son nom, c'est une école d'ingénieurs, tournée vers l'industrie.
+- [ ] [ESEF Agadir : licence d'éducation, physique et chimie](https://esef.uiz.ac.ma/en/education-license-secondary-teaching-physics-and-chemistry/)
+  - termes / ESEF : École supérieure de l'éducation et de la formation. On y prépare une licence d'éducation pour devenir enseignant ou enseignante.
+- [ ] [Maroc.ma : communiqué du ministère de la Santé sur le concours des ISPITS (2025)](https://www.maroc.ma/fr/actualites/concours-dacces-aux-ispits-le-ministere-de-la-sante-affirme-son-engagement-pour-lequite-et)
+  - termes / Examen régional : L'examen de la fin de la 1re année du bac. Sa note compte aussi dans la présélection de plusieurs écoles.
+  - termes / ISPITS : Institut supérieur des professions infirmières et techniques de santé. Un institut public qui forme les infirmiers et les techniciens de santé.
+  - termes / Présélection : Un premier tri, sur les notes du bac. Seules les personnes retenues passent ensuite le concours.
+- [ ] [École supérieure de Kénitra (ENSC) : note de présélection 2025 (PDF)](https://ensc.uit.ac.ma/wp-content/uploads/2025/07/Note-de-preselection.pdf)
+  - termes / Examen régional : L'examen de la fin de la 1re année du bac. Sa note compte aussi dans la présélection de plusieurs écoles.
+  - termes / Présélection : Un premier tri, sur les notes du bac. Seules les personnes retenues passent ensuite le concours.
+  - termes / Seuil : La note minimale pour passer la présélection. Il change chaque année, selon les notes des candidatures. Exemple : si le seuil est 14, il faut au moins 14.
+- [ ] [Université Cadi Ayyad : ce qu'il faut savoir sur le système LMD](https://www.uca.ma/fr/page/ce-quil-faut-savoir-sur-le-systeme-lmd)
+  - termes / Filière : L'ensemble des cours que l'on suit vers un diplôme. Exemple : la filière génie civil.
+  - termes / Module : Une matière à l'université. Chaque semestre en compte plusieurs, et il faut les valider pour avancer.
+  - termes / Semestre : La moitié d'une année d'études. À l'université, une année compte deux semestres.
+- [ ] [FST Fès : guide de l'étudiant 2025 (PDF)](https://fst-usmba.ac.ma/framework/uploads/2025/10/Guide-etudiant_FST_Fes_2025.pdf)
+  - termes / FST : Faculté des sciences et techniques. Une faculté publique à accès régulé : deux ans de base commune, puis une spécialité.
+- [ ] [ENSAM Casablanca : deux années préparatoires](https://ensam-casa.ma/filieres/details?id=47)
+  - termes / Diplôme d'ingénieur d'État : Le diplôme public d'ingénieur, obtenu cinq ans après le bac.
+- [ ] [OFPPT : guide 2023, conditions d'accès (PDF)](https://www.ofppt.ma/sites/default/files/publications/EXE-Guides%20CS-A4%202023.pdf)
+  - termes / OFPPT : L'Office de la formation professionnelle. Un organisme public qui forme à des métiers concrets, dans tout le pays.
+  - termes / Technicien spécialisé : Un diplôme de la formation professionnelle, ouvert après le bac, pour apprendre un métier précis.
 
 ## Checklist
 

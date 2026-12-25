@@ -13,9 +13,18 @@
   font-display: swap;
 }
 
+/* Lettres arabes : police chargée seulement quand un texte arabe s'affiche. */
+@font-face {
+  font-family: 'Readex Pro';
+  src: url('@fontsource-variable/readex-pro/files/readex-pro-arabic-wght-normal.woff2') format('woff2');
+  font-weight: 160 700;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
+
 @theme {
-  --font-sans: 'Figtree', system-ui, sans-serif;
-  --font-titre: 'Bricolage Grotesque', 'Figtree', system-ui, sans-serif;
+  --font-sans: 'Figtree', 'Readex Pro', system-ui, sans-serif;
+  --font-titre: 'Bricolage Grotesque', 'Readex Pro', 'Figtree', system-ui, sans-serif;
   --color-fond: #f6f7fc;
   --color-encre: #1d2145;
   --color-doux: #565b7d;
@@ -45,3 +54,13 @@
     outline-offset: 2px;
   }
 }
+
+/* Hors calque : passe avant les classes de Tailwind. */
+:lang(ar) {
+  /* Un espacement resserré casse la liaison des lettres arabes. */
+  letter-spacing: 0;
+}
+h1:lang(ar), h2:lang(ar), h3:lang(ar) { line-height: 1.45; }
+/* Chaque texte suit le sens de sa langue : une fiche encore en français reste lisible dans l'interface arabe. */
+[dir='rtl'] :is(p, li, dt, dd, h1, h2, h3, legend, th, td, option, figcaption, textarea) { unicode-bidi: plaintext; }
+[dir='rtl'] :is(a, button, label) span { unicode-bidi: plaintext; }

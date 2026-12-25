@@ -1,5 +1,8 @@
-import brut from '../genere/catalogue.json';
+import { enArabe } from '../langue/langue.ts';
 import type { Catalogue, Concours, Ecole } from './schemas.ts';
+
+// Seule la langue choisie est chargée ; les deux sont gardées hors ligne.
+const { default: brut } = enArabe ? await import('../genere/catalogue.ar.json') : await import('../genere/catalogue.json');
 
 // Déjà validé par scripts/construire-catalogue.ts.
 export const catalogue = brut as unknown as Catalogue;
@@ -23,7 +26,13 @@ export const concoursDeLEcole = (id: string) => catalogue.concours.filter((c) =>
 export const metiersDeLEcole = (e: Ecole) => trouver(metiers, [...new Set(e.formations.flatMap((f) => f.metiers))]);
 
 const normaliser = (texte: string) =>
-  texte.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+  texte
+    .normalize('NFD')
+    // Accents français, voyelles brèves et hamzas arabes.
+    .replace(/\p{M}/gu, '')
+    .replaceAll('ة', 'ه')
+    .replaceAll('ى', 'ي')
+    .toLowerCase();
 
 export function rechercher(requete: string) {
   const mots = normaliser(requete).split(/\s+/).filter(Boolean);
@@ -32,11 +41,11 @@ export function rechercher(requete: string) {
     return mots.every((m) => texte.includes(m));
   };
   return {
-    domaines: catalogue.domaines.filter((d) => correspond(d.nom, d.resume)),
-    metiers: catalogue.metiers.filter((m) => correspond(m.nom, m.resume)),
+    domaines: catalogue.domaines.filter((d) => correspond(d.nom, d.nom_fr, d.resume)),
+    metiers: catalogue.metiers.filter((m) => correspond(m.nom, m.nom_fr, m.resume)),
     ecoles: catalogue.ecoles.filter((e) => {
       const type = types.get(e.type);
-      return correspond(e.nom, e.sigle, villes.get(e.ville)?.nom, type?.nom, type?.nom_complet);
+      return correspond(e.nom, e.nom_fr, e.sigle, villes.get(e.ville)?.nom, type?.nom, type?.nom_complet);
     }),
   };
 }
@@ -46,7 +55,7 @@ export function aujourdhui(d = new Date()) {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
 
-export type Echeance = { concours: Concours; type: string; date: string; limite: boolean };
+export type Echeance = { concours: Concours; type: Concours['sessions'][number]['etapes'][number]['type']; date: string; limite: boolean };
 
 export function prochainesEcheances(jour = aujourdhui()): Echeance[] {
   return catalogue.concours

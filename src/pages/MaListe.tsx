@@ -1,5 +1,6 @@
 import { Link } from 'react-router';
 import { LigneEcole, Titre } from '../composants/base.tsx';
+import { t } from '../langue/langue.ts';
 import { ecoles } from '../modele/catalogue.ts';
 import { STATUTS, useSuivi } from '../suivi/suivi.ts';
 import { SuiviEcole } from './FicheEcole.tsx';
@@ -16,20 +17,20 @@ export function MaListe() {
   if (liste.length === 0)
     return (
       <>
-        <Titre>Ma liste</Titre>
+        <Titre>{t('Ma liste')}</Titre>
         <div className="px-5">
-          <p>Ajoute ici les écoles qui te plaisent, pour les retrouver et suivre tes candidatures.</p>
-          <Link to="/ecoles" className="mt-5 inline-flex min-h-12 items-center rounded-full bg-majorelle px-6 font-semibold text-white">Voir les écoles</Link>
+          <p>{t('Ajoute ici les écoles qui te plaisent, pour les retrouver et suivre tes candidatures.')}</p>
+          <Link to="/ecoles" className="mt-5 inline-flex min-h-12 items-center rounded-full bg-majorelle px-6 font-semibold text-white">{t('Voir les écoles')}</Link>
         </div>
       </>
     );
 
   return (
     <>
-      <Titre sous="Tout reste sur ce téléphone.">Ma liste</Titre>
+      <Titre sous={t('Tout reste sur ce téléphone.')}>{t('Ma liste')}</Titre>
       {liste.length > 1 && (
         <Link to="/comparateur?liste=oui" className="mx-5 mb-5 inline-flex min-h-12 items-center rounded-full bg-majorelle px-6 font-semibold text-white">
-          Comparer ces écoles
+          {t('Comparer ces écoles')}
         </Link>
       )}
       {STATUTS.map((statut) => {
@@ -37,14 +38,14 @@ export function MaListe() {
         if (groupe.length === 0) return null;
         return (
           <section key={statut} className="px-5 pb-5">
-            <h2 className="mb-2 text-lg font-semibold">{statut}</h2>
+            <h2 className="mb-2 text-lg font-semibold">{t(statut)}</h2>
             <div className="grid gap-3">
               {groupe.map(({ ecole, note }) => (
                 <div key={ecole.id} className="overflow-hidden rounded-2xl bg-white">
                   <LigneEcole ecole={ecole} />
                   <details className="border-t border-trait px-4 py-1">
                     <summary className="flex min-h-11 items-center text-sm font-medium text-majorelle">
-                      <span className="truncate">{note ? `Note : ${note}` : 'Statut et notes'}</span>
+                      <span className="truncate">{note ? t('Note : {note}', { note }) : t('Statut et notes')}</span>
                     </summary>
                     <div className="pt-1 pb-3"><SuiviEcole id={ecole.id} /></div>
                   </details>
