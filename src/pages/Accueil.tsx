@@ -9,6 +9,7 @@ export function Accueil() {
   const elements = catalogue.checklist.groupes.flatMap((g) => g.elements);
   const faits = elements.filter((e) => suivi.coches.includes(e.id)).length;
   const nbEcoles = Object.keys(suivi.ecoles).length;
+  const aRepondu = suivi.reponses.length > 0;
   const semaine = ficheDeLaSemaine();
   const echeances = prochainesEcheances().slice(0, 3);
 
@@ -30,6 +31,26 @@ export function Accueil() {
         </div>
       </header>
 
+      <Section titre="Questionnaire découverte">
+        <div className="rounded-2xl bg-white p-4">
+          <p className="font-semibold">Qu'est-ce qui pourrait te plaire ?</p>
+          <p className="mt-1 text-doux">
+            {aRepondu ? 'Tu peux changer tes réponses quand tu veux.' : 'Dix questions, moins de dix minutes, aucune mauvaise réponse.'}
+          </p>
+          <Link
+            to={aRepondu ? '/questionnaire/pistes' : '/questionnaire/1'}
+            className="mt-4 flex min-h-12 items-center justify-center rounded-full bg-majorelle px-6 font-semibold text-white"
+          >
+            {aRepondu ? 'Voir mes pistes' : 'Commencer le questionnaire'}
+          </Link>
+          {aRepondu && (
+            <Link to="/questionnaire/1" className="mt-1 flex min-h-11 items-center justify-center font-medium text-majorelle">
+              Revoir les questions
+            </Link>
+          )}
+        </div>
+      </Section>
+
       <Section titre="Où j'en suis">
         <Link to="/checklist" className="block rounded-2xl bg-white p-4">
           <span className="flex justify-between gap-3">
@@ -46,15 +67,6 @@ export function Accueil() {
         <Link to="/ma-liste" className="mt-2 flex justify-between gap-3 rounded-2xl bg-white p-4">
           <span className="font-semibold">Écoles dans ma liste</span>
           <span className="text-doux">{nbEcoles === 0 ? 'Aucune pour le moment' : nbEcoles}</span>
-        </Link>
-      </Section>
-
-      <Section titre="Questionnaire découverte">
-        <Link to="/questionnaire" className="block rounded-2xl bg-white p-4">
-          <span className="font-semibold">{suivi.reponses.length ? 'Revoir mes pistes' : 'Qu\'est-ce qui pourrait te plaire ?'}</span>
-          <span className="mt-1 block text-doux">
-            {suivi.reponses.length ? 'Tu peux changer tes réponses quand tu veux.' : 'Dix questions, moins de dix minutes, aucune mauvaise réponse.'}
-          </span>
         </Link>
       </Section>
 
