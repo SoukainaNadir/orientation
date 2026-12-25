@@ -48,7 +48,16 @@ const verification = {
   verifie_le: jour.nullable(),
 };
 
-const commun = { id: identifiant, nom: z.string().min(1), image: image.nullable(), ...verification };
+const commun = {
+  id: identifiant,
+  nom: z.string().min(1),
+  /** « En gros, c'est quoi ? » : 2 ou 3 phrases courtes. Absent tant que la fiche n'est pas réécrite. */
+  en_gros: z.string().min(1).max(450).optional(),
+  image: image.nullable(),
+  ...verification,
+};
+
+const annees = z.strictObject({ min: z.number().positive(), max: z.number().positive() }).refine((a) => a.min <= a.max, 'min dépasse max');
 
 type Verifiable = {
   sources: z.infer<typeof source>[];
@@ -103,6 +112,11 @@ export const metier = controler(
     domaines: z.array(identifiant).min(1),
     moins_connu: z.boolean(),
     resume: z.string(),
+    /** Nombre d'années après le bac. */
+    annees_etudes: info(annees).optional(),
+    // Ces deux rubriques sont des exemples rédigés, sans source : l'application l'indique toujours.
+    journee_type: z.array(z.strictObject({ moment: z.string().min(1), texte: z.string().min(1) })).min(3).optional(),
+    a_aimer: z.array(z.string().min(1)).min(2).optional(),
     quotidien: info(z.array(z.string()).min(1)),
     qualites: info(z.array(z.string()).min(1)),
     debouches: info(z.string()),
@@ -213,13 +227,55 @@ export const questionnaire = z.strictObject({
     .min(1),
 });
 
+export const glossaire = controler(
+  z.strictObject({
+    termes: z.array(
+      z.strictObject({
+        id: identifiant,
+        terme: z.string().min(1),
+        /** Écritures reconnues dans les textes. Un sigle est reconnu en majuscules seulement. */
+        formes: z.array(z.string().min(2)).min(1),
+        definition: z.string().min(1),
+        /** Vide pour un mot courant ; obligatoire dès que la définition donne une règle ou une durée. */
+        sources: z.array(identifiant),
+      }),
+    ),
+    ...verification,
+  }),
+);
+
+export const apresBac = controler(
+  z.strictObject({
+    intro: z.string().min(1),
+    voies: z.array(
+      z.strictObject({
+        id: identifiant,
+        titre: z.string().min(1),
+        en_gros: z.string().min(1),
+        acces: info(z.string()),
+        duree: info(z.string()),
+        ensuite: info(z.string()),
+        /** Types d'établissements à montrer sur la carte. */
+        types: z.array(identifiant),
+      }),
+    ),
+    diplomes: z.array(z.strictObject({ id: identifiant, nom: z.string().min(1), annees: info(annees) })),
+    etapes: z.array(z.strictObject({ id: identifiant, titre: z.string().min(1), texte: info(z.string()) })),
+    ...verification,
+  }),
+);
+
 export type Source = z.infer<typeof source>;
-export type Domaine = z.infer<typeof domaine>;
-export type Metier = z.infer<typeof metier>;
-export type Ecole = z.infer<typeof ecole>;
-export type Concours = z.infer<typeof concours>;
+/** Ajouté par la construction dans la version arabe. */
+export type Localise = { nom_fr?: string; traduction?: 'complete' | 'partielle' | 'absente' };
+export type Domaine = z.infer<typeof domaine> & Localise;
+export type Metier = z.infer<typeof metier> & Localise;
+export type Ecole = z.infer<typeof ecole> & Localise;
+export type Concours = z.infer<typeof concours> & Localise;
 export type Checklist = z.infer<typeof checklist>;
 export type Questionnaire = z.infer<typeof questionnaire>;
+export type Glossaire = z.infer<typeof glossaire>;
+export type ApresBac = z.infer<typeof apresBac>;
 export type Info<T> = { valeur: T | null; annee: string | null; sources: string[]; note?: string };
 
 export type Catalogue = {
@@ -231,4 +287,6 @@ export type Catalogue = {
   villes: z.infer<typeof ville>[];
   checklist: Checklist;
   questionnaire: Questionnaire;
+  glossaire: Glossaire;
+  apresBac: ApresBac;
 };

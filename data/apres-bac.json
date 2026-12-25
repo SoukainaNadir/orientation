@@ -1,0 +1,616 @@
+{
+  "intro": "Après le bac, il n'y a pas un seul chemin. Certaines études sont ouvertes à tout le monde, d'autres choisissent leurs élèves. Voici les grandes voies, puis les étapes pour s'inscrire.",
+  "voies": [
+    {
+      "id": "acces-ouvert",
+      "titre": "L'université à accès ouvert",
+      "en_gros": "La fac « classique ». Tu t'inscris avec ton bac, sans concours. On y étudie les sciences, les lettres, le droit ou l'économie.",
+      "acces": {
+        "valeur": "Ouvert à toutes les personnes qui ont le bac, dans la limite des places.",
+        "annee": null,
+        "sources": [
+          "umi"
+        ],
+        "note": "D'après l'Université Moulay Ismaïl. Certaines filières peuvent demander un bac précis."
+      },
+      "duree": {
+        "valeur": "3 ans pour la licence, en six semestres.",
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ]
+      },
+      "ensuite": {
+        "valeur": "Un master en deux ans, puis un doctorat.",
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ]
+      },
+      "types": [
+        "fsjes"
+      ]
+    },
+    {
+      "id": "acces-regule",
+      "titre": "Les écoles et facultés à accès régulé",
+      "en_gros": "Des établissements publics qui choisissent leurs élèves : ENSA, ENSAM et FST (sciences et ingénierie), ENCG (commerce), EST (études courtes), ENS (enseignement), médecine.",
+      "acces": {
+        "valeur": "Sélection sur dossier, sur concours, ou les deux. Pour les ENSA et les FST, la candidature se fait sur la plateforme nationale CursusSup.",
+        "annee": null,
+        "sources": [
+          "umi",
+          "ensa-kenitra",
+          "fst-tanger"
+        ]
+      },
+      "duree": {
+        "valeur": "5 ans pour un diplôme d'ingénieur ou de l'ENCG, 7 ans pour la médecine.",
+        "annee": null,
+        "sources": [
+          "ensa",
+          "amci",
+          "fmp"
+        ],
+        "note": "La durée change selon l'école : regarde sa fiche."
+      },
+      "ensuite": {
+        "valeur": "Un métier dès le diplôme, ou la suite des études. Chaque fiche d'école le précise.",
+        "annee": null,
+        "sources": [
+          "ensa"
+        ]
+      },
+      "types": [
+        "ensa",
+        "ensam",
+        "encg",
+        "fst",
+        "est",
+        "ens",
+        "fmp",
+        "fmd"
+      ]
+    },
+    {
+      "id": "cpge",
+      "titre": "Les classes préparatoires (CPGE)",
+      "en_gros": "Deux années de travail intense, dans un lycée, pour préparer les concours des grandes écoles d'ingénieurs ou de commerce.",
+      "acces": {
+        "valeur": "Sur dossier. Bac marocain de l'année avec au moins la mention Assez bien, et 21 ans au maximum au 31 décembre.",
+        "annee": null,
+        "sources": [
+          "cpge-acces"
+        ],
+        "note": "La mention n'est pas demandée pour les bacs Sciences mathématiques et Sciences et technologies (électriques ou mécaniques)."
+      },
+      "duree": {
+        "valeur": "2 ans.",
+        "annee": "2025-2026",
+        "sources": [
+          "cpge-rapport"
+        ]
+      },
+      "ensuite": {
+        "valeur": "Une école d'ingénieurs avec le Concours national commun, ou une école de commerce avec un autre concours.",
+        "annee": "2025-2026",
+        "sources": [
+          "cpge-rapport"
+        ]
+      },
+      "types": []
+    },
+    {
+      "id": "dut",
+      "titre": "Le DUT, dans une EST",
+      "en_gros": "Des études courtes à l'université, avec beaucoup de pratique : informatique, gestion, technique.",
+      "acces": {
+        "valeur": "Accès régulé : l'EST choisit parmi les candidatures.",
+        "annee": null,
+        "sources": [
+          "umi"
+        ]
+      },
+      "duree": {
+        "valeur": "2 ans.",
+        "annee": null,
+        "sources": [
+          "umi",
+          "amci"
+        ]
+      },
+      "ensuite": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "Les suites possibles après un DUT sont à vérifier auprès de chaque école."
+      },
+      "types": [
+        "est"
+      ]
+    },
+    {
+      "id": "bts",
+      "titre": "Le BTS",
+      "en_gros": "Brevet de technicien supérieur : un diplôme court et concret, pour apprendre un métier. Les détails restent à vérifier sur le site du ministère.",
+      "acces": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "Le site officiel du BTS n'a pas pu être lu."
+      },
+      "duree": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "ensuite": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "types": []
+    },
+    {
+      "id": "formation-professionnelle",
+      "titre": "La formation professionnelle",
+      "en_gros": "Pour apprendre un métier précis, surtout par la pratique. L'OFPPT et des instituts spécialisés, par exemple en tourisme, préparent au diplôme de technicien spécialisé.",
+      "acces": {
+        "valeur": "Bac ou équivalent, et 30 ans au maximum au 1er septembre, pour le niveau technicien spécialisé à l'OFPPT.",
+        "annee": "2023",
+        "sources": [
+          "ofppt-guide"
+        ],
+        "note": "Les règles peuvent changer d'une année à l'autre."
+      },
+      "duree": {
+        "valeur": "2 ans, par exemple à l'ISTAHT de Tanger.",
+        "annee": null,
+        "sources": [
+          "istaht"
+        ],
+        "note": "Pour l'OFPPT, la durée est à vérifier."
+      },
+      "ensuite": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "types": [
+        "institut-tourisme"
+      ]
+    },
+    {
+      "id": "instituts",
+      "titre": "Les écoles et instituts spécialisés",
+      "en_gros": "Des écoles publiques tournées vers un seul domaine : architecture, soins infirmiers, commerce, journalisme, arts, agronomie…",
+      "acces": {
+        "valeur": "Souvent un concours, propre à l'école ou commun à plusieurs. Par exemple pour l'architecture, les ISPITS et l'ISCAE.",
+        "annee": null,
+        "sources": [
+          "ena",
+          "ispits",
+          "iscae"
+        ]
+      },
+      "duree": {
+        "valeur": "3 ans pour une licence en soins infirmiers, 6 ans pour l'architecture.",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ],
+        "note": "La durée change selon l'école : regarde sa fiche."
+      },
+      "ensuite": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "Cela dépend de l'école : regarde sa fiche."
+      },
+      "types": [
+        "ena",
+        "ispits",
+        "institut-specialise",
+        "ecole-art",
+        "esef",
+        "institut-sport"
+      ]
+    },
+    {
+      "id": "militaire",
+      "titre": "Les écoles militaires",
+      "en_gros": "Pour devenir officier : on étudie et on suit en même temps un entraînement militaire.",
+      "acces": {
+        "valeur": "Un concours, avec des épreuves physiques, psychologiques et intellectuelles.",
+        "annee": null,
+        "sources": [
+          "arm"
+        ],
+        "note": "Source : MAP, pour l'armée de terre."
+      },
+      "duree": {
+        "valeur": "4 ans pour l'armée de terre.",
+        "annee": null,
+        "sources": [
+          "arm"
+        ],
+        "note": "Source : MAP. Pour les autres écoles, regarde leur fiche."
+      },
+      "ensuite": {
+        "valeur": "Officier dans l'armée.",
+        "annee": null,
+        "sources": [
+          "arm"
+        ]
+      },
+      "types": [
+        "ecole-militaire"
+      ]
+    },
+    {
+      "id": "prive",
+      "titre": "Les écoles privées",
+      "en_gros": "Des écoles payantes, qui ne dépendent pas d'une université publique.",
+      "acces": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "Chaque école fixe ses conditions."
+      },
+      "duree": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "ensuite": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "Avant de t'inscrire, demande à l'école si l'État reconnaît son diplôme, et une preuve écrite."
+      },
+      "types": []
+    }
+  ],
+  "diplomes": [
+    {
+      "id": "dut",
+      "nom": "DUT",
+      "annees": {
+        "valeur": {
+          "min": 2,
+          "max": 2
+        },
+        "annee": null,
+        "sources": [
+          "umi",
+          "amci"
+        ]
+      }
+    },
+    {
+      "id": "technicien-specialise",
+      "nom": "Technicien spécialisé",
+      "annees": {
+        "valeur": {
+          "min": 2,
+          "max": 2
+        },
+        "annee": null,
+        "sources": [
+          "istaht"
+        ],
+        "note": "Durée relevée à l'ISTAHT de Tanger."
+      }
+    },
+    {
+      "id": "bts",
+      "nom": "BTS",
+      "annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "licence",
+      "nom": "Licence",
+      "annees": {
+        "valeur": {
+          "min": 3,
+          "max": 3
+        },
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ]
+      }
+    },
+    {
+      "id": "master",
+      "nom": "Master",
+      "annees": {
+        "valeur": {
+          "min": 5,
+          "max": 5
+        },
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Trois ans de licence, puis deux ans."
+      }
+    },
+    {
+      "id": "ingenieur",
+      "nom": "Diplôme d'ingénieur d'État",
+      "annees": {
+        "valeur": {
+          "min": 5,
+          "max": 5
+        },
+        "annee": null,
+        "sources": [
+          "ensa"
+        ]
+      }
+    },
+    {
+      "id": "encg",
+      "nom": "Diplôme de l'ENCG",
+      "annees": {
+        "valeur": {
+          "min": 5,
+          "max": 5
+        },
+        "annee": null,
+        "sources": [
+          "amci"
+        ]
+      }
+    },
+    {
+      "id": "architecte",
+      "nom": "Diplôme d'architecte",
+      "annees": {
+        "valeur": {
+          "min": 6,
+          "max": 6
+        },
+        "annee": null,
+        "sources": [
+          "amci"
+        ]
+      }
+    },
+    {
+      "id": "pharmacie",
+      "nom": "Doctorat en pharmacie",
+      "annees": {
+        "valeur": {
+          "min": 6,
+          "max": 6
+        },
+        "annee": null,
+        "sources": [
+          "amci"
+        ]
+      }
+    },
+    {
+      "id": "medecine",
+      "nom": "Doctorat en médecine",
+      "annees": {
+        "valeur": {
+          "min": 7,
+          "max": 7
+        },
+        "annee": null,
+        "sources": [
+          "fmp",
+          "amci"
+        ]
+      }
+    },
+    {
+      "id": "doctorat",
+      "nom": "Doctorat (recherche)",
+      "annees": {
+        "valeur": {
+          "min": 8,
+          "max": 8
+        },
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Au minimum : cinq ans jusqu'au master, puis trois ans."
+      }
+    }
+  ],
+  "etapes": [
+    {
+      "id": "conditions",
+      "titre": "Regarder les conditions",
+      "texte": {
+        "valeur": "Avant tout, vérifie que ton bac est accepté, et s'il y a un âge maximum. Exemple : 21 ans pour les classes préparatoires.",
+        "annee": null,
+        "sources": [
+          "cpge-acces"
+        ]
+      }
+    },
+    {
+      "id": "candidature",
+      "titre": "S'inscrire en ligne",
+      "texte": {
+        "valeur": "Pour les ENSA et les FST, tout se passe sur le site CursusSup, pendant quelques semaines seulement. D'autres écoles ont leur propre site. Exemple : les FST en 2026, du 31 juillet au 23 août.",
+        "annee": "2026-2027",
+        "sources": [
+          "ensa-kenitra",
+          "fst-tanger"
+        ]
+      }
+    },
+    {
+      "id": "preselection",
+      "titre": "La présélection",
+      "texte": {
+        "valeur": "Plusieurs écoles calculent une note avec ton bac : souvent 75 % pour l'examen national et 25 % pour l'examen régional. Il faut dépasser le seuil pour passer à la suite.",
+        "annee": "2025-2026",
+        "sources": [
+          "ensc-note",
+          "ispits"
+        ]
+      }
+    },
+    {
+      "id": "concours",
+      "titre": "Le concours",
+      "texte": {
+        "valeur": "Si tu es dans la liste, tu passes les épreuves : un écrit, et parfois un oral. Certaines écoles s'arrêtent au dossier, sans concours.",
+        "annee": null,
+        "sources": [
+          "umi",
+          "ensa-consignes"
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "umi",
+      "titre": "Université Moulay Ismaïl : rapport sur l'éducation de qualité (accès ouvert et accès régulé, DUT)",
+      "url": "https://iro.umi.ac.ma/wp-content/uploads/2021/10/ODD-4-A1-Rapport-QualitA%C2%A9-Education-UMI.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "ensa-kenitra",
+      "titre": "ENSA Kénitra : accès à l'école",
+      "url": "https://ensa.uit.ac.ma/ensa-access/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "fst-tanger",
+      "titre": "FST Tanger : accès à la première année de licence 2026-2027",
+      "url": "https://fstt.uae.ac.ma/concours-dacces-a-la-1%CA%B3%E1%B5%89-annee-licence-en-sciences-et-techniques-lst-annee-universitaire-2026-2027/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "ensa",
+      "titre": "ENSA Marrakech : présentation de l'établissement",
+      "url": "https://ensa-marrakech.uca.ma/en/school/presentation-of-the-institution/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "fmp",
+      "titre": "FMP Rabat : formation au diplôme de docteur en médecine (PDF)",
+      "url": "https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "cpge-acces",
+      "titre": "Classes préparatoires : accès aux CPGE publiques",
+      "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "cpge-rapport",
+      "titre": "Classes préparatoires : rapport de rentrée 2025-2026 (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "ofppt-guide",
+      "titre": "OFPPT : guide 2023, conditions d'accès (PDF)",
+      "url": "https://www.ofppt.ma/sites/default/files/publications/EXE-Guides%20CS-A4%202023.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "istaht",
+      "titre": "ISTAHT Tanger : tourisme d'affaires et événementiel, technicien spécialisé",
+      "url": "https://istahttanger.ma/tourisme-daffaires-et-evenementiel/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "ena",
+      "titre": "ENA Rabat : modalités d'accès",
+      "url": "https://www.enarabat.ac.ma/modalite-dacces-modalite-dacces/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ispits",
+      "titre": "Maroc.ma : communiqué du ministère de la Santé sur le concours des ISPITS (2025)",
+      "url": "https://www.maroc.ma/fr/actualites/concours-dacces-aux-ispits-le-ministere-de-la-sante-affirme-son-engagement-pour-lequite-et",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "iscae",
+      "titre": "Groupe ISCAE : licence fondamentale en gestion",
+      "url": "https://www.groupeiscae.ma/formations-academiqueslicence-fondamentale-en-gestion/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "arm",
+      "titre": "Agence MAP : le cycle d'élèves officiers de l'armée de terre",
+      "url": "https://www.mapnews.ma/fr/dossier/%C3%A9l%C3%A8ves-officiers-femmes-de-l%E2%80%99arm%C3%A9e-de-terre%E2%80%A6la-fiert%C3%A9-d%E2%80%99int%C3%A9grer-une-institution",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ensc-note",
+      "titre": "École supérieure de Kénitra (ENSC) : note de présélection 2025 (PDF)",
+      "url": "https://ensc.uit.ac.ma/wp-content/uploads/2025/07/Note-de-preselection.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "ensa-consignes",
+      "titre": "ENSA Marrakech : consignes du concours commun 2026-2027 (PDF)",
+      "url": "https://ensa-marrakech.uca.ma/wp-content/uploads/2026/07/Consignes_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "bts-presentation",
+      "titre": "Ministère de l'Éducation nationale : présentation du BTS",
+      "url": "https://e-bts.men.gov.ma/Fr/BTS/Pages/presentation.aspx",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "bts-acces",
+      "titre": "Ministère de l'Éducation nationale : conditions d'accès au BTS",
+      "url": "https://e-bts.men.gov.ma/Fr/Candidature/Pages/Conditions-dacces.aspx",
+      "officielle": true,
+      "consulte_le": null
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

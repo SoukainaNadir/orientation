@@ -1,11 +1,47 @@
 {
   "id": "infirmier",
   "nom": "Infirmier",
+  "en_gros": "C'est la personne qui suit les malades tous les jours. Elle regarde comment ils vont, prépare et donne les soins, et explique les bons gestes. Exemple : après une opération, c'est elle qui passe vérifier que tout va bien.",
   "domaines": [
     "sante"
   ],
   "moins_connu": false,
   "resume": "Soigner, surveiller et accompagner les patients au quotidien.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "ispits-soins",
+      "amci"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "L'équipe de nuit raconte ce qui s'est passé. Puis tu passes voir chaque patient : température, tension, médicaments."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu accompagnes le médecin pendant sa visite et tu notes les nouveaux soins à faire."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu refais un pansement, tu rassures une famille, tu expliques à un patient comment prendre son traitement."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu écris tout dans le dossier et tu passes le relais à l'équipe suivante."
+    }
+  ],
+  "a_aimer": [
+    "Être au contact des gens, même quand ils ont peur ou mal",
+    "Travailler en équipe",
+    "La précision, et bien suivre les consignes",
+    "Bouger : on reste rarement sur une chaise"
+  ],
   "quotidien": {
     "valeur": [
       "Évaluer l'état du patient et poser un diagnostic infirmier",

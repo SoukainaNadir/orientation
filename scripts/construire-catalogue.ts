@@ -2,6 +2,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { z } from 'zod';
 import * as s from '../src/modele/schemas.ts';
+import { fusionner, modeles, orienter, schemaTraduction, type Bilan } from '../src/modele/traductions.ts';
 
 const erreurs: string[] = [];
 
@@ -41,6 +42,8 @@ const types = lire('data/types-etablissement.json', z.array(s.typeEtablissement)
 const villes = lire('data/villes.json', z.array(s.ville)) ?? [];
 const checklist = lire('data/checklist.json', s.checklist);
 const questionnaire = lire('data/questionnaire.json', s.questionnaire);
+const glossaire = lire('data/glossaire.json', s.glossaire);
+const apresBac = lire('data/apres-bac.json', s.apresBac);
 
 function relier(origine: string, champ: string, ids: string[], cibles: { id: string }[]) {
   for (const id of ids) if (!cibles.some((c) => c.id === id)) erreurs.push(`${origine} : ${champ} inconnu : ${id}`);
@@ -71,16 +74,68 @@ if (questionnaire) {
     if (!attirantes.some((o) => o.domaines.includes(d.id))) erreurs.push(`data/questionnaire.json : aucune réponse ne mène à ${d.id}`);
 }
 
-if (erreurs.length > 0 || !checklist || !questionnaire) {
+if (glossaire) {
+  for (const m of glossaire.termes) relier(`glossaire ${m.id}`, 'source', m.sources, glossaire.sources);
+  const formes = glossaire.termes.flatMap((m) => m.formes);
+  for (const f of formes) if (formes.indexOf(f) !== formes.lastIndexOf(f)) erreurs.push(`data/glossaire.json : « ${f} » appartient à deux mots`);
+}
+if (apresBac) for (const v of apresBac.voies) relier(`après le bac, ${v.id}`, 'type', v.types, types);
+
+// --- Traductions arabes : un fichier par fiche dans data/ar/, tous facultatifs.
+
+const avertissements: string[] = [];
+
+function traduire<T>(nom: keyof typeof modeles, chemin: string, fr: T): { fiche: T; bilan: Bilan } {
+  const modele = modeles[nom];
+  const ar = existsSync(chemin) ? lire(chemin, schemaTraduction(modele)) : undefined;
+  const bilan: Bilan = { traduits: 0, manquants: 0, avertir: (m) => avertissements.push(m) };
+  return { fiche: fusionner(modele, fr, ar, chemin, bilan) as T, bilan };
+}
+
+function traduireDossier<T extends { id: string; nom: string }>(nom: 'domaines' | 'metiers' | 'ecoles' | 'concours', fiches: T[]) {
+  if (existsSync(`data/ar/${nom}`))
+    for (const f of readdirSync(`data/ar/${nom}`).filter((f) => f.endsWith('.json')))
+      if (!fiches.some((x) => `${x.id}.json` === f)) erreurs.push(`data/ar/${nom}/${f} : aucune fiche française ne porte cet id`);
+  return fiches
+    .map((fr): T & s.Localise => {
+      const { fiche, bilan } = traduire(nom, `data/ar/${nom}/${fr.id}.json`, fr);
+      if ('sigle' in fiche && typeof fiche.sigle === 'string') Object.assign(fiche, { sigle: orienter(fiche.sigle) });
+      return { ...fiche, nom_fr: fr.nom, traduction: bilan.traduits === 0 ? 'absente' : bilan.manquants > 0 ? 'partielle' : 'complete' };
+    })
+    .sort((a, b) => a.nom.localeCompare(b.nom, 'ar'));
+}
+
+const arabe = {
+  domaines: traduireDossier('domaines', domaines),
+  metiers: traduireDossier('metiers', metiers),
+  ecoles: traduireDossier('ecoles', ecoles),
+  concours: traduireDossier('concours', concours),
+  types: traduire('types', 'data/ar/types-etablissement.json', types).fiche,
+  villes: traduire('villes', 'data/ar/villes.json', villes).fiche,
+  checklist: traduire('checklist', 'data/ar/checklist.json', checklist).fiche,
+  questionnaire: traduire('questionnaire', 'data/ar/questionnaire.json', questionnaire).fiche,
+  apresBac: traduire('apresBac', 'data/ar/apres-bac.json', apresBac).fiche,
+  glossaire: traduire('glossaire', 'data/ar/glossaire.json', glossaire).fiche,
+};
+// Écritures arabes des mots du glossaire. Les écritures françaises restent reconnues dans les fiches non traduites.
+const formesArabes = lire('data/ar/glossaire-formes.json', z.record(z.string(), z.array(z.string().min(2)).min(1))) ?? {};
+if (arabe.glossaire) {
+  relier('data/ar/glossaire-formes.json', 'mot', Object.keys(formesArabes), arabe.glossaire.termes);
+  arabe.glossaire.termes = arabe.glossaire.termes.map((m) => ({ ...m, formes: [...m.formes, ...(formesArabes[m.id] ?? [])] }));
+}
+
+if (erreurs.length > 0 || !checklist || !questionnaire || !glossaire || !apresBac) {
   console.error(`${erreurs.length} erreur(s) dans les fiches :\n- ${erreurs.join('\n- ')}`);
   process.exit(1);
 }
 
-const catalogue: s.Catalogue = { domaines, metiers, ecoles, concours, types, villes, checklist, questionnaire };
+const catalogue: s.Catalogue = { domaines, metiers, ecoles, concours, types, villes, checklist, questionnaire, glossaire, apresBac };
 mkdirSync('src/genere', { recursive: true });
-// Espaces insécables avant « : ; ? ! » et dans les guillemets, pour éviter une ponctuation seule en début de ligne.
-const texte = JSON.stringify(catalogue).replace(/ (?=[:;?!»])|(?<=«) /g, '\u00a0');
-writeFileSync('src/genere/catalogue.json', texte);
+// Espaces insécables avant « : ; ? ! % » et dans les guillemets, pour éviter une ponctuation seule en début de ligne.
+const ecrire = (fichier: string, contenu: unknown) =>
+  writeFileSync(`src/genere/${fichier}`, JSON.stringify(contenu).replace(/ (?=[:;?!»%])|(?<=«) /g, '\u00a0'));
+ecrire('catalogue.json', catalogue);
+ecrire('catalogue.ar.json', arabe);
 
 // --- LIENS_A_VERIFIER.md
 
@@ -102,6 +157,11 @@ for (const [titre, fiches] of [
   ['Concours', concours],
   ['Métiers', metiers],
   ['Domaines', domaines],
+  ['Après le bac', [{ nom: 'Comment ça marche après le bac au Maroc', ...apresBac }]],
+  [
+    'Glossaire',
+    [{ nom: 'Définitions', ...glossaire, termes: glossaire.termes.map((m) => ({ [m.terme]: { valeur: m.definition, sources: m.sources } })) }],
+  ],
   ['Checklist', [{ nom: 'Documents à préparer', ...checklist }]],
 ] as const) {
   const restantes = fiches.filter((f) => f.statut_verification === 'à vérifier');
@@ -122,3 +182,6 @@ writeFileSync(
 );
 
 console.log(`${domaines.length} domaines, ${metiers.length} métiers, ${ecoles.length} écoles, ${concours.length} concours : fiches valides.`);
+const completes = [arabe.domaines, arabe.metiers, arabe.ecoles, arabe.concours].flat().filter((f) => f.traduction === 'complete').length;
+console.log(`Arabe : ${completes} fiches entièrement traduites sur ${domaines.length + metiers.length + ecoles.length + concours.length}.`);
+if (avertissements.length > 0) console.warn(`Traductions à revoir (le français s'affiche à la place) :\n- ${avertissements.join('\n- ')}`);

@@ -1,6 +1,7 @@
 {
   "id": "sante",
   "nom": "Santé",
+  "en_gros": "La santé, c'est tout ce qui aide les gens à aller bien : éviter les maladies, soigner, accompagner. On pense souvent au médecin, mais il y a aussi les infirmiers, les dentistes, les pharmaciens et d'autres métiers. Certaines études durent 3 ans, d'autres 7 ans.",
   "icone": "stethoscope",
   "couleur": "#1c7c86",
   "resume": "Prévenir, soigner et accompagner les personnes.",

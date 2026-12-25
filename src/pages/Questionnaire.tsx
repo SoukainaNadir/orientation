@@ -1,8 +1,9 @@
 import { Check } from 'lucide-react';
 import { useState } from 'react';
 import { Link, useParams } from 'react-router';
-import { Bientot, LigneFiche, Pile, Retour, Section, Titre } from '../composants/base.tsx';
+import { Bientot, Haut, LigneFiche, Pile, Section, Titre } from '../composants/base.tsx';
 import { IconeDomaine } from '../composants/icones.tsx';
+import { enumerer, t } from '../langue/langue.ts';
 import { catalogue } from '../modele/catalogue.ts';
 import { pistes, type Piste } from '../modele/pistes.ts';
 import { basculerReponse, effacerReponses, useSuivi } from '../suivi/suivi.ts';
@@ -20,21 +21,19 @@ export function Questionnaire() {
   return questions[n - 1] ? <Question n={n} /> : <Introuvable />;
 }
 
-const Haut = () => <div className="bg-majorelle px-5 py-1 text-white"><Retour /></div>;
-
 function Debut() {
   const { reponses } = useSuivi();
   return (
     <>
       <Haut />
-      <Titre sous={`${questions.length} questions, moins de dix minutes.`}>Questionnaire découverte</Titre>
+      <Titre sous={t('{n} questions, moins de dix minutes.', { n: questions.length })}>{t('Questionnaire découverte')}</Titre>
       <div className="space-y-3 px-5">
-        <p>Choisis tout ce qui te parle, ou rien du tout. Il n'y a pas de mauvaise réponse, et tu peux passer une question.</p>
-        <p>À la fin, tu verras des domaines à explorer et pourquoi ils sont proposés. Ce sont des idées, pas un test officiel : aucun domaine n'est écarté.</p>
-        <p className="text-doux">Tes réponses restent sur ce téléphone.</p>
+        <p>{t("Choisis tout ce qui te parle, ou rien du tout. Il n'y a pas de mauvaise réponse, et tu peux passer une question.")}</p>
+        <p>{t("À la fin, tu verras des domaines à explorer et pourquoi ils sont proposés. Ce sont des idées, pas un test officiel : aucun domaine n'est écarté.")}</p>
+        <p className="text-doux">{t('Tes réponses restent sur ce téléphone.')}</p>
         <div className="flex flex-wrap gap-2 pt-3">
-          <Link to="/questionnaire/1" className={principal}>{reponses.length ? 'Revoir les questions' : 'Commencer'}</Link>
-          {reponses.length > 0 && <Link to="/questionnaire/pistes" className={second}>Voir mes pistes</Link>}
+          <Link to="/questionnaire/1" className={principal}>{reponses.length ? t('Revoir les questions') : t('Commencer')}</Link>
+          {reponses.length > 0 && <Link to="/questionnaire/pistes" className={second}>{t('Voir mes pistes')}</Link>}
         </div>
       </div>
     </>
@@ -50,14 +49,14 @@ function Question({ n }: { n: number }) {
     <>
       <Haut />
       <div className="px-5 pt-5">
-        <p className="text-sm text-doux">Question {n} sur {questions.length}</p>
+        <p className="text-sm text-doux">{t('Question {n} sur {total}', { n, total: questions.length })}</p>
         <div aria-hidden className="mt-2 h-2 overflow-hidden rounded-full bg-majorelle-clair">
           <div className="h-full rounded-full bg-majorelle" style={{ width: `${(n / questions.length) * 100}%` }} />
         </div>
       </div>
       <fieldset className="px-5 pt-6">
         <legend className="contents"><h1 className="text-2xl leading-tight font-bold tracking-tight">{question.texte}</h1></legend>
-        <p className="mt-1 mb-4 text-doux">Plusieurs réponses possibles.</p>
+        <p className="mt-1 mb-4 text-doux">{t('Plusieurs réponses possibles.')}</p>
         <div className="grid gap-2">
           {question.options.map((o) => (
             <label
@@ -72,9 +71,9 @@ function Question({ n }: { n: number }) {
         </div>
       </fieldset>
       <div className="flex items-center justify-between gap-3 px-5 py-6">
-        {n > 1 ? <Link to={`/questionnaire/${n - 1}`} className={second}>Précédente</Link> : <span />}
+        {n > 1 ? <Link to={`/questionnaire/${n - 1}`} className={second}>{t('Précédente')}</Link> : <span />}
         <Link to={`/questionnaire/${derniere ? 'pistes' : n + 1}`} className={principal}>
-          {derniere ? 'Voir mes pistes' : repondu ? 'Suivante' : 'Passer'}
+          {derniere ? t('Voir mes pistes') : repondu ? t('Suivante') : t('Passer')}
         </Link>
       </div>
     </>
@@ -88,27 +87,27 @@ function Pistes() {
   return (
     <>
       <Haut />
-      <Titre sous="Par ordre alphabétique. Ce sont des idées à explorer, pas un classement.">Mes pistes</Titre>
+      <Titre sous={t('Par ordre alphabétique. Ce sont des idées à explorer, pas un classement.')}>{t('Mes pistes')}</Titre>
       <div className="px-5 pb-2">
         {proches.length ? (
           <Pile>{proches.map((p) => <CartePiste key={p.domaine.id} piste={p} />)}</Pile>
         ) : (
-          <Bientot>Tu n'as pas encore choisi de réponse qui t'attire. Reviens aux questions quand tu veux.</Bientot>
+          <Bientot>{t("Tu n'as pas encore choisi de réponse qui t'attire. Reviens aux questions quand tu veux.")}</Bientot>
         )}
       </div>
-      <Section titre="Les autres domaines">
-        <p className="mb-3 text-doux">Ils restent ouverts : une fiche peut te surprendre.</p>
+      <Section titre={t('Les autres domaines')}>
+        <p className="mb-3 text-doux">{t('Ils restent ouverts : une fiche peut te surprendre.')}</p>
         <Pile>
           {autres.map(({ domaine: d }) => <LigneFiche key={d.id} vers={`/domaines/${d.id}`} titre={d.nom} sous={d.resume} domaine={d} />)}
         </Pile>
       </Section>
       <div className="flex flex-wrap items-center gap-2 px-5 py-4">
-        <Link to="/questionnaire/1" className={principal}>Changer mes réponses</Link>
-        {reponses.length > 0 && !confirmer && <button type="button" onClick={() => setConfirmer(true)} className={second}>Tout effacer</button>}
+        <Link to="/questionnaire/1" className={principal}>{t('Changer mes réponses')}</Link>
+        {reponses.length > 0 && !confirmer && <button type="button" onClick={() => setConfirmer(true)} className={second}>{t('Tout effacer')}</button>}
         {confirmer && (
           <>
-            <button type="button" onClick={() => { effacerReponses(); setConfirmer(false); }} className={second}>Effacer mes réponses</button>
-            <button type="button" onClick={() => setConfirmer(false)} className={second}>Annuler</button>
+            <button type="button" onClick={() => { effacerReponses(); setConfirmer(false); }} className={second}>{t('Effacer mes réponses')}</button>
+            <button type="button" onClick={() => setConfirmer(false)} className={second}>{t('Annuler')}</button>
           </>
         )}
       </div>
@@ -125,10 +124,8 @@ function CartePiste({ piste: { domaine, raisons, reserves } }: { piste: Piste })
         </span>
         {domaine.nom}
       </h2>
-      <p className="mt-3 text-sm">Tu as dit {enumerer(raisons)}.</p>
-      {reserves.length > 0 && <p className="mt-2 text-sm text-doux">À regarder de près : tu as aussi dit {enumerer(reserves)}.</p>}
+      <p className="mt-3 text-sm">{t('Tu as dit {raisons}.', { raisons: enumerer(raisons) })}</p>
+      {reserves.length > 0 && <p className="mt-2 text-sm text-doux">{t('À regarder de près : tu as aussi dit {raisons}.', { raisons: enumerer(reserves) })}</p>}
     </Link>
   );
 }
-
-const enumerer = (liste: string[]) => new Intl.ListFormat('fr', { type: 'conjunction' }).format(liste);

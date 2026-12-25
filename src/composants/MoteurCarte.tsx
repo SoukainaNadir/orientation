@@ -18,7 +18,8 @@ const enGeoJSON = (ecoles: Ecole[]) => ({
     return [{
       type: 'Feature' as const,
       geometry: { type: 'Point' as const, coordinates: [c.lon, c.lat] },
-      properties: { id: e.id, nom: e.sigle ?? e.nom, couleur: types.get(e.type)?.couleur ?? '#3338a8' },
+      properties: { id: e.id, // Le moteur de carte ne sait pas lier les lettres arabes : le nom français reste sur la carte.
+      nom: (e.sigle ?? e.nom_fr ?? e.nom).replace('\u200f', ''), couleur: types.get(e.type)?.couleur ?? '#3338a8' },
     }];
   }),
 });
@@ -132,5 +133,5 @@ export default function MoteurCarte({ ecoles, choisie, choisir, enPanne }: Props
     if (carte?.getLayer('ecole-choisie')) carte.setFilter('ecole-choisie', ['==', ['get', 'id'], choisie ?? '']);
   }, [choisie]);
 
-  return <div ref={cadre} className="size-full" />;
+  return <div ref={cadre} dir="ltr" className="size-full" />;
 }

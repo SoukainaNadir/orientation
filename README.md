@@ -59,6 +59,40 @@ Chaque lien est écrit une seule fois. L'application calcule le sens inverse.
 | École et métier | `metiers` dans une formation de la fiche école |
 | Concours et école | `ecoles` dans la fiche concours |
 
+### Les rubriques simples
+
+Pour une élève ou un élève de terminale qui ne connaît pas les études supérieures : phrases courtes, mots simples, exemples concrets. Ces champs sont facultatifs, une rubrique absente ne s'affiche pas. La fiche `infirmier` sert de modèle.
+
+| Champ | Fiches | Contenu |
+| --- | --- | --- |
+| `en_gros` | toutes | « En gros, c'est quoi ? » : 2 ou 3 phrases, 450 caractères au plus |
+| `annees_etudes` | métiers | Années après le bac, sourcées : `{ "valeur": { "min": 3, "max": 5 }, ... }` |
+| `journee_type` | métiers | « Une journée type » : au moins 3 moments, `{ "moment": "Le matin", "texte": "..." }` |
+| `a_aimer` | métiers | « Ce qu'il faut aimer » : au moins 2 éléments |
+
+`journee_type` et `a_aimer` sont des exemples rédigés, sans source : l'application affiche toujours « Exemple, à titre indicatif ». Toutes les autres informations viennent de sources marocaines officielles.
+
+### Le glossaire et la page « Comment ça marche après le bac »
+
+- `data/glossaire.json` : chaque mot a une `definition` et des `formes`, les écritures reconnues dans les fiches. Le mot devient alors cliquable tout seul, une fois par paragraphe. Un sigle n'est reconnu qu'en majuscules : « est » n'ouvre pas « EST ».
+- `data/apres-bac.json` : les grandes voies, la durée des diplômes et les étapes d'inscription.
+
+## Traduire en arabe
+
+L'interface est dans `src/langue/ar.ts` : le texte français sert de clé, et un texte oublié bloque la construction. Le contenu est dans `data/ar/`, avec les mêmes noms de fichiers que dans `data/`.
+
+1. Créer `data/ar/metiers/avocat.json` pour traduire `data/metiers/avocat.json`. Modèle : `data/ar/metiers/infirmier.json`.
+2. N'écrire que les textes. Les nombres, dates, liens et sources viennent toujours de la fiche française. Une information sourcée s'écrit `"etudes": { "valeur": "...", "note": "..." }`.
+3. Lancer `npm run catalogue`. Un champ absent reste en français et la fiche porte une mention. Une liste qui n'a pas le même nombre d'éléments qu'en français est signalée et reste en français.
+
+Après une modification du français, corriger aussi le fichier arabe : l'application ne peut pas deviner qu'un texte traduit a vieilli.
+
+Arabe standard simple, sans tournure qui suppose un genre : « إضافة » plutôt que « أضف » ou « أضيفي ». Les écritures arabes des mots du glossaire sont dans `data/ar/glossaire-formes.json`.
+
+## Travailler à plusieurs en même temps
+
+Chaque lot ne touche que ses propres fiches, dans `data/<dossier>/` et `data/ar/<dossier>/`. Les fichiers communs (`src/`, `scripts/`, `data/*.json`, `data/ar/*.json`, `data/points-a-regarder.md`, README) se modifient à part, dans un seul lot. `LIENS_A_VERIFIER.md` est regénéré à chaque construction : ne pas l'inclure dans un lot, le regénérer après la fusion.
+
 ## Vérifier une fiche
 
 1. Ouvrir `LIENS_A_VERIFIER.md` : sous chaque lien figurent les informations à contrôler. Les points à regarder en premier viennent de `data/points-a-regarder.md`, à modifier à la main.
@@ -100,6 +134,7 @@ Uniquement des images libres de droits (Unsplash, Pexels, Wikimedia), placées d
 ## Code
 
 - `src/modele/` : schémas des fiches et recherche
+- `src/langue/` : choix de la langue et interface en arabe
 - `src/suivi/` : liste, notes et cases cochées, enregistrées dans le `localStorage`
 - `src/composants/`, `src/pages/` : interface
 - `scripts/construire-catalogue.ts` : contrôle et assemblage des fiches

@@ -1,0 +1,591 @@
+{
+  "termes": [
+    {
+      "id": "acces-ouvert",
+      "terme": "Accès ouvert",
+      "formes": [
+        "accès ouvert"
+      ],
+      "definition": "On peut s'inscrire dès qu'on a le bac, sans concours, dans la limite des places. C'est le cas de beaucoup de facultés : sciences, lettres, droit et économie.",
+      "sources": [
+        "umi"
+      ]
+    },
+    {
+      "id": "acces-regule",
+      "terme": "Accès régulé",
+      "formes": [
+        "accès régulé",
+        "accès sélectif"
+      ],
+      "definition": "Il ne suffit pas d'avoir le bac : l'école choisit parmi les candidatures, sur dossier, sur concours, ou les deux. Exemples : ENSA, ENCG, FST, EST.",
+      "sources": [
+        "umi"
+      ]
+    },
+    {
+      "id": "bts",
+      "terme": "BTS",
+      "formes": [
+        "BTS",
+        "brevet de technicien supérieur"
+      ],
+      "definition": "Brevet de technicien supérieur. Un diplôme court et concret, préparé après le bac. La durée et les conditions sont à vérifier sur le site du ministère.",
+      "sources": [
+        "bts-presentation"
+      ]
+    },
+    {
+      "id": "cnc",
+      "terme": "Concours national commun (CNC)",
+      "formes": [
+        "Concours national commun",
+        "CNC"
+      ],
+      "definition": "Le concours passé après les classes préparatoires pour entrer dans une grande école d'ingénieurs au Maroc.",
+      "sources": [
+        "cpge-rapport"
+      ]
+    },
+    {
+      "id": "concours",
+      "terme": "Concours",
+      "formes": [
+        "concours"
+      ],
+      "definition": "Un examen où les places sont comptées. Avoir une bonne note ne suffit pas toujours : il faut être parmi les mieux classés. Exemple : 100 places, les 100 premiers entrent.",
+      "sources": []
+    },
+    {
+      "id": "cpge",
+      "terme": "CPGE (classes préparatoires)",
+      "formes": [
+        "CPGE",
+        "classes préparatoires",
+        "classe préparatoire"
+      ],
+      "definition": "Classes préparatoires aux grandes écoles. Deux années de cours intenses après le bac, pour préparer les concours des écoles d'ingénieurs ou de commerce.",
+      "sources": [
+        "cpge-rapport"
+      ]
+    },
+    {
+      "id": "cursussup",
+      "terme": "CursusSup",
+      "formes": [
+        "CursusSup",
+        "plateforme nationale"
+      ],
+      "definition": "Le site du ministère où l'on dépose sa candidature pour des écoles publiques à accès régulé, comme les ENSA ou les FST. Adresse : www.cursussup.gov.ma.",
+      "sources": [
+        "fst-tanger",
+        "ensa-kenitra"
+      ]
+    },
+    {
+      "id": "cycle-preparatoire",
+      "terme": "Cycle préparatoire intégré",
+      "formes": [
+        "cycle préparatoire intégré",
+        "cycle préparatoire",
+        "années préparatoires intégrées",
+        "années préparatoires",
+        "préparatoire intégré"
+      ],
+      "definition": "Les deux premières années d'une école d'ingénieurs qui recrute juste après le bac, comme l'ENSA. On prépare la suite sans changer d'école.",
+      "sources": [
+        "ensa"
+      ]
+    },
+    {
+      "id": "debouches",
+      "terme": "Débouchés",
+      "formes": [
+        "débouchés"
+      ],
+      "definition": "Les métiers ou les études possibles après un diplôme.",
+      "sources": []
+    },
+    {
+      "id": "doctorat",
+      "terme": "Doctorat",
+      "formes": [
+        "doctorat"
+      ],
+      "definition": "Le diplôme le plus élevé. Après un master, on fait de la recherche pendant au moins trois ans : cela fait au moins huit ans après le bac. En médecine et en pharmacie, le mot désigne le diplôme de fin d'études.",
+      "sources": [
+        "fsjes-lmd",
+        "fmp"
+      ]
+    },
+    {
+      "id": "dut",
+      "terme": "DUT",
+      "formes": [
+        "DUT",
+        "diplôme universitaire de technologie"
+      ],
+      "definition": "Diplôme universitaire de technologie. Deux ans après le bac, dans une EST, avec beaucoup de pratique.",
+      "sources": [
+        "umi",
+        "amci"
+      ]
+    },
+    {
+      "id": "ena",
+      "terme": "ENA",
+      "formes": [
+        "ENA"
+      ],
+      "definition": "École nationale d'architecture : elle forme les architectes. Attention, l'École nationale d'agriculture de Meknès porte le même sigle.",
+      "sources": [
+        "ena"
+      ]
+    },
+    {
+      "id": "encg",
+      "terme": "ENCG",
+      "formes": [
+        "ENCG"
+      ],
+      "definition": "École nationale de commerce et de gestion. Une école publique, sur concours, en cinq ans après le bac.",
+      "sources": [
+        "encg",
+        "amci"
+      ]
+    },
+    {
+      "id": "ens",
+      "terme": "ENS",
+      "formes": [
+        "ENS"
+      ],
+      "definition": "École normale supérieure. Elle prépare aux métiers de l'enseignement. Elle choisit parmi les candidatures.",
+      "sources": [
+        "umi"
+      ]
+    },
+    {
+      "id": "ensa",
+      "terme": "ENSA",
+      "formes": [
+        "ENSA"
+      ],
+      "definition": "École nationale des sciences appliquées. Une école publique d'ingénieurs, en cinq ans : deux années préparatoires, puis trois années d'ingénieur.",
+      "sources": [
+        "ensa"
+      ]
+    },
+    {
+      "id": "ensam",
+      "terme": "ENSAM",
+      "formes": [
+        "ENSAM"
+      ],
+      "definition": "École nationale supérieure d'arts et métiers. Malgré son nom, c'est une école d'ingénieurs, tournée vers l'industrie.",
+      "sources": [
+        "ensam-presentation"
+      ]
+    },
+    {
+      "id": "esef",
+      "terme": "ESEF",
+      "formes": [
+        "ESEF"
+      ],
+      "definition": "École supérieure de l'éducation et de la formation. On y prépare une licence d'éducation pour devenir enseignant ou enseignante.",
+      "sources": [
+        "esef"
+      ]
+    },
+    {
+      "id": "est",
+      "terme": "EST",
+      "formes": [
+        "EST"
+      ],
+      "definition": "École supérieure de technologie. On y prépare un DUT en deux ans. Rien à voir avec l'est, le point cardinal !",
+      "sources": [
+        "umi",
+        "amci"
+      ]
+    },
+    {
+      "id": "examen-national",
+      "terme": "Examen national",
+      "formes": [
+        "examen national"
+      ],
+      "definition": "L'examen de la fin de la 2e année du bac, le même pour tout le pays.",
+      "sources": []
+    },
+    {
+      "id": "examen-regional",
+      "terme": "Examen régional",
+      "formes": [
+        "examen régional"
+      ],
+      "definition": "L'examen de la fin de la 1re année du bac. Sa note compte aussi dans la présélection de plusieurs écoles.",
+      "sources": [
+        "ispits",
+        "ensc-note"
+      ]
+    },
+    {
+      "id": "filiere",
+      "terme": "Filière",
+      "formes": [
+        "filière",
+        "filières"
+      ],
+      "definition": "L'ensemble des cours que l'on suit vers un diplôme. Exemple : la filière génie civil.",
+      "sources": [
+        "uca-lmd"
+      ]
+    },
+    {
+      "id": "fmd",
+      "terme": "FMD",
+      "formes": [
+        "FMD"
+      ],
+      "definition": "Faculté de médecine dentaire. Elle forme les dentistes, en six ans.",
+      "sources": [
+        "amci"
+      ]
+    },
+    {
+      "id": "fmp",
+      "terme": "FMP",
+      "formes": [
+        "FMP"
+      ],
+      "definition": "Faculté de médecine et de pharmacie. Sept ans d'études pour la médecine, six pour la pharmacie.",
+      "sources": [
+        "fmp",
+        "amci"
+      ]
+    },
+    {
+      "id": "fsjes",
+      "terme": "FSJES",
+      "formes": [
+        "FSJES"
+      ],
+      "definition": "Faculté des sciences juridiques, économiques et sociales : le droit, l'économie et la gestion à l'université.",
+      "sources": [
+        "umi"
+      ]
+    },
+    {
+      "id": "fst",
+      "terme": "FST",
+      "formes": [
+        "FST"
+      ],
+      "definition": "Faculté des sciences et techniques. Une faculté publique à accès régulé : deux ans de base commune, puis une spécialité.",
+      "sources": [
+        "umi",
+        "fst-guide"
+      ]
+    },
+    {
+      "id": "ingenieur-etat",
+      "terme": "Diplôme d'ingénieur d'État",
+      "formes": [
+        "diplôme d'ingénieur d'État",
+        "ingénieur d'État"
+      ],
+      "definition": "Le diplôme public d'ingénieur, obtenu cinq ans après le bac.",
+      "sources": [
+        "ensa",
+        "ensam"
+      ]
+    },
+    {
+      "id": "ispits",
+      "terme": "ISPITS",
+      "formes": [
+        "ISPITS"
+      ],
+      "definition": "Institut supérieur des professions infirmières et techniques de santé. Un institut public qui forme les infirmiers et les techniciens de santé.",
+      "sources": [
+        "ispits"
+      ]
+    },
+    {
+      "id": "licence",
+      "terme": "Licence",
+      "formes": [
+        "licence",
+        "licences"
+      ],
+      "definition": "Le premier grand diplôme de l'université : trois ans après le bac, en six semestres.",
+      "sources": [
+        "fsjes-lmd"
+      ]
+    },
+    {
+      "id": "master",
+      "terme": "Master",
+      "formes": [
+        "master"
+      ],
+      "definition": "Deux ans d'études après la licence, donc cinq ans après le bac. On s'y spécialise.",
+      "sources": [
+        "fsjes-lmd"
+      ]
+    },
+    {
+      "id": "module",
+      "terme": "Module",
+      "formes": [
+        "module",
+        "modules"
+      ],
+      "definition": "Une matière à l'université. Chaque semestre en compte plusieurs, et il faut les valider pour avancer.",
+      "sources": [
+        "uca-lmd"
+      ]
+    },
+    {
+      "id": "ofppt",
+      "terme": "OFPPT",
+      "formes": [
+        "OFPPT"
+      ],
+      "definition": "L'Office de la formation professionnelle. Un organisme public qui forme à des métiers concrets, dans tout le pays.",
+      "sources": [
+        "ofppt-guide"
+      ]
+    },
+    {
+      "id": "preselection",
+      "terme": "Présélection",
+      "formes": [
+        "présélection",
+        "présélectionnées",
+        "présélectionnés"
+      ],
+      "definition": "Un premier tri, sur les notes du bac. Seules les personnes retenues passent ensuite le concours.",
+      "sources": [
+        "ensc-note",
+        "ispits"
+      ]
+    },
+    {
+      "id": "selection-dossier",
+      "terme": "Sélection sur dossier",
+      "formes": [
+        "sélection sur dossier",
+        "étude du dossier"
+      ],
+      "definition": "L'école choisit en lisant le dossier, surtout les notes, sans examen à passer.",
+      "sources": []
+    },
+    {
+      "id": "semestre",
+      "terme": "Semestre",
+      "formes": [
+        "semestre",
+        "semestres"
+      ],
+      "definition": "La moitié d'une année d'études. À l'université, une année compte deux semestres.",
+      "sources": [
+        "uca-lmd"
+      ]
+    },
+    {
+      "id": "seuil",
+      "terme": "Seuil",
+      "formes": [
+        "seuil",
+        "seuils"
+      ],
+      "definition": "La note minimale pour passer la présélection. Il change chaque année, selon les notes des candidatures. Exemple : si le seuil est 14, il faut au moins 14.",
+      "sources": [
+        "ensc-note"
+      ]
+    },
+    {
+      "id": "stage",
+      "terme": "Stage",
+      "formes": [
+        "stage",
+        "stages"
+      ],
+      "definition": "Quelques semaines ou quelques mois dans un vrai lieu de travail, pour apprendre le métier.",
+      "sources": []
+    },
+    {
+      "id": "tafem",
+      "terme": "TAFEM",
+      "formes": [
+        "TAFEM"
+      ],
+      "definition": "Le concours pour entrer dans les ENCG après le bac.",
+      "sources": [
+        "encg"
+      ]
+    },
+    {
+      "id": "technicien-specialise",
+      "terme": "Technicien spécialisé",
+      "formes": [
+        "technicien spécialisé"
+      ],
+      "definition": "Un diplôme de la formation professionnelle, ouvert après le bac, pour apprendre un métier précis.",
+      "sources": [
+        "ofppt-guide"
+      ]
+    },
+    {
+      "id": "tronc-commun",
+      "terme": "Tronc commun",
+      "formes": [
+        "tronc commun",
+        "troncs communs",
+        "base commune"
+      ],
+      "definition": "Les premiers cours, les mêmes pour tout le monde, avant de choisir une spécialité.",
+      "sources": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "umi",
+      "titre": "Université Moulay Ismaïl : rapport sur l'éducation de qualité (accès ouvert et accès régulé, DUT)",
+      "url": "https://iro.umi.ac.ma/wp-content/uploads/2021/10/ODD-4-A1-Rapport-QualitA%C2%A9-Education-UMI.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "bts-presentation",
+      "titre": "Ministère de l'Éducation nationale : présentation du BTS",
+      "url": "https://e-bts.men.gov.ma/Fr/BTS/Pages/presentation.aspx",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "cpge-rapport",
+      "titre": "Classes préparatoires : rapport de rentrée 2025-2026 (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "fst-tanger",
+      "titre": "FST Tanger : accès à la première année de licence 2026-2027",
+      "url": "https://fstt.uae.ac.ma/concours-dacces-a-la-1%CA%B3%E1%B5%89-annee-licence-en-sciences-et-techniques-lst-annee-universitaire-2026-2027/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "ensa-kenitra",
+      "titre": "ENSA Kénitra : accès à l'école",
+      "url": "https://ensa.uit.ac.ma/ensa-access/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "ensa",
+      "titre": "ENSA Marrakech : présentation de l'établissement",
+      "url": "https://ensa-marrakech.uca.ma/en/school/presentation-of-the-institution/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "fmp",
+      "titre": "FMP Rabat : formation au diplôme de docteur en médecine (PDF)",
+      "url": "https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "ena",
+      "titre": "ENA Rabat : modalités d'accès",
+      "url": "https://www.enarabat.ac.ma/modalite-dacces-modalite-dacces/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "encg",
+      "titre": "ENCG Tanger : diplôme de l'ENCG et accès",
+      "url": "https://encgt.ma/diplome-de-lencg/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ensam-presentation",
+      "titre": "ENSAM Casablanca : présentation",
+      "url": "https://ensam-casa.ma/presentation",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "esef",
+      "titre": "ESEF Agadir : licence d'éducation, physique et chimie",
+      "url": "https://esef.uiz.ac.ma/en/education-license-secondary-teaching-physics-and-chemistry/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ispits",
+      "titre": "Maroc.ma : communiqué du ministère de la Santé sur le concours des ISPITS (2025)",
+      "url": "https://www.maroc.ma/fr/actualites/concours-dacces-aux-ispits-le-ministere-de-la-sante-affirme-son-engagement-pour-lequite-et",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ensc-note",
+      "titre": "École supérieure de Kénitra (ENSC) : note de présélection 2025 (PDF)",
+      "url": "https://ensc.uit.ac.ma/wp-content/uploads/2025/07/Note-de-preselection.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "uca-lmd",
+      "titre": "Université Cadi Ayyad : ce qu'il faut savoir sur le système LMD",
+      "url": "https://www.uca.ma/fr/page/ce-quil-faut-savoir-sur-le-systeme-lmd",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "fst-guide",
+      "titre": "FST Fès : guide de l'étudiant 2025 (PDF)",
+      "url": "https://fst-usmba.ac.ma/framework/uploads/2025/10/Guide-etudiant_FST_Fes_2025.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ensam",
+      "titre": "ENSAM Casablanca : deux années préparatoires",
+      "url": "https://ensam-casa.ma/filieres/details?id=47",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ofppt-guide",
+      "titre": "OFPPT : guide 2023, conditions d'accès (PDF)",
+      "url": "https://www.ofppt.ma/sites/default/files/publications/EXE-Guides%20CS-A4%202023.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

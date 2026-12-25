@@ -1,8 +1,7 @@
 import { useSearchParams } from 'react-router';
-import { LigneEcole, LigneMetier, Pile, Retour, Titre } from '../composants/base.tsx';
+import { Haut, LigneEcole, LigneMetier, Pile, Titre } from '../composants/base.tsx';
+import { t } from '../langue/langue.ts';
 import { catalogue } from '../modele/catalogue.ts';
-
-const Haut = () => <div className="bg-majorelle px-5 py-1 text-white"><Retour /></div>;
 
 export function ListeMetiers() {
   const [parametres] = useSearchParams();
@@ -11,7 +10,7 @@ export function ListeMetiers() {
   return (
     <>
       <Haut />
-      <Titre sous="D'autres fiches s'ajoutent au fur et à mesure.">{moinsConnus ? 'Métiers moins connus' : 'Tous les métiers'}</Titre>
+      <Titre sous={t("D'autres fiches s'ajoutent au fur et à mesure.")}>{moinsConnus ? t('Métiers moins connus') : t('Tous les métiers')}</Titre>
       <div className="px-5"><Pile>{liste.map((m) => <LigneMetier key={m.id} metier={m} />)}</Pile></div>
     </>
   );
@@ -21,7 +20,7 @@ export function ListeEcoles() {
   return (
     <>
       <Haut />
-      <Titre sous="D'autres fiches s'ajoutent au fur et à mesure.">Toutes les écoles</Titre>
+      <Titre sous={t("D'autres fiches s'ajoutent au fur et à mesure.")}>{t('Toutes les écoles')}</Titre>
       <div className="px-5"><Pile>{catalogue.ecoles.map((e) => <LigneEcole key={e.id} ecole={e} />)}</Pile></div>
     </>
   );

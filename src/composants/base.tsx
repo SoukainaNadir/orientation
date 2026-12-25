@@ -1,10 +1,12 @@
 import { ArrowLeft, ChevronRight, ExternalLink } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router';
+import { annees as enAnnees, enDate, enArabe, t, virgule } from '../langue/langue.ts';
 import { domaines, types, villes } from '../modele/catalogue.ts';
-import type { Domaine, Ecole, Info, Metier, Source } from '../modele/schemas.ts';
+import type { Domaine, Ecole, Info, Localise, Metier, Source } from '../modele/schemas.ts';
 import { useSuivi } from '../suivi/suivi.ts';
 import { IconeDomaine } from './icones.tsx';
+import { Mots } from './Mots.tsx';
 
 export function Titre({ children, sous }: { children: ReactNode; sous?: ReactNode }) {
   return (
@@ -43,12 +45,15 @@ export function Retour() {
       onClick={() => ((window.history.state?.idx ?? 0) > 0 ? naviguer(-1) : naviguer('/explorer'))}
       className="flex min-h-11 items-center gap-1.5 font-medium"
     >
-      <ArrowLeft aria-hidden className="size-5" /> Retour
+      <ArrowLeft aria-hidden className="size-5 rtl:-scale-x-100" /> {t('Retour')}
     </button>
   );
 }
 
-type FicheImagee = { image: { fichier: string; alt: string; auteur: string; licence: string; url_source: string } | null };
+/** Barre du haut des pages sans image. */
+export const Haut = () => <div className="bg-majorelle px-5 py-1 text-white"><Retour /></div>;
+
+type FicheImagee = { image: { fichier: string; alt: string; auteur: string; licence: string; url_source: string } | null } & Localise;
 
 export function Bandeau({ fiche, domaine, surtitre, titre, action }: {
   fiche: FicheImagee; domaine?: Domaine; surtitre?: string; titre: string; action?: ReactNode;
@@ -57,7 +62,7 @@ export function Bandeau({ fiche, domaine, surtitre, titre, action }: {
   return (
     <header>
       <div className="relative overflow-hidden px-5 pt-3 pb-7 text-white sm:rounded-b-3xl" style={{ backgroundColor: couleur }}>
-        <Etoile className="absolute -top-8 -right-10 size-52 opacity-10" />
+        <Etoile className="absolute -top-8 -end-10 size-52 opacity-10" />
         <div className="relative">
           <Retour />
           {!fiche.image && domaine && <IconeDomaine nom={domaine.icone} className="mt-5 size-10" />}
@@ -74,36 +79,47 @@ export function Bandeau({ fiche, domaine, surtitre, titre, action }: {
             className="aspect-video w-full rounded-2xl object-cover"
           />
           <figcaption className="mt-2 text-xs text-doux">
-            Photo : <a className="underline" href={fiche.image.url_source}>{fiche.image.auteur}</a>, {fiche.image.licence}
+            {t('Photo : ')}<a className="underline" href={fiche.image.url_source}>{fiche.image.auteur}</a>{virgule}{fiche.image.licence}
           </figcaption>
         </figure>
+      )}
+      {enArabe && fiche.traduction !== 'complete' && (
+        <p className="mx-5 mt-4 rounded-xl bg-majorelle-clair px-4 py-3 text-sm">
+          {fiche.traduction === 'partielle'
+            ? t("Une partie de cette fiche n'est pas encore traduite.")
+            : t("Cette fiche n'est pas encore traduite. Elle s'affiche en français.")}
+        </p>
       )}
     </header>
   );
 }
 
 export const AVerifier = () => (
-  <span className="inline-block whitespace-nowrap rounded-md bg-safran-clair px-2 py-0.5 text-sm font-medium text-safran-fonce">À vérifier</span>
+  <>
+    {/* Marque de sens : seule sur sa ligne, l'étiquette partirait à gauche en arabe. */}
+    {enArabe && '\u200f'}
+    <span className="inline-block whitespace-nowrap rounded-md bg-safran-clair px-2 py-0.5 text-sm font-medium text-safran-fonce">{t('À vérifier')}</span>
+  </>
 );
 
 export const DatesIndicatives = ({ annee }: { annee: string }) => (
   <p className="my-2 inline-block rounded-md bg-safran-clair px-2 py-0.5 text-sm font-medium text-safran-fonce">
-    Dates {annee}, à titre indicatif
+    {t('Dates {annee}, à titre indicatif', { annee })}
   </p>
 );
 
 export function Donnee<T>({ nom, info, afficher }: { nom: string; info: Info<T>; afficher?: (v: T) => ReactNode }) {
   return (
     <div className="border-b border-trait py-3 last:border-0">
-      <dt className="text-sm text-doux">{nom}</dt>
+      <dt className="text-sm text-doux"><Mots>{nom}</Mots></dt>
       <dd className="mt-0.5">
         {info.valeur === null ? (
           <AVerifier />
         ) : (
-          <span className="font-medium">{afficher ? afficher(info.valeur) : String(info.valeur)}</span>
+          <span className="font-medium">{afficher ? afficher(info.valeur) : <Mots>{String(info.valeur)}</Mots>}</span>
         )}
-        {info.valeur !== null && info.annee && <span className="text-sm text-doux"> (pour {info.annee})</span>}
-        {info.note && <p className="mt-1 text-sm text-doux">{info.note}</p>}
+        {info.valeur !== null && info.annee && <span className="text-sm text-doux">{t(' (pour {annee})', { annee: info.annee })}</span>}
+        {info.note && <p className="mt-1 text-sm text-doux"><Mots>{info.note}</Mots></p>}
       </dd>
     </div>
   );
@@ -113,9 +129,9 @@ export function Donnee<T>({ nom, info, afficher }: { nom: string; info: Info<T>;
 export function Texte<T>({ info, afficher }: { info: Info<T>; afficher?: (v: T) => ReactNode }) {
   return (
     <>
-      {info.valeur === null ? <AVerifier /> : afficher ? afficher(info.valeur) : <p>{String(info.valeur)}</p>}
-      {info.valeur !== null && info.annee && <p className="mt-2 text-sm text-doux">Information pour {info.annee}.</p>}
-      {info.note && <p className="mt-2 text-sm text-doux">{info.note}</p>}
+      {info.valeur === null ? <AVerifier /> : afficher ? afficher(info.valeur) : <p><Mots>{String(info.valeur)}</Mots></p>}
+      {info.valeur !== null && info.annee && <p className="mt-2 text-sm text-doux">{t('Information pour {annee}.', { annee: info.annee })}</p>}
+      {info.note && <p className="mt-2 text-sm text-doux"><Mots>{info.note}</Mots></p>}
     </>
   );
 }
@@ -124,25 +140,23 @@ export const Donnees = ({ children }: { children: ReactNode }) => (
   <dl className="rounded-2xl bg-white px-4 py-1">{children}</dl>
 );
 
-export const enDate = (jour: string) =>
-  new Date(`${jour}T12:00:00`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
-
 export function Sources({ fiche }: { fiche: { sources: Source[]; statut_verification: string; verifie_le: string | null } }) {
   return (
-    <Section titre="Sources">
+    <Section titre={t('Sources')}>
       <p className="mb-3 text-sm text-doux">
-        {fiche.verifie_le ? `Fiche vérifiée le ${enDate(fiche.verifie_le)}.` : 'Cette fiche attend encore une vérification.'}
+        {fiche.verifie_le ? t('Fiche vérifiée le {date}.', { date: enDate(fiche.verifie_le) }) : t('Cette fiche attend encore une vérification.')}
       </p>
       <ul className="divide-y divide-trait rounded-2xl bg-white px-4">
         {fiche.sources.map((s) => (
           <li key={s.id} className="py-3">
             <a href={s.url} target="_blank" rel="noreferrer" className="flex items-start gap-2 font-medium text-majorelle">
               <span className="min-w-0 flex-1">{s.titre}</span>
-              <ExternalLink aria-label="(nouvel onglet)" className="mt-1 size-4 shrink-0" />
+              <ExternalLink aria-label={t('(nouvel onglet)')} className="mt-1 size-4 shrink-0" />
             </a>
             <p className="mt-0.5 text-sm text-doux">
-              {s.officielle ? 'Source officielle marocaine' : 'Source non officielle, pour la position seulement'}
-              {s.consulte_le ? `, consultée le ${enDate(s.consulte_le)}` : ', page pas encore consultée'}
+              {s.officielle ? t('Source officielle marocaine') : t('Source non officielle, pour la position seulement')}
+              {virgule}
+              {s.consulte_le ? t('consultée le {date}', { date: enDate(s.consulte_le) }) : t('page pas encore consultée')}
             </p>
           </li>
         ))}
@@ -167,7 +181,7 @@ export function LigneFiche({ vers, titre, sous, domaine, apres }: {
         <span className="block text-sm text-doux">{sous}</span>
       </span>
       {apres}
-      <ChevronRight aria-hidden className="size-5 shrink-0 text-doux" />
+      <ChevronRight aria-hidden className="size-5 shrink-0 text-doux rtl:-scale-x-100" />
     </Link>
   );
 }
@@ -178,7 +192,7 @@ export function LigneEcole({ ecole }: { ecole: Ecole }) {
     <LigneFiche
       vers={`/ecoles/${ecole.id}`}
       titre={ecole.sigle ?? ecole.nom}
-      sous={`${types.get(ecole.type)?.nom_complet}, ${villes.get(ecole.ville)?.nom}`}
+      sous={`${types.get(ecole.type)?.nom_complet}${virgule}${villes.get(ecole.ville)?.nom}`}
       domaine={domaines.get(ecole.domaines[0]!)}
       apres={suivie && <Etoile className="size-4 shrink-0 text-safran" />}
     />
@@ -190,8 +204,8 @@ export const LigneMetier = ({ metier }: { metier: Metier }) => (
 );
 
 export const OngletsAgenda = () => (
-  <nav aria-label="Agenda" className="mx-5 mb-2 grid grid-cols-2 gap-1 rounded-full bg-majorelle-clair p-1">
-    {[['/agenda', 'Concours'], ['/checklist', 'Checklist']].map(([vers, nom]) => (
+  <nav aria-label={t('Agenda')} className="mx-5 mb-2 grid grid-cols-2 gap-1 rounded-full bg-majorelle-clair p-1">
+    {[['/agenda', t('Concours')], ['/checklist', t('Checklist')]].map(([vers, nom]) => (
       <NavLink
         key={vers}
         to={vers!}
@@ -209,3 +223,21 @@ export const Pile = ({ children }: { children: ReactNode }) => <div className="g
 export const Bientot = ({ children }: { children: ReactNode }) => (
   <p className="rounded-2xl border border-dashed border-doux/40 px-4 py-3 text-doux">{children}</p>
 );
+
+/** « En gros, c'est quoi ? », ou la phrase courte de la fiche tant que le résumé n'est pas écrit. */
+export const EnGros = ({ texte, sinon }: { texte?: string; sinon?: string }) =>
+  texte ? (
+    <section className="mx-5 mt-5 rounded-2xl bg-white p-4">
+      <h2 className="text-xl font-semibold">{t("En gros, c'est quoi ?")}</h2>
+      <p className="mt-2 text-lg"><Mots>{texte}</Mots></p>
+    </section>
+  ) : (
+    sinon && <p className="px-5 pt-6 pb-2 text-lg"><Mots>{sinon}</Mots></p>
+  );
+
+/** Rappelle que la rubrique est un exemple rédigé, sans source officielle. */
+export const Exemple = () => (
+  <p className="mb-3 inline-block rounded-md bg-majorelle-clair px-2 py-0.5 text-sm font-medium text-majorelle">{t('Exemple, à titre indicatif')}</p>
+);
+
+export const apresLeBac = ({ min, max }: { min: number; max: number }) => t('{duree} après le bac', { duree: enAnnees(min, max) });

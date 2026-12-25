@@ -1,6 +1,7 @@
 import { SlidersHorizontal } from 'lucide-react';
 import { useState, type ReactNode } from 'react';
 import { useSearchParams } from 'react-router';
+import { comparer, compter, t } from '../langue/langue.ts';
 import { catalogue } from '../modele/catalogue.ts';
 import { CLES } from '../modele/filtres.ts';
 
@@ -8,8 +9,8 @@ const typesUtilises = catalogue.types.filter((t) => catalogue.ecoles.some((e) =>
 const domainesUtilises = catalogue.domaines.filter((d) => catalogue.ecoles.some((e) => e.domaines.includes(d.id)));
 const villesUtilisees = catalogue.villes
   .filter((v) => catalogue.ecoles.some((e) => e.ville === v.id))
-  .sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
-const regions = [...new Set(villesUtilisees.map((v) => v.region))].sort((a, b) => a.localeCompare(b, 'fr'));
+  .sort((a, b) => comparer(a.nom, b.nom));
+const regions = [...new Set(villesUtilisees.map((v) => v.region))].sort((a, b) => comparer(a, b));
 
 function Choix({ nom, valeur, changer, children }: { nom: string; valeur: string; changer: (v: string) => void; children: ReactNode }) {
   return (
@@ -38,7 +39,7 @@ export function Filtres({ resultats }: { resultats: number }) {
 
   return (
     <div className="px-5 pb-3">
-      <div role="group" aria-label="Type d'établissement" className="-mx-5 flex gap-2 overflow-x-auto px-5 py-1 [scrollbar-width:none]">
+      <div role="group" aria-label={t("Type d'établissement")} className="-mx-5 flex gap-2 overflow-x-auto px-5 py-1 [scrollbar-width:none]">
         {typesUtilises.map((t) => {
           const choisi = types.includes(t.id);
           return (
@@ -65,41 +66,41 @@ export function Filtres({ resultats }: { resultats: number }) {
       <div className="mt-2 flex items-center justify-between gap-3">
         <button type="button" aria-expanded={ouvert} onClick={() => setOuvert(!ouvert)} className="flex min-h-11 items-center gap-2 font-medium text-majorelle">
           <SlidersHorizontal aria-hidden className="size-5" />
-          {actifs ? `Filtres (${actifs})` : 'Plus de filtres'}
+          {actifs ? t('Filtres ({n})', { n: actifs }) : t('Plus de filtres')}
         </button>
-        <p role="status" className="text-sm text-doux">{resultats} école{resultats > 1 ? 's' : ''}</p>
+        <p role="status" className="text-sm text-doux">{compter(resultats, 'ecole')}</p>
       </div>
       {ouvert && (
         <div className="mt-1 grid grid-cols-2 gap-3 pb-2">
-          <Choix nom="Domaine" valeur={p.get('domaine') ?? ''} changer={poser('domaine')}>
-            <option value="">Tous</option>
+          <Choix nom={t('Domaine')} valeur={p.get('domaine') ?? ''} changer={poser('domaine')}>
+            <option value="">{t('Tous')}</option>
             {domainesUtilises.map((d) => <option key={d.id} value={d.id}>{d.nom}</option>)}
           </Choix>
-          <Choix nom="Ville ou région" valeur={p.get('lieu') ?? ''} changer={poser('lieu')}>
-            <option value="">Partout</option>
-            <optgroup label="Villes">{villesUtilisees.map((v) => <option key={v.id} value={`ville:${v.id}`}>{v.nom}</option>)}</optgroup>
-            <optgroup label="Régions">{regions.map((r) => <option key={r} value={`region:${r}`}>{r}</option>)}</optgroup>
+          <Choix nom={t('Ville ou région')} valeur={p.get('lieu') ?? ''} changer={poser('lieu')}>
+            <option value="">{t('Partout')}</option>
+            <optgroup label={t('Villes')}>{villesUtilisees.map((v) => <option key={v.id} value={`ville:${v.id}`}>{v.nom}</option>)}</optgroup>
+            <optgroup label={t('Régions')}>{regions.map((r) => <option key={r} value={`region:${r}`}>{r}</option>)}</optgroup>
           </Choix>
-          <Choix nom="Public ou privé" valeur={p.get('secteur') ?? ''} changer={poser('secteur')}>
-            <option value="">Les deux</option>
-            <option value="public">Public</option>
-            <option value="privé">Privé</option>
+          <Choix nom={t('Public ou privé')} valeur={p.get('secteur') ?? ''} changer={poser('secteur')}>
+            <option value="">{t('Les deux')}</option>
+            <option value="public">{t('Public')}</option>
+            <option value="privé">{t('Privé')}</option>
           </Choix>
-          <Choix nom="Concours" valeur={p.get('concours') ?? ''} changer={poser('concours')}>
-            <option value="">Avec ou sans</option>
-            <option value="avec">Avec concours</option>
-            <option value="sans">Sans concours</option>
+          <Choix nom={t('Concours')} valeur={p.get('concours') ?? ''} changer={poser('concours')}>
+            <option value="">{t('Avec ou sans')}</option>
+            <option value="avec">{t('Avec concours')}</option>
+            <option value="sans">{t('Sans concours')}</option>
           </Choix>
         </div>
       )}
       <div className="flex flex-wrap items-center justify-between gap-x-4">
         <label className="flex min-h-11 items-center gap-3">
           <input type="checkbox" checked={p.has('liste')} onChange={(e) => poser('liste')(e.target.checked ? 'oui' : '')} className="size-5 accent-majorelle" />
-          Seulement ma liste
+          {t('Seulement ma liste')}
         </label>
         {(actifs > 0 || types.length > 0) && (
           <button type="button" onClick={() => modifier((q) => CLES.forEach((c) => q.delete(c)))} className="min-h-11 text-sm font-medium text-doux underline underline-offset-4">
-            Tout effacer
+            {t('Tout effacer')}
           </button>
         )}
       </div>
