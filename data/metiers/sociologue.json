@@ -1,0 +1,108 @@
+{
+  "id": "sociologue",
+  "nom": "Sociologue",
+  "en_gros": "C'est la personne qui étudie la vie en société : la famille, la ville, le travail, l'école. Elle va sur le terrain et pose des questions. Exemple : pourquoi des jeunes quittent-ils leur village ? Elle les rencontre pour comprendre.",
+  "domaines": [
+    "sciences-humaines"
+  ],
+  "moins_connu": true,
+  "resume": "Enquêter pour comprendre comment on vit ensemble.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "flsh-sociologie",
+      "fsjes-lmd"
+    ],
+    "note": "Trois ans pour la licence, cinq avec un master. Le niveau demandé dépend de l'emploi."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu pars dans un quartier avec ton carnet et tes questions."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu écoutes des habitants raconter leur vie de tous les jours."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu relis les réponses et tu cherches ce qui revient souvent."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu écris ce que l'enquête t'apprend."
+    }
+  ],
+  "a_aimer": [
+    "Rencontrer des gens de tous les milieux",
+    "Se demander pourquoi",
+    "Lire et écrire",
+    "Regarder sans juger"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Mener des enquêtes sur le terrain",
+      "Utiliser des entretiens et des statistiques",
+      "Étudier la ville, le monde rural, le travail ou la santé"
+    ],
+    "annee": null,
+    "sources": [
+      "flsh-sociologie"
+    ],
+    "note": "D'après le programme de la licence de Marrakech."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "bon_a_savoir": {
+    "valeur": "Il y a aussi des chiffres : le programme de Marrakech comprend des méthodes de calcul et des statistiques sociales.",
+    "annee": null,
+    "sources": [
+      "flsh-sociologie"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence de sociologie en faculté des lettres, ouverte avec le bac, puis master.",
+    "annee": null,
+    "sources": [
+      "flsh-sociologie",
+      "fsjes-lmd"
+    ]
+  },
+  "image": {
+    "fichier": "metier-sociologue.webp",
+    "alt": "Deux personnes discutent, l'une prend des notes sur une planche",
+    "auteur": "Alex Green",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/crop-faceless-multiethnic-interviewer-and-job-seeker-going-through-interview-5699475/"
+  },
+  "sources": [
+    {
+      "id": "flsh-sociologie",
+      "titre": "Faculté des lettres de Marrakech : licence de sociologie appliquée (en arabe)",
+      "url": "https://flsh.uca.ma/sociologie-appliquee-aux-dynamiques-societale/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

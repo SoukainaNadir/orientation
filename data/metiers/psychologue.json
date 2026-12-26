@@ -1,0 +1,112 @@
+{
+  "id": "psychologue",
+  "nom": "Psychologue",
+  "en_gros": "C'est la personne qui aide les autres à comprendre ce qu'ils ressentent. Elle écoute, pose des questions et propose des pistes. Ce n'est pas le psychiatre, qui est un médecin. Exemple : elle aide un enfant qui a peur d'aller à l'école.",
+  "domaines": [
+    "sciences-humaines",
+    "sante"
+  ],
+  "moins_connu": false,
+  "resume": "Écouter et aider les personnes à aller mieux.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "La licence dure 3 ans, et un master est possible ensuite. Le niveau exigé pour exercer est à vérifier."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu reçois une personne et tu l'écoutes, sans la juger."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu fais passer un test à un enfant, comme un jeu."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu échanges avec un médecin ou une école sur une situation difficile."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu relis tes notes et tu les ranges en lieu sûr."
+    }
+  ],
+  "a_aimer": [
+    "Écouter longtemps",
+    "Chercher à comprendre avant de juger",
+    "Garder un secret",
+    "Prendre soin de soi aussi, car les histoires sont parfois dures"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Orienter et conseiller, dans l'éducation ou la santé",
+      "Accompagner des enfants, des jeunes et des familles",
+      "Travailler avec les psychiatres, dans une équipe"
+    ],
+    "annee": null,
+    "sources": [
+      "fldm-psychologie",
+      "cese-sante-mentale"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Observation",
+      "Analyse et synthèse",
+      "Respect de l'éthique"
+    ],
+    "annee": null,
+    "sources": [
+      "fldm-psychologie"
+    ],
+    "note": "D'après les compétences visées par la licence de Fès."
+  },
+  "debouches": {
+    "valeur": "Santé, écoles, associations, entreprises et action sociale. En 2022, un rapport comptait 214 psychologues au Maroc, dont 200 dans le privé.",
+    "annee": "2022",
+    "sources": [
+      "fldm-psychologie",
+      "cese-sante-mentale"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le Conseil économique, social et environnemental a demandé en 2022 un vrai statut pour les psychologues. Les règles du métier peuvent donc changer.",
+    "annee": "2022",
+    "sources": [
+      "cese-sante-mentale"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence de psychologie en faculté des lettres, ouverte avec le bac, puis master.",
+    "annee": null,
+    "sources": [
+      "fldm-psychologie"
+    ]
+  },
+  "image": {
+    "fichier": "metier-psychologue.webp",
+    "alt": "Une psychologue écoute une personne, un carnet sur les genoux",
+    "auteur": "Tima Miroshnichenko",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-psychologist-listening-to-her-patient-5336964/"
+  },
+  "sources": [
+    {
+      "id": "fldm-psychologie",
+      "titre": "Faculté des lettres Dhar El Mahraz, Fès : licence de psychologie (en arabe)",
+      "url": "https://www.fldm.usmba.ac.ma/formation/cycle-licence-fondamentale/psychologie/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cese-sante-mentale",
+      "titre": "CESE : rapport sur la santé mentale (2022, PDF)",
+      "url": "https://www.cese.ma/media/2022/12/ebook-Rapport-SanteMentaleVF.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

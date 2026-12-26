@@ -1,0 +1,134 @@
+{
+  "id": "flsh-agadir",
+  "nom": "Faculté des lettres et des sciences humaines d'Agadir",
+  "en_gros": "C'est une faculté publique d'Agadir où l'on étudie les lettres et la société. Après deux ans de sociologie, on peut y apprendre à accompagner des enfants ou des personnes en difficulté.",
+  "sigle": "FLSH Agadir",
+  "type": "flsh",
+  "secteur": "public",
+  "ville": "agadir",
+  "domaines": [
+    "sciences-humaines",
+    "communication-medias"
+  ],
+  "presentation": "Une faculté publique de l'Université Ibn Zohr. Elle propose une licence en accompagnement social, avec trois spécialités : petite enfance, éducation spécialisée et intervention sociale. Elle a aussi un master sur les médias.",
+  "pour_qui": "Pour toi si tu veux d'abord étudier la société, puis te spécialiser dans l'aide aux autres.",
+  "lien_officiel": "https://www.uiz.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 30.40665,
+      "lon": -9.54668
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "accompagnement"
+      ],
+      "note": "Pour la licence en accompagnement social. L'accès juste après le bac est à confirmer."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "sous conditions",
+      "annee": null,
+      "sources": [
+        "accompagnement"
+      ],
+      "note": "Pour cette licence, il faut d'abord deux ans de sociologie."
+    },
+    "conditions": {
+      "valeur": "Quatre semestres validés en sociologie, puis concours.",
+      "annee": null,
+      "sources": [
+        "accompagnement"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Accompagnement social",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": null,
+        "sources": [
+          "accompagnement"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 1,
+        "annee": null,
+        "sources": [
+          "accompagnement"
+        ],
+        "note": "Une année, après deux ans de sociologie."
+      },
+      "metiers": [
+        "educateur-specialise",
+        "assistant-social"
+      ],
+      "debouches": "À vérifier auprès de la faculté."
+    },
+    {
+      "nom": "Master métiers et pratiques des médias",
+      "diplome": {
+        "valeur": "Master spécialisé",
+        "annee": null,
+        "sources": [
+          "medias"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "medias"
+        ],
+        "note": "Déduit des quatre semestres, après une licence."
+      },
+      "metiers": [
+        "redacteur"
+      ],
+      "debouches": "À vérifier auprès de la faculté."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "accompagnement",
+      "titre": "Université Ibn Zohr, Agadir : licence accompagnement social",
+      "url": "https://www.uiz.ac.ma/node/174",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "medias",
+      "titre": "Université Ibn Zohr, Agadir : métiers et pratiques des médias",
+      "url": "https://www.uiz.ac.ma/node/181",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/406698001",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

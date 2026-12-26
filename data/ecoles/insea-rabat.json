@@ -1,0 +1,144 @@
+{
+  "id": "insea-rabat",
+  "nom": "Institut national de statistique et d'économie appliquée",
+  "en_gros": "C'est une école publique d'ingénieurs pour qui aime les maths et les chiffres. On y apprend à analyser des données, prévoir et calculer des risques. On n'y entre pas juste après le bac : il faut d'abord deux ans d'études.",
+  "sigle": "INSEA",
+  "type": "ecole-ingenieurs",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "statistique-economie",
+    "informatique"
+  ],
+  "presentation": "Une école d'ingénieurs publique à Rabat, rattachée au Haut-Commissariat au Plan. Six filières sont proposées, de l'actuariat à la science des données. Les deux premières années se terminent par un stage, la troisième par un projet.",
+  "pour_qui": "Pour toi si tu aimes les maths et que tu veux les utiliser sur des sujets concrets : la santé, l'économie, l'assurance ou l'informatique.",
+  "lien_officiel": "https://www.insea.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.98173,
+      "lon": -6.86259
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "filiere-actuariat",
+        "hcp-insea"
+      ],
+      "note": "Concours national commun après la classe préparatoire, ou concours de l'école."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "sous conditions",
+      "annee": null,
+      "sources": [
+        "filiere-actuariat"
+      ],
+      "note": "Pas d'entrée directe : il faut d'abord un diplôme ou une classe préparatoire de deux ans."
+    },
+    "conditions": {
+      "valeur": "En première année : deux ans de classe préparatoire et concours national commun, ou un diplôme comme le DEUG, le DUT ou la licence. En deuxième année : licence en économie ou en mathématiques, mention Bien ou Très bien, puis concours.",
+      "annee": "2025-2026",
+      "sources": [
+        "filiere-actuariat",
+        "concours-2025"
+      ],
+      "note": "Règles de l'entrée en deuxième année lues dans l'annonce de juillet 2025."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur : actuariat, statistique, économie, données",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "concours-2025"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "insea",
+          "hcp-insea",
+          "filiere-actuariat"
+        ],
+        "note": "Trois ans après un bac+2."
+      },
+      "metiers": [
+        "actuaire",
+        "statisticien",
+        "demographe",
+        "economiste",
+        "biostatisticien",
+        "analyste-financier",
+        "gestionnaire-des-risques",
+        "data-scientist"
+      ],
+      "debouches": "Banques, assurances, administrations, instituts de sondage, conseil et informatique."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "insea",
+      "titre": "INSEA Rabat : les formations",
+      "url": "https://insea.ac.ma/index.php/programme/formation/com-jumi-menu/53-formation",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "filiere-actuariat",
+      "titre": "INSEA : filière actuariat-finance 2019-2024 (PDF)",
+      "url": "https://insea.ac.ma/files/Filire_AF_19_24.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "hcp-insea",
+      "titre": "Haut-Commissariat au Plan : présentation de l'INSEA",
+      "url": "https://www.hcp.ma/attachment/2235060/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "concours-2025",
+      "titre": "INSEA : concours d'entrée en deuxième année, juillet 2025 (PDF)",
+      "url": "https://insea.ac.ma/files/Affiche__Concours_Parallle_INSEA_2me_anne_19_juillet_2025.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "concours-2026",
+      "titre": "INSEA : concours d'admission en première année 2026-2027",
+      "url": "https://insea.ac.ma/index.php/component/content/article/19-actualites-insea/319-concours-d-admission-en-1ere-annee-ingenieurs-d-etat-2026-2027-de-l-insea-et-de-l-esi",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/152609313",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

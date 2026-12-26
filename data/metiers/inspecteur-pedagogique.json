@@ -1,0 +1,104 @@
+{
+  "id": "inspecteur-pedagogique",
+  "nom": "Inspecteur pédagogique",
+  "en_gros": "C'est la personne qui va dans les classes pour aider les professeurs à mieux enseigner. Elle observe, conseille et évalue. On ne commence pas par là : il faut d'abord avoir enseigné pendant plusieurs années.",
+  "domaines": [
+    "enseignement"
+  ],
+  "moins_connu": true,
+  "resume": "Conseiller les professeurs et vérifier la qualité des cours.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Il faut d'abord être professeur pendant 7 à 10 ans, puis suivre deux ans de formation."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu assistes à un cours, au fond de la classe, et tu prends des notes."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu en parles avec le professeur : ce qui marche, ce qu'on peut améliorer."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu animes une réunion avec les professeurs de la même matière."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu écris ton rapport de visite."
+    }
+  ],
+  "a_aimer": [
+    "L'école et la pédagogie",
+    "Observer avant de parler",
+    "Conseiller avec respect",
+    "Se déplacer d'un établissement à l'autre"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Suivre et évaluer les apprentissages",
+      "Inspecter, encadrer et accompagner les professeurs",
+      "Évaluer le travail des établissements",
+      "Participer à la recherche et à la formation"
+    ],
+    "annee": null,
+    "sources": [
+      "statut-education"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Ministère de l'Éducation nationale, pour le primaire, le collège ou le lycée.",
+    "annee": null,
+    "sources": [
+      "statut-education",
+      "cfie"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Ce n'est pas un premier métier : il faut 10 ans de service pour le primaire et le collège, 7 ans pour le lycée.",
+    "annee": null,
+    "sources": [
+      "cfie"
+    ]
+  },
+  "etudes": {
+    "valeur": "Devenir professeur, puis présélection et concours du Centre de formation des inspecteurs, et deux ans d'études.",
+    "annee": null,
+    "sources": [
+      "cfie"
+    ]
+  },
+  "image": {
+    "fichier": "metier-inspecteur-pedagogique.webp",
+    "alt": "Une personne en veste sombre lit ses notes devant un tableau de mathématiques",
+    "auteur": "Yan Krukau",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/man-in-black-suit-jacket-holding-a-clipboard-beside-blackboard-8617933/"
+  },
+  "sources": [
+    {
+      "id": "statut-education",
+      "titre": "Décret 2.24.140, statut du personnel de l'Éducation nationale, en arabe (PDF)",
+      "url": "https://mmsp.gov.ma/sites/default/files/publications/Decret_N_2-24-140_29022024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cfie",
+      "titre": "Centre de formation des inspecteurs de l'enseignement : présentation",
+      "url": "https://cfie.ac.ma/presentation-du-cfie/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,11 +1,47 @@
 {
   "id": "controleur-de-gestion",
   "nom": "Contrôleur de gestion",
+  "en_gros": "C'est la personne qui surveille l'argent et les objectifs d'une entreprise. Elle prévient quand on dépense trop. Exemple : une usine a prévu 100 000 DH pour l'électricité et en dépense 130 000 ; elle cherche pourquoi.",
   "domaines": [
     "commerce-gestion"
   ],
   "moins_connu": false,
   "resume": "Aider une entreprise à suivre ses budgets et à tenir ses objectifs.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "diplome"
+    ],
+    "note": "Avec le diplôme de l'ENCG, en dix semestres."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu mets à jour les tableaux avec les chiffres de la veille."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu vois qu'une dépense augmente : tu appelles le service pour comprendre."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu prépares un graphique simple pour la direction."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu aides une équipe à prévoir son budget."
+    }
+  ],
+  "a_aimer": [
+    "Les chiffres et les tableaux",
+    "Comprendre comment marche une entreprise",
+    "Chercher la cause d'un problème",
+    "Travailler avec toutes les équipes"
+  ],
   "quotidien": {
     "valeur": [
       "Construire un tableau de bord pour suivre l'activité",

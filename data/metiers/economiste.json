@@ -1,0 +1,117 @@
+{
+  "id": "economiste",
+  "nom": "Économiste",
+  "en_gros": "C'est la personne qui cherche à comprendre l'économie : pourquoi les prix montent, pourquoi il y a du travail ou non. Exemple : si le prix du pétrole augmente, elle calcule ce que cela change pour les familles.",
+  "domaines": [
+    "statistique-economie"
+  ],
+  "moins_connu": false,
+  "resume": "Comprendre et prévoir l'économie d'un pays.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "uiz-economie"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu lis les derniers chiffres sur les prix et l'emploi."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu cherches un lien entre deux phénomènes, avec des calculs."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu écris une note pour expliquer ce que tu as trouvé."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu en discutes avec des collègues qui ne sont pas d'accord."
+    }
+  ],
+  "a_aimer": [
+    "L'actualité et l'économie",
+    "Les maths et l'écriture à la fois",
+    "Débattre avec des arguments",
+    "Chercher le pourquoi"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Suivre la situation économique du pays",
+      "Faire des prévisions",
+      "Étudier l'effet d'une décision publique",
+      "Mener des études et des enquêtes"
+    ],
+    "annee": null,
+    "sources": [
+      "hcp",
+      "insea"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Haut-Commissariat au Plan, administrations, conseil, instituts de sondage et recherche.",
+    "annee": null,
+    "sources": [
+      "insea",
+      "hcp"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Les statistiques comptent autant que les idées : un master d'économie comprend l'analyse des données et l'économétrie, c'est-à-dire les maths de l'économie.",
+    "annee": null,
+    "sources": [
+      "uiz-economie"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence en économie et gestion, puis master, par exemple à la FSJES d'Agadir. L'INSEA propose aussi une filière d'ingénieur en économie appliquée.",
+    "annee": null,
+    "sources": [
+      "uiz-economie",
+      "insea"
+    ]
+  },
+  "image": {
+    "fichier": "metier-economiste.webp",
+    "alt": "Une personne présente une courbe affichée sur un tableau",
+    "auteur": "kaboompics",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-woman-pointing-a-graph-posted-on-a-white-board-7876499/"
+  },
+  "sources": [
+    {
+      "id": "uiz-economie",
+      "titre": "Université Ibn Zohr, Agadir : master économie appliquée",
+      "url": "https://www.uiz.ac.ma/node/189",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "insea",
+      "titre": "INSEA Rabat : les formations",
+      "url": "https://insea.ac.ma/index.php/programme/formation/com-jumi-menu/53-formation",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "hcp",
+      "titre": "Haut-Commissariat au Plan : nos missions",
+      "url": "https://www.hcp.ma/Nos-missions_a3080.html",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

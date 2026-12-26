@@ -1,0 +1,120 @@
+{
+  "id": "redacteur",
+  "nom": "Rédacteur",
+  "en_gros": "C'est la personne qui écrit des textes pour les autres : un site, une publicité, un magazine. Exemple : une marque de jus lance un nouveau goût ; elle trouve la phrase qui donne envie d'y goûter.",
+  "domaines": [
+    "langues-traduction",
+    "communication-medias"
+  ],
+  "moins_connu": true,
+  "resume": "Écrire des textes clairs pour des sites, des marques ou des médias.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "uca-communication",
+      "fsjes-lmd"
+    ],
+    "note": "Avec un master. Ce n'est pas le seul chemin possible."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu lis la demande du client et tu cherches des informations."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu écris une première version, sans t'arrêter."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu coupes, tu simplifies et tu trouves un meilleur titre."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu corriges les fautes et tu envoies le texte."
+    }
+  ],
+  "a_aimer": [
+    "Écrire et réécrire",
+    "Jouer avec les mots",
+    "La curiosité sur tous les sujets",
+    "Accepter les critiques sur son texte"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Écrire pour les médias et le numérique",
+      "Trouver des idées et des messages",
+      "Adapter un texte à son public"
+    ],
+    "annee": null,
+    "sources": [
+      "esrft-medias",
+      "uca-communication"
+    ],
+    "note": "D'après les programmes des deux masters cités."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Communication, publicité, médias, sites web et industries créatives.",
+    "annee": null,
+    "sources": [
+      "uca-communication",
+      "esrft-medias"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Une licence de langues peut y mener : l'École Roi Fahd accepte des licences de langues, de droit ou d'économie, avec un très bon français.",
+    "annee": null,
+    "sources": [
+      "esrft-medias"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence de langues ou de communication, puis master, par exemple à Marrakech ou à Tanger.",
+    "annee": null,
+    "sources": [
+      "uca-communication",
+      "esrft-medias"
+    ]
+  },
+  "image": {
+    "fichier": "metier-redacteur.webp",
+    "alt": "Des mains tapent sur un ordinateur portable, un café à côté",
+    "auteur": "cottonbro studio",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/person-using-macbook-pro-beside-white-ceramic-mug-5052875/"
+  },
+  "sources": [
+    {
+      "id": "uca-communication",
+      "titre": "Université Cadi Ayyad, Marrakech : master communication, médias et industries créatives",
+      "url": "https://fllas.uca.ma/master-langage-societe-et-representations/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "esrft-medias",
+      "titre": "École Roi Fahd de traduction, Tanger : traduction, communication et médias",
+      "url": "https://www.uae.ac.ma/formations/esrft/traduction-communication-et-medias",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,6 +1,7 @@
 {
   "id": "fsjes-rabat-souissi",
   "nom": "Faculté des sciences juridiques, économiques et sociales de Souissi",
+  "en_gros": "C'est une faculté publique où l'on étudie le droit, en français ou en arabe. La licence dure trois ans. On y travaille beaucoup seul : il faut lire, apprendre et s'organiser.",
   "sigle": "FSJES Souissi",
   "type": "fsjes",
   "secteur": "public",
@@ -74,7 +75,11 @@
         "avocat",
         "notaire",
         "magistrat",
-        "huissier-de-justice"
+        "huissier-de-justice",
+        "greffier",
+        "juriste-d-entreprise",
+        "inspecteur-des-impots",
+        "diplomate"
       ],
       "debouches": "Administrations et collectivités locales, professions juridiques et judiciaires, secteur privé, ou poursuite en master."
     }

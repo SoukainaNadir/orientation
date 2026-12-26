@@ -1,0 +1,125 @@
+{
+  "id": "diplomate",
+  "nom": "Diplomate",
+  "en_gros": "C'est la personne qui représente le Maroc à l'étranger, dans une ambassade ou un consulat. Elle discute avec d'autres pays et aide les Marocains qui y vivent. Exemple : un voyageur a perdu son passeport ; le consulat s'occupe de lui.",
+  "domaines": [
+    "droit",
+    "langues-traduction"
+  ],
+  "moins_connu": true,
+  "resume": "Représenter le Maroc et aider les Marocains dans d'autres pays.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "statut-diplomates",
+      "fsjes-lmd"
+    ],
+    "note": "Au minimum, avec une licence, avant le concours."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu lis la presse du pays où tu es et tu en fais un résumé."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu participes à une réunion, dans une langue étrangère."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu aides une famille marocaine à régler un problème de papiers."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu écris une note pour le ministère, à Rabat."
+    }
+  ],
+  "a_aimer": [
+    "Les langues étrangères",
+    "L'actualité du monde",
+    "Vivre dans d'autres pays et changer souvent",
+    "Le tact : dire les choses sans blesser"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Travailler au ministère, puis dans une ambassade ou un consulat",
+      "Faire des tâches administratives et consulaires au début",
+      "Prendre plus de responsabilités avec les années"
+    ],
+    "annee": null,
+    "sources": [
+      "statut-diplomates"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Discrétion",
+      "Réserve",
+      "Respect des lois du pays d'accueil"
+    ],
+    "annee": null,
+    "sources": [
+      "statut-diplomates"
+    ],
+    "note": "Déduit des obligations fixées par le statut."
+  },
+  "debouches": {
+    "valeur": "Ministère des Affaires étrangères, à Rabat et dans les ambassades et consulats.",
+    "annee": null,
+    "sources": [
+      "statut-diplomates"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On ne part pas tout de suite : il faut d'abord trois ans au ministère. Ensuite, on reste quatre ans au plus dans un même poste.",
+    "annee": null,
+    "sources": [
+      "statut-diplomates"
+    ],
+    "note": "Décret de 2004, modifié en 2011."
+  },
+  "etudes": {
+    "valeur": "Licence et maîtrise de deux langues étrangères, concours du ministère, puis un an de stage. Le diplôme de l'École nationale d'administration est une autre voie.",
+    "annee": null,
+    "sources": [
+      "statut-diplomates"
+    ],
+    "note": "Décret de 2004, modifié en 2011 : à confirmer dans l'avis du concours."
+  },
+  "image": {
+    "fichier": "metier-diplomate.webp",
+    "alt": "Une rangée de drapeaux de différents pays sous un ciel clair",
+    "auteur": "dom free",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/flagpoles-in-line-with-different-national-flags-26560423/"
+  },
+  "sources": [
+    {
+      "id": "statut-diplomates",
+      "titre": "Décret 2-04-534, statut du personnel des Affaires étrangères (PDF)",
+      "url": "https://diplomatie.ma/sites/default/files/inline-files/D%C3%A9cr%C3%AAt.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "concours",
+      "titre": "Ministère des Affaires étrangères : concours et examens",
+      "url": "https://diplomatie.ma/index.php/fr/appels-candidatures",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

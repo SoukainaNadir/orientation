@@ -1,6 +1,7 @@
 {
   "id": "iscae-casablanca",
   "nom": "Institut supérieur de commerce et d'administration des entreprises de Casablanca",
+  "en_gros": "C'est un institut public connu pour la gestion et le commerce. Après le bac, on y prépare une licence en trois ans, avec des stages et plusieurs langues. On y entre par un concours, avec un écrit et un oral.",
   "sigle": "ISCAE Casablanca",
   "type": "institut-specialise",
   "secteur": "public",
@@ -71,7 +72,10 @@
       },
       "metiers": [
         "controleur-de-gestion",
-        "responsable-marketing"
+        "responsable-marketing",
+        "auditeur-interne",
+        "analyste-financier",
+        "expert-comptable"
       ],
       "debouches": "Poursuite en master dans une grande école ou une université."
     }

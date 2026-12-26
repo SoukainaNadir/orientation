@@ -1,11 +1,48 @@
 {
   "id": "professeur-du-primaire",
   "nom": "Professeur du primaire",
+  "en_gros": "C'est la personne qui apprend aux enfants à lire, écrire et compter. Elle a souvent la même classe pour plusieurs matières. Exemple : en septembre, un élève ne sait pas lire ; en juin, il lit une histoire tout seul.",
   "domaines": [
     "enseignement"
   ],
   "moins_connu": false,
   "resume": "Apprendre aux enfants à lire, à compter et à comprendre le monde.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 4,
+      "max": 4
+    },
+    "annee": null,
+    "sources": [
+      "decret-crmef",
+      "fsjes-lmd"
+    ],
+    "note": "Trois ans de licence, puis un an de formation après le concours."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu fais lire les élèves à voix haute, puis vous écrivez une dictée."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu expliques les fractions avec un gâteau dessiné au tableau."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu lances une petite expérience de sciences."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu corriges les cahiers et tu parles avec une maman."
+    }
+  ],
+  "a_aimer": [
+    "Les enfants et leur énergie",
+    "Expliquer de dix façons différentes",
+    "Toucher à toutes les matières",
+    "Avoir de la patience"
+  ],
   "quotidien": {
     "valeur": [
       "Faire la classe dans plusieurs matières",
@@ -88,6 +125,13 @@
       "url": "https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D8%B1%D8%B4%D9%8A%D8%AD-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D9%88%D9%84%D9%88%D8%AC-%D8%B3%D9%84%D9%83-%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A3%D8%B7%D8%B1-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%B3-%D8%A8%D8%B1%D8%B3%D9%85-%D8%AF%D9%88%D8%B1%D8%A9-%D9%86%D9%88%D9%86%D8%A8%D8%B1-2025",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
     }
   ],
   "statut_verification": "à vérifier",

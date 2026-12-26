@@ -1,0 +1,100 @@
+{
+  "id": "inas-tanger",
+  "nom": "Institut national de l'action sociale de Tanger",
+  "en_gros": "C'est un institut public pour apprendre à aider les personnes en difficulté. On y prépare une licence après le bac. Il y a d'abord un tri des candidatures, puis un écrit et un oral.",
+  "sigle": "INAS",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "tanger",
+  "domaines": [
+    "sciences-humaines"
+  ],
+  "presentation": "Un institut public lié au ministère chargé du développement social. Il a formé environ 2 000 personnes, du Maroc et d'autres pays d'Afrique. Sa licence a deux filières : service social et animation sociale.",
+  "pour_qui": "Pour toi si tu veux un métier utile aux autres, sur le terrain, dès la licence.",
+  "lien_officiel": "https://social.gov.ma/annonces-et-concours/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "annonces"
+      ],
+      "note": "Présélection, puis épreuves écrite et orale."
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "conditions": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "L'avis de concours existe, mais son texte n'a pas pu être lu. Les bacs acceptés et l'âge limite sont à vérifier."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Service social ou animation sociale",
+      "diplome": {
+        "valeur": "Licence professionnelle en action sociale",
+        "annee": "2021-2022",
+        "sources": [
+          "inas-map"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "La durée n'est pas indiquée sur les pages lues."
+      },
+      "metiers": [
+        "assistant-social",
+        "educateur-specialise"
+      ],
+      "debouches": "Travail social, dans les associations ou les services publics."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "annonces",
+      "titre": "Ministère du Développement social : annonces et concours (INAS)",
+      "url": "https://social.gov.ma/annonces-et-concours/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "inas-map",
+      "titre": "MAP : première promotion de la licence en action sociale de l'INAS (2022)",
+      "url": "https://www.mapnews.ma/fr/actualites/r%C3%A9gional/tanger-sortie-de-la-1%C3%A8re-promotion-de-la-licence-professionnelle-en-action",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "avis-2025",
+      "titre": "INAS : avis du concours de licence 2025 (PDF)",
+      "url": "https://social.gov.ma/wp-content/uploads/2025/06/Avis-Concours-dacces-Cycle-Licence-version-Fr.pdf",
+      "officielle": true,
+      "consulte_le": null
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

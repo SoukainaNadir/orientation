@@ -1,0 +1,157 @@
+{
+  "id": "esrft-tanger",
+  "nom": "École supérieure Roi Fahd de traduction de Tanger",
+  "en_gros": "C'est une école publique de Tanger pour devenir traducteur ou interprète. On n'y entre pas juste après le bac : il faut d'abord une licence, par exemple d'anglais ou de français. Ensuite, les études durent quatre semestres.",
+  "sigle": "ESRFT",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "tanger",
+  "domaines": [
+    "langues-traduction"
+  ],
+  "presentation": "Une école publique de l'Université Abdelmalek Essaâdi, créée en 1983. Elle forme à la traduction écrite et à la traduction simultanée, entre l'arabe et d'autres langues : anglais, français ou chinois.",
+  "pour_qui": "Pour toi si tu aimes les langues et que tu es d'accord pour faire d'abord une licence.",
+  "lien_officiel": "https://esrft.uae.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "esrft"
+      ],
+      "note": "Présélection sur dossier avant le concours."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "sous conditions",
+      "annee": null,
+      "sources": [
+        "esrft-anglais"
+      ],
+      "note": "Pas d'entrée directe : il faut d'abord une licence."
+    },
+    "conditions": {
+      "valeur": "Licence ou diplôme équivalent et très bon niveau dans la langue choisie. Le dossier compte : mentions et nombre d'années d'études.",
+      "annee": null,
+      "sources": [
+        "esrft-anglais",
+        "esrft-medias"
+      ],
+      "note": "Le master traduction, communication et médias demande un niveau C1 en français."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Traduction arabe, anglais, français",
+      "diplome": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "esrft-anglais"
+        ],
+        "note": "Déduit des quatre semestres du programme."
+      },
+      "metiers": [
+        "traducteur"
+      ],
+      "debouches": "Agences de traduction, organisations internationales, ministères, Parlement, médias, ambassades."
+    },
+    {
+      "nom": "Master traduction, communication et médias",
+      "diplome": {
+        "valeur": "Master spécialisé",
+        "annee": null,
+        "sources": [
+          "esrft-medias"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "esrft-medias"
+        ],
+        "note": "Déduit des quatre semestres du programme."
+      },
+      "metiers": [
+        "interprete",
+        "redacteur"
+      ],
+      "debouches": "Interprétation, journalisme, communication, sites web, ou doctorat."
+    },
+    {
+      "nom": "Traduction arabe, chinois, anglais",
+      "diplome": {
+        "valeur": "Master",
+        "annee": null,
+        "sources": [
+          "esrft-chinois"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "esrft-chinois"
+        ],
+        "note": "Déduit des quatre semestres du programme."
+      },
+      "metiers": [
+        "traducteur"
+      ],
+      "debouches": "Traduction, entreprises internationales, ministères, médias, ambassades."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "esrft",
+      "titre": "Université Abdelmalek Essaâdi : École supérieure Roi Fahd de traduction",
+      "url": "https://www.uae.ac.ma/etablissements/esrft",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "esrft-anglais",
+      "titre": "École Roi Fahd de traduction, Tanger : traduction arabe, anglais, français",
+      "url": "https://www.uae.ac.ma/formations/esrft/arabic-english-french-translation-0",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "esrft-medias",
+      "titre": "École Roi Fahd de traduction, Tanger : traduction, communication et médias",
+      "url": "https://www.uae.ac.ma/formations/esrft/traduction-communication-et-medias",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "esrft-chinois",
+      "titre": "École Roi Fahd de traduction, Tanger : traduction arabe, chinois, anglais",
+      "url": "https://www.uae.ac.ma/formations/esrft/arabic-chinese-english-translation",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

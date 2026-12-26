@@ -1,0 +1,123 @@
+{
+  "id": "gestionnaire-des-risques",
+  "nom": "Analyste des risques",
+  "en_gros": "C'est la personne qui se demande toujours : « et si ça se passait mal ? ». Elle aide une banque ou une entreprise à éviter de perdre de l'argent. Exemple : avant un crédit, elle évalue si la personne pourra le rembourser.",
+  "domaines": [
+    "statistique-economie",
+    "commerce-gestion"
+  ],
+  "moins_connu": true,
+  "resume": "Aider une banque à éviter les mauvaises surprises.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 4,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "risque-credit"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu ouvres une demande de crédit et tu vérifies les documents."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu calcules si l'entreprise gagne assez pour rembourser."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu écris ton avis : oui, non, ou oui à certaines conditions."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu défends ton avis devant un comité."
+    }
+  ],
+  "a_aimer": [
+    "Prévoir plutôt que réparer",
+    "Les chiffres et la logique",
+    "Dire non quand il le faut",
+    "Écrire clairement"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Étudier les demandes de crédit",
+      "Analyser les comptes et le secteur de l'entreprise",
+      "Donner un avis argumenté",
+      "Respecter les règles de Bank Al-Maghrib"
+    ],
+    "annee": null,
+    "sources": [
+      "risque-credit"
+    ],
+    "note": "D'après un poste au Crédit Agricole du Maroc."
+  },
+  "qualites": {
+    "valeur": [
+      "Maîtrise de l'analyse financière",
+      "Aisance à l'écrit"
+    ],
+    "annee": null,
+    "sources": [
+      "risque-credit"
+    ]
+  },
+  "debouches": {
+    "valeur": "Banques, assurances et cabinets de conseil.",
+    "annee": null,
+    "sources": [
+      "risque-credit",
+      "insea-actuariat"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Un profil très maths peut y débuter : la même banque a cherché un modélisateur avec 0 à 2 ans d'expérience, diplômé en actuariat, statistique ou science des données.",
+    "annee": "2026",
+    "sources": [
+      "modelisateur"
+    ]
+  },
+  "etudes": {
+    "valeur": "Bac+4 ou Bac+5 en finance, banque ou gestion, ou diplôme d'ingénieur.",
+    "annee": "2026",
+    "sources": [
+      "risque-credit",
+      "modelisateur"
+    ]
+  },
+  "image": {
+    "fichier": "metier-gestionnaire-des-risques.webp",
+    "alt": "Une équipe étudie des graphiques affichés sur un grand écran",
+    "auteur": "Artem Podrez",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-woman-doing-a-presentation-at-a-meeting-5716030/"
+  },
+  "sources": [
+    {
+      "id": "risque-credit",
+      "titre": "Crédit Agricole du Maroc : poste en analyse du risque crédit (2026)",
+      "url": "https://www.creditagricole.ma/fr/capital-humain/offres-emploi/analyste-risque-credit",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "modelisateur",
+      "titre": "Crédit Agricole du Maroc : poste de modélisateur (2026)",
+      "url": "https://www.creditagricole.ma/fr/capital-humain/offres-emploi/modelisateur-alm",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "insea-actuariat",
+      "titre": "INSEA : filière actuariat-finance 2019-2024 (PDF)",
+      "url": "https://insea.ac.ma/files/Filire_AF_19_24.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

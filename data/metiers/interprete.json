@@ -1,0 +1,117 @@
+{
+  "id": "interprete",
+  "nom": "Interprète",
+  "en_gros": "C'est la personne qui traduit à l'oral, en direct. Le traducteur écrit ; l'interprète parle. Exemple : dans une conférence, on entend dans son casque la voix de l'interprète pendant que quelqu'un parle une autre langue.",
+  "domaines": [
+    "langues-traduction"
+  ],
+  "moins_connu": true,
+  "resume": "Traduire à l'oral, en direct, ce que dit quelqu'un.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "esrft-medias",
+      "fsjes-lmd"
+    ],
+    "note": "Une licence, puis quatre semestres de master."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu relis le programme et la liste des mots difficiles du jour."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu traduis en direct un discours, sans t'arrêter."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu passes le relais à un collègue, puis tu reprends."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu notes les mots nouveaux que tu as entendus."
+    }
+  ],
+  "a_aimer": [
+    "Parler et écouter en même temps",
+    "Réagir vite",
+    "Les langues et l'actualité",
+    "Garder son calme devant du monde"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Traduire à l'oral, juste après la personne qui parle ou en même temps qu'elle",
+      "Passer d'une langue à l'autre : arabe, français, anglais"
+    ],
+    "annee": null,
+    "sources": [
+      "esrft",
+      "esrft-medias"
+    ],
+    "note": "D'après les formations de l'École Roi Fahd."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Administrations, entreprises, organisations internationales, ONG et médias.",
+    "annee": null,
+    "sources": [
+      "esrft-medias"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "C'est une spécialité à part : le concours de l'École Roi Fahd distingue la traduction écrite et la traduction simultanée, c'est-à-dire à l'oral et en direct.",
+    "annee": "2026-2027",
+    "sources": [
+      "esrft"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence, puis formation à l'École supérieure Roi Fahd de Tanger, où l'on entre sur concours.",
+    "annee": null,
+    "sources": [
+      "esrft",
+      "esrft-medias"
+    ]
+  },
+  "image": {
+    "fichier": "metier-interprete.webp",
+    "alt": "Une personne parle devant un micro dans une salle de conférence",
+    "auteur": "Werner Pfennig",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-person-in-white-long-sleeves-talking-in-front-of-a-microphone-6950183/"
+  },
+  "sources": [
+    {
+      "id": "esrft",
+      "titre": "Université Abdelmalek Essaâdi : École supérieure Roi Fahd de traduction",
+      "url": "https://www.uae.ac.ma/etablissements/esrft",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "esrft-medias",
+      "titre": "École Roi Fahd de traduction, Tanger : traduction, communication et médias",
+      "url": "https://www.uae.ac.ma/formations/esrft/traduction-communication-et-medias",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

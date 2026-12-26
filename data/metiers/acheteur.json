@@ -1,0 +1,118 @@
+{
+  "id": "acheteur",
+  "nom": "Acheteur",
+  "en_gros": "C'est la personne qui achète pour une entreprise ou une administration. Elle compare les offres, négocie et vérifie que tout est respecté. Exemple : il faut 200 ordinateurs ; elle trouve le vendeur sérieux qui propose le meilleur rapport qualité-prix.",
+  "domaines": [
+    "commerce-gestion"
+  ],
+  "moins_connu": true,
+  "resume": "Choisir les fournisseurs d'une entreprise et négocier les prix.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "rec"
+    ],
+    "note": "Pour la responsabilité des achats dans une administration."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu demandes à une équipe ce dont elle a besoin exactement."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu compares trois offres : prix, qualité, délais."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu négocies avec un fournisseur, puis tu relis le contrat."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu vérifies qu'une livraison attendue est bien arrivée."
+    }
+  ],
+  "a_aimer": [
+    "Comparer et choisir",
+    "Négocier",
+    "Être à l'aise avec les chiffres",
+    "Tenir parole et rester honnête"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Recueillir les besoins des équipes",
+      "Trouver et évaluer des fournisseurs",
+      "Lancer des appels d'offres et analyser les réponses",
+      "Suivre les contrats et les livraisons"
+    ],
+    "annee": null,
+    "sources": [
+      "credit-agricole"
+    ],
+    "note": "D'après un poste au Crédit Agricole du Maroc."
+  },
+  "qualites": {
+    "valeur": [
+      "Négociation",
+      "Rigueur",
+      "Communication et diplomatie",
+      "Esprit d'analyse"
+    ],
+    "annee": null,
+    "sources": [
+      "credit-agricole"
+    ]
+  },
+  "debouches": {
+    "valeur": "Entreprises, banques et administrations, où l'on parle d'« achat public ».",
+    "annee": null,
+    "sources": [
+      "credit-agricole",
+      "rec"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On peut y arriver par le commerce ou par une école d'ingénieurs : connaître la technique aide à bien acheter.",
+    "annee": "2026",
+    "sources": [
+      "credit-agricole"
+    ]
+  },
+  "etudes": {
+    "valeur": "École de commerce ou d'ingénieurs. Dans l'administration, Bac+5 en gestion des marchés publics pour la responsabilité des achats.",
+    "annee": null,
+    "sources": [
+      "credit-agricole",
+      "rec"
+    ]
+  },
+  "image": {
+    "fichier": "metier-acheteur.webp",
+    "alt": "Une personne vérifie des colis dans un dépôt, un carnet à la main",
+    "auteur": "Tima Miroshnichenko",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/man-checking-boxes-for-delivery-6169643/"
+  },
+  "sources": [
+    {
+      "id": "credit-agricole",
+      "titre": "Crédit Agricole du Maroc : poste d'achats (2026)",
+      "url": "https://www.creditagricole.ma/fr/capital-humain/offres-emploi/acheteur-confirme-senior",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "rec",
+      "titre": "Ministère de la Fonction publique : référentiel des emplois-types (PDF)",
+      "url": "https://www.mmsp.gov.ma/sites/default/files/2022-05/Presentation_REC.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

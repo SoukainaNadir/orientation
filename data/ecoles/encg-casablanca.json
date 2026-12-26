@@ -1,6 +1,7 @@
 {
   "id": "encg-casablanca",
   "nom": "École nationale de commerce et de gestion de Casablanca",
+  "en_gros": "C'est une école publique pour apprendre à faire vivre une entreprise : vendre, compter, organiser. Les études durent cinq ans après le bac. Pour y entrer, il y a un premier tri sur les notes du bac, puis un concours, le TAFEM.",
   "sigle": "ENCG Casablanca",
   "type": "encg",
   "secteur": "public",
@@ -71,7 +72,9 @@
         ]
       },
       "metiers": [
-        "controleur-de-gestion"
+        "controleur-de-gestion",
+        "auditeur-interne",
+        "createur-d-entreprise"
       ],
       "debouches": "Postes de cadre en entreprise ou dans l'administration, ou création d'entreprise."
     }

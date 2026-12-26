@@ -1,6 +1,7 @@
 {
   "id": "tafem",
   "nom": "TAFEM, le concours des ENCG",
+  "en_gros": "C'est le concours commun à toutes les ENCG, les écoles publiques de commerce et de gestion. Un premier tri se fait sur les notes du bac. Ensuite, il y a une épreuve avec des questions à choix multiples.",
   "ecoles": [
     "encg-casablanca",
     "encg-settat"

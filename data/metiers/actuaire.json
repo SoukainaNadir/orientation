@@ -1,0 +1,108 @@
+{
+  "id": "actuaire",
+  "nom": "Actuaire",
+  "en_gros": "C'est la personne qui calcule les risques avec des maths. Elle aide les assurances à fixer un prix juste. Exemple : combien faut-il payer pour assurer une voiture ? Elle étudie des milliers d'accidents passés pour répondre.",
+  "domaines": [
+    "statistique-economie"
+  ],
+  "moins_connu": true,
+  "resume": "Calculer les risques pour fixer le prix d'une assurance.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "insea-actuariat"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu regardes les chiffres des accidents de l'année dernière."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu construis un calcul pour prévoir ceux de l'année prochaine."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu testes ton calcul sur l'ordinateur et tu corriges."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu expliques à tes collègues pourquoi le prix doit changer."
+    }
+  ],
+  "a_aimer": [
+    "Les maths, surtout les probabilités",
+    "Prévoir ce qui peut arriver",
+    "L'ordinateur et les données",
+    "Résoudre des problèmes concrets"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Calculer le prix des contrats d'assurance",
+      "Prévoir l'argent à garder pour rembourser les assurés",
+      "Construire des modèles à partir des probabilités"
+    ],
+    "annee": null,
+    "sources": [
+      "insea-actuariat"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Assurances, mutuelles, caisses de retraite, banques et cabinets de conseil.",
+    "annee": null,
+    "sources": [
+      "insea",
+      "insea-actuariat"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Il n'y a pas que des maths : la formation comprend aussi du droit, de la comptabilité et de l'économie.",
+    "annee": null,
+    "sources": [
+      "insea-actuariat"
+    ]
+  },
+  "etudes": {
+    "valeur": "Deux ans après le bac (classe préparatoire par exemple), concours, puis trois ans de cycle d'ingénieur à l'INSEA, filière actuariat-finance.",
+    "annee": null,
+    "sources": [
+      "insea-actuariat"
+    ],
+    "note": "Document de la période 2019-2024."
+  },
+  "image": {
+    "fichier": "metier-actuaire.webp",
+    "alt": "Une main montre un taux dans un tableau de chiffres, une calculatrice à côté",
+    "auteur": "RDNE Stock project",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-close-up-shot-of-an-agent-pointing-rates-with-a-ballpen-8292880/"
+  },
+  "sources": [
+    {
+      "id": "insea-actuariat",
+      "titre": "INSEA : filière actuariat-finance 2019-2024 (PDF)",
+      "url": "https://insea.ac.ma/files/Filire_AF_19_24.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "insea",
+      "titre": "INSEA Rabat : les formations",
+      "url": "https://insea.ac.ma/index.php/programme/formation/com-jumi-menu/53-formation",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

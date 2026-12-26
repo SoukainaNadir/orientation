@@ -1,0 +1,86 @@
+{
+  "id": "flash-ait-melloul",
+  "nom": "Faculté des langues, arts et sciences humaines d'Aït Melloul",
+  "en_gros": "C'est une faculté publique près d'Agadir. On peut y apprendre deux choses à la fois : la culture et le travail social. La licence dure trois ans, avec un peu de psychologie, de sociologie et d'histoire de l'art.",
+  "sigle": "FLASH Aït Melloul",
+  "type": "flsh",
+  "secteur": "public",
+  "ville": "ait-melloul",
+  "domaines": [
+    "sciences-humaines",
+    "histoire-patrimoine"
+  ],
+  "presentation": "Une faculté publique de l'Université Ibn Zohr. Sa licence en métiers de la culture et travail social mêle psychologie, sociologie, patrimoine et projets. On y étudie aussi la langue et la culture amazighes.",
+  "pour_qui": "Pour toi si tu hésites entre aider les autres et travailler dans la culture.",
+  "lien_officiel": "https://flash.uiz.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "conditions": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "La page de la licence n'indique pas les conditions d'accès."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Métiers de la culture et travail social",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": null,
+        "sources": [
+          "uiz-social"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "uiz-social"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "assistant-social",
+        "educateur-specialise"
+      ],
+      "debouches": "Travail social, animation et projets culturels, dans les écoles, les hôpitaux, les collectivités ou les musées."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "uiz-social",
+      "titre": "Université Ibn Zohr, Agadir : métiers de la culture et travail social",
+      "url": "https://www.uiz.ac.ma/node/936",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

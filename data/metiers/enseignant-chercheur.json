@@ -1,12 +1,49 @@
 {
   "id": "enseignant-chercheur",
   "nom": "Enseignant-chercheur",
+  "en_gros": "C'est un professeur d'université qui fait aussi de la recherche. Une partie du temps, il enseigne. L'autre partie, il cherche des réponses que personne n'a encore. Exemple : tester un nouveau matériau pour les panneaux solaires.",
   "domaines": [
     "enseignement",
     "sciences-recherche"
   ],
   "moins_connu": false,
   "resume": "Enseigner à l'université et faire avancer la recherche.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 8,
+      "max": 8
+    },
+    "annee": null,
+    "sources": [
+      "statut-chercheurs",
+      "fsjes-lmd"
+    ],
+    "note": "Au minimum : cinq ans jusqu'au master, puis trois ans de doctorat."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu fais cours dans un amphithéâtre rempli d'étudiants."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu aides un doctorant dont l'expérience ne marche pas."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu avances ta propre recherche et tu lis ce que d'autres ont trouvé."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu écris quelques lignes d'un article scientifique."
+    }
+  ],
+  "a_aimer": [
+    "Chercher longtemps une réponse",
+    "Transmettre ce qu'on sait",
+    "Lire et écrire, souvent en plusieurs langues",
+    "Être libre d'organiser son travail"
+  ],
   "quotidien": {
     "valeur": [
       "Donner des cours et des travaux pratiques",
@@ -59,6 +96,13 @@
       "url": "https://bdj.mmsp.gov.ma/Ar/Document/10585-D%C3%A9cret-n-2-23-545-du-15-moharrem-1445-2-ao%C3%BBt-202.aspx",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
     }
   ],
   "statut_verification": "à vérifier",

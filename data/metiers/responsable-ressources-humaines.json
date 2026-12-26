@@ -1,0 +1,128 @@
+{
+  "id": "responsable-ressources-humaines",
+  "nom": "Responsable des ressources humaines",
+  "en_gros": "C'est la personne qui s'occupe des salariés d'une entreprise : les choisir, les former, les payer, régler les problèmes. On dit souvent « RH ». Exemple : quand une entreprise cherche quelqu'un, c'est elle qui lit les CV et organise les entretiens.",
+  "domaines": [
+    "commerce-gestion",
+    "sciences-humaines"
+  ],
+  "moins_connu": false,
+  "resume": "Recruter, former et accompagner les personnes qui travaillent dans une entreprise.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 4,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "al-omrane-rh"
+    ],
+    "note": "Une licence en ressources humaines (3 ans) mène d'abord à des postes d'assistance."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu lis des CV et tu appelles les personnes qui ont le bon profil."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu fais passer un entretien et tu expliques le poste."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu prépares une formation pour une équipe et tu réponds à une question sur les congés."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu vérifies les informations qui servent à calculer les salaires."
+    }
+  ],
+  "a_aimer": [
+    "Parler avec des personnes très différentes",
+    "Garder un secret",
+    "Organiser et suivre plusieurs dossiers",
+    "Chercher des solutions quand il y a un désaccord"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Prévoir les besoins et recruter",
+      "Accueillir et former les salariés",
+      "Contrôler la paie et les déclarations sociales",
+      "Échanger avec les représentants du personnel"
+    ],
+    "annee": null,
+    "sources": [
+      "al-omrane-rh"
+    ],
+    "note": "D'après un poste à responsabilité chez Al Omrane."
+  },
+  "qualites": {
+    "valeur": [
+      "Rigueur",
+      "Esprit d'équipe",
+      "Initiative",
+      "Aisance à l'oral et à l'écrit"
+    ],
+    "annee": null,
+    "sources": [
+      "al-omrane-rh"
+    ]
+  },
+  "debouches": {
+    "valeur": "Entreprises et administrations : assistance de direction RH, paie, formation, gestion du personnel.",
+    "annee": null,
+    "sources": [
+      "feg-tanger",
+      "rec"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le droit du travail et la paie font partie du métier : il n'y a pas que les relations humaines.",
+    "annee": null,
+    "sources": [
+      "feg-tanger",
+      "al-omrane-rh"
+    ]
+  },
+  "etudes": {
+    "valeur": "Bac+4 ou Bac+5 en gestion, management ou ressources humaines. À Tanger, une licence spécialisée accepte des bacs scientifiques.",
+    "annee": null,
+    "sources": [
+      "al-omrane-rh",
+      "feg-tanger"
+    ],
+    "note": "Pour diriger un service, Al Omrane demandait 6 ans d'expérience."
+  },
+  "image": {
+    "fichier": "metier-responsable-ressources-humaines.webp",
+    "alt": "Deux personnes en entretien, un document posé entre elles",
+    "auteur": "cottonbro studio",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/woman-getting-a-job-interview-5989931/"
+  },
+  "sources": [
+    {
+      "id": "al-omrane-rh",
+      "titre": "Al Omrane Rabat-Salé-Kénitra : poste de chef de département RH",
+      "url": "https://www.alomrane.gov.ma/Carrieres/01-chef-de-departement-rh-h-f-societe-al-omrane-rabat-sale-kenitra",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "feg-tanger",
+      "titre": "Université Abdelmalek Essaâdi : licence management des ressources humaines",
+      "url": "https://www.uae.ac.ma/formations/feg/management-des-ressources-humaines",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "rec",
+      "titre": "Ministère de la Fonction publique : référentiel des emplois-types (PDF)",
+      "url": "https://www.mmsp.gov.ma/sites/default/files/2022-05/Presentation_REC.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,11 +1,46 @@
 {
   "id": "conseiller-commercial",
   "nom": "Conseiller commercial",
+  "en_gros": "C'est la personne qui aide un client à choisir et à acheter. Elle écoute d'abord, puis propose ce qui convient. Exemple : une famille cherche un logement ; elle lui montre ceux qui vont avec son budget.",
   "domaines": [
     "commerce-gestion"
   ],
   "moins_connu": false,
   "resume": "Accueillir des clients, comprendre leur besoin et leur vendre une solution.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 2,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "al-omrane-commercial"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu appelles des personnes intéressées et tu prends des rendez-vous."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu accueilles un client et tu lui poses des questions sur son projet."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu fais visiter ou tu montres un produit, et tu réponds aux doutes."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu notes tes ventes et tu rappelles un client pour savoir s'il est content."
+    }
+  ],
+  "a_aimer": [
+    "Parler avec tout le monde",
+    "Convaincre sans forcer",
+    "Bouger et ne pas s'ennuyer",
+    "Avoir des objectifs à atteindre"
+  ],
   "quotidien": {
     "valeur": [
       "Chercher de nouveaux clients",

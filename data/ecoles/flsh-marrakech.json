@@ -1,0 +1,237 @@
+{
+  "id": "flsh-marrakech",
+  "nom": "Faculté des lettres et des sciences humaines de Marrakech",
+  "en_gros": "C'est une faculté publique où l'on étudie les langues et la société. On peut y choisir l'anglais, le français, l'espagnol, la psychologie, la sociologie ou la géographie. Une licence dure trois ans après le bac.",
+  "sigle": "FLSH Marrakech",
+  "type": "flsh",
+  "secteur": "public",
+  "ville": "marrakech",
+  "domaines": [
+    "langues-traduction",
+    "sciences-humaines"
+  ],
+  "presentation": "Une faculté publique de l'Université Cadi Ayyad. Elle propose une dizaine de licences. Les programmes comprennent aussi le numérique et une introduction à l'intelligence artificielle.",
+  "pour_qui": "Pour toi si tu aimes lire, comprendre les gens ou parler plusieurs langues, et que tu sais travailler en autonomie.",
+  "lien_officiel": "https://flsh.uca.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 31.66677,
+      "lon": -7.99784
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Les pages des licences demandent seulement le bac. Le mode d'inscription est à confirmer."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "psychologie",
+        "sociologie",
+        "francais"
+      ],
+      "note": "Déduit de « baccalauréat », sans série précisée."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat.",
+      "annee": null,
+      "sources": [
+        "psychologie",
+        "sociologie",
+        "francais",
+        "espagnol"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licence de psychologie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "psychologie"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "psychologie",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "psychologue",
+        "responsable-ressources-humaines"
+      ],
+      "debouches": "Psychologie du travail et prévention des risques en entreprise, ou poursuite en master."
+    },
+    {
+      "nom": "Licence de sociologie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "sociologie"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "sociologie",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "sociologue"
+      ],
+      "debouches": "À vérifier auprès de la faculté."
+    },
+    {
+      "nom": "Licence d'études françaises",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "francais"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "francais",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "linguiste",
+        "redacteur",
+        "traducteur"
+      ],
+      "debouches": "À vérifier auprès de la faculté."
+    },
+    {
+      "nom": "Licence d'études hispaniques",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "espagnol"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "espagnol",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "traducteur"
+      ],
+      "debouches": "Traduction, communication, édition et tourisme."
+    },
+    {
+      "nom": "Géomatique et gestion territoriale",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": null,
+        "sources": [
+          "geomatique"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 1,
+        "annee": null,
+        "sources": [
+          "geomatique"
+        ],
+        "note": "Une année, après deux ans de géographie."
+      },
+      "metiers": [
+        "geographe"
+      ],
+      "debouches": "Bureaux d'études, collectivités territoriales et services publics."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "psychologie",
+      "titre": "Faculté des lettres de Marrakech : licence de psychologie (en arabe)",
+      "url": "https://flsh.uca.ma/psychologie-sociale-du-travail-et-des-organisations/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "sociologie",
+      "titre": "Faculté des lettres de Marrakech : licence de sociologie (en arabe)",
+      "url": "https://flsh.uca.ma/sociologie-appliquee-aux-dynamiques-societale/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "francais",
+      "titre": "Faculté des lettres de Marrakech : licence d'études françaises",
+      "url": "https://flsh.uca.ma/sciences-du-langage-communication-et-societe/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "espagnol",
+      "titre": "Faculté des lettres de Marrakech : licence d'études hispaniques (en espagnol)",
+      "url": "https://flsh.uca.ma/cultura-hispanica-y-traduccion/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "geomatique",
+      "titre": "Faculté des lettres de Marrakech : géomatique et gestion territoriale",
+      "url": "https://flsh.uca.ma/geomatique-et-gestion-territoriale-2/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/127127593",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

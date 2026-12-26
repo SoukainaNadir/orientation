@@ -106,5 +106,11 @@
     "nom": "Sport",
     "nom_complet": "Institut du sport",
     "couleur": "#c0392b"
+  },
+  {
+    "id": "flsh",
+    "nom": "FLSH",
+    "nom_complet": "Faculté des lettres et des sciences humaines",
+    "couleur": "#6a4c93"
   }
 ]
