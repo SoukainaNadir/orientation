@@ -22,15 +22,14 @@
         "valeur": "Docteur en médecine",
         "annee": "2026-2027",
         "sources": [
-          "lematin-places"
+          "note-fmp"
         ]
       },
       "duree_annees": {
         "valeur": 6,
         "annee": "2026-2027",
         "sources": [
-          "fmpe-accueil",
-          "lematin-places"
+          "note-fmp"
         ],
         "note": "Six ans depuis la réforme de 2022."
       },
@@ -46,12 +45,13 @@
       "specialites": [
         "medecine"
       ],
-      "places": null,
+      "places": 200,
       "annee": "2026-2027",
       "acces": "après le bac",
       "sources": [
-        "fmpe-accueil"
-      ]
+        "note-fmp"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Errachidia, Midelt, Ouarzazate, Tinghir, Zagora."
     }
   ],
   "image": null,
@@ -64,10 +64,10 @@
       "consulte_le": "2026-12-26"
     },
     {
-      "id": "lematin-places",
-      "titre": "Le Matin : concours de médecine 2026, plus de 7 000 places",
-      "url": "https://lematin.ma/enseignement/concours-medecine-2026-plus-de-7000-places-ouvertes-au-maroc/351395",
-      "officielle": false,
+      "id": "note-fmp",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)",
+      "url": "https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf",
+      "officielle": true,
       "consulte_le": "2026-12-26"
     }
   ],

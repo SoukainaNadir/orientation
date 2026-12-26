@@ -7,7 +7,7 @@
   "domaines": [
     "sante"
   ],
-  "presentation": "Deux facultés publiques sont consacrées à la médecine dentaire : Rabat et Casablanca. On peut aussi étudier la médecine dentaire à la faculté de médecine de Fès.",
+  "presentation": "Deux facultés publiques sont consacrées à la médecine dentaire : Rabat et Casablanca. La faculté de médecine de Fès l'enseigne aussi. En tout, 460 places en 2026, en comptant les places militaires.",
   "pour_qui": "Pour toi si tu aimes la biologie, que tu es à l'aise avec le travail manuel précis et que le contact avec les patients t'attire.",
   "lien_officiel": "https://www.cursussup.gov.ma/",
   "acces": {
@@ -17,16 +17,15 @@
       ],
       "annee": "2026-2027",
       "sources": [
-        "fmdc-admission",
-        "lematin-places"
+        "note-fmp"
       ]
     },
     "mode": {
       "valeur": "concours",
       "annee": "2026-2027",
       "sources": [
-        "fmdc-admission",
-        "lematin-places"
+        "note-fmp",
+        "fmdc-admission"
       ],
       "note": "Le même concours que pour la médecine et la pharmacie."
     },
@@ -34,16 +33,17 @@
       "valeur": "oui",
       "annee": "2026-2027",
       "sources": [
+        "note-fmp",
         "lematin-places"
       ]
     },
     "conditions": {
-      "valeur": "Un bac sciences physiques, SVT ou sciences mathématiques, obtenu en 2025 ou en 2026. Présélection sur les notes du bac, puis un écrit de 4 épreuves de 30 minutes : mathématiques, sciences naturelles, physique et chimie.",
+      "valeur": "Un bac de 2025 ou de 2026, en sciences expérimentales (sciences physiques, SVT…) ou en sciences mathématiques. Inscription en ligne sur CursusSup, présélection sur les notes du bac, puis un écrit. On ne choisit pas librement sa ville : la faculté dépend de l'endroit où on a passé le bac.",
       "annee": "2026-2027",
       "sources": [
-        "fmdc-admission",
-        "lematin-places"
-      ]
+        "note-fmp"
+      ],
+      "note": "Le bac sciences agronomiques fait partie des sciences expérimentales, mais la presse ne le cite pas pour 2026 : à vérifier."
     },
     "seuil": {
       "valeur": "12/20 au concours de 2026, pour être présélectionné. Calcul : 75 % examen national, 25 % examen régional.",
@@ -62,14 +62,14 @@
         "annee": "2026-2027",
         "sources": [
           "fmdc-formation",
-          "lematin-places"
+          "note-fmp"
         ]
       },
       "duree_annees": {
         "valeur": 6,
         "annee": "2026-2027",
         "sources": [
-          "lematin-places"
+          "note-fmp"
         ]
       },
       "metiers": [
@@ -85,6 +85,13 @@
   },
   "image": null,
   "sources": [
+    {
+      "id": "note-fmp",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)",
+      "url": "https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
     {
       "id": "fmdc-admission",
       "titre": "FMD Casablanca : modalités d'admission",

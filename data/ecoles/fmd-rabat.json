@@ -70,13 +70,13 @@
       "specialites": [
         "medecine-dentaire"
       ],
-      "places": null,
+      "places": 170,
       "annee": "2026-2027",
       "acces": "après le bac",
       "sources": [
-        "fmd-guide",
-        "lematin-places"
-      ]
+        "note-fmp"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Rabat, Salé, Skhirate-Témara, Kénitra, Khémisset, Sidi Kacem, Sidi Slimane, Tanger-Assilah, Tétouan, Fahs-Anjra, M'diq-Fnideq, Al Hoceïma, Ouezzane, Chefchaouen, Larache, Béni Mellal, Fquih Ben Salah, Khénifra, Azilal, Khouribga, Guelmim, Assa-Zag, Sidi Ifni, Tan-Tan, Laâyoune, Tarfaya, Aousserd, Oued Ed-Dahab, Es-Semara, Boujdour, Nador, Zagora, Tinghir, Ouarzazate. En plus : 10 places pour les candidats militaires."
     }
   ],
   "frais": {
@@ -108,10 +108,10 @@
       "consulte_le": null
     },
     {
-      "id": "lematin-places",
-      "titre": "Le Matin : concours de médecine 2026, plus de 7 000 places",
-      "url": "https://lematin.ma/enseignement/concours-medecine-2026-plus-de-7000-places-ouvertes-au-maroc/351395",
-      "officielle": false,
+      "id": "note-fmp",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)",
+      "url": "https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf",
+      "officielle": true,
       "consulte_le": "2026-12-26"
     },
     {

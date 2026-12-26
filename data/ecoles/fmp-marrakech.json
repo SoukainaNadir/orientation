@@ -114,24 +114,26 @@
       "specialites": [
         "medecine"
       ],
-      "places": null,
+      "places": 650,
       "annee": "2026-2027",
       "acces": "après le bac",
       "sources": [
-        "fmpm-med"
-      ]
+        "note-fmp"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Marrakech, Chichaoua, Al Haouz, El Kelâa des Sraghna, Rehamna, Essaouira, Safi, Youssoufia."
     },
     {
       "nom": "Pharmacie",
       "specialites": [
         "pharmacie"
       ],
-      "places": null,
+      "places": 150,
       "annee": "2026-2027",
       "acces": "après le bac",
       "sources": [
-        "fmpm-pharma"
-      ]
+        "note-fmp"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Marrakech, Chichaoua, Al Haouz, El Kelâa des Sraghna, Rehamna, Essaouira, Safi, Youssoufia, Béni Mellal, Fquih Ben Salah, Khouribga, Ouarzazate, Tinghir, Zagora."
     }
   ],
   "frais": {
@@ -161,6 +163,13 @@
       "url": "https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "note-fmp",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)",
+      "url": "https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     },
     {
       "id": "osm",

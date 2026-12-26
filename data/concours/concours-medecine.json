@@ -17,19 +17,21 @@
     ],
     "annee": "2026-2027",
     "sources": [
+      "note-fmp",
       "lematin-places",
       "tawjihnet"
     ],
-    "note": "Un écrit de 2 heures. Chaque matière compte autant. Moins de 3/20 dans une matière élimine."
+    "note": "Un écrit de 2 heures, en arabe, en français ou en anglais : on choisit sa langue à l'inscription. Chaque matière compte autant. Moins de 3/20 dans une matière élimine."
   },
   "modalites": {
-    "valeur": "Candidature en ligne sur CursusSup, présélection, puis une épreuve écrite. Il y a une liste principale et une liste d'attente.",
+    "valeur": "Candidature en ligne sur CursusSup, où l'on classe médecine, pharmacie et médecine dentaire par ordre de préférence. Puis une présélection et une épreuve écrite. La faculté dépend de l'endroit où on a passé le bac. Il y a une liste principale et une liste d'attente.",
     "annee": "2026-2027",
     "sources": [
+      "note-fmp",
       "uit-concours",
       "lematin-places"
     ],
-    "note": "Bacs acceptés en 2026 : sciences physiques, SVT, sciences mathématiques, obtenus en 2025 ou 2026. Présélection à partir de 12/20. 7 340 places : 5 790 en médecine, 1 090 en pharmacie, 460 en médecine dentaire. Source secondaire : Le Matin. À vérifier chaque année."
+    "note": "Bacs acceptés en 2026 : sciences expérimentales (sciences physiques, SVT…) et sciences mathématiques, obtenus en 2025 ou 2026. 7 340 places : 5 790 en médecine, 1 090 en pharmacie, 460 en médecine dentaire. La présélection à partir de 12/20 vient du Matin, une source secondaire. À vérifier chaque année."
   },
   "sessions": [
     {
@@ -41,6 +43,7 @@
             "valeur": "2026-06-19",
             "annee": "2026-2027",
             "sources": [
+              "note-fmp",
               "uit-concours"
             ]
           },
@@ -48,6 +51,7 @@
             "valeur": "2026-07-10",
             "annee": "2026-2027",
             "sources": [
+              "note-fmp",
               "uit-concours"
             ]
           }
@@ -58,6 +62,7 @@
             "valeur": "2026-07-16",
             "annee": "2026-2027",
             "sources": [
+              "note-fmp",
               "uit-concours"
             ]
           },
@@ -73,6 +78,7 @@
             "valeur": "2026-07-18",
             "annee": "2026-2027",
             "sources": [
+              "note-fmp",
               "uit-concours"
             ]
           },
@@ -80,6 +86,7 @@
             "valeur": "2026-07-18",
             "annee": "2026-2027",
             "sources": [
+              "note-fmp",
               "uit-concours"
             ]
           }
@@ -95,6 +102,7 @@
             "valeur": "2026-07-21",
             "annee": "2026-2027",
             "sources": [
+              "note-fmp",
               "uit-concours"
             ]
           }
@@ -103,6 +111,13 @@
     }
   ],
   "sources": [
+    {
+      "id": "note-fmp",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)",
+      "url": "https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
     {
       "id": "annonce",
       "titre": "FMP Rabat : annonce du concours d'accès 2026-2027",

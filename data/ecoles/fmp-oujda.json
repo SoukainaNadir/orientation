@@ -25,24 +25,26 @@
       "specialites": [
         "medecine"
       ],
-      "places": null,
+      "places": 540,
       "annee": "2026-2027",
       "acces": "après le bac",
       "sources": [
-        "tawjihnet-listes"
-      ]
+        "note-fmp"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Oujda-Angad, Berkane, Taourirt, Driouch, Jerada, Figuig, Nador, Guercif."
     },
     {
       "nom": "Pharmacie",
       "specialites": [
         "pharmacie"
       ],
-      "places": null,
+      "places": 90,
       "annee": "2026-2027",
       "acces": "après le bac",
       "sources": [
-        "tawjihnet-listes"
-      ]
+        "note-fmp"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Oujda-Angad, Berkane, Taourirt, Driouch, Jerada, Figuig, Nador, Guercif."
     }
   ],
   "image": null,
@@ -55,10 +57,10 @@
       "consulte_le": null
     },
     {
-      "id": "tawjihnet-listes",
-      "titre": "Tawjihnet : listes d'attente 2026-2027, facultés et filières",
-      "url": "https://www.tawjihnet.net/listes-dattente-medecine-pharmacie-dentaire-2026-2027/",
-      "officielle": false,
+      "id": "note-fmp",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)",
+      "url": "https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf",
+      "officielle": true,
       "consulte_le": "2026-12-26"
     },
     {
