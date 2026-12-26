@@ -28,7 +28,9 @@
         ]
       },
       "types": [
-        "fsjes"
+        "fsjes",
+        "flsh",
+        "faculte-sciences"
       ]
     },
     {
@@ -45,12 +47,12 @@
         ]
       },
       "duree": {
-        "valeur": "5 ans pour un diplôme d'ingénieur ou de l'ENCG, 7 ans pour la médecine.",
+        "valeur": "5 ans pour un diplôme d'ingénieur ou de l'ENCG, 6 ans pour la médecine.",
         "annee": null,
         "sources": [
           "ensa",
           "amci",
-          "fmp"
+          "lematin-reforme"
         ],
         "note": "La durée change selon l'école : regarde sa fiche."
       },
@@ -343,13 +345,12 @@
       "nom": "Doctorat en médecine",
       "annees": {
         "valeur": {
-          "min": 7,
-          "max": 7
+          "min": 6,
+          "max": 6
         },
         "annee": null,
         "sources": [
-          "fmp",
-          "amci"
+          "lematin-reforme"
         ]
       }
     },
@@ -462,13 +463,6 @@
       "consulte_le": "2026-12-25"
     },
     {
-      "id": "fmp",
-      "titre": "FMP Rabat : formation au diplôme de docteur en médecine (PDF)",
-      "url": "https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
       "id": "cpge-acces",
       "titre": "Classes préparatoires : accès aux CPGE publiques",
       "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
@@ -530,6 +524,13 @@
       "url": "https://ensa-marrakech.uca.ma/wp-content/uploads/2026/07/Consignes_2026_2027.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "lematin-reforme",
+      "titre": "Le Matin : la formation en médecine passe à 6 ans (2023)",
+      "url": "https://lematin.ma/express/2023/medecine-voici-details-nouveau-cursus-formation-6-ans/387969.html",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

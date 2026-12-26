@@ -21,29 +21,36 @@
   },
   "acces": {
     "mode": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "Les conditions sont à vérifier sur le portail de recrutement des Forces Armées Royales."
+      "valeur": "concours",
+      "annee": "2026",
+      "sources": [
+        "9rayti-erssm"
+      ],
+      "note": "À vérifier sur le portail officiel recrutement.far.ma."
     },
     "bac_sciences_physiques": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "Les conditions sont à vérifier sur le portail de recrutement des Forces Armées Royales."
+      "valeur": "oui",
+      "annee": "2026",
+      "sources": [
+        "9rayti-erssm"
+      ],
+      "note": "À vérifier sur le portail officiel recrutement.far.ma."
     },
     "conditions": {
-      "valeur": "L'école établit elle-même la liste des élèves militaires qui s'inscrivent à la faculté de médecine dentaire de Rabat, selon ses propres critères.",
-      "annee": "2019-2020",
+      "valeur": "Nationalité marocaine, célibataire, de 18 à 22 ans au 31 décembre. Taille minimale : 1,65 m pour les garçons, 1,60 m pour les filles. Bac de l'année en sciences physiques, SVT ou sciences mathématiques. Visite médicale, tests physiques et psychotechniques, entretien.",
+      "annee": "2026",
       "sources": [
-        "fmd-guide"
+        "9rayti-erssm"
       ],
-      "note": "Les critères sont à vérifier."
+      "note": "À vérifier sur le portail officiel recrutement.far.ma."
     },
     "seuil": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
+      "valeur": "Mention Assez bien au moins.",
+      "annee": "2026",
+      "sources": [
+        "9rayti-erssm"
+      ],
+      "note": "À vérifier sur le portail officiel recrutement.far.ma."
     }
   },
   "formations": [
@@ -112,6 +119,13 @@
       "url": "https://recrutement.far.ma/Concours?categorieId=3",
       "officielle": true,
       "consulte_le": null
+    },
+    {
+      "id": "9rayti-erssm",
+      "titre": "9rayti : concours ERSSM 2026 (médecine, dentaire, pharmacie)",
+      "url": "https://www.9rayti.com/actualite/erssm-2026-concours-des-eleves-officiers-medecine-dentaire-pharmacie",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
   "image": null,

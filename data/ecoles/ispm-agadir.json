@@ -37,18 +37,22 @@
     },
     "conditions": {
       "valeur": "Baccalauréat scientifique ou technique, 21 ans au plus au 31 décembre de l'année du concours, aptitude physique à travailler en mer. Présélection sur la moyenne du bac, puis écrit.",
-      "annee": "2025-2026",
+      "annee": "2026-2027",
       "sources": [
         "ispm-acces",
-        "ispm-avis"
+        "ispm-avis",
+        "tawjihnet-ispm",
+        "dreamjob-ispm"
       ]
     },
     "seuil": {
-      "valeur": "13/20 de moyenne générale au bac, au moins.",
-      "annee": "2025-2026",
+      "valeur": "12/20 en 2026, pour être présélectionné. Calcul : 75 % examen national, 25 % examen régional.",
+      "annee": "2026-2027",
       "sources": [
-        "ispm-avis"
-      ]
+        "tawjihnet-ispm",
+        "dreamjob-ispm"
+      ],
+      "note": "L'avis officiel de 2025 demandait 13/20."
     }
   },
   "formations": [
@@ -169,6 +173,20 @@
       "titre": "AMCI : répertoire des établissements 2025-2026",
       "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
       "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "tawjihnet-ispm",
+      "titre": "Tawjihnet : concours ISPM Agadir 2026-2027",
+      "url": "https://www.tawjihnet.net/concours-ispm-agadir-licence-s1-2026-2027/amp/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "dreamjob-ispm",
+      "titre": "Dreamjob : concours ISPM Agadir 2026-2027",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ispm-agadir-2026-2027/",
+      "officielle": false,
       "consulte_le": "2026-12-26"
     }
   ],

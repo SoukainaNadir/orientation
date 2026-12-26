@@ -2,6 +2,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { z } from 'zod';
 import * as s from '../src/modele/schemas.ts';
+import { natureDe } from '../src/modele/sources.ts';
 import { fusionner, modeles, orienter, schemaTraduction, type Bilan } from '../src/modele/traductions.ts';
 
 const erreurs: string[] = [];
@@ -81,6 +82,20 @@ if (glossaire) {
 }
 if (apresBac) for (const v of apresBac.voies) relier(`après le bac, ${v.id}`, 'type', v.types, types);
 
+// --- Valeurs sans source officielle : l'application les signale à côté de l'information.
+
+function signaler(noeud: unknown, sources: s.Source[]) {
+  if (!noeud || typeof noeud !== 'object') return;
+  if ('valeur' in noeud) {
+    const info = noeud as s.Info<unknown>;
+    const natures = info.sources.map((id) => natureDe(sources.find((x) => x.id === id)?.url ?? ''));
+    if (info.valeur !== null && !natures.includes('officielle') && !natures.includes('position')) info.secondaire = true;
+    return;
+  }
+  for (const v of Object.values(noeud)) signaler(v, sources);
+}
+if (erreurs.length === 0) for (const f of [...domaines, ...metiers, ...ecoles, ...concours, ...(apresBac ? [apresBac] : [])]) signaler(f, f.sources);
+
 // --- Traductions arabes : un fichier par fiche dans data/ar/, tous facultatifs.
 
 const avertissements: string[] = [];
@@ -151,6 +166,7 @@ function valeursPour(noeud: unknown, idSource: string, chemin: string[] = []): s
   return Object.entries(noeud).flatMap(([cle, v]) => valeursPour(v, idSource, [...chemin, cle]));
 }
 
+const mentions = { officielle: '', position: '', secondaire: ' **(source secondaire)**', 'université privée': ' **(source secondaire, université privée)**' };
 const sections: string[] = [];
 for (const [titre, fiches] of [
   ['Écoles', ecoles],
@@ -170,7 +186,7 @@ for (const [titre, fiches] of [
   for (const f of restantes) {
     sections.push(`### ${f.nom}\n`);
     for (const src of f.sources) {
-      sections.push(`- [ ] [${src.titre}](${src.url})${src.consulte_le ? '' : ' (page pas encore ouverte)'}`);
+      sections.push(`- [ ] [${src.titre}](${src.url})${mentions[natureDe(src.url) ?? 'officielle']}${src.consulte_le ? '' : ' (page pas encore ouverte)'}`);
       for (const v of valeursPour(f, src.id)) sections.push(`  - ${v}`);
     }
     sections.push('');

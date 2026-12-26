@@ -9,7 +9,8 @@
   "domaines": [
     "ingenierie",
     "informatique",
-    "sciences-recherche"
+    "sciences-recherche",
+    "eau-energie-environnement"
   ],
   "presentation": "Une faculté publique de l'Université Abdelmalek Essaâdi. Les anciens parcours MIP et BCG y sont fermés aux nouvelles inscriptions : sept nouveaux parcours les remplacent.",
   "pour_qui": "Pour toi si tu aimes les sciences et que tu cherches une faculté dans le nord. À regarder aussi si la mécatronique automobile ou la pharmacie industrielle t'attire.",
@@ -122,7 +123,8 @@
       },
       "metiers": [
         "ingenieur-mecatronique",
-        "ingenieur-genie-chimique"
+        "ingenieur-genie-chimique",
+        "ingenieur-environnement"
       ],
       "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : il y a un concours. Filières : procédés industriels et environnement, génie mécatronique d'automobile, génie chimique et pharmaceutique. Au total, 90 places en première année en 2026-2027."
     }

@@ -1,6 +1,7 @@
 {
   "id": "commerce-gestion",
   "nom": "Commerce et gestion",
+  "en_gros": "Une entreprise doit vendre, compter son argent, s'organiser et recruter. Ce domaine apprend tout cela. Exemple : trouver comment faire connaître un nouveau produit, ou vérifier que les comptes sont justes.",
   "icone": "chart-column",
   "couleur": "#1f6f8b",
   "resume": "Faire vivre une entreprise : vendre, compter, organiser, diriger.",

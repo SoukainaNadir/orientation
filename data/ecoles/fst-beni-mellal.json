@@ -9,7 +9,8 @@
   "domaines": [
     "ingenierie",
     "informatique",
-    "sciences-recherche"
+    "sciences-recherche",
+    "eau-energie-environnement"
   ],
   "presentation": "Une faculté publique de l'Université Sultan Moulay Slimane. Son dépliant 2026-2027 parle d'une « nouvelle génération » de la licence, avec huit parcours dès le départ.",
   "pour_qui": "Pour toi si tu aimes les sciences et que tu veux étudier dans la région de Béni Mellal, avec presque tous les parcours possibles.",
@@ -125,7 +126,10 @@
         "ingenieur-mecatronique",
         "ingenieur-genie-electrique",
         "ingenieur-systemes-embarques",
-        "ingenieur-qualite"
+        "ingenieur-qualite",
+        "ingenieur-efficacite-energetique",
+        "ingenieur-environnement",
+        "ingenieur-agroalimentaire"
       ],
       "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : concours national commun, ou dossier, écrit et oral avec une mention au bac + 2 et 23 ans au plus. Filières : génie électrique, mécatronique, énergétique, matériaux, environnement et climat, qualité agroalimentaire. Au total, 220 places en première année en 2026-2027."
     }

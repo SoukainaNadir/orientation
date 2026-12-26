@@ -33,21 +33,27 @@
       ]
     },
     "bac_sciences_physiques": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "L'avis officiel de l'IAV n'a pas encore pu être lu."
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "9rayti-apesa",
+        "tawjihnet-apesa"
+      ]
     },
     "conditions": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "L'avis officiel de l'IAV n'a pas encore pu être lu."
+      "valeur": "Baccalauréat de l'année : sciences physiques, SVT, sciences mathématiques A ou B, ou sciences agronomiques. Moins de 23 ans au 1er septembre. Présélection sur les notes du bac, puis test écrit.",
+      "annee": "2026-2027",
+      "sources": [
+        "9rayti-apesa",
+        "tawjihnet-apesa"
+      ],
+      "note": "Environ 480 places en 2026. L'avis officiel n'est plus accessible : à vérifier auprès de l'IAV."
     },
     "seuil": {
       "valeur": null,
       "annee": null,
-      "sources": []
+      "sources": [],
+      "note": "L'IAV ne publie pas de seuil. La sélection tient compte de l'académie et de la filière du bac."
     }
   },
   "formations": [
@@ -297,6 +303,20 @@
       "titre": "IAV Hassan II : brochure génie rural (PDF)",
       "url": "https://iav.ac.ma/sites/default/files/2020-06/Brochure%20G%C3%A9nie%20rural.pdf",
       "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "9rayti-apesa",
+      "titre": "9rayti : concours APESA 2026-2027",
+      "url": "https://www.9rayti.com/actualite/concours-apesa-iav-hassan-ii-2026-2027-candidatures-ouvertes-pour-les-bacheliers",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "tawjihnet-apesa",
+      "titre": "Tawjihnet : inscription APESA 2026-2027",
+      "url": "https://www.tawjihnet.net/inscription-apesa-iav-rabat-2026-2027/",
+      "officielle": false,
       "consulte_le": "2026-12-26"
     },
     {

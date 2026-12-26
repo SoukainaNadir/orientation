@@ -1,7 +1,7 @@
 {
   "id": "insea-rabat",
   "nom": "Institut national de statistique et d'économie appliquée",
-  "en_gros": "C'est une école publique d'ingénieurs pour qui aime les maths et les chiffres. On y apprend à analyser des données, prévoir et calculer des risques. On n'y entre pas juste après le bac : il faut d'abord deux ans d'études.",
+  "en_gros": "C'est une école publique d'ingénieurs pour qui aime les maths et les chiffres. On n'y entre pas juste après le bac. Le chemin le plus courant : deux ans de classe préparatoire (CPGE), puis le concours national commun. L'école dure ensuite trois ans.",
   "sigle": "INSEA",
   "type": "ecole-ingenieurs",
   "secteur": "public",
@@ -26,29 +26,29 @@
   "acces": {
     "mode": {
       "valeur": "concours",
-      "annee": null,
+      "annee": "2026-2027",
       "sources": [
-        "filiere-actuariat",
-        "hcp-insea"
+        "parcours-2026",
+        "concours-2026"
       ],
-      "note": "Concours national commun après la classe préparatoire, ou concours de l'école."
+      "note": "Concours national commun (CNC) après une classe préparatoire, ou concours de l'école après un bac+2 ou une licence."
     },
     "bac_sciences_physiques": {
       "valeur": "sous conditions",
-      "annee": null,
+      "annee": "2026-2027",
       "sources": [
-        "filiere-actuariat"
+        "parcours-2026"
       ],
-      "note": "Pas d'entrée directe : il faut d'abord un diplôme ou une classe préparatoire de deux ans."
+      "note": "Pas d'entrée directe après le bac. Avec un bac sciences physiques, on peut d'abord faire une classe préparatoire."
     },
     "conditions": {
-      "valeur": "En première année : deux ans de classe préparatoire et concours national commun, ou un diplôme comme le DEUG, le DUT ou la licence. En deuxième année : licence en économie ou en mathématiques, mention Bien ou Très bien, puis concours.",
-      "annee": "2025-2026",
+      "valeur": "Accès après bac+2 : classe préparatoire (MP, PSI ou TSI) et concours national commun. Autre voie : DEUG, DEUST ou équivalent en maths ou informatique, mention Bien ou Très bien, 24 ans au plus, puis écrit. Accès après bac+3, en deuxième année : licence en économie, maths ou informatique, mention Bien ou Très bien, puis concours.",
+      "annee": "2026-2027",
       "sources": [
-        "filiere-actuariat",
-        "concours-2025"
+        "parcours-2026",
+        "concours-2026"
       ],
-      "note": "Règles de l'entrée en deuxième année lues dans l'annonce de juillet 2025."
+      "note": "Le « concours d'admission en première année » vise les étudiants à bac+2. Il n'est pas ouvert aux bacheliers."
     },
     "seuil": {
       "valeur": null,
@@ -74,7 +74,7 @@
           "hcp-insea",
           "filiere-actuariat"
         ],
-        "note": "Trois ans après un bac+2."
+        "note": "Trois ans après un bac+2, donc cinq ans après le bac."
       },
       "metiers": [
         "actuaire",
@@ -124,11 +124,18 @@
       "consulte_le": "2026-12-26"
     },
     {
-      "id": "concours-2026",
-      "titre": "INSEA : concours d'admission en première année 2026-2027",
-      "url": "https://insea.ac.ma/index.php/component/content/article/19-actualites-insea/319-concours-d-admission-en-1ere-annee-ingenieurs-d-etat-2026-2027-de-l-insea-et-de-l-esi",
+      "id": "parcours-2026",
+      "titre": "INSEA : les parcours d'admission en 2026 (PDF)",
+      "url": "https://insea.ac.ma/files/Diffrents_parcours_admission_INSEA_2026.pdf",
       "officielle": true,
-      "consulte_le": null
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "concours-2026",
+      "titre": "INSEA et ESI : concours parallèle de première année, 16 juillet 2026 (PDF)",
+      "url": "https://insea.ac.ma/files/Concours_Parallele_INSEA-ESI_1A_16_juillet_2026_Affiche.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     },
     {
       "id": "osm",

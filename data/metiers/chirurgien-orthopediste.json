@@ -10,14 +10,13 @@
   "annees_etudes": {
     "valeur": {
       "min": 11,
-      "max": 12
+      "max": 11
     },
     "annee": null,
     "sources": [
-      "fmpm-guide",
-      "formation"
+      "fmpm-guide"
     ],
-    "note": "Total calculé : 6 ou 7 ans de médecine selon la faculté, puis 5 ans de spécialité."
+    "note": "Total calculé : 6 ans de médecine, puis 5 ans de spécialité."
   },
   "journee_type": [
     {
@@ -97,13 +96,6 @@
       "url": "https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf",
       "officielle": true,
       "consulte_le": "2026-12-26"
-    },
-    {
-      "id": "formation",
-      "titre": "FMP Rabat : formation au diplôme de docteur en médecine (PDF)",
-      "url": "https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
     },
     {
       "id": "hck-chirurgie",

@@ -1,41 +1,65 @@
 {
   "id": "concours-insap",
   "nom": "Concours d'accès au cycle fondamental de l'INSAP",
-  "en_gros": "C'est l'examen pour entrer à l'école du patrimoine de Rabat après le bac. On s'inscrit en ligne au début de l'été. Les épreuves ne sont pas décrites sur le site : à demander à l'institut.",
+  "en_gros": "C'est l'examen pour entrer à l'école du patrimoine de Rabat après le bac. On s'inscrit en ligne entre juin et juillet. Fin juillet, on passe une traduction, une épreuve de langue et un test psychotechnique.",
   "ecoles": [
     "insap-rabat"
   ],
   "lien_officiel": "https://insap.ac.ma/concours/cycle-fondamental",
   "epreuves": {
-    "valeur": null,
-    "annee": null,
-    "sources": []
+    "valeur": [
+      "Traduction de l'arabe vers le français (1 h 30)",
+      "Langue étrangère au choix : anglais, espagnol ou allemand (1 h 30)",
+      "Test psychotechnique (1 h 30)"
+    ],
+    "annee": "2026-2027",
+    "sources": [
+      "etudiant-insap"
+    ]
   },
   "modalites": {
     "valeur": "Préinscription en ligne obligatoire. Les résultats sont publiés sur les sites de l'INSAP et du ministère de la Culture.",
     "annee": "2025-2026",
     "sources": [
       "insap-concours"
-    ]
+    ],
+    "note": "25 ans au plus. En 2026, dépôt sur concoursinsap.minculture.gov.ma uniquement (source secondaire)."
   },
   "sessions": [
     {
-      "annee": "2025",
+      "annee": "2026",
       "etapes": [
         {
           "type": "inscription",
           "debut": {
-            "valeur": "2025-06-10",
-            "annee": "2025-2026",
+            "valeur": "2026-06-10",
+            "annee": "2026-2027",
             "sources": [
-              "insap-concours"
+              "etudiant-insap"
             ]
           },
           "fin": {
-            "valeur": "2025-07-15",
-            "annee": "2025-2026",
+            "valeur": "2026-07-15",
+            "annee": "2026-2027",
             "sources": [
-              "insap-concours"
+              "etudiant-insap"
+            ]
+          }
+        },
+        {
+          "type": "écrit",
+          "debut": {
+            "valeur": "2026-07-26",
+            "annee": "2026-2027",
+            "sources": [
+              "etudiant-insap"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-07-26",
+            "annee": "2026-2027",
+            "sources": [
+              "etudiant-insap"
             ]
           }
         }
@@ -48,6 +72,13 @@
       "titre": "INSAP Rabat : concours du cycle fondamental 2025-2026",
       "url": "https://insap.ac.ma/concours/cycle-fondamental",
       "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "etudiant-insap",
+      "titre": "Etudiant.ma : concours INSAP Rabat 2026-2027",
+      "url": "https://www.etudiant.ma/concours/concours-insap-rabat-2026-2027-ouverture-des-candidatures-au-cycle-fondamental",
+      "officielle": false,
       "consulte_le": "2026-12-26"
     }
   ],

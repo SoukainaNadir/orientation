@@ -94,14 +94,14 @@
       "id": "uir",
       "titre": "Université internationale de Rabat : ingénieur génie civil",
       "url": "https://tawjihi.uir.ac.ma/fr/metiers/ingenieur/ingenieur-genie-civil",
-      "officielle": true,
+      "officielle": false,
       "consulte_le": "2026-12-24"
     },
     {
       "id": "upm",
       "titre": "Université privée de Marrakech : métiers du génie civil",
       "url": "https://upm.ac.ma/explorez-les-metiers-metiers-en-genie-civil/",
-      "officielle": true,
+      "officielle": false,
       "consulte_le": "2026-12-24"
     },
     {

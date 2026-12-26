@@ -1,0 +1,248 @@
+{
+  "id": "fs-agadir",
+  "nom": "Faculté des sciences d'Agadir",
+  "en_gros": "C'est une faculté publique pour étudier les sciences après le bac : maths, physique, chimie, biologie, géologie ou informatique. Une licence dure trois ans. On peut ensuite continuer en master, puis en doctorat.",
+  "sigle": "FS Agadir",
+  "type": "faculte-sciences",
+  "secteur": "public",
+  "ville": "agadir",
+  "domaines": [
+    "sciences-recherche",
+    "eau-energie-environnement",
+    "informatique"
+  ],
+  "presentation": "Une faculté publique de l'Université Ibn Zohr. Elle propose une vingtaine de licences, de la science des données à l'aquaculture, en passant par les énergies renouvelables.",
+  "pour_qui": "Pour toi si tu aimes comprendre comment le monde marche et que tu sais travailler en autonomie : dans une faculté, on organise soi-même une grande partie de son travail.",
+  "lien_officiel": "https://www.uiz.ac.ma/faculte-des-sciences-agadir",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Les pages lues demandent un bac scientifique. Pour les maths, les bacs sciences expérimentales passent par une étude du dossier."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "uiz-physique",
+        "uiz-terre",
+        "uiz-maths"
+      ],
+      "note": "Sur dossier pour les maths. Déduit de « sciences expérimentales », qui regroupe la filière Sciences Physiques."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat scientifique. La licence de physique accepte aussi un bac technique.",
+      "annee": null,
+      "sources": [
+        "uiz-physique",
+        "uiz-terre",
+        "uiz-maths"
+      ],
+      "note": "Les licences ont changé depuis : à confirmer auprès de la faculté."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licences de physique, énergie et matériaux",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "uiz-physique",
+          "uiz-liste"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "uiz-physique",
+          "uiz-liste",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "physicien"
+      ],
+      "debouches": "Master, écoles d'ingénieurs, ou vie active."
+    },
+    {
+      "nom": "Licences de géologie et géosciences",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "uiz-terre",
+          "uiz-liste"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "uiz-terre",
+          "uiz-liste",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "geologue",
+        "hydrogeologue"
+      ],
+      "debouches": "Mines, environnement, génie civil, enseignement, ou master de géologie."
+    },
+    {
+      "nom": "Licences de mathématiques et de données",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "uiz-maths",
+          "uiz-liste"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "uiz-maths",
+          "uiz-liste",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "mathematicien"
+      ],
+      "debouches": "Enseignement, technique, ou poursuite en master."
+    },
+    {
+      "nom": "Licences de chimie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "uiz-liste"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "uiz-liste",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "chimiste"
+      ],
+      "debouches": "À vérifier : la page consultée ne les détaille pas."
+    },
+    {
+      "nom": "Licences de biologie, biotechnologie et aquaculture",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "uiz-liste"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "uiz-liste",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "biologiste",
+        "biotechnologiste"
+      ],
+      "debouches": "À vérifier : la page consultée ne les détaille pas."
+    },
+    {
+      "nom": "Licences d'informatique et génie logiciel",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "uiz-liste"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "uiz-liste",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "À vérifier : la page consultée ne les détaille pas."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "uiz-liste",
+      "titre": "Université Ibn Zohr : formations de la Faculté des sciences d'Agadir",
+      "url": "https://www.uiz.ac.ma/formation/etablissement?field_formation_etablissement_target_id=16",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uiz-physique",
+      "titre": "Université Ibn Zohr : licence de physique, Agadir",
+      "url": "https://www.uiz.ac.ma/node/140",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uiz-terre",
+      "titre": "Université Ibn Zohr : licence sciences de la Terre et de l'Univers, Agadir",
+      "url": "https://www.uiz.ac.ma/node/138",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uiz-maths",
+      "titre": "Université Ibn Zohr : licence de mathématiques, Agadir",
+      "url": "https://www.uiz.ac.ma/node/139",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

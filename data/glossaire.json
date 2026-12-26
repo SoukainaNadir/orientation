@@ -24,6 +24,71 @@
       ]
     },
     {
+      "id": "agregation",
+      "terme": "Agrégation",
+      "formes": [
+        "agrégation"
+      ],
+      "definition": "Un concours difficile pour les professeurs. Le réussir permet de devenir professeur agrégé.",
+      "sources": []
+    },
+    {
+      "id": "aiac",
+      "terme": "AIAC",
+      "formes": [
+        "AIAC"
+      ],
+      "definition": "L'académie Mohammed VI de l'aviation civile, à Casablanca. On y apprend les métiers du contrôle aérien et des aéroports.",
+      "sources": []
+    },
+    {
+      "id": "alternance",
+      "terme": "Alternance",
+      "formes": [
+        "alternance"
+      ],
+      "definition": "Une partie du temps à l'école, une partie en entreprise. On apprend le métier en le faisant.",
+      "sources": []
+    },
+    {
+      "id": "apesa",
+      "terme": "APESA",
+      "formes": [
+        "APESA"
+      ],
+      "definition": "L'année préparatoire de l'IAV Hassan II, à Rabat. On y entre par concours après le bac. Elle ouvre vers les études d'agronomie et de vétérinaire.",
+      "sources": [
+        "iav-prepa"
+      ]
+    },
+    {
+      "id": "aquaculture",
+      "terme": "Aquaculture",
+      "formes": [
+        "aquaculture"
+      ],
+      "definition": "L'élevage de poissons, de coquillages ou d'algues, en mer ou dans des bassins.",
+      "sources": []
+    },
+    {
+      "id": "bim",
+      "terme": "BIM",
+      "formes": [
+        "BIM"
+      ],
+      "definition": "Une maquette numérique en 3D d'un bâtiment. Architectes, ingénieurs et entreprises travaillent tous sur la même.",
+      "sources": []
+    },
+    {
+      "id": "concours",
+      "terme": "Concours",
+      "formes": [
+        "concours"
+      ],
+      "definition": "Un examen où les places sont comptées. Avoir une bonne note ne suffit pas toujours : il faut être parmi les mieux classés. Exemple : 100 places, les 100 premiers entrent.",
+      "sources": []
+    },
+    {
       "id": "cnc",
       "terme": "Concours national commun (CNC)",
       "formes": [
@@ -36,15 +101,6 @@
       ]
     },
     {
-      "id": "concours",
-      "terme": "Concours",
-      "formes": [
-        "concours"
-      ],
-      "definition": "Un examen où les places sont comptées. Avoir une bonne note ne suffit pas toujours : il faut être parmi les mieux classés. Exemple : 100 places, les 100 premiers entrent.",
-      "sources": []
-    },
-    {
       "id": "cpge",
       "terme": "CPGE (classes préparatoires)",
       "formes": [
@@ -55,6 +111,17 @@
       "definition": "Classes préparatoires aux grandes écoles. Deux années de cours intenses après le bac, pour préparer les concours des écoles d'ingénieurs ou de commerce.",
       "sources": [
         "cpge-rapport"
+      ]
+    },
+    {
+      "id": "crmef",
+      "terme": "CRMEF",
+      "formes": [
+        "CRMEF"
+      ],
+      "definition": "Le centre régional des métiers de l'éducation et de la formation. C'est là qu'on se forme pour enseigner dans le public.",
+      "sources": [
+        "decret-crmef"
       ]
     },
     {
@@ -86,6 +153,17 @@
       ]
     },
     {
+      "id": "deust",
+      "terme": "DEUST",
+      "formes": [
+        "DEUST"
+      ],
+      "definition": "Le diplôme obtenu après les deux premières années dans une FST. Ensuite, on continue en licence ou on tente un concours d'ingénieur.",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
       "id": "debouches",
       "terme": "Débouchés",
       "formes": [
@@ -93,6 +171,19 @@
       ],
       "definition": "Les métiers ou les études possibles après un diplôme.",
       "sources": []
+    },
+    {
+      "id": "ingenieur-etat",
+      "terme": "Diplôme d'ingénieur d'État",
+      "formes": [
+        "diplôme d'ingénieur d'État",
+        "ingénieur d'État"
+      ],
+      "definition": "Le diplôme public d'ingénieur, obtenu cinq ans après le bac.",
+      "sources": [
+        "ensa",
+        "ensam"
+      ]
     },
     {
       "id": "doctorat",
@@ -220,6 +311,27 @@
       ]
     },
     {
+      "id": "faculte-des-lettres",
+      "terme": "Faculté des lettres",
+      "formes": [
+        "faculté des lettres",
+        "facultés des lettres",
+        "FLSH"
+      ],
+      "definition": "Une faculté publique où l'on étudie les langues, l'histoire, la géographie, la sociologie ou la psychologie.",
+      "sources": []
+    },
+    {
+      "id": "faculte-des-sciences",
+      "terme": "Faculté des sciences",
+      "formes": [
+        "faculté des sciences",
+        "facultés des sciences"
+      ],
+      "definition": "Une faculté publique où l'on étudie les maths, la physique, la chimie, la biologie, la géologie ou l'informatique. À ne pas confondre avec la FST.",
+      "sources": []
+    },
+    {
       "id": "filiere",
       "terme": "Filière",
       "formes": [
@@ -278,17 +390,52 @@
       ]
     },
     {
-      "id": "ingenieur-etat",
-      "terme": "Diplôme d'ingénieur d'État",
+      "id": "garde",
+      "terme": "Garde",
       "formes": [
-        "diplôme d'ingénieur d'État",
-        "ingénieur d'État"
+        "de garde",
+        "gardes"
       ],
-      "definition": "Le diplôme public d'ingénieur, obtenu cinq ans après le bac.",
+      "definition": "Un moment où l'on reste au travail ou prêt à intervenir, souvent la nuit, le week-end ou un jour férié.",
+      "sources": []
+    },
+    {
+      "id": "iav",
+      "terme": "IAV",
+      "formes": [
+        "IAV"
+      ],
+      "definition": "L'institut agronomique et vétérinaire Hassan II, une école publique à Rabat, avec un autre campus à Agadir.",
+      "sources": []
+    },
+    {
+      "id": "insap",
+      "terme": "INSAP",
+      "formes": [
+        "INSAP"
+      ],
+      "definition": "L'institut public de Rabat où l'on étudie l'archéologie et le patrimoine.",
+      "sources": []
+    },
+    {
+      "id": "internat",
+      "terme": "Internat",
+      "formes": [
+        "internat"
+      ],
+      "definition": "Deux sens. À l'école : le logement sur place. En médecine : des années de travail à l'hôpital, sur concours, pour devenir spécialiste.",
       "sources": [
-        "ensa",
-        "ensam"
+        "fmpm-guide"
       ]
+    },
+    {
+      "id": "isem",
+      "terme": "ISEM",
+      "formes": [
+        "ISEM"
+      ],
+      "definition": "L'institut public de Casablanca qui forme les officiers de la marine marchande.",
+      "sources": []
     },
     {
       "id": "ispits",
@@ -311,6 +458,17 @@
       "definition": "Le premier grand diplôme de l'université : trois ans après le bac, en six semestres.",
       "sources": [
         "fsjes-lmd"
+      ]
+    },
+    {
+      "id": "lst",
+      "terme": "LST",
+      "formes": [
+        "LST"
+      ],
+      "definition": "La licence en sciences et techniques. On la prépare dans une FST, un an après le DEUST.",
+      "sources": [
+        "note-fst"
       ]
     },
     {
@@ -337,6 +495,16 @@
       ]
     },
     {
+      "id": "nappe",
+      "terme": "Nappe",
+      "formes": [
+        "nappe",
+        "nappes"
+      ],
+      "definition": "De l'eau cachée sous la terre, dans les roches. On la pompe avec des puits.",
+      "sources": []
+    },
+    {
       "id": "preselection",
       "terme": "Présélection",
       "formes": [
@@ -351,14 +519,15 @@
       ]
     },
     {
-      "id": "selection-dossier",
-      "terme": "Sélection sur dossier",
+      "id": "residanat",
+      "terme": "Résidanat",
       "formes": [
-        "sélection sur dossier",
-        "étude du dossier"
+        "résidanat"
       ],
-      "definition": "L'école choisit en lisant le dossier, surtout les notes, sans examen à passer.",
-      "sources": []
+      "definition": "Le concours et les années de formation pour devenir médecin spécialiste, après le doctorat de médecine.",
+      "sources": [
+        "fmpm-guide"
+      ]
     },
     {
       "id": "semestre",
@@ -385,6 +554,16 @@
       ]
     },
     {
+      "id": "selection-dossier",
+      "terme": "Sélection sur dossier",
+      "formes": [
+        "sélection sur dossier",
+        "étude du dossier"
+      ],
+      "definition": "L'école choisit en lisant le dossier, surtout les notes, sans examen à passer.",
+      "sources": []
+    },
+    {
       "id": "stage",
       "terme": "Stage",
       "formes": [
@@ -392,6 +571,16 @@
         "stages"
       ],
       "definition": "Quelques semaines ou quelques mois dans un vrai lieu de travail, pour apprendre le métier.",
+      "sources": []
+    },
+    {
+      "id": "station-epuration",
+      "terme": "Station d'épuration",
+      "formes": [
+        "station d'épuration",
+        "stations d'épuration"
+      ],
+      "definition": "Une usine qui nettoie les eaux sales avant de les rendre à la nature.",
       "sources": []
     },
     {
@@ -554,6 +743,34 @@
       "url": "https://istahttanger.ma/tourisme-daffaires-et-evenementiel/",
       "officielle": true,
       "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "fmpm-guide",
+      "titre": "FMP Marrakech : guide de l'étudiant 2024 (PDF)",
+      "url": "https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "note-fst",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)",
+      "url": "https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-prepa",
+      "titre": "IAV Hassan II : cycle préparatoire",
+      "url": "https://iav.ac.ma/fr/cycle-preparatoire",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "decret-crmef",
+      "titre": "Décret 2-11-672 sur les CRMEF, version 2024, en arabe (PDF)",
+      "url": "https://crmef-ms.ac.ma/uploads/textes-reglementaires/decret-2-11-672-crmef-consolide-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

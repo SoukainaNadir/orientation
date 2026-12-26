@@ -1,0 +1,176 @@
+{
+  "id": "fssm-marrakech",
+  "nom": "Faculté des sciences Semlalia de Marrakech",
+  "en_gros": "C'est une faculté publique pour étudier les sciences après le bac : maths, informatique, physique, chimie, biologie ou géologie. On commence par une base commune, puis on choisit sa spécialité. Une licence dure trois ans.",
+  "sigle": "FSSM",
+  "type": "faculte-sciences",
+  "secteur": "public",
+  "ville": "marrakech",
+  "domaines": [
+    "sciences-recherche",
+    "eau-energie-environnement",
+    "informatique"
+  ],
+  "presentation": "Une faculté publique de l'Université Cadi Ayyad. La licence commence par l'un des quatre troncs communs : maths et informatique, biologie et géologie, physique et chimie, informatique appliquée. Elle propose aussi douze masters.",
+  "pour_qui": "Pour toi si tu aimes comprendre comment le monde marche et que tu sais travailler en autonomie : dans une faculté, on organise soi-même une grande partie de son travail.",
+  "lien_officiel": "https://www.uca.ma/fssm/fr",
+  "coordonnees": {
+    "valeur": {
+      "lat": 31.64921,
+      "lon": -8.01562
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Les bacs acceptés ne figurent pas sur les pages lues."
+    },
+    "conditions": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "À vérifier dans la rubrique « Nouveaux bacheliers » du site."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licence, tronc commun physique et chimie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "fssm",
+          "physique"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fssm",
+          "physique",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "physicien",
+        "chimiste",
+        "astronome"
+      ],
+      "debouches": "Master, écoles d'ingénieurs sur concours ou dossier, ou vie active."
+    },
+    {
+      "nom": "Licence, tronc commun biologie et géologie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "fssm",
+          "vie"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fssm",
+          "vie",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "biologiste",
+        "biotechnologiste",
+        "geologue"
+      ],
+      "debouches": "Concours de la fonction publique, entreprises, enseignement, ou poursuite en master."
+    },
+    {
+      "nom": "Licence, tronc commun mathématiques et informatique",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "fssm"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fssm",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "mathematicien",
+        "developpeur"
+      ],
+      "debouches": "À vérifier : la page consultée ne les détaille pas."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "fssm",
+      "titre": "Faculté des sciences Semlalia : présentation et troncs communs",
+      "url": "https://www.uca.ma/fssm/fr",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "physique",
+      "titre": "Faculté des sciences Semlalia, Marrakech : licence de physique",
+      "url": "https://www.uca.ma/fssm/fr/departement/physique/licence-detudes-fondamentales-sciences-de-la-matiere-physique",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "vie",
+      "titre": "Faculté des sciences Semlalia, Marrakech : licence sciences de la vie",
+      "url": "https://www.uca.ma/fssm/fr/departement/biologie/licence-detudes-fondamentales-sciences-de-la-vie",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/299506577",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

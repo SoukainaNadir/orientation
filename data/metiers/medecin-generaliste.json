@@ -10,14 +10,14 @@
   "annees_etudes": {
     "valeur": {
       "min": 6,
-      "max": 7
+      "max": 6
     },
     "annee": null,
     "sources": [
       "fmpm-guide",
-      "formation"
+      "lematin-reforme"
     ],
-    "note": "6 ans et une thèse selon la faculté de Marrakech, 7 ans selon celle de Rabat."
+    "note": "6 ans d'études, puis une thèse. C'était 7 ans avant la réforme de 2022."
   },
   "journee_type": [
     {
@@ -76,11 +76,13 @@
     ]
   },
   "etudes": {
-    "valeur": "Doctorat en médecine, en 7 ans.",
+    "valeur": "Doctorat en médecine : 6 ans d'études, puis une thèse.",
     "annee": null,
     "sources": [
-      "formation"
-    ]
+      "fmpm-guide",
+      "lematin-reforme"
+    ],
+    "note": "On y entre par un concours, juste après le bac."
   },
   "image": {
     "fichier": "metier-medecin-generaliste.webp",
@@ -105,17 +107,17 @@
       "consulte_le": "2026-12-24"
     },
     {
-      "id": "formation",
-      "titre": "FMP Rabat : formation au diplôme de docteur en médecine (PDF)",
-      "url": "https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
       "id": "fmpm-guide",
       "titre": "FMP Marrakech : guide de l'étudiant 2024 (PDF)",
       "url": "https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf",
       "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lematin-reforme",
+      "titre": "Le Matin : la formation en médecine passe à 6 ans (2023)",
+      "url": "https://lematin.ma/express/2023/medecine-voici-details-nouveau-cursus-formation-6-ans/387969.html",
+      "officielle": false,
       "consulte_le": "2026-12-26"
     }
   ],

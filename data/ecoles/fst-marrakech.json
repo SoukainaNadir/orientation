@@ -9,7 +9,8 @@
   "domaines": [
     "ingenierie",
     "informatique",
-    "sciences-recherche"
+    "sciences-recherche",
+    "eau-energie-environnement"
   ],
   "presentation": "Une faculté publique de l'Université Cadi Ayyad. Sept parcours de départ, onze licences et huit filières d'ingénieur, du génie civil à la sécurité informatique, en passant par l'eau et la finance.",
   "pour_qui": "Pour toi si tu veux étudier les sciences à Marrakech et que tu hésites entre plusieurs métiers d'ingénieur.",
@@ -132,7 +133,11 @@
         "administrateur-systemes-reseaux",
         "chef-de-projet-informatique",
         "ingenieur-qualite",
-        "ingenieur-cybersecurite"
+        "ingenieur-cybersecurite",
+        "ingenieur-energies-renouvelables",
+        "ingenieur-efficacite-energetique",
+        "hydrogeologue",
+        "ingenieur-agroalimentaire"
       ],
       "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : concours national commun, ou admission avec une licence. Filières : génie civil, réseaux et systèmes d'information, sécurité informatique, énergies renouvelables et mobilité électrique, eau et géosciences, matériaux et procédés, sécurité des aliments, finance et actuariat. Au total, 220 places en première année en 2026-2027."
     }

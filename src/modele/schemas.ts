@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { estAmci, natureDe } from './sources.ts';
 
 const identifiant = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'identifiant en minuscules, chiffres et tirets');
 const jour = z.iso.date();
@@ -6,19 +7,19 @@ const adresse = z.url({ protocol: /^https?$/ });
 /** Les informations viennent uniquement de sites marocains (.ma, dont .ac.ma et .gov.ma). */
 const adresseMarocaine = z.url({ protocol: /^https?$/, hostname: /\.ma$/, error: 'une source doit être un site marocain (.ma)' });
 
-/** Seule exception : OpenStreetMap, non officiel, pour la position des écoles. */
-const estOsm = (url: string) => new URL(url).hostname === 'www.openstreetmap.org';
-
 /** `consulte_le` vaut null quand la page n'a pas encore pu être ouverte. */
 export const source = z
   .strictObject({
     id: identifiant,
     titre: z.string().min(1),
-    url: z.union([adresseMarocaine, adresse.refine(estOsm)], 'une source doit être un site marocain (.ma)'),
+    url: adresse.refine(natureDe, 'une source doit être un site marocain (.ma) ou figurer dans src/modele/sources.ts'),
     officielle: z.boolean(),
     consulte_le: jour.nullable(),
   })
-  .refine((s) => s.officielle !== estOsm(s.url), 'toute source est officielle, sauf OpenStreetMap');
+  .refine(
+    (s) => s.officielle === (natureDe(s.url) === 'officielle'),
+    '`officielle` vaut false pour OpenStreetMap, les sources secondaires et les universités privées, true pour les autres',
+  );
 
 /** Donnée sensible : `valeur: null` s'affiche « à vérifier ». */
 const info = <T extends z.ZodType>(valeur: T) =>
@@ -65,7 +66,7 @@ type Verifiable = {
   verifie_le: string | null;
 };
 
-/** Règles communes : sources connues, valeurs officielles, statut cohérent. */
+/** Règles communes : sources connues et adaptées à la donnée, statut cohérent. */
 function controler<T extends z.ZodType<Verifiable>>(schema: T) {
   return schema.superRefine((fiche, ctx) => {
     const erreur = (message: string) => ctx.addIssue({ code: 'custom', message });
@@ -75,19 +76,22 @@ function controler<T extends z.ZodType<Verifiable>>(schema: T) {
     const parId = new Map(fiche.sources.map((s) => [s.id, s]));
     if (parId.size !== fiche.sources.length) erreur('deux sources portent le même identifiant');
 
-    const parcourir = (noeud: unknown) => {
+    const parcourir = (noeud: unknown, acces = false) => {
       if (!noeud || typeof noeud !== 'object') return;
       if ('valeur' in noeud) {
         const { valeur, sources } = noeud as { valeur: unknown; sources: string[] };
         const citees = sources.map((id) => parId.get(id));
         sources.forEach((id, i) => citees[i] || erreur(`source inconnue : ${id}`));
         const position = valeur !== null && typeof valeur === 'object' && 'lat' in valeur;
-        if (!position && citees.some((s) => s && !s.officielle)) erreur('OpenStreetMap ne sert que pour la position des écoles');
+        if (!position && citees.some((s) => s && natureDe(s.url) === 'position')) erreur('OpenStreetMap ne sert que pour la position des écoles');
+        if (acces && citees.some((s) => s && estAmci(s.url))) erreur("le répertoire de l'AMCI vise les candidats étrangers : pas pour les conditions d'accès");
+        if (verifiee && valeur !== null && !position && !citees.some((s) => s?.officielle))
+          erreur(`« ${typeof valeur === 'object' ? JSON.stringify(valeur) : String(valeur)} » ne vient que d'une source secondaire : la fiche reste « à vérifier »`);
         if (valeur !== null && !citees.some((s) => s?.consulte_le))
           erreur(`« ${typeof valeur === 'object' ? JSON.stringify(valeur) : String(valeur)} » ne repose sur aucune source consultée`);
         return;
       }
-      Object.values(noeud).forEach(parcourir);
+      for (const [cle, v] of Object.entries(noeud)) parcourir(v, acces || cle === 'acces' || cle === 'epreuves' || cle === 'modalites');
     };
     parcourir(fiche);
   });
@@ -276,7 +280,14 @@ export type Checklist = z.infer<typeof checklist>;
 export type Questionnaire = z.infer<typeof questionnaire>;
 export type Glossaire = z.infer<typeof glossaire>;
 export type ApresBac = z.infer<typeof apresBac>;
-export type Info<T> = { valeur: T | null; annee: string | null; sources: string[]; note?: string };
+export type Info<T> = {
+  valeur: T | null;
+  annee: string | null;
+  sources: string[];
+  note?: string;
+  /** Ajouté par la construction : aucune source officielle ne donne la valeur. */
+  secondaire?: boolean;
+};
 
 export type Catalogue = {
   domaines: Domaine[];
