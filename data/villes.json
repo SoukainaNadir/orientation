@@ -35,6 +35,11 @@
     "region": "Fès-Meknès"
   },
   {
+    "id": "guelmim",
+    "nom": "Guelmim",
+    "region": "Guelmim-Oued Noun"
+  },
+  {
     "id": "kenitra",
     "nom": "Kénitra",
     "region": "Rabat-Salé-Kénitra"
@@ -83,6 +88,11 @@
     "id": "tanger",
     "nom": "Tanger",
     "region": "Tanger-Tétouan-Al Hoceïma"
+  },
+  {
+    "id": "taourirt",
+    "nom": "Taourirt",
+    "region": "Oriental"
   },
   {
     "id": "tetouan",

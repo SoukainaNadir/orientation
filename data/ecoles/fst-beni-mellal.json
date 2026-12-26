@@ -22,21 +22,26 @@
   },
   "acces": {
     "mode": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "La faculté est « à accès régulé » : les places sont limitées. La méthode de sélection est à vérifier."
-    },
-    "bac_sciences_physiques": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "La liste des bacs acceptés n'a pas pu être lue sur le site de la faculté."
-    },
-    "conditions": {
-      "valeur": "Demande en ligne sur la plateforme CursusSup, du 31 juillet au 23 août 2026 pour la rentrée 2026. Réponse de la liste principale au plus tard le 31 août 2026, puis listes d'attente.",
+      "valeur": "sélection sur dossier",
       "annee": "2026-2027",
       "sources": [
+        "note-fst"
+      ],
+      "note": "Le ministère parle de concours, mais il n'y a pas d'épreuve : le classement se fait avec les notes du bac."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "note-fst"
+      ],
+      "note": "Coefficient des sciences physiques : 1,4 pour génie chimique et génie biologique, 1,3 pour les autres parcours."
+    },
+    "conditions": {
+      "valeur": "Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 1 600.",
+      "annee": "2026-2027",
+      "sources": [
+        "note-fst",
         "fstbm-flyer",
         "fstbm-meca"
       ],
@@ -45,46 +50,52 @@
     "seuil": {
       "valeur": null,
       "annee": null,
-      "sources": []
+      "sources": [],
+      "note": "La note du ministère ne donne pas de seuil : le classement change chaque année."
     }
   },
   "formations": [
     {
       "nom": "Deux premières années : le tronc commun",
       "diplome": {
-        "valeur": "Tronc commun, première partie de la licence",
+        "valeur": "DEUST (bac + 2)",
         "annee": "2026-2027",
         "sources": [
+          "note-fst",
           "fstbm-flyer",
           "fstbm-guide"
         ]
       },
       "duree_annees": {
         "valeur": 2,
-        "annee": "2025-2026",
+        "annee": "2026-2027",
         "sources": [
+          "note-fst",
           "fstbm-guide"
         ],
-        "note": "Déduit du guide : la spécialité commence au cinquième semestre."
+        "note": "Quatre semestres."
       },
       "metiers": [],
-      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours proposés : génie biologique, environnement et géosciences, génie mécanique et systèmes industriels, génie physique, mathématiques et sciences des données, génie informatique, génie électrique et systèmes embarqués, génie chimique."
+      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours ouverts en 2026-2027 : génie biologique (200 places), environnement et géosciences (200 places), génie mécanique et systèmes industriels (200 places), génie physique (200 places), mathématiques et sciences des données (100 places), génie informatique (300 places), génie électrique et systèmes embarqués (200 places), génie chimique (200 places)."
     },
     {
       "nom": "Licence en sciences et techniques",
       "diplome": {
         "valeur": "Licence en sciences et techniques (LST)",
-        "annee": "2025-2026",
+        "annee": "2026-2027",
         "sources": [
+          "note-fst",
           "fstbm-guide"
         ]
       },
       "duree_annees": {
         "valeur": 3,
-        "annee": "2025-2026",
+        "annee": "2026-2027",
         "sources": [
+          "note-fst",
           "fstbm-guide"
-        ]
+        ],
+        "note": "Six semestres, tronc commun compris."
       },
       "metiers": [
         "developpeur"
@@ -94,19 +105,21 @@
     {
       "nom": "Cycle d'ingénieur",
       "diplome": {
-        "valeur": "Cycle d'ingénieur",
-        "annee": "2025-2026",
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": "2026-2027",
         "sources": [
+          "note-fst",
           "fstbm-guide"
         ]
       },
       "duree_annees": {
         "valeur": 3,
-        "annee": "2025-2026",
+        "annee": "2026-2027",
         "sources": [
+          "note-fst",
           "fstbm-guide"
         ],
-        "note": "Trois ans après un bac + 2."
+        "note": "Six semestres, après un bac + 2."
       },
       "metiers": [
         "ingenieur-mecatronique",
@@ -114,7 +127,7 @@
         "ingenieur-systemes-embarques",
         "ingenieur-qualite"
       ],
-      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : concours national commun, ou dossier, écrit et oral avec une mention au bac + 2 et 23 ans au plus. Filières : génie électrique, mécatronique, énergétique, matériaux, environnement et climat, qualité agroalimentaire."
+      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : concours national commun, ou dossier, écrit et oral avec une mention au bac + 2 et 23 ans au plus. Filières : génie électrique, mécatronique, énergétique, matériaux, environnement et climat, qualité agroalimentaire. Au total, 220 places en première année en 2026-2027."
     }
   ],
   "frais": {
@@ -125,6 +138,13 @@
   "image": null,
   "sources": [
     {
+      "id": "note-fst",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)",
+      "url": "https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
       "id": "fstbm-flyer",
       "titre": "FST Béni Mellal : dépliant 2026-2027 (PDF)",
       "url": "https://fstbm.ac.ma/web/content/1495317/FlayerFSTBM26-27.pdf",
@@ -132,16 +152,16 @@
       "consulte_le": "2026-12-26"
     },
     {
-      "id": "fstbm-guide",
-      "titre": "FST Béni Mellal : guide de l'étudiant 2025-2026 (PDF)",
-      "url": "https://fstbm.ac.ma/web/content/1495321/Guide_Etudiant.pdf",
+      "id": "fstbm-meca",
+      "titre": "FST Béni Mellal : concours du cycle d'ingénieur mécatronique 2026-2027 (PDF)",
+      "url": "https://fstbm.ac.ma/web/content/1495211/FIPM1.pdf",
       "officielle": true,
       "consulte_le": "2026-12-26"
     },
     {
-      "id": "fstbm-meca",
-      "titre": "FST Béni Mellal : concours du cycle d'ingénieur mécatronique 2026-2027 (PDF)",
-      "url": "https://fstbm.ac.ma/web/content/1495211/FIPM1.pdf",
+      "id": "fstbm-guide",
+      "titre": "FST Béni Mellal : guide de l'étudiant 2025-2026 (PDF)",
+      "url": "https://fstbm.ac.ma/web/content/1495321/Guide_Etudiant.pdf",
       "officielle": true,
       "consulte_le": "2026-12-26"
     }

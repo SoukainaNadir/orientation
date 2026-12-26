@@ -23,23 +23,27 @@
   "acces": {
     "mode": {
       "valeur": "sélection sur dossier",
-      "annee": null,
+      "annee": "2026-2027",
       "sources": [
+        "note-fst",
         "formation"
-      ]
+      ],
+      "note": "Le ministère parle de concours, mais il n'y a pas d'épreuve : le classement se fait avec les notes du bac."
     },
     "bac_sciences_physiques": {
       "valeur": "oui",
-      "annee": "2025-2026",
+      "annee": "2026-2027",
       "sources": [
+        "note-fst",
         "guide"
       ],
-      "note": "Déduit de « bacheliers scientifiques »."
+      "note": "Coefficient des sciences physiques : 1,4 pour génie chimique et génie biologique, 1,3 pour les autres parcours."
     },
     "conditions": {
-      "valeur": "Baccalauréat scientifique ou diplôme équivalent. Pré-inscription en ligne, puis étude du dossier. Le guide prévoit aussi la possibilité d'un test ou d'un concours.",
-      "annee": "2025-2026",
+      "valeur": "Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 1 350.",
+      "annee": "2026-2027",
       "sources": [
+        "note-fst",
         "formation",
         "guide"
       ]
@@ -47,7 +51,8 @@
     "seuil": {
       "valeur": null,
       "annee": null,
-      "sources": []
+      "sources": [],
+      "note": "La note du ministère ne donne pas de seuil : le classement change chaque année."
     }
   },
   "formations": [
@@ -55,38 +60,42 @@
       "nom": "Deux premières années : le tronc commun",
       "diplome": {
         "valeur": "DEUST (bac + 2)",
-        "annee": "2025-2026",
+        "annee": "2026-2027",
         "sources": [
+          "note-fst",
           "guide"
         ]
       },
       "duree_annees": {
         "valeur": 2,
-        "annee": "2025-2026",
+        "annee": "2026-2027",
         "sources": [
+          "note-fst",
           "guide"
         ],
         "note": "Quatre semestres."
       },
       "metiers": [],
-      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours proposés : génie mécanique et systèmes industriels, génie électrique et systèmes embarqués, mathématiques et sciences des données, génie informatique, génie chimique, génie biologique, environnement et géosciences. Les cinq premiers partagent la même première année. Les deux derniers aussi. L'ancienne page du site cite encore MIP et BCG."
+      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours ouverts en 2026-2027 : génie biologique (320 places), environnement et géosciences (100 places), génie mécanique et systèmes industriels (250 places), mathématiques et sciences des données (100 places), génie informatique (220 places), génie électrique et systèmes embarqués (130 places), génie chimique (230 places). D'après le guide 2025 de la faculté, les parcours proches partagent la même première année."
     },
     {
       "nom": "Licence en sciences et techniques",
       "diplome": {
         "valeur": "Licence en sciences et techniques (LST)",
-        "annee": "2025-2026",
+        "annee": "2026-2027",
         "sources": [
+          "note-fst",
           "guide"
         ]
       },
       "duree_annees": {
         "valeur": 3,
-        "annee": "2025-2026",
+        "annee": "2026-2027",
         "sources": [
+          "note-fst",
           "guide"
         ],
-        "note": "Tronc commun compris."
+        "note": "Six semestres, tronc commun compris."
       },
       "metiers": [
         "developpeur"
@@ -97,16 +106,19 @@
       "nom": "Cycle d'ingénieur",
       "diplome": {
         "valeur": "Diplôme d'ingénieur d'État",
-        "annee": null,
+        "annee": "2026-2027",
         "sources": [
+          "note-fst",
           "formation"
         ]
       },
       "duree_annees": {
-        "valeur": null,
-        "annee": null,
-        "sources": [],
-        "note": "À confirmer auprès de la faculté."
+        "valeur": 3,
+        "annee": "2026-2027",
+        "sources": [
+          "note-fst"
+        ],
+        "note": "Six semestres, après un bac + 2."
       },
       "metiers": [
         "ingenieur-genie-civil",
@@ -116,7 +128,7 @@
         "ingenieur-genie-electrique",
         "ingenieur-qualite"
       ],
-      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : concours national commun ou concours de la faculté. Filières du guide 2025, dont plusieurs en sigles : génie civil, génie mécanique, génie industriel, génie électrique, industries agroalimentaires, analyse et contrôle de la qualité."
+      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : concours national commun ou concours de la faculté. Filières du guide 2025, dont plusieurs en sigles : génie civil, génie mécanique, génie industriel, génie électrique, industries agroalimentaires, analyse et contrôle de la qualité. Au total, 180 places en première année en 2026-2027."
     }
   ],
   "frais": {
@@ -126,16 +138,23 @@
   },
   "sources": [
     {
-      "id": "guide",
-      "titre": "FST Fès : guide de l'étudiant 2025 (PDF)",
-      "url": "https://fst-usmba.ac.ma/framework/uploads/2025/10/Guide-etudiant_FST_Fes_2025.pdf",
+      "id": "note-fst",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)",
+      "url": "https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf",
       "officielle": true,
-      "consulte_le": "2026-12-24"
+      "consulte_le": "2026-12-26"
     },
     {
       "id": "formation",
       "titre": "FST Fès : formation initiale",
       "url": "https://fst-usmba.ac.ma/formation-initiale/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "guide",
+      "titre": "FST Fès : guide de l'étudiant 2025 (PDF)",
+      "url": "https://fst-usmba.ac.ma/framework/uploads/2025/10/Guide-etudiant_FST_Fes_2025.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
     }

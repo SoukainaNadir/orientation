@@ -23,71 +23,79 @@
   "acces": {
     "mode": {
       "valeur": "sélection sur dossier",
-      "annee": null,
+      "annee": "2026-2027",
       "sources": [
+        "note-fst",
         "uae-g2e"
       ],
-      "note": "Indiqué pour la licence génie de l'eau et de l'environnement."
+      "note": "Le ministère parle de concours, mais il n'y a pas d'épreuve : le classement se fait avec les notes du bac."
     },
     "bac_sciences_physiques": {
       "valeur": "oui",
-      "annee": null,
+      "annee": "2026-2027",
       "sources": [
+        "note-fst",
         "uae-g2e"
       ],
-      "note": "« Sciences physiques » est cité pour la licence génie de l'eau et de l'environnement."
+      "note": "Coefficient des sciences physiques : 1,4 pour génie chimique et génie biologique, 1,3 pour les autres parcours."
     },
     "conditions": {
-      "valeur": "Exemple de la licence génie de l'eau et de l'environnement : bac SVT ou sciences physiques, étude du dossier, et un oral si besoin.",
-      "annee": null,
+      "valeur": "Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 520.",
+      "annee": "2026-2027",
       "sources": [
+        "note-fst",
         "uae-g2e"
       ]
     },
     "seuil": {
       "valeur": null,
       "annee": null,
-      "sources": []
+      "sources": [],
+      "note": "La note du ministère ne donne pas de seuil : le classement change chaque année."
     }
   },
   "formations": [
     {
       "nom": "Deux premières années : le tronc commun",
       "diplome": {
-        "valeur": "Tronc commun",
-        "annee": null,
+        "valeur": "DEUST (bac + 2)",
+        "annee": "2026-2027",
         "sources": [
+          "note-fst",
           "fsth-tc"
         ]
       },
       "duree_annees": {
         "valeur": 2,
-        "annee": null,
+        "annee": "2026-2027",
         "sources": [
+          "note-fst",
           "uae-g2e"
         ],
-        "note": "Quatre semestres, d'après la page de la licence génie de l'eau."
+        "note": "Quatre semestres."
       },
       "metiers": [],
-      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours proposés : génie biologique, environnement et géosciences, génie physique, génie chimique, génie informatique, mathématiques et sciences des données, génie électrique et systèmes embarqués."
+      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours ouverts en 2026-2027 : génie biologique (70 places), environnement et géosciences (70 places), génie physique (70 places), mathématiques et sciences des données (70 places), génie informatique (100 places), génie électrique et systèmes embarqués (70 places), génie chimique (70 places)."
     },
     {
       "nom": "Licence en sciences et techniques",
       "diplome": {
         "valeur": "Licence en sciences et techniques (LST)",
-        "annee": null,
+        "annee": "2026-2027",
         "sources": [
+          "note-fst",
           "fsth-lst",
           "uae-g2e"
         ]
       },
       "duree_annees": {
         "valeur": 3,
-        "annee": null,
+        "annee": "2026-2027",
         "sources": [
+          "note-fst",
           "uae-g2e"
         ],
-        "note": "Déduit des six semestres du programme."
+        "note": "Six semestres, tronc commun compris."
       },
       "metiers": [
         "developpeur"
@@ -97,23 +105,26 @@
     {
       "nom": "Cycle d'ingénieur",
       "diplome": {
-        "valeur": "Cycle d'ingénieur",
-        "annee": null,
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": "2026-2027",
         "sources": [
+          "note-fst",
           "fsth-ci"
         ]
       },
       "duree_annees": {
-        "valeur": null,
-        "annee": null,
-        "sources": [],
-        "note": "À confirmer auprès de la faculté."
+        "valeur": 3,
+        "annee": "2026-2027",
+        "sources": [
+          "note-fst"
+        ],
+        "note": "Six semestres, après un bac + 2."
       },
       "metiers": [
         "ingenieur-mecatronique",
         "ingenieur-genie-chimique"
       ],
-      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : il y a un concours. Filières : procédés industriels et environnement, génie mécatronique d'automobile, génie chimique et pharmaceutique."
+      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : il y a un concours. Filières : procédés industriels et environnement, génie mécatronique d'automobile, génie chimique et pharmaceutique. Au total, 90 places en première année en 2026-2027."
     }
   ],
   "frais": {
@@ -123,6 +134,13 @@
   },
   "image": null,
   "sources": [
+    {
+      "id": "note-fst",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)",
+      "url": "https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
     {
       "id": "uae-g2e",
       "titre": "Université Abdelmalek Essaâdi : licence génie de l'eau et de l'environnement (FST Al Hoceima)",
