@@ -1,11 +1,46 @@
 {
   "id": "journaliste",
   "nom": "Journaliste",
+  "en_gros": "C'est la personne qui cherche une information, vérifie qu'elle est vraie et l'explique au public. On peut travailler pour un journal, une radio, une télévision ou un site. Exemple : aller voir une école de village et raconter ce qui y manque.",
   "domaines": [
     "communication-medias"
   ],
   "moins_connu": false,
   "resume": "Chercher, vérifier et raconter l'information.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "isic"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "L'équipe choisit les sujets du jour. Tu en proposes un."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu appelles des témoins et tu vérifies les chiffres auprès de plusieurs sources."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu vas sur place, tu poses des questions, tu prends des notes et des images."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu écris ton article, on te relit, et il est publié."
+    }
+  ],
+  "a_aimer": [
+    "Suivre l'actualité",
+    "Écrire et poser des questions",
+    "La curiosité, et le doute : est-ce bien vrai ?",
+    "Les horaires qui changent"
+  ],
   "quotidien": {
     "valeur": [
       "Mener des enquêtes et des reportages",

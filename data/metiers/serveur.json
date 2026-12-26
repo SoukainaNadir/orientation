@@ -1,0 +1,107 @@
+{
+  "id": "serveur",
+  "nom": "Serveur",
+  "en_gros": "C'est la personne qui accueille les clients, prend la commande et apporte les plats. Un bon service change tout un repas. Avec l'expérience, on peut devenir chef de rang et diriger une partie de la salle.",
+  "domaines": [
+    "tourisme-hotellerie"
+  ],
+  "moins_connu": false,
+  "resume": "Accueillir et servir les clients à table.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 2,
+      "max": 2
+    },
+    "annee": null,
+    "sources": [
+      "istaht-service"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Avant le service",
+      "texte": "Tu dresses les tables et tu apprends les plats du jour."
+    },
+    {
+      "moment": "Au début du service",
+      "texte": "Tu accueilles les clients et tu les conseilles."
+    },
+    {
+      "moment": "En plein service",
+      "texte": "Tu gères six tables à la fois, sans oublier l'eau de la table 4."
+    },
+    {
+      "moment": "Après",
+      "texte": "Tu débarrasses, tu ranges et tu prépares le service suivant."
+    }
+  ],
+  "a_aimer": [
+    "Le contact et le sourire",
+    "Bouger et rester debout",
+    "Avoir de la mémoire",
+    "Travailler en équipe et à des horaires décalés"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Accueillir les clients",
+      "Assurer le service au restaurant, au bar ou en libre-service",
+      "Réaliser certaines préparations"
+    ],
+    "annee": null,
+    "sources": [
+      "istaht-service"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Restaurant, banquet, service en chambre, puis demi-chef de rang et chef de rang.",
+    "annee": null,
+    "sources": [
+      "istaht-service"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La formation prévoit plusieurs stages sur deux ans, dont 180 heures en milieu professionnel la deuxième année.",
+    "annee": null,
+    "sources": [
+      "istaht-service"
+    ]
+  },
+  "etudes": {
+    "valeur": "Service de la restauration à l'ISTAHT de Tanger, en 2 ans. Il faut avoir terminé la 2e année du bac.",
+    "annee": null,
+    "sources": [
+      "istaht-service",
+      "istaht-ministere"
+    ]
+  },
+  "image": {
+    "fichier": "metier-serveur.webp",
+    "alt": "Un serveur en tablier note une commande",
+    "auteur": "khezez",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/professional-waiter-taking-order-at-restaurant-36799159/"
+  },
+  "sources": [
+    {
+      "id": "istaht-service",
+      "titre": "ISTAHT Tanger : service de la restauration",
+      "url": "https://istahttanger.ma/index.php/service-de-la-restauration/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "istaht-ministere",
+      "titre": "Ministère du Tourisme : formation professionnelle (PDF, 2023)",
+      "url": "https://mtaess.gov.ma/wp-content/uploads/2023/05/Formation-Professionnelle.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

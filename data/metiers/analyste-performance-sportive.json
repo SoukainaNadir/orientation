@@ -1,11 +1,48 @@
 {
   "id": "analyste-performance-sportive",
   "nom": "Analyste de la performance sportive",
+  "en_gros": "C'est la personne qui observe les sportifs avec des vidéos et des chiffres, puis explique aux entraîneurs ce qu'il faut améliorer. Exemple : montrer qu'une équipe perd toujours le ballon du même côté.",
   "domaines": [
     "sport"
   ],
   "moins_connu": true,
   "resume": "Mesurer et décrypter le jeu pour aider les entraîneurs à décider.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "i2s-performance",
+      "fsjes-lmd"
+    ],
+    "note": "Durée d'une licence. La page de Settat ne la précise pas."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu regardes le match de la veille et tu repères les actions importantes."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu mets les données dans un tableau : distances, passes, vitesse."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu filmes l'entraînement et tu fais passer des tests physiques."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu montres trois courtes vidéos à l'entraîneur, avec tes conseils."
+    }
+  ],
+  "a_aimer": [
+    "Le sport, vu de près",
+    "Les maths et l'informatique",
+    "Observer avec patience",
+    "Expliquer simplement des choses compliquées"
+  ],
   "quotidien": {
     "valeur": [
       "Évaluer la performance physique",
@@ -58,6 +95,13 @@
       "url": "https://www.i2s.uh1.ac.ma/LAPS",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

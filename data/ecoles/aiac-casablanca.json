@@ -1,0 +1,169 @@
+{
+  "id": "aiac-casablanca",
+  "nom": "Académie internationale Mohammed VI de l'aviation civile",
+  "en_gros": "C'est l'école publique des métiers des aéroports et de la navigation aérienne. Elle forme notamment les contrôleurs aériens. On y entre après les classes préparatoires, ou avec une licence scientifique pour le master.",
+  "sigle": "AIAC",
+  "type": "ecole-ingenieurs",
+  "secteur": "public",
+  "ville": "casablanca",
+  "domaines": [
+    "transport-logistique",
+    "ingenierie",
+    "informatique"
+  ],
+  "presentation": "L'académie de l'aviation civile, liée à l'Office national des aéroports et installée près de l'aéroport Mohammed V. Cinq filières d'ingénieur : navigation aérienne, électronique de la sécurité aérienne, électronique et télécoms, informatique, génie industriel.",
+  "pour_qui": "Pour toi si les avions te passionnent, avec un bon niveau en maths, en physique et en anglais.",
+  "lien_officiel": "https://aiac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "aiac-2026",
+        "onda-formation"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "sous conditions",
+      "annee": null,
+      "sources": [
+        "onda-formation"
+      ],
+      "note": "Pas d'entrée juste après le bac : il faut d'abord des classes préparatoires ou une licence."
+    },
+    "conditions": {
+      "valeur": "Cycle ingénieur : concours national commun après les classes préparatoires. Pour le contrôle aérien et l'électronique de sécurité : tests psychotechniques, oraux en français et en anglais, visite médicale. Master : licence scientifique ou technique et concours.",
+      "annee": null,
+      "sources": [
+        "aiac-2026",
+        "onda-formation"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Ingénieur en contrôle de la navigation aérienne",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "onda-formation"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "onda-formation"
+        ],
+        "note": "Trois ans après les classes préparatoires."
+      },
+      "metiers": [
+        "controleur-aerien"
+      ],
+      "debouches": "Contrôle aérien dans les aéroports et en route."
+    },
+    {
+      "nom": "Ingénieur en électronique de la sécurité aérienne",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "onda-formation"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "onda-formation"
+        ],
+        "note": "Trois ans après les classes préparatoires."
+      },
+      "metiers": [
+        "electronicien-securite-aerienne"
+      ],
+      "debouches": "Radars, radios et systèmes de navigation."
+    },
+    {
+      "nom": "Ingénieur en informatique, génie industriel ou électronique et télécoms",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "onda-formation"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "onda-formation"
+        ],
+        "note": "Trois ans après les classes préparatoires."
+      },
+      "metiers": [
+        "ingenieur-industriel",
+        "developpeur"
+      ],
+      "debouches": "Office des aéroports, aviation civile, Royal Air Maroc, télécoms, informatique."
+    },
+    {
+      "nom": "Master en gestion du trafic aérien ou en électronique de la sécurité aérienne",
+      "diplome": {
+        "valeur": "Master spécialisé en aéronautique",
+        "annee": null,
+        "sources": [
+          "onda-formation"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "onda-formation"
+        ],
+        "note": "Deux ans après une licence. L'ouverture actuelle est à vérifier."
+      },
+      "metiers": [
+        "controleur-aerien",
+        "electronicien-securite-aerienne"
+      ],
+      "debouches": "Contrôleur de la navigation aérienne, électronicien de la sécurité aérienne."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "aiac-2026",
+      "titre": "AIAC : note aux candidats du CNC 2026 (PDF)",
+      "url": "https://aiac.ma/assets/files/Note-pourlescandidatsquichoisissentlAIAC.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "onda-formation",
+      "titre": "ONDA : formation initiale de l'AIAC",
+      "url": "https://www.onda.ma/Je-d%C3%A9couvre-ONDA/AIAC/Cursus/Initiale",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

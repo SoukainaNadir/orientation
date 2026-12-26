@@ -1,0 +1,109 @@
+{
+  "id": "responsable-hebergement",
+  "nom": "Responsable d'hébergement",
+  "en_gros": "C'est la personne qui s'occupe de tout ce qui touche au séjour dans un hôtel : la réception, les chambres, le ménage, l'accueil. Son but : que chaque client dorme bien et ait envie de revenir.",
+  "domaines": [
+    "tourisme-hotellerie"
+  ],
+  "moins_connu": false,
+  "resume": "Veiller à l'accueil et aux chambres d'un hôtel.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 2,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "istaht-hebergement",
+      "isitt"
+    ],
+    "note": "Deux ans à l'ISTAHT de Tanger, trois ans à l'ISITT."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu regardes combien de clients partent et arrivent aujourd'hui."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu passes dans les étages pour vérifier que les chambres sont prêtes."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu accueilles un groupe et tu trouves une autre chambre à un client mécontent."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu prépares le planning de l'équipe de réception."
+    }
+  ],
+  "a_aimer": [
+    "Accueillir et rendre service",
+    "Les langues",
+    "Organiser le travail d'une équipe",
+    "Rester calme et poli, même quand il y a un problème"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Coordonner les différents services",
+      "Piloter une équipe",
+      "Participer à la gestion de l'hôtel"
+    ],
+    "annee": null,
+    "sources": [
+      "istaht-hebergement"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Responsable d'étages, responsable d'hébergement, assistant de direction ou chef de service.",
+    "annee": null,
+    "sources": [
+      "istaht-hebergement"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La formation de Tanger se fait en alternance : une partie à l'institut, une partie en entreprise.",
+    "annee": null,
+    "sources": [
+      "istaht-hebergement"
+    ]
+  },
+  "etudes": {
+    "valeur": "Assistant de direction d'hébergement à l'ISTAHT de Tanger, ou cycle normal de l'ISITT.",
+    "annee": null,
+    "sources": [
+      "istaht-hebergement",
+      "isitt"
+    ]
+  },
+  "image": {
+    "fichier": "metier-responsable-hebergement.webp",
+    "alt": "La réception d'un hôtel, avec un comptoir en bois et un grand tapis",
+    "auteur": "quang-nguyen-vinh",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/elegant-hotel-interior-and-a-receptionist-desk-6876590/"
+  },
+  "sources": [
+    {
+      "id": "istaht-hebergement",
+      "titre": "ISTAHT Tanger : assistant de direction d'hébergement",
+      "url": "https://istahttanger.ma/index.php/assistant-de-direction-dhebergement/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "isitt",
+      "titre": "ISITT Tanger : cycle normal",
+      "url": "https://www.isitt.ma/index.php/formations/cycle-normal",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

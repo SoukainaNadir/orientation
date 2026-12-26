@@ -1,11 +1,46 @@
 {
   "id": "charge-de-communication",
   "nom": "Chargé de communication",
+  "en_gros": "C'est la personne qui fait connaître une entreprise, une association ou une administration. Elle choisit quoi dire, à qui et comment. Exemple : annoncer l'ouverture d'un centre de santé avec un communiqué, une affiche et des messages en ligne.",
   "domaines": [
     "communication-medias"
   ],
   "moins_connu": false,
   "resume": "Faire connaître une organisation et parler en son nom.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "isic"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu lis ce que la presse et les réseaux disent de ton organisation."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu écris un communiqué et tu le fais valider."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu prépares un événement avec l'imprimeur et la photographe."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Un journal pose une question : tu trouves la bonne réponse en interne."
+    }
+  ],
+  "a_aimer": [
+    "Écrire clairement",
+    "Le contact avec les gens",
+    "Trouver des idées",
+    "Gérer plusieurs choses à la fois"
+  ],
   "quotidien": {
     "valeur": [
       "Concevoir une stratégie de communication",

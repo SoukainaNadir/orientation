@@ -1,0 +1,104 @@
+{
+  "id": "mediateur-culturel",
+  "nom": "Médiateur culturel",
+  "en_gros": "C'est la personne qui fait le lien entre une exposition et ses visiteurs. Elle invente des visites, des jeux, des ateliers. Exemple : faire découvrir un tableau à des enfants, en leur demandant les bruits qu'on entendrait à l'intérieur.",
+  "domaines": [
+    "histoire-patrimoine",
+    "arts-design"
+  ],
+  "moins_connu": true,
+  "resume": "Aider le public à comprendre une œuvre ou un lieu.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "La durée est à vérifier. Le métier est cité dans un master, donc après une licence."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu accueilles une classe et tu lances une chasse aux détails dans le musée."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu animes un atelier de calligraphie."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu prépares une visite pour des personnes malvoyantes."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu écris un petit livret pour les familles."
+    }
+  ],
+  "a_aimer": [
+    "L'art et l'histoire",
+    "Expliquer avec des mots simples",
+    "Tous les publics, surtout les enfants",
+    "Inventer des activités"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Faire connaître des œuvres et des lieux",
+      "Organiser des événements"
+    ],
+    "annee": null,
+    "sources": [
+      "fnm-master"
+    ],
+    "note": "D'après les objectifs d'un master de Rabat."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Musées, bibliothèques, médiathèques, théâtres, maisons de culture, galeries et maisons d'édition.",
+    "annee": null,
+    "sources": [
+      "fnm-master"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le département Animation culturelle de l'ISADAC aborde aussi la médiation et la préparation d'expositions.",
+    "annee": null,
+    "sources": [
+      "isadac-animation"
+    ]
+  },
+  "etudes": {
+    "valeur": "ISADAC de Rabat, animation culturelle, sur concours après le bac. Ou une licence, puis un master de médiation culturelle : ouverture actuelle à vérifier.",
+    "annee": null,
+    "sources": [
+      "isadac-animation",
+      "fnm-master"
+    ]
+  },
+  "image": {
+    "fichier": "metier-mediateur-culturel.webp",
+    "alt": "Un guide parle à un groupe d'élèves dans un musée",
+    "auteur": "fahadputhawala",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-man-talking-to-a-group-of-kids-in-a-museum-22616346/"
+  },
+  "sources": [
+    {
+      "id": "fnm-master",
+      "titre": "Fondation nationale des musées : master en muséologie et médiation culturelle",
+      "url": "https://fnm.ma/lancement-dun-master-en-museologie-et-mediation-culturelle-a-luniversite-mohammed-v-de-rabat/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "isadac-animation",
+      "titre": "ISADAC : département Animation culturelle",
+      "url": "https://isadac.ma/motDirDepAnimationCulturelle.html",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

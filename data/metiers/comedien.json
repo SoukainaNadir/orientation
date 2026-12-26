@@ -1,11 +1,42 @@
 {
   "id": "comedien",
   "nom": "Comédien",
+  "en_gros": "C'est la personne qui joue un personnage, au théâtre, au cinéma, à la télévision ou en doublage. Il faut apprendre le texte, mais aussi travailler la voix et le corps pour que le public y croie.",
   "domaines": [
     "arts-design"
   ],
   "moins_connu": false,
   "resume": "Donner vie à un personnage, sur scène ou à l'écran.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Quatre ans selon l'AMCI, mais les sources sur l'ISADAC ne concordent pas."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu fais des exercices de voix et de respiration."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu relis ta scène et tu cherches ce que ressent ton personnage."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu répètes avec les autres. La mise en scène change, tu recommences autrement."
+    },
+    {
+      "moment": "Le soir",
+      "texte": "C'est la représentation : tu joues devant le public."
+    }
+  ],
+  "a_aimer": [
+    "Jouer et se mettre à la place des autres",
+    "Lire et apprendre des textes",
+    "Se montrer devant un public",
+    "Accepter des périodes sans contrat"
+  ],
   "quotidien": {
     "valeur": [
       "Travailler le corps et la voix",
@@ -18,9 +49,16 @@
     ]
   },
   "qualites": {
-    "valeur": null,
+    "valeur": [
+      "Esprit d'analyse",
+      "Sens de l'organisation",
+      "Autonomie et créativité",
+      "Mémoire et imagination"
+    ],
     "annee": null,
-    "sources": []
+    "sources": [
+      "isadac-interpretation"
+    ]
   },
   "debouches": {
     "valeur": "Contrat permanent, contrats courts d'un projet à l'autre, ou activité à son compte.",

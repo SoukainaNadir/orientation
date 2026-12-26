@@ -1,6 +1,7 @@
 {
   "id": "inba-tetouan",
   "nom": "Institut national des beaux-arts de Tétouan",
+  "en_gros": "C'est une école publique d'art. On y apprend à dessiner, peindre, créer des objets ou raconter en images. On y entre après le bac, avec un concours qui juge surtout tes aptitudes artistiques.",
   "sigle": "INBA",
   "type": "ecole-art",
   "secteur": "public",
@@ -68,7 +69,10 @@
         "note": "Les sources ne concordent pas : 3 ou 4 ans selon les pages de l'institut, 2 à 4 ans selon l'AMCI."
       },
       "metiers": [
-        "designer-graphique"
+        "designer-graphique",
+        "artiste-plasticien",
+        "dessinateur-animation",
+        "photographe"
       ],
       "debouches": "Publicité, cinéma, télévision, photographie, illustration, web design, animation, architecture d'intérieur, enseignement."
     }

@@ -1,0 +1,116 @@
+{
+  "id": "cadreur",
+  "nom": "Cadreur",
+  "en_gros": "C'est la personne qui filme. Elle choisit avec l'équipe ce qu'on voit à l'image, et veille à ce que ce soit net, stable et bien éclairé. On dit aussi opérateur de prises de vues.",
+  "domaines": [
+    "communication-medias"
+  ],
+  "moins_connu": true,
+  "resume": "Tenir la caméra et composer l'image.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "uiz-tca"
+    ],
+    "note": "Durée d'une licence professionnelle à l'université de Ouarzazate."
+  },
+  "journee_type": [
+    {
+      "moment": "En arrivant",
+      "texte": "Tu montes la caméra, tu vérifies les batteries et les objectifs."
+    },
+    {
+      "moment": "Avant de tourner",
+      "texte": "Tu répètes le mouvement : suivre un personnage qui marche, sans trembler."
+    },
+    {
+      "moment": "Pendant le tournage",
+      "texte": "Tu filmes, tu ajustes la netteté, tu recommences si besoin."
+    },
+    {
+      "moment": "Après",
+      "texte": "Tu sauvegardes les images et tu ranges le matériel."
+    }
+  ],
+  "a_aimer": [
+    "L'image et la lumière",
+    "La technique",
+    "Bouger et porter du matériel",
+    "Travailler en équipe, à des horaires variables"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Préparer et installer le matériel",
+      "Vérifier la qualité technique et artistique de l'image",
+      "Intervenir en cas de panne",
+      "Assurer l'entretien courant"
+    ],
+    "annee": null,
+    "sources": [
+      "uiz-tca"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Sens artistique",
+      "Gestion de l'imprévu",
+      "Travail en équipe",
+      "Suivi des nouvelles techniques"
+    ],
+    "annee": null,
+    "sources": [
+      "uiz-tca"
+    ]
+  },
+  "debouches": {
+    "valeur": "Cadreur, assistant, chef opérateur ou directeur de la photographie.",
+    "annee": null,
+    "sources": [
+      "uiz-tca"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Les horaires sont irréguliers, avec du travail certaines fins de semaine et de nombreux déplacements.",
+    "annee": null,
+    "sources": [
+      "uiz-tca"
+    ]
+  },
+  "etudes": {
+    "valeur": "L'ISMAC, institut public, forme aux métiers de l'image. À Ouarzazate, une licence professionnelle est ouverte après une première année d'études scientifiques à l'université.",
+    "annee": null,
+    "sources": [
+      "ministere-ismac",
+      "uiz-tca"
+    ]
+  },
+  "image": {
+    "fichier": "metier-cadreur.webp",
+    "alt": "Un cadreur filme un concert avec une caméra stabilisée",
+    "auteur": "Max Ravier",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/photo-of-camera-man-shooting-a-video-12906340/"
+  },
+  "sources": [
+    {
+      "id": "uiz-tca",
+      "titre": "Université Ibn Zohr : techniques cinématographiques et audiovisuelles (Ouarzazate)",
+      "url": "https://www.uiz.ac.ma/node/228",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ministere-ismac",
+      "titre": "Ministère de la Communication : nouveau directeur de l'ISMAC (2019)",
+      "url": "https://mjcs.gov.ma/fr/installation-du-nouveau-directeur-de-linstitut-superieur-des-metiers-de-laudiovisuel-et-du-cinema/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

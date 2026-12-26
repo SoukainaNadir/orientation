@@ -1,0 +1,117 @@
+{
+  "id": "directeur-hotel",
+  "nom": "Directeur d'hôtel",
+  "en_gros": "C'est la personne qui dirige tout l'hôtel : les équipes, l'argent, l'accueil et la réputation. On n'y arrive pas tout de suite. On commence souvent par un service, comme la réception ou la restauration, puis on monte.",
+  "domaines": [
+    "tourisme-hotellerie",
+    "commerce-gestion"
+  ],
+  "moins_connu": false,
+  "resume": "Diriger un hôtel, ses équipes et ses comptes.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": "2010-2011",
+    "sources": [
+      "isitt"
+    ],
+    "note": "Cycle normal de l'ISITT, page ancienne. Il faut ensuite de l'expérience."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu fais le point avec les chefs de service."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu reçois une personne pour un recrutement."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu étudies les comptes et tu décides de rénover un étage."
+    },
+    {
+      "moment": "Le soir",
+      "texte": "Tu passes saluer des clients au restaurant."
+    }
+  ],
+  "a_aimer": [
+    "Diriger et décider",
+    "Les chiffres",
+    "Le contact et la représentation",
+    "Avoir de grandes responsabilités"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Recruter et animer les équipes",
+      "Surveiller le chiffre d'affaires et prévoir les investissements",
+      "Définir la stratégie commerciale",
+      "Chercher de nouveaux clients"
+    ],
+    "annee": null,
+    "sources": [
+      "upm-hotellerie"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Gestion",
+      "Management",
+      "Sens commercial",
+      "Vision à long terme"
+    ],
+    "annee": null,
+    "sources": [
+      "upm-hotellerie"
+    ]
+  },
+  "debouches": {
+    "valeur": "Hôtels, résidences et villages de vacances. L'ISITT cite d'abord des postes d'assistant manager.",
+    "annee": "2010-2011",
+    "sources": [
+      "isitt"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Cette personne représente aussi l'image de l'hôtel auprès des clients et des partenaires.",
+    "annee": null,
+    "sources": [
+      "upm-hotellerie"
+    ]
+  },
+  "etudes": {
+    "valeur": "Cycle normal de l'ISITT de Tanger, en 3 ans. Des universités privées proposent aussi des licences et masters en hôtellerie.",
+    "annee": null,
+    "sources": [
+      "isitt",
+      "upm-hotellerie"
+    ]
+  },
+  "image": {
+    "fichier": "metier-directeur-hotel.webp",
+    "alt": "Le hall d'un hôtel de style marocain, avec une fontaine au centre",
+    "auteur": "Moussa Idrissi",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/luxurious-moroccan-inspired-hotel-lobby-interior-34940589/"
+  },
+  "sources": [
+    {
+      "id": "isitt",
+      "titre": "ISITT Tanger : cycle normal",
+      "url": "https://www.isitt.ma/index.php/formations/cycle-normal",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "upm-hotellerie",
+      "titre": "Université privée de Marrakech : métiers de l'hôtellerie et des arts culinaires",
+      "url": "https://upm.ac.ma/explorez-les-metiers-hotellerie-arts-culinaires/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

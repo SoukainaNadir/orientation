@@ -1,0 +1,199 @@
+{
+  "id": "isem-casablanca",
+  "nom": "Institut supérieur d'études maritimes",
+  "en_gros": "C'est l'école publique des officiers de la marine marchande, ceux qui conduisent les grands navires de commerce. On y entre surtout après deux ans de classes préparatoires, pour trois ans d'école.",
+  "sigle": "ISEM",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "casablanca",
+  "domaines": [
+    "transport-logistique",
+    "ingenierie"
+  ],
+  "presentation": "L'institut public qui forme les officiers et ingénieurs de la mer, sous la tutelle du ministère du Transport. Certaines filières mènent à bord, d'autres à terre. Pour les filières qui naviguent, il y a un internat et une discipline de type militaire.",
+  "pour_qui": "Pour toi si la mer t'attire, que tu aimes la physique et que tu acceptes de partir longtemps.",
+  "lien_officiel": "https://isem.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.5453303,
+      "lon": -7.6535123
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "isem-isn"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "sous conditions",
+      "annee": null,
+      "sources": [
+        "isem-isn"
+      ],
+      "note": "Pas d'entrée en cycle ingénieur juste après le bac : il faut deux ans d'études d'abord. La future licence en hydrographie acceptera le bac sciences physiques."
+    },
+    "conditions": {
+      "valeur": "Concours national commun après les classes préparatoires MP, PSI ou TSI. S'il reste des places : bac+2 ou licence, avec écrits de maths, physique et anglais. 23 ans au plus au 31 décembre. Visite médicale stricte pour naviguer.",
+      "annee": null,
+      "sources": [
+        "isem-isn",
+        "isem-imn",
+        "isem-concours"
+      ]
+    },
+    "seuil": {
+      "valeur": "Pour les candidats avec un bac+2 : trois mentions au moins. Avec une licence : cinq mentions au moins.",
+      "annee": "2025-2026",
+      "sources": [
+        "isem-concours"
+      ]
+    }
+  },
+  "formations": [
+    {
+      "nom": "Ingénieur en sciences navales (pont)",
+      "diplome": {
+        "valeur": "Cycle ingénieur",
+        "annee": null,
+        "sources": [
+          "isem-isn"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "isem-isn"
+        ],
+        "note": "Trois ans après les classes préparatoires."
+      },
+      "metiers": [
+        "officier-marine-marchande"
+      ],
+      "debouches": "Officier de pont, pilotage, ports, compagnies maritimes, expertise."
+    },
+    {
+      "nom": "Ingénieur en mécanique navale (machines)",
+      "diplome": {
+        "valeur": "Cycle ingénieur",
+        "annee": null,
+        "sources": [
+          "isem-imn"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "isem-imn"
+        ],
+        "note": "Trois ans après les classes préparatoires."
+      },
+      "metiers": [
+        "officier-mecanicien-navire"
+      ],
+      "debouches": "Officier mécanicien, compagnies maritimes, ports, chantiers, bureaux d'études."
+    },
+    {
+      "nom": "Ingénieur en architecture navale",
+      "diplome": {
+        "valeur": "Cycle ingénieur",
+        "annee": null,
+        "sources": [
+          "isem-ian"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "isem-ian"
+        ],
+        "note": "Filière en cours de mise en place : ouverture à vérifier."
+      },
+      "metiers": [
+        "architecte-naval"
+      ],
+      "debouches": "Bureaux d'études, chantiers navals, énergies en mer."
+    },
+    {
+      "nom": "Licence en hydrographie",
+      "diplome": {
+        "valeur": "Licence, niveau bac+3",
+        "annee": null,
+        "sources": [
+          "isem-hydro"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "La page n'est pas claire sur la durée. Licence en cours de mise en place : ouverture à vérifier."
+      },
+      "metiers": [
+        "hydrographe"
+      ],
+      "debouches": "Ports, services hydrographiques, travaux en mer, surveillance des côtes."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/140654866",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "isem-isn",
+      "titre": "ISEM Casablanca : ingénieur en sciences navales",
+      "url": "https://isem.ac.ma/formation-initiale/architecture-pedagogique/ingenieur-en-sciences-navales-isn/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "isem-imn",
+      "titre": "ISEM Casablanca : ingénieur en mécanique navale",
+      "url": "https://isem.ac.ma/formation-initiale/architecture-pedagogique/ingenieur-en-mecanique-navale-imn/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "isem-concours",
+      "titre": "ISEM Casablanca : avis de concours du cycle ingénieur 2025-2026 (PDF)",
+      "url": "https://isem.ac.ma/wp-content/uploads/2025/08/AVIS-CONCOURS_Cycle_Ing-25-26.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "isem-ian",
+      "titre": "ISEM Casablanca : ingénieur en architecture navale",
+      "url": "https://isem.ac.ma/formation-initiale/architecture-pedagogique/ingenieur-en-architecture-navale-ian/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "isem-hydro",
+      "titre": "ISEM Casablanca : licence en hydrographie",
+      "url": "https://isem.ac.ma/formation-initiale/architecture-pedagogique/licence-en-hydrographie/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

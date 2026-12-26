@@ -1,0 +1,98 @@
+{
+  "id": "photographe",
+  "nom": "Photographe",
+  "en_gros": "C'est la personne qui prend des photos pour un journal, une marque, un mariage ou une exposition. Appuyer sur le bouton ne prend qu'une seconde : l'essentiel, c'est la lumière, le bon moment et le tri ensuite.",
+  "domaines": [
+    "arts-design",
+    "communication-medias"
+  ],
+  "moins_connu": false,
+  "resume": "Raconter, montrer ou vendre avec des images.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Aucune durée officielle propre à la photographie n'a été trouvée."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu prépares le matériel et tu repères la lumière du lieu."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu photographies les plats d'un restaurant pour sa carte."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu tries 300 images pour en garder 20, puis tu corriges les couleurs."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu envoies les photos au client et tu prépares la séance du lendemain."
+    }
+  ],
+  "a_aimer": [
+    "Regarder ce que les autres ne remarquent pas",
+    "La lumière et les couleurs",
+    "Rencontrer des gens",
+    "Travailler à ton compte, avec des mois plus calmes que d'autres"
+  ],
+  "quotidien": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Publicité, cinéma, télévision, illustration, enseignement ou production artistique.",
+    "annee": null,
+    "sources": [
+      "inba"
+    ],
+    "note": "Débouchés cités pour l'ensemble des diplômés de l'INBA."
+  },
+  "bon_a_savoir": {
+    "valeur": "La loi marocaine range les photographes artistiques parmi les artistes des arts plastiques et visuels. Une carte professionnelle existe.",
+    "annee": null,
+    "sources": [
+      "loi-artiste"
+    ]
+  },
+  "etudes": {
+    "valeur": "La filière arts narratifs visuels de l'INBA de Tétouan initie à la photographie, sur concours après le bac.",
+    "annee": null,
+    "sources": [
+      "inba"
+    ]
+  },
+  "image": {
+    "fichier": "metier-photographe.webp",
+    "alt": "Un photographe règle le zoom de son appareil",
+    "auteur": "cottonbro",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/man-holding-black-dslr-camera-3584932/"
+  },
+  "sources": [
+    {
+      "id": "inba",
+      "titre": "INBA Tétouan : présentation",
+      "url": "https://inba.ma/index.php/presentation/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-artiste",
+      "titre": "Loi 68-16 sur l'artiste et les métiers artistiques (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/27/Artiste%20et%20m%C3%A9tiers%20artistiques-1711542119027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

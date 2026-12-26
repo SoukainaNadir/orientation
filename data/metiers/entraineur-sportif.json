@@ -1,11 +1,46 @@
 {
   "id": "entraineur-sportif",
   "nom": "Entraîneur sportif",
+  "en_gros": "C'est la personne qui prépare une équipe ou un sportif pour progresser. Elle organise les entraînements, corrige les gestes et choisit la tactique. Elle doit aussi redonner confiance après une défaite.",
   "domaines": [
     "sport"
   ],
   "moins_connu": false,
   "resume": "Faire progresser une équipe ou un sportif.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu prépares la séance : échauffement, exercices, petit match."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu diriges l'entraînement et tu montres les gestes à corriger."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu parles avec un joueur qui manque de confiance."
+    },
+    {
+      "moment": "Le week-end",
+      "texte": "Tu accompagnes l'équipe en match et tu fais tes choix au bord du terrain."
+    }
+  ],
+  "a_aimer": [
+    "Un sport que tu connais bien",
+    "Transmettre et motiver",
+    "Prendre des décisions rapides",
+    "Travailler le soir et le week-end"
+  ],
   "quotidien": {
     "valeur": [
       "Concevoir des programmes d'entraînement",

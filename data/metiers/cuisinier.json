@@ -1,11 +1,46 @@
 {
   "id": "cuisinier",
   "nom": "Cuisinier",
+  "en_gros": "C'est la personne qui prépare les plats dans un restaurant, un hôtel ou une cantine. On commence souvent comme commis : on aide, on épluche, on apprend les gestes. Puis on prend de plus en plus de responsabilités.",
   "domaines": [
     "tourisme-hotellerie"
   ],
   "moins_connu": false,
   "resume": "Préparer des plats et faire tourner une cuisine.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 2,
+      "max": 2
+    },
+    "annee": null,
+    "sources": [
+      "istaht-cuisine"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu reçois les légumes et le poisson, tu vérifies qu'ils sont frais et tu les ranges."
+    },
+    {
+      "moment": "Avant midi",
+      "texte": "Tu épluches, tu découpes, tu prépares les sauces."
+    },
+    {
+      "moment": "Pendant le service",
+      "texte": "Les commandes arrivent toutes en même temps : tu cuis, tu dresses, tu envoies."
+    },
+    {
+      "moment": "Après",
+      "texte": "Tu nettoies ton poste et tu prépares la suite."
+    }
+  ],
+  "a_aimer": [
+    "Cuisiner et goûter",
+    "Bouger, rester debout",
+    "Travailler vite et en équipe",
+    "La propreté et l'ordre"
+  ],
   "quotidien": {
     "valeur": [
       "Préparer les plats et les envoyer en salle",
@@ -19,9 +54,15 @@
     ]
   },
   "qualites": {
-    "valeur": null,
+    "valeur": [
+      "Respect des règles d'hygiène et de sécurité",
+      "Organisation",
+      "Respect des consignes"
+    ],
     "annee": null,
-    "sources": []
+    "sources": [
+      "istaht-cuisine"
+    ]
   },
   "debouches": {
     "valeur": "Commis, cuisinier, cuisine de collectivité, chef à domicile, traiteur.",
@@ -31,9 +72,12 @@
     ]
   },
   "bon_a_savoir": {
-    "valeur": null,
+    "valeur": "La formation de Tanger prévoit deux stages : 60 heures la première année et 180 heures la deuxième. Un chef de cuisine, lui, crée les recettes, surveille les coûts et dirige l'équipe.",
     "annee": null,
-    "sources": []
+    "sources": [
+      "istaht-cuisine",
+      "upm-hotellerie"
+    ]
   },
   "etudes": {
     "valeur": "Formation de cuisine de l'ISTAHT de Tanger, en 2 ans, ouverte dès la fin de la 2e année du bac.",
@@ -64,6 +108,13 @@
       "url": "https://istahttanger.ma/avis-de-concours-2026-2027/",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "upm-hotellerie",
+      "titre": "Université privée de Marrakech : métiers de l'hôtellerie et des arts culinaires",
+      "url": "https://upm.ac.ma/explorez-les-metiers-hotellerie-arts-culinaires/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

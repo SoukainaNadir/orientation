@@ -1,6 +1,7 @@
 {
   "id": "academie-arts-traditionnels",
   "nom": "Académie des arts traditionnels",
+  "en_gros": "C'est une école où l'on apprend à fabriquer à la main ce qui fait la beauté des monuments marocains : zellige, plâtre, bois, bijoux. On y entre après un bac+2, pas juste après le bac. La moitié du temps se passe à l'atelier.",
   "sigle": "AAT",
   "type": "ecole-art",
   "secteur": "public",

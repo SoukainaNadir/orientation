@@ -1,0 +1,112 @@
+{
+  "id": "responsable-qualite-hotellerie",
+  "nom": "Responsable qualité et hygiène en hôtellerie",
+  "en_gros": "C'est la personne qui vérifie que tout est propre et sûr dans un hôtel ou un restaurant. Elle évite qu'un aliment mal conservé rende des clients malades. Les sciences sont utiles : microbes, températures, produits.",
+  "domaines": [
+    "tourisme-hotellerie"
+  ],
+  "moins_connu": true,
+  "resume": "Protéger la santé des clients et des équipes.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 2,
+      "max": 2
+    },
+    "annee": null,
+    "sources": [
+      "istaht-qualite"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu mesures la température des chambres froides et tu la notes."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu contrôles la cuisine avec une liste précise."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu montres à une nouvelle équipe comment bien se laver les mains et ranger les aliments."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu écris un rapport et tu proposes une amélioration."
+    }
+  ],
+  "a_aimer": [
+    "La rigueur",
+    "Les sciences, surtout la biologie et la chimie",
+    "Expliquer sans vexer",
+    "L'hôtellerie, mais côté organisation"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Repérer les risques pour la santé, le travail et l'environnement",
+      "Mettre en place des règles de qualité, d'hygiène et de sécurité",
+      "Former et conseiller les équipes"
+    ],
+    "annee": null,
+    "sources": [
+      "istaht-qualite"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Aisance en communication",
+      "Sens des relations humaines"
+    ],
+    "annee": null,
+    "sources": [
+      "istaht-qualite"
+    ]
+  },
+  "debouches": {
+    "valeur": "Directeur qualité, responsable qualité et sécurité, responsable de l'expérience client.",
+    "annee": null,
+    "sources": [
+      "istaht-qualite"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Convaincre fait partie du métier : il faut que les équipes comprennent pourquoi une règle existe.",
+    "annee": null,
+    "sources": [
+      "istaht-qualite"
+    ]
+  },
+  "etudes": {
+    "valeur": "Gestion de la qualité, de l'hygiène et de la salubrité à l'ISTAHT de Tanger, en 2 ans après le bac.",
+    "annee": null,
+    "sources": [
+      "istaht-qualite",
+      "istaht-ministere"
+    ]
+  },
+  "image": {
+    "fichier": "metier-responsable-qualite-hotellerie.webp",
+    "alt": "Un cuisinier enfile des gants dans une cuisine professionnelle",
+    "auteur": "RDNE Stock project",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/man-putting-on-a-glove-5779747/"
+  },
+  "sources": [
+    {
+      "id": "istaht-qualite",
+      "titre": "ISTAHT Tanger : gestion de la qualité, de l'hygiène et de la salubrité",
+      "url": "https://istahttanger.ma/index.php/gestion-de-la-qualite-hygiene-et-salubrite-en-tourisme-hotellerie-et-restauration/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "istaht-ministere",
+      "titre": "Ministère du Tourisme : formation professionnelle (PDF, 2023)",
+      "url": "https://mtaess.gov.ma/wp-content/uploads/2023/05/Formation-Professionnelle.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

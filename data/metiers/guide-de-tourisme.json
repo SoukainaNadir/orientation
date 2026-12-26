@@ -1,12 +1,43 @@
 {
   "id": "guide-de-tourisme",
   "nom": "Guide de tourisme",
+  "en_gros": "C'est la personne qui accompagne des visiteurs et leur raconte un lieu. Elle connaît l'histoire, les bonnes adresses et les chemins. Exemple : faire visiter la médina de Fès, ou mener une randonnée dans l'Atlas.",
   "domaines": [
     "tourisme-hotellerie",
     "histoire-patrimoine"
   ],
   "moins_connu": false,
   "resume": "Accompagner des voyageurs et leur faire découvrir le Maroc.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "La loi demande une formation, mais la durée est à vérifier."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu retrouves le groupe à l'hôtel et tu présentes le programme."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu visites un monument et tu expliques son histoire avec des mots simples."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu traverses la médina : tu fais attention à ce que personne ne se perde."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu réponds aux dernières questions et tu prépares l'étape du lendemain."
+    }
+  ],
+  "a_aimer": [
+    "Parler devant un groupe",
+    "L'histoire, la géographie et la culture",
+    "Les langues étrangères",
+    "Marcher et être dehors"
+  ],
   "quotidien": {
     "valeur": [
       "Accompagner les touristes en ville, sur les sites ou en randonnée",

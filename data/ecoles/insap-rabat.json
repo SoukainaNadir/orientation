@@ -1,0 +1,111 @@
+{
+  "id": "insap-rabat",
+  "nom": "Institut national des sciences de l'archéologie et du patrimoine",
+  "en_gros": "C'est l'école publique pour apprendre à fouiller, protéger et raconter le passé du Maroc. On y entre avec le bac, par un concours. La première étape dure trois ans.",
+  "sigle": "INSAP",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "histoire-patrimoine"
+  ],
+  "presentation": "L'institut public de l'archéologie et du patrimoine. Il a des laboratoires pour dater des objets, étudier l'ADN ancien et créer des images en 3D.",
+  "pour_qui": "Pour toi si tu aimes l'histoire et le terrain, et que les sciences t'intéressent aussi.",
+  "lien_officiel": "https://insap.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.9774002,
+      "lon": -6.8717461
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2025-2026",
+      "sources": [
+        "insap-concours"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Le concours est ouvert aux bacheliers, mais la page ne précise pas les séries acceptées."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat, 25 ans au plus à la date du concours. Préinscription en ligne obligatoire.",
+      "annee": "2025-2026",
+      "sources": [
+        "insap-concours"
+      ],
+      "note": "Le répertoire de l'AMCI, pour les candidats étrangers, cite 21 ans."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle fondamental : archéologie, anthropologie et muséologie, conservation et restauration, patrimoine immatériel",
+      "diplome": {
+        "valeur": "Diplôme du cycle fondamental de l'INSAP",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "insap-concours",
+          "amci"
+        ]
+      },
+      "metiers": [
+        "archeologue",
+        "conservateur-de-musee",
+        "conservateur-monuments",
+        "restaurateur-patrimoine"
+      ],
+      "debouches": "État, agences, collectivités locales ou privé : archéologie, monuments, musées, inventaire et restauration."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/1025713628",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "insap-concours",
+      "titre": "INSAP Rabat : concours du cycle fondamental 2025-2026",
+      "url": "https://insap.ac.ma/concours/cycle-fondamental",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

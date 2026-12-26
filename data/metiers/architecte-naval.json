@@ -1,0 +1,102 @@
+{
+  "id": "architecte-naval",
+  "nom": "Architecte naval",
+  "en_gros": "C'est la personne qui conçoit les bateaux. Elle dessine leur forme et calcule s'ils flottent bien, même dans une tempête. Elle peut aussi travailler sur des éoliennes en mer. Ici, pas besoin de naviguer.",
+  "domaines": [
+    "transport-logistique",
+    "ingenierie"
+  ],
+  "moins_connu": true,
+  "resume": "Dessiner et calculer des navires.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "isem-ian"
+    ],
+    "note": "Deux ans de classes préparatoires ou un autre bac+2, puis trois ans."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu modifies la forme d'une coque sur l'ordinateur."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu calcules si le navire reste droit avec sa cargaison."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu vas au chantier voir comment avance la construction."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu vérifies que tout respecte les règles de sécurité."
+    }
+  ],
+  "a_aimer": [
+    "Les maths et la physique",
+    "Dessiner en 3D",
+    "La mer et les bateaux",
+    "L'anglais : tous les cours sont en anglais"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Concevoir un navire",
+      "Calculer sa stabilité et sa tenue en mer",
+      "Choisir les matériaux et les moteurs",
+      "Appliquer les règles de sécurité"
+    ],
+    "annee": null,
+    "sources": [
+      "isem-ian"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Bureaux d'études, chantiers navals, énergies en mer, expertise, assurances, recherche.",
+    "annee": null,
+    "sources": [
+      "isem-ian"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La filière est en cours de mise en place à l'ISEM : son ouverture est à vérifier. Pas d'internat ni de discipline militaire, contrairement aux filières qui naviguent.",
+    "annee": null,
+    "sources": [
+      "isem-ian"
+    ]
+  },
+  "etudes": {
+    "valeur": "Ingénieur en architecture navale à l'ISEM de Casablanca, en 3 ans, par le concours national commun après les classes préparatoires, ou avec un bac+2 s'il reste des places.",
+    "annee": null,
+    "sources": [
+      "isem-ian"
+    ]
+  },
+  "image": {
+    "fichier": "metier-architecte-naval.webp",
+    "alt": "Des ouvriers travaillent sur la coque d'un grand navire en cale sèche",
+    "auteur": "AG Pritom",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/industrial-workers-on-a-large-ship-in-dry-dock-41015241/"
+  },
+  "sources": [
+    {
+      "id": "isem-ian",
+      "titre": "ISEM Casablanca : ingénieur en architecture navale",
+      "url": "https://isem.ac.ma/formation-initiale/architecture-pedagogique/ingenieur-en-architecture-navale-ian/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

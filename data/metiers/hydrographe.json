@@ -1,0 +1,96 @@
+{
+  "id": "hydrographe",
+  "nom": "Hydrographe",
+  "en_gros": "C'est la personne qui fait la carte de ce qu'on ne voit pas : le fond de la mer. Grâce à elle, les navires savent où passer sans toucher le fond. Elle utilise des sonars, qui mesurent la profondeur avec des sons.",
+  "domaines": [
+    "transport-logistique",
+    "sciences-recherche"
+  ],
+  "moins_connu": true,
+  "resume": "Mesurer et dessiner le fond de la mer.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "isem-hydro"
+    ],
+    "note": "Licence, niveau bac+3. La page n'est pas claire sur le déroulement."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu embarques sur un petit bateau et tu règles le sonar."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Le bateau avance en lignes droites pendant que tu surveilles les mesures."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "De retour au bureau, tu nettoies les données."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu dessines la carte du fond, avec les zones dangereuses."
+    }
+  ],
+  "a_aimer": [
+    "La mer",
+    "La physique et les ordinateurs",
+    "Les cartes",
+    "Alterner bureau et terrain"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Préparer les mesures en mer",
+      "Utiliser des sonars et des GPS précis",
+      "Traiter les données",
+      "Produire des cartes des fonds marins"
+    ],
+    "annee": null,
+    "sources": [
+      "isem-hydro"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Ports, services hydrographiques, travaux en mer, dragage et surveillance des côtes.",
+    "annee": null,
+    "sources": [
+      "isem-hydro"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "L'ISEM accepte le bac sciences physiques, mais la licence est encore en préparation : la date d'ouverture n'est pas fixée.",
+    "annee": null,
+    "sources": [
+      "isem-hydro"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence en hydrographie de l'ISEM de Casablanca, après un bac scientifique : dossier, écrit et entretien. Ouverture à vérifier.",
+    "annee": null,
+    "sources": [
+      "isem-hydro"
+    ]
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "isem-hydro",
+      "titre": "ISEM Casablanca : licence en hydrographie",
+      "url": "https://isem.ac.ma/formation-initiale/architecture-pedagogique/licence-en-hydrographie/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

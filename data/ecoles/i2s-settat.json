@@ -1,6 +1,7 @@
 {
   "id": "i2s-settat",
   "nom": "Institut des sciences du sport de Settat",
+  "en_gros": "C'est un institut public pour étudier le sport : entraîner, analyser des performances, aider des malades à bouger ou gérer un club. On y entre après un bac scientifique, avec un dossier et des épreuves.",
   "sigle": "I2S",
   "type": "institut-sport",
   "secteur": "public",
@@ -67,7 +68,9 @@
       },
       "metiers": [
         "entraineur-sportif",
-        "enseignant-eps"
+        "enseignant-eps",
+        "preparateur-physique",
+        "animateur-sportif"
       ],
       "debouches": "Animateur sportif, préparateur physique, enseignant d'EPS, conseiller technique de fédération."
     },
@@ -128,7 +131,9 @@
         ],
         "note": "Déduit des six semestres."
       },
-      "metiers": [],
+      "metiers": [
+        "manager-sportif"
+      ],
       "debouches": "Chef de projet événementiel, responsable de centre sportif, communication, marketing."
     }
   ],

@@ -1,0 +1,101 @@
+{
+  "id": "concours-ispm",
+  "nom": "Concours d'accès à l'ISPM",
+  "en_gros": "C'est l'examen pour entrer à l'école de la pêche d'Agadir après le bac. On regarde d'abord ta moyenne du bac. Si elle suffit, tu passes un écrit en maths, physique-chimie et français.",
+  "ecoles": [
+    "ispm-agadir"
+  ],
+  "lien_officiel": "https://www.ispm.ac.ma/",
+  "epreuves": {
+    "valeur": [
+      "Mathématiques",
+      "Physique-chimie",
+      "Français"
+    ],
+    "annee": "2025-2026",
+    "sources": [
+      "ispm-avis"
+    ]
+  },
+  "modalites": {
+    "valeur": "Préinscription en ligne et dépôt du dossier, présélection sur la moyenne du bac, puis épreuve écrite.",
+    "annee": "2025-2026",
+    "sources": [
+      "ispm-avis",
+      "ispm-acces"
+    ]
+  },
+  "sessions": [
+    {
+      "annee": "2025",
+      "etapes": [
+        {
+          "type": "inscription",
+          "debut": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          },
+          "fin": {
+            "valeur": "2025-08-15",
+            "annee": "2025-2026",
+            "sources": [
+              "ispm-avis"
+            ]
+          }
+        },
+        {
+          "type": "présélection",
+          "debut": {
+            "valeur": "2025-09-06",
+            "annee": "2025-2026",
+            "sources": [
+              "ispm-avis"
+            ]
+          },
+          "fin": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          }
+        },
+        {
+          "type": "écrit",
+          "debut": {
+            "valeur": "2025-09-13",
+            "annee": "2025-2026",
+            "sources": [
+              "ispm-avis"
+            ]
+          },
+          "fin": {
+            "valeur": "2025-09-13",
+            "annee": "2025-2026",
+            "sources": [
+              "ispm-avis"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ispm-avis",
+      "titre": "ISPM Agadir : avis de concours 2025-2026 (PDF)",
+      "url": "https://www.ispm.ac.ma/wp-content/uploads/2025/07/Avis-de-concours-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ispm-acces",
+      "titre": "ISPM Agadir : modalités d'admission",
+      "url": "https://www.ispm.ac.ma/acces-a-lispm/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,109 @@
+{
+  "id": "artiste-plasticien",
+  "nom": "Artiste plasticien",
+  "en_gros": "C'est la personne qui crée des œuvres pour montrer sa façon de voir le monde : un tableau, une sculpture, une installation. Beaucoup d'artistes ont aussi une autre activité à côté, comme donner des cours.",
+  "domaines": [
+    "arts-design"
+  ],
+  "moins_connu": false,
+  "resume": "Créer des œuvres : peinture, sculpture, installation.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "inba"
+    ],
+    "note": "Durée de la filière arts plastiques selon l'INBA. D'autres sources donnent une durée différente."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu travailles à l'atelier sur une grande toile commencée la semaine dernière."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu fais des essais de matières et de couleurs dans un carnet."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu prépares un dossier pour participer à une exposition."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu animes un atelier de peinture pour des enfants."
+    }
+  ],
+  "a_aimer": [
+    "Créer, même sans commande",
+    "Passer du temps seul à l'atelier",
+    "Montrer ce que tu fais",
+    "Accepter des revenus qui changent d'un mois à l'autre"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Développer un projet artistique personnel",
+      "Explorer plusieurs formes d'expression",
+      "Faire des recherches sur les formes et les matières"
+    ],
+    "annee": null,
+    "sources": [
+      "inba"
+    ],
+    "note": "D'après la filière arts plastiques de l'INBA."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Production artistique, enseignement, recherche et conservation des œuvres.",
+    "annee": null,
+    "sources": [
+      "inba"
+    ],
+    "note": "Débouchés cités pour l'ensemble des diplômés de l'INBA."
+  },
+  "bon_a_savoir": {
+    "valeur": "Une carte professionnelle d'artiste existe pour les plasticiens, les sculpteurs et les calligraphes.",
+    "annee": null,
+    "sources": [
+      "loi-artiste"
+    ]
+  },
+  "etudes": {
+    "valeur": "Filière arts plastiques de l'INBA de Tétouan, sur concours après le bac.",
+    "annee": null,
+    "sources": [
+      "inba"
+    ]
+  },
+  "image": {
+    "fichier": "metier-artiste-plasticien.webp",
+    "alt": "Une artiste peint sur un chevalet dans un grand atelier",
+    "auteur": "Vitaly Gariev",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/artist-painting-in-sunlit-studio-interior-36764941/"
+  },
+  "sources": [
+    {
+      "id": "inba",
+      "titre": "INBA Tétouan : présentation",
+      "url": "https://inba.ma/index.php/presentation/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-artiste",
+      "titre": "Loi 68-16 sur l'artiste et les métiers artistiques (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/27/Artiste%20et%20m%C3%A9tiers%20artistiques-1711542119027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

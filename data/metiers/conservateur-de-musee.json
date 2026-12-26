@@ -1,0 +1,123 @@
+{
+  "id": "conservateur-de-musee",
+  "nom": "Conservateur de musée",
+  "en_gros": "C'est la personne responsable des objets d'un musée. Elle les protège, les étudie, en choisit de nouveaux et prépare des expositions. Conserver ne veut pas dire cacher : il faut aussi donner envie de venir.",
+  "domaines": [
+    "histoire-patrimoine"
+  ],
+  "moins_connu": true,
+  "resume": "Prendre soin d'une collection et la montrer au public.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "insap-concours"
+    ],
+    "note": "Cycle fondamental de l'INSAP. Un diplôme plus élevé peut être demandé : à vérifier."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu vérifies l'humidité et la lumière dans les salles."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu étudies un tapis ancien qu'une famille propose au musée."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu choisis avec ton équipe les objets de la prochaine exposition."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu écris les textes qui seront affichés à côté des œuvres."
+    }
+  ],
+  "a_aimer": [
+    "L'art, l'histoire et les beaux objets",
+    "La recherche et la lecture",
+    "L'organisation",
+    "Partager ce que tu sais"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Acquérir et inventorier des objets",
+      "Étudier et conserver les collections",
+      "Administrer le musée"
+    ],
+    "annee": null,
+    "sources": [
+      "statut-culture"
+    ],
+    "note": "D'après un texte de 1993, remplacé depuis : à confirmer."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Musées, sites patrimoniaux et galeries d'art.",
+    "annee": null,
+    "sources": [
+      "fnm-master"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Un master de muséologie et de médiation culturelle a été créé à Rabat avec la Fondation nationale des musées. Son ouverture actuelle est à vérifier.",
+    "annee": null,
+    "sources": [
+      "fnm-master"
+    ]
+  },
+  "etudes": {
+    "valeur": "INSAP, à Rabat, spécialité anthropologie et muséologie, sur concours après le bac.",
+    "annee": null,
+    "sources": [
+      "amci",
+      "insap-concours"
+    ]
+  },
+  "image": {
+    "fichier": "metier-conservateur-de-musee.webp",
+    "alt": "Des vitrines éclairées dans une salle de musée",
+    "auteur": "Berna",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/corridor-in-museum-18718726/"
+  },
+  "sources": [
+    {
+      "id": "insap-concours",
+      "titre": "INSAP Rabat : concours du cycle fondamental 2025-2026",
+      "url": "https://insap.ac.ma/concours/cycle-fondamental",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "statut-culture",
+      "titre": "Décret 2-90-922 : statut du personnel du ministère de la Culture (1993)",
+      "url": "https://bdj.mmsp.gov.ma/Fr/Document/245-D%c3%a9cret-n-2-90-922-du-7-ka%c3%a2da-1413--29-avril-1993.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fnm-master",
+      "titre": "Fondation nationale des musées : master en muséologie et médiation culturelle",
+      "url": "https://fnm.ma/lancement-dun-master-en-museologie-et-mediation-culturelle-a-luniversite-mohammed-v-de-rabat/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

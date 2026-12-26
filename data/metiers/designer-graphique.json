@@ -1,20 +1,65 @@
 {
   "id": "designer-graphique",
   "nom": "Designer graphique",
+  "en_gros": "C'est la personne qui crée des images utiles : un logo, une affiche, l'emballage d'un produit, la page d'un site. Le but n'est pas seulement de faire joli, il faut qu'on comprenne le message tout de suite.",
   "domaines": [
     "arts-design"
   ],
   "moins_connu": false,
   "resume": "Créer des images et des mises en page qui font passer une idée.",
-  "quotidien": {
+  "annees_etudes": {
     "valeur": null,
     "annee": null,
-    "sources": []
+    "sources": [],
+    "note": "Les sources de l'INBA ne donnent pas toutes la même durée."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu lis la demande du client : une affiche pour un festival, avec la date bien visible."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu fais plusieurs croquis à la main, sans chercher la perfection."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu passes sur l'ordinateur : couleurs, lettres, photos, mise en page."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu montres deux versions, tu écoutes les remarques et tu corriges."
+    }
+  ],
+  "a_aimer": [
+    "Dessiner et observer",
+    "Les couleurs, les lettres, les images",
+    "Chercher plusieurs idées avant de choisir",
+    "Accepter les critiques et recommencer"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Créer des images pour la publicité ou l'édition",
+      "Illustrer",
+      "Concevoir des pages web"
+    ],
+    "annee": null,
+    "sources": [
+      "inba"
+    ],
+    "note": "D'après les débouchés cités par l'INBA."
   },
   "qualites": {
-    "valeur": null,
+    "valeur": [
+      "Aptitude artistique",
+      "Culture générale",
+      "Motivation"
+    ],
     "annee": null,
-    "sources": []
+    "sources": [
+      "inba-admission"
+    ],
+    "note": "C'est ce qu'évalue le concours de l'INBA."
   },
   "debouches": {
     "valeur": "Publicité, illustration, web design, animation, cinéma et télévision.",

@@ -1,6 +1,7 @@
 {
   "id": "isadac-rabat",
   "nom": "Institut supérieur d'art dramatique et d'animation culturelle",
+  "en_gros": "C'est l'école publique du théâtre. On y apprend à jouer, à créer des décors ou à organiser la vie culturelle. On y entre après le bac, sur concours.",
   "sigle": "ISADAC",
   "type": "ecole-art",
   "secteur": "public",
@@ -108,7 +109,10 @@
         "sources": [],
         "note": "Les sources ne concordent pas : 4 ans selon l'AMCI, 3 ans selon le département Scénographie depuis la réforme."
       },
-      "metiers": [],
+      "metiers": [
+        "animateur-culturel",
+        "mediateur-culturel"
+      ],
       "debouches": "Gestion de produits culturels, organisation de festivals, communication."
     }
   ],

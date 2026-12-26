@@ -1,6 +1,7 @@
 {
   "id": "istaht-tanger",
   "nom": "Institut spécialisé de technologie appliquée hôtelière et touristique de Tanger",
+  "en_gros": "C'est une école publique pour apprendre un métier de l'hôtellerie en deux ans. On s'entraîne dans un vrai hôtel d'application, puis on part en stage. On y entre par un concours.",
   "sigle": "ISTAHT Tanger",
   "type": "institut-tourisme",
   "secteur": "public",
@@ -107,6 +108,109 @@
         "cuisinier"
       ],
       "debouches": "Commis, cuisinier, chef à domicile, traiteur."
+    },
+    {
+      "nom": "Assistant de direction d'hébergement",
+      "diplome": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "istaht-hebergement"
+        ]
+      },
+      "metiers": [
+        "responsable-hebergement"
+      ],
+      "debouches": "Responsable d'étages ou d'hébergement, assistant de direction, chef de service."
+    },
+    {
+      "nom": "Gestion et ingénierie de la restauration",
+      "diplome": {
+        "valeur": "Technicien spécialisé",
+        "annee": null,
+        "sources": [
+          "istaht-ministere"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "istaht-restauration"
+        ]
+      },
+      "metiers": [
+        "responsable-restaurant"
+      ],
+      "debouches": "Manager en restauration traditionnelle, gastronomique, à thème ou collective."
+    },
+    {
+      "nom": "Gestion des destinations touristiques",
+      "diplome": {
+        "valeur": "Technicien spécialisé",
+        "annee": null,
+        "sources": [
+          "istaht-ministere"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "istaht-destinations"
+        ]
+      },
+      "metiers": [
+        "charge-developpement-touristique"
+      ],
+      "debouches": "Chef de projet, promotion et développement touristique."
+    },
+    {
+      "nom": "Gestion de la qualité, de l'hygiène et de la salubrité",
+      "diplome": {
+        "valeur": "Technicien spécialisé",
+        "annee": null,
+        "sources": [
+          "istaht-ministere"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "istaht-qualite"
+        ]
+      },
+      "metiers": [
+        "responsable-qualite-hotellerie"
+      ],
+      "debouches": "Responsable qualité, hygiène, sécurité et environnement, expérience client."
+    },
+    {
+      "nom": "Service de la restauration",
+      "diplome": {
+        "valeur": "Technicien",
+        "annee": null,
+        "sources": [
+          "istaht-ministere"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "istaht-service"
+        ]
+      },
+      "metiers": [
+        "serveur"
+      ],
+      "debouches": "Serveur, demi-chef de rang, chef de rang."
     }
   ],
   "frais": {
@@ -164,6 +268,41 @@
       "url": "https://mtaess.gov.ma/wp-content/uploads/2023/05/Formation-Professionnelle.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "istaht-hebergement",
+      "titre": "ISTAHT Tanger : assistant de direction d'hébergement",
+      "url": "https://istahttanger.ma/index.php/assistant-de-direction-dhebergement/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "istaht-restauration",
+      "titre": "ISTAHT Tanger : gestion et ingénierie de la restauration",
+      "url": "https://istahttanger.ma/index.php/gestion-et-ingenierie-de-la-restauration/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "istaht-destinations",
+      "titre": "ISTAHT Tanger : gestion des destinations touristiques",
+      "url": "https://istahttanger.ma/index.php/gestion-des-destinations-touristiques/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "istaht-qualite",
+      "titre": "ISTAHT Tanger : gestion de la qualité, de l'hygiène et de la salubrité",
+      "url": "https://istahttanger.ma/index.php/gestion-de-la-qualite-hygiene-et-salubrite-en-tourisme-hotellerie-et-restauration/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "istaht-service",
+      "titre": "ISTAHT Tanger : service de la restauration",
+      "url": "https://istahttanger.ma/index.php/service-de-la-restauration/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "image": null,

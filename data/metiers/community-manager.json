@@ -1,0 +1,125 @@
+{
+  "id": "community-manager",
+  "nom": "Community manager",
+  "en_gros": "C'est la personne qui publie sur les réseaux sociaux au nom d'une marque, d'un club ou d'une association, et qui répond aux gens. Ce n'est pas la même chose que ses comptes personnels : il y a un planning, un ton à garder et des résultats à suivre.",
+  "domaines": [
+    "communication-medias",
+    "commerce-gestion"
+  ],
+  "moins_connu": false,
+  "resume": "Animer les réseaux sociaux d'une marque ou d'une association.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "uca-medias-sociaux",
+      "fsjes-lmd"
+    ],
+    "note": "Durée d'une licence."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu lis les messages arrivés dans la nuit et tu réponds aux questions."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu prépares les publications de la semaine : textes, photos, vidéos."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Un client se plaint en public : tu réponds calmement, avec l'accord de l'équipe."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu regardes les chiffres : qu'est-ce qui a plu, et pourquoi ?"
+    }
+  ],
+  "a_aimer": [
+    "Écrire court et juste",
+    "Les images et les vidéos",
+    "Garder ton calme face aux critiques",
+    "Regarder les chiffres, pas seulement les idées"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Gérer les comptes de réseaux sociaux",
+      "Créer des contenus",
+      "Échanger avec la communauté",
+      "Entretenir la relation avec les clients"
+    ],
+    "annee": null,
+    "sources": [
+      "uca-medias-sociaux"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Créativité",
+      "Esprit critique",
+      "Autonomie",
+      "Travail en groupe"
+    ],
+    "annee": null,
+    "sources": [
+      "uca-communication"
+    ],
+    "note": "Qualités visées par un master de communication de Safi."
+  },
+  "debouches": {
+    "valeur": "Responsable de contenu, publicité sur les réseaux sociaux, réputation en ligne, projets numériques, ou création de sa propre activité.",
+    "annee": null,
+    "sources": [
+      "uca-medias-sociaux"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le métier comprend aussi la gestion de crise : savoir réagir quand une marque est critiquée en ligne.",
+    "annee": null,
+    "sources": [
+      "uca-medias-sociaux"
+    ]
+  },
+  "etudes": {
+    "valeur": "Une licence en marketing digital et médias sociaux existe à la FSJES d'El Kelaâ des Sraghna. L'entrée se fait sur dossier, test écrit et entretien.",
+    "annee": null,
+    "sources": [
+      "uca-medias-sociaux"
+    ]
+  },
+  "image": {
+    "fichier": "metier-community-manager.webp",
+    "alt": "Une personne prépare des publications sur un téléphone et un ordinateur",
+    "auteur": "plann",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/woman-using-smartphone-and-laptop-4549414/"
+  },
+  "sources": [
+    {
+      "id": "uca-medias-sociaux",
+      "titre": "Université Cadi Ayyad : marketing digital et management des médias sociaux",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/marketing-digital-et-management-des-medias-sociaux",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uca-communication",
+      "titre": "Université Cadi Ayyad : master communication, médias et industries créatives",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/communication-medias-et-industries-creatives",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

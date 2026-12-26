@@ -1,11 +1,42 @@
 {
   "id": "scenographe",
   "nom": "Scénographe",
+  "en_gros": "C'est la personne qui invente l'espace d'un spectacle ou d'une exposition : les décors, les lumières, parfois les costumes. Exemple : comment faire croire à une rue de médina sur une scène de dix mètres ?",
   "domaines": [
     "arts-design"
   ],
   "moins_connu": true,
   "resume": "Imaginer l'espace, les décors et la lumière d'un spectacle ou d'une exposition.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Quatre ans selon l'AMCI, mais les sources sur l'ISADAC ne concordent pas."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu lis la pièce et tu notes les lieux, les saisons, les ambiances."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu dessines des idées et tu construis une petite maquette."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu en parles avec la mise en scène, puis tu choisis les matériaux."
+    },
+    {
+      "moment": "Avant la première",
+      "texte": "Tu vérifies sur scène que tout tient, et tu règles la lumière."
+    }
+  ],
+  "a_aimer": [
+    "Dessiner et construire",
+    "Le théâtre, le cinéma, les expositions",
+    "Calculer des mesures et des volumes",
+    "Travailler en équipe"
+  ],
   "quotidien": {
     "valeur": [
       "Concevoir des décors",

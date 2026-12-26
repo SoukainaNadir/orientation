@@ -1,6 +1,7 @@
 {
   "id": "isitt-tanger",
   "nom": "Institut supérieur international de tourisme de Tanger",
+  "en_gros": "C'est l'école publique du tourisme et de l'hôtellerie. En trois ans, on apprend à gérer un hôtel, un restaurant ou une agence de voyages. On y entre après le bac, sur concours.",
   "sigle": "ISITT",
   "type": "institut-tourisme",
   "secteur": "public",
@@ -75,7 +76,10 @@
       },
       "metiers": [
         "agent-de-voyages",
-        "organisateur-evenements"
+        "organisateur-evenements",
+        "responsable-hebergement",
+        "responsable-restaurant",
+        "directeur-hotel"
       ],
       "debouches": "Agences de voyages, réservations, communication, hébergement, restauration, banquets."
     }

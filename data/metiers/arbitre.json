@@ -1,0 +1,104 @@
+{
+  "id": "arbitre",
+  "nom": "Arbitre",
+  "en_gros": "C'est la personne qui dirige le match et prend des décisions en une seconde. Elle connaît les règles par cœur et reste juste avec les deux équipes. Au début, c'est le plus souvent une activité en plus d'un autre métier.",
+  "domaines": [
+    "sport"
+  ],
+  "moins_connu": true,
+  "resume": "Faire respecter les règles pendant un match.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "On se forme auprès de la fédération de son sport. La durée est à vérifier."
+  },
+  "journee_type": [
+    {
+      "moment": "Dans la semaine",
+      "texte": "Tu cours, tu relis les règles, tu regardes des vidéos d'actions difficiles."
+    },
+    {
+      "moment": "Avant le match",
+      "texte": "Tu vérifies le terrain, les ballons et les équipements."
+    },
+    {
+      "moment": "Pendant le match",
+      "texte": "Tu cours, tu observes, tu siffles. Et tu restes calme quand on conteste."
+    },
+    {
+      "moment": "Après",
+      "texte": "Tu écris le rapport : score, incidents, exclusions."
+    }
+  ],
+  "a_aimer": [
+    "Un sport que tu connais très bien",
+    "Décider vite et assumer",
+    "Garder ton calme sous la pression",
+    "Te déplacer le week-end"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Diriger le jeu et appliquer les règles",
+      "Veiller au bon déroulement de la rencontre",
+      "Rédiger le rapport d'après-match"
+    ],
+    "annee": null,
+    "sources": [
+      "frmbb"
+    ],
+    "note": "Exemple du basketball."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "On progresse par niveaux. Au basketball : premier degré, régional, inter régional, fédéral, puis haut niveau.",
+    "annee": null,
+    "sources": [
+      "frmbb"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Au basketball, les arbitres reçoivent une indemnité selon le niveau du match, et leurs déplacements sont remboursés.",
+    "annee": null,
+    "sources": [
+      "frmbb"
+    ]
+  },
+  "etudes": {
+    "valeur": "Au basketball : école d'arbitrage de la ligue, puis examen. Pour arbitrer contre rémunération, la loi demande un diplôme reconnu ou un certificat de la fédération.",
+    "annee": null,
+    "sources": [
+      "frmbb",
+      "loi-sport"
+    ]
+  },
+  "image": {
+    "fichier": "metier-arbitre.webp",
+    "alt": "Un arbitre montre un carton jaune pendant un match de football",
+    "auteur": "Bechir Lachiheb",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/referee-issuing-yellow-card-during-soccer-game-in-france-32108803/"
+  },
+  "sources": [
+    {
+      "id": "frmbb",
+      "titre": "Fédération royale marocaine de basketball : règlement des officiels (PDF)",
+      "url": "https://www.frmbb.ma/wp-content/uploads/2021/06/15-Re%CC%80glements-des-officiels.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-sport",
+      "titre": "Loi 30-09 relative à l'éducation physique et aux sports",
+      "url": "https://bdj.mmsp.gov.ma/Fr/Document/9011-Dahir.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
