@@ -13,10 +13,15 @@
   "pour_qui": "Pour toi si tu préfères une formation courte et concrète.",
   "lien_officiel": "https://www.esta.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 30.4066,
+      "lon": -9.57953
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position non trouvée sur OpenStreetMap."
+    "sources": [
+      "wikidata"
+    ],
+    "note": "Position approximative."
   },
   "acces": {
     "niveaux": {
@@ -284,6 +289,13 @@
       "titre": "EST Agadir : liste des formations",
       "url": "https://www.esta.ac.ma/",
       "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "wikidata",
+      "titre": "Wikidata : position de l'école",
+      "url": "https://www.wikidata.org/wiki/Q3578466",
+      "officielle": false,
       "consulte_le": "2026-12-26"
     }
   ],

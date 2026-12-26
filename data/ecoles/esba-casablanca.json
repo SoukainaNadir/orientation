@@ -13,9 +13,14 @@
   "pour_qui": "Pour toi si tu veux créer des images ou aménager des espaces, dans une petite école.",
   "lien_officiel": null,
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 33.5921,
+      "lon": -7.6233
+    },
     "annee": null,
-    "sources": []
+    "sources": [
+      "wikidata"
+    ]
   },
   "acces": {
     "niveaux": {
@@ -90,6 +95,13 @@
       "url": "https://www.casablancacity.ma/fr/actualite/779/casablanca-ville-denseignement-de-la-musique-de-lart-et-des-beaux-arts",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "wikidata",
+      "titre": "Wikidata : position de l'école",
+      "url": "https://www.wikidata.org/wiki/Q20863591",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

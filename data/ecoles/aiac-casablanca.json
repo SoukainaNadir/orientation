@@ -15,9 +15,14 @@
   "pour_qui": "Pour toi si les avions te passionnent, avec un bon niveau en maths, en physique et en anglais.",
   "lien_officiel": "https://aiac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 33.38093,
+      "lon": -7.56847
+    },
     "annee": null,
-    "sources": []
+    "sources": [
+      "wikidata"
+    ]
   },
   "acces": {
     "niveaux": {
@@ -172,6 +177,13 @@
       "titre": "ONDA : formation initiale de l'AIAC",
       "url": "https://www.onda.ma/Je-d%C3%A9couvre-ONDA/AIAC/Cursus/Initiale",
       "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "wikidata",
+      "titre": "Wikidata : position de l'école",
+      "url": "https://www.wikidata.org/wiki/Q2822420",
+      "officielle": false,
       "consulte_le": "2026-12-26"
     }
   ],

@@ -27,6 +27,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - **FST Taourirt et Guelmim :** la liste des licences reste à trouver, comme celle des cycles d'ingénieur de Taourirt.
 - **EST Casablanca :** l'avis aux bacheliers en liste d'attente 2026-2027 donne des « places disponibles » par DUT. Rien ne dit s'il s'agit du total ou des places restantes : la fiche ne les affiche pas.
 - **Positions relevées sur OpenStreetMap :** le repère de la FST Guelmim et celui de la faculté des langues d'Aït Melloul ont été posés par des contributeurs, sans contour du bâtiment.
+- **Positions relevées sur Wikidata :** AIAC, École des beaux-arts de Casablanca, EST Agadir, FST Fès et faculté des lettres Dhar El Mehraz. Celle de l'EST Agadir est approximative.
 
 ## Réseaux
 
@@ -80,6 +81,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
   - formations / diplome : Master spécialisé en aéronautique
   - formations / duree annees : 2
+- [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q2822420)
+  - coordonnees : 33.38093, -7.56847
 
 ### Académie Royale Militaire de Meknès
 
@@ -421,6 +424,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - bachelors : Gestion des systèmes décisionnels et logistique
   - bachelors : Marketing et communication digitale
   - bachelors : Audit et contrôle de gestion
+- [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q3578466)
+  - coordonnees : 30.4066, -9.57953
 
 ### École supérieure de technologie de Casablanca
 
@@ -506,6 +511,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat, entre 17 et 25 ans.
+- [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q20863591)
+  - coordonnees : 33.5921, -7.6233
 
 ### École supérieure des métiers de l'architecture et du bâtiment
 
@@ -706,6 +713,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Faculté des lettres Dhar El Mahraz, Fès : master sciences du langage (PDF)](https://www.fldm.usmba.ac.ma/wp-content/uploads/2020/10/Master-SDL-S.ELAYACHI-Depliant.pdf)
   - formations / diplome : Master
   - formations / duree annees : 2
+- [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q16123198)
+  - coordonnees : 34.033, -4.977
 
 ### Faculté des sciences d'Agadir
 
@@ -973,6 +982,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - cycles ingenieur : Industries agroalimentaires (2025-2026)
   - cycles ingenieur : Sciences analytiques, chimiométrie et qualimétrie (2025-2026)
   - cycles ingenieur : Génie civil (2025-2026)
+- [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q30082408)
+  - coordonnees : 34.0016, -4.9896
 
 ### Faculté des sciences et techniques de Guelmim
 

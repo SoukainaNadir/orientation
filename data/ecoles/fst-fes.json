@@ -16,10 +16,14 @@
   "pour_qui": "Pour toi si tu aimes les sciences et que tu veux préciser ton choix petit à petit, pas en une seule fois après le bac.",
   "lien_officiel": "https://fst-usmba.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 34.0016,
+      "lon": -4.9896
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap."
+    "sources": [
+      "wikidata"
+    ]
   },
   "acces": {
     "niveaux": {
@@ -471,6 +475,13 @@
       "url": "https://fst-usmba.ac.ma/framework/uploads/2025/10/Guide-etudiant_FST_Fes_2025.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "wikidata",
+      "titre": "Wikidata : position de l'école",
+      "url": "https://www.wikidata.org/wiki/Q30082408",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

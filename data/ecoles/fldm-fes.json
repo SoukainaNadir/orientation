@@ -14,9 +14,14 @@
   "pour_qui": "Pour toi si une langue ou la psychologie te passionne et que tu veux rester à l'université publique.",
   "lien_officiel": "https://www.fldm.usmba.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 34.033,
+      "lon": -4.977
+    },
     "annee": null,
-    "sources": []
+    "sources": [
+      "wikidata"
+    ]
   },
   "acces": {
     "niveaux": {
@@ -152,6 +157,13 @@
       "titre": "Faculté des lettres Dhar El Mahraz, Fès : master sciences du langage (PDF)",
       "url": "https://www.fldm.usmba.ac.ma/wp-content/uploads/2020/10/Master-SDL-S.ELAYACHI-Depliant.pdf",
       "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "wikidata",
+      "titre": "Wikidata : position de l'école",
+      "url": "https://www.wikidata.org/wiki/Q16123198",
+      "officielle": false,
       "consulte_le": "2026-12-26"
     }
   ],
