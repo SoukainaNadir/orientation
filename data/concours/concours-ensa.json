@@ -1,6 +1,7 @@
 {
   "id": "concours-ensa",
   "nom": "Concours commun des ENSA",
+  "en_gros": "C'est l'examen pour entrer dans une ENSA, une école publique d'ingénieurs, juste après le bac. Il y a des questions à choix multiples en maths et en physique. Attention : une mauvaise réponse fait perdre des points.",
   "ecoles": [
     "ensa-marrakech"
   ],

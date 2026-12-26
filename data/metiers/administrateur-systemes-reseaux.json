@@ -1,0 +1,119 @@
+{
+  "id": "administrateur-systemes-reseaux",
+  "nom": "Administrateur systèmes et réseaux",
+  "en_gros": "C'est la personne qui fait marcher Internet, les serveurs et les comptes d'une entreprise. Quand tout va bien, personne ne la remarque. Quand le réseau tombe, tout le monde l'appelle !",
+  "domaines": [
+    "informatique"
+  ],
+  "moins_connu": false,
+  "resume": "Installer, surveiller et protéger les réseaux et les serveurs d'une organisation.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 2,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "est-ari",
+      "inpt-guide"
+    ],
+    "note": "Deux ans pour un DUT, cinq ans pour un diplôme d'ingénieur."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu regardes les alertes : un serveur est presque plein, tu libères de la place."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Une salle n'a plus Internet. Tu testes les câbles un par un et tu trouves le bon."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu crées les comptes de deux nouvelles personnes et tu règles leurs droits d'accès."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu vérifies que la sauvegarde des données a bien marché."
+    }
+  ],
+  "a_aimer": [
+    "Résoudre des pannes, comme une enquête",
+    "Rester calme quand tout est bloqué",
+    "Aider les autres",
+    "Apprendre de nouveaux outils"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Installer et gérer des réseaux",
+      "Administrer des serveurs et des services Internet",
+      "Veiller à la sécurité du réseau",
+      "Développer de petites applications"
+    ],
+    "annee": null,
+    "sources": [
+      "est-ari"
+    ],
+    "note": "D'après le programme et les débouchés du DUT de l'EST Salé."
+  },
+  "qualites": {
+    "valeur": [
+      "Autonomie",
+      "Initiative",
+      "Travail en équipe",
+      "Adaptation au changement"
+    ],
+    "annee": null,
+    "sources": [
+      "est-ari"
+    ]
+  },
+  "debouches": {
+    "valeur": "Technicien de réseau, administrateur de réseaux et de services Internet, ou responsable de la sécurité et de la qualité du réseau.",
+    "annee": null,
+    "sources": [
+      "est-ari"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On peut commencer à travailler après un DUT, ou continuer en licence professionnelle ou en école d'ingénieurs.",
+    "annee": null,
+    "sources": [
+      "est-ari"
+    ]
+  },
+  "etudes": {
+    "valeur": "DUT en réseaux ou en informatique dans une EST, ou diplôme d'ingénieur, par exemple à l'INPT.",
+    "annee": null,
+    "sources": [
+      "est-ari",
+      "inpt-guide"
+    ],
+    "note": "Le document de l'EST Salé date de 2016 : nom actuel du DUT à confirmer."
+  },
+  "image": {
+    "fichier": "metier-administrateur-systemes-reseaux.webp",
+    "alt": "Une personne avec un ordinateur portable devant des câbles de réseau",
+    "auteur": "Pexels",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/serious-ethnic-field-engineer-examining-hardware-and-working-on-laptop-442152/"
+  },
+  "sources": [
+    {
+      "id": "est-ari",
+      "titre": "EST Salé : DUT administration des réseaux informatiques (PDF)",
+      "url": "https://www.est.um5.ac.ma/wp-content/uploads/2016/06/DUT-ARI.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "inpt-guide",
+      "titre": "INPT : guide de l'école 2023 (PDF)",
+      "url": "https://www.inpt.ac.ma/sites/default/files/DocSite/com/guide_INPT_2023.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,6 +1,7 @@
 {
   "id": "concours-ensam",
   "nom": "Concours commun des ENSAM",
+  "en_gros": "C'est l'examen pour entrer à l'ENSAM, une école publique d'ingénieurs tournée vers les machines et l'industrie. L'école choisit d'abord des dossiers, puis elle invite au concours.",
   "ecoles": [
     "ensam-casablanca"
   ],

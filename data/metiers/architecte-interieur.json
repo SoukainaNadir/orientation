@@ -1,0 +1,112 @@
+{
+  "id": "architecte-interieur",
+  "nom": "Architecte d'intérieur",
+  "en_gros": "L'architecte dessine le bâtiment. L'architecte d'intérieur s'occupe de ce qu'il y a dedans : les murs, la lumière, les meubles, les couleurs. Exemple : transformer une vieille boutique sombre en café agréable.",
+  "domaines": [
+    "architecture",
+    "arts-design"
+  ],
+  "moins_connu": false,
+  "resume": "Aménager l'intérieur des logements, des commerces et des bureaux.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "La durée n'est pas indiquée sur la page consultée."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu visites un appartement avec une famille et tu prends les mesures."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu écoutes ses envies : plus de lumière, plus de rangements."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu dessines deux idées en 3D et tu choisis des matières."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu appelles le menuisier pour connaître le prix d'un meuble."
+    }
+  ],
+  "a_aimer": [
+    "Dessiner et imaginer",
+    "Les couleurs, les matières, la lumière",
+    "Écouter les goûts des autres",
+    "Le concret : prix, mesures, travaux"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Analyser la demande d'un client",
+      "Aménager des logements, des commerces ou des bureaux",
+      "Dessiner en 2D et en 3D et faire des maquettes",
+      "Choisir des matériaux",
+      "Créer des meubles ou des stands"
+    ],
+    "annee": null,
+    "sources": [
+      "upf-dai"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Créativité",
+      "Esprit d'analyse",
+      "Sens critique",
+      "Communication"
+    ],
+    "annee": null,
+    "sources": [
+      "upf-dai"
+    ]
+  },
+  "debouches": {
+    "valeur": "Agences d'architecture intérieure, agences d'événements, bureaux d'études, création de stands, ou à son compte.",
+    "annee": null,
+    "sources": [
+      "upf-dai"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Ce n'est pas le même métier que l'architecte : le titre d'architecte demande un diplôme d'architecte et une inscription à l'Ordre.",
+    "annee": null,
+    "sources": [
+      "loi-architecte"
+    ]
+  },
+  "etudes": {
+    "valeur": "École spécialisée. Exemple : l'ESMAB, une école privée de Fès, ouverte à tous les bacs.",
+    "annee": null,
+    "sources": [
+      "upf-dai"
+    ]
+  },
+  "image": {
+    "fichier": "metier-architecte-interieur.webp",
+    "alt": "Des échantillons de matières et de couleurs posés sur un plan",
+    "auteur": "Pexels",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/interior-design-decorative-samples-6580007/"
+  },
+  "sources": [
+    {
+      "id": "upf-dai",
+      "titre": "Université privée de Fès, ESMAB : design et architecture d'intérieur",
+      "url": "https://upf.ac.ma/etab_esmab_form_dai.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-architecte",
+      "titre": "Loi 016-89 sur la profession d'architecte (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/10/21/192122~1.PDF-1729501843306.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

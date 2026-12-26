@@ -1,0 +1,154 @@
+{
+  "id": "est-meknes",
+  "nom": "École supérieure de technologie de Meknès",
+  "sigle": "EST Meknès",
+  "en_gros": "C'est une école publique où l'on apprend un métier technique en deux ans : c'est le DUT. On peut ensuite travailler, ou continuer un an de plus en bachelor. Exemple : bâtiment, informatique, énergie.",
+  "type": "est",
+  "secteur": "public",
+  "ville": "meknes",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "architecture"
+  ],
+  "presentation": "Une école publique de l'Université Moulay Ismaïl, avec des formations courtes et concrètes. Son bachelor en bâtiment apprend le BIM : construire un bâtiment en 3D avant le chantier.",
+  "pour_qui": "Pour toi si tu préfères le concret et que tu veux un premier diplôme après deux ans, sans fermer la porte à la suite.",
+  "lien_officiel": "https://www.est.umi.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": "sélection sur dossier",
+      "annee": null,
+      "sources": [
+        "est-gc"
+      ],
+      "note": "Déduit : la page parle d'un seuil d'admissibilité, qui change chaque année."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "est-gc"
+      ],
+      "note": "« Sciences physiques » est cité pour le DUT génie civil."
+    },
+    "conditions": {
+      "valeur": "Pour le DUT génie civil : bac sciences mathématiques, sciences physiques, SVT ou technologies mécaniques. Le bachelor demande un bac + 2, une présélection et un écrit.",
+      "annee": null,
+      "sources": [
+        "est-gc",
+        "est-bim"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Le seuil change chaque année."
+    }
+  },
+  "formations": [
+    {
+      "nom": "DUT génie civil",
+      "diplome": {
+        "valeur": "Diplôme universitaire de technologie (DUT)",
+        "annee": null,
+        "sources": [
+          "est-gc"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "est-gc"
+        ]
+      },
+      "metiers": [
+        "metreur",
+        "conducteur-de-travaux"
+      ],
+      "debouches": "Bureaux d'études, entreprises du bâtiment, cabinets d'architecture et de topographie, laboratoires, administrations. 30 places."
+    },
+    {
+      "nom": "Bachelor génie civil BTP et BIM",
+      "diplome": {
+        "valeur": "Bachelor (bac + 3)",
+        "annee": null,
+        "sources": [
+          "est-bim"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 1,
+        "annee": null,
+        "sources": [
+          "est-bim"
+        ],
+        "note": "Un an après un bac + 2."
+      },
+      "metiers": [
+        "coordinateur-bim",
+        "conducteur-de-travaux",
+        "metreur"
+      ],
+      "debouches": "Conducteur de travaux, chef de chantier, coordinateur BIM, métreur. 40 places."
+    },
+    {
+      "nom": "DUT en informatique",
+      "diplome": {
+        "valeur": "Diplôme universitaire de technologie (DUT)",
+        "annee": null,
+        "sources": [
+          "est-meknes"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "est-meknes"
+        ]
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Filières citées : génie informatique, développement web et multimédia, intelligence artificielle."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "est-gc",
+      "titre": "EST Meknès : DUT génie civil",
+      "url": "https://www.est.umi.ac.ma/formations/genie-civil/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "est-bim",
+      "titre": "EST Meknès : bachelor génie civil BTP et BIM",
+      "url": "https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "est-meknes",
+      "titre": "EST Meknès : accueil",
+      "url": "https://www.est.umi.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

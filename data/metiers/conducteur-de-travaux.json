@@ -1,0 +1,127 @@
+{
+  "id": "conducteur-de-travaux",
+  "nom": "Conducteur de travaux",
+  "en_gros": "Sur un chantier, il y a des maçons, des électriciens, des plombiers. Cette personne organise tout ce monde pour que le bâtiment soit fini à temps, au bon prix et sans accident.",
+  "domaines": [
+    "architecture",
+    "ingenierie"
+  ],
+  "moins_connu": false,
+  "resume": "Organiser un chantier et veiller aux délais, au budget et à la sécurité.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "est-bim",
+      "uir-travaux"
+    ],
+    "note": "Trois ans avec un bachelor d'EST, cinq ans avec un diplôme d'ingénieur."
+  },
+  "journee_type": [
+    {
+      "moment": "Très tôt le matin",
+      "texte": "Tu arrives sur le chantier et tu répartis le travail entre les équipes."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Le béton est en retard. Tu changes l'ordre des tâches pour ne pas perdre la journée."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu contrôles la sécurité, puis tu fais le point avec l'architecte."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu commandes les matériaux de la semaine."
+    }
+  ],
+  "a_aimer": [
+    "Être dehors et bouger",
+    "Diriger une équipe",
+    "Trouver vite des solutions",
+    "Voir un bâtiment sortir de terre"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Préparer, lancer et surveiller les travaux",
+      "Coordonner les différents corps de métier",
+      "Faire respecter les délais et le budget",
+      "Veiller à la sécurité et aux normes"
+    ],
+    "annee": null,
+    "sources": [
+      "uir-travaux"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Réactivité",
+      "Rigueur",
+      "Sens des responsabilités",
+      "Résistance au stress",
+      "Organisation"
+    ],
+    "annee": null,
+    "sources": [
+      "uir-travaux"
+    ]
+  },
+  "debouches": {
+    "valeur": "Entreprises de bâtiment et de travaux publics, ou sa propre entreprise.",
+    "annee": null,
+    "sources": [
+      "est-bim"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "C'est un métier de terrain : l'essentiel de la journée se passe sur le chantier.",
+    "annee": null,
+    "sources": [
+      "uir-travaux"
+    ]
+  },
+  "etudes": {
+    "valeur": "DUT génie civil dans une EST puis bachelor, ou école d'ingénieurs.",
+    "annee": null,
+    "sources": [
+      "est-gc",
+      "est-bim",
+      "uir-travaux"
+    ]
+  },
+  "image": {
+    "fichier": "metier-conducteur-de-travaux.webp",
+    "alt": "Une équipe casquée prépare l'armature en métal d'une construction",
+    "auteur": "Pexels",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/men-working-on-a-construction-site-while-wearing-hard-hats-10202856/"
+  },
+  "sources": [
+    {
+      "id": "est-bim",
+      "titre": "EST Meknès : bachelor génie civil BTP et BIM",
+      "url": "https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uir-travaux",
+      "titre": "Université internationale de Rabat : conducteur de travaux",
+      "url": "https://tawjihi.uir.ac.ma/fr/metiers/ingenieur/ingenieur-travaux-ou-conducteur-de-travaux",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "est-gc",
+      "titre": "EST Meknès : DUT génie civil",
+      "url": "https://www.est.umi.ac.ma/formations/genie-civil/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

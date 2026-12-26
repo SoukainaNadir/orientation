@@ -1,0 +1,172 @@
+{
+  "id": "fst-mohammedia",
+  "nom": "Faculté des sciences et techniques de Mohammedia",
+  "sigle": "FST Mohammedia",
+  "en_gros": "C'est une faculté publique de sciences. Pendant deux ans, tu apprends les bases dans un parcours que tu choisis dès l'inscription, par exemple génie informatique. Ensuite, tu continues en licence, ou tu passes un concours pour devenir ingénieur.",
+  "type": "fst",
+  "secteur": "public",
+  "ville": "mohammedia",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "sciences-recherche"
+  ],
+  "presentation": "Une faculté publique de l'Université Hassan II. Six parcours en première année, 14 spécialités de licence citées par son guide et cinq filières d'ingénieur.",
+  "pour_qui": "Pour toi si tu aimes les sciences et l'informatique, et que tu veux garder deux possibilités : la licence ou le diplôme d'ingénieur.",
+  "lien_officiel": "https://www.fstm.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.7064,
+      "lon": -7.35335
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "La faculté annonce une sélection, sans détailler la méthode."
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "La liste des bacs acceptés n'a pas pu être lue sur le site de la faculté."
+    },
+    "conditions": {
+      "valeur": "Demande en ligne sur la plateforme CursusSup, du 31 juillet au 23 août 2026 pour la rentrée 2026. Une liste principale, puis des listes d'attente.",
+      "annee": "2026-2027",
+      "sources": [
+        "fstm-tc",
+        "fstm-guide"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Deux premières années : le tronc commun",
+      "diplome": {
+        "valeur": "Tronc commun, première partie de la licence",
+        "annee": "2024-2025",
+        "sources": [
+          "fstm-guide"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": "2024-2025",
+        "sources": [
+          "fstm-guide"
+        ],
+        "note": "Quatre semestres."
+      },
+      "metiers": [],
+      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours proposés : génie biologique, génie physique, mathématiques et sciences des données, génie informatique, génie électrique et systèmes embarqués, génie chimique. Liste de 2024-2025, à confirmer pour cette année."
+    },
+    {
+      "nom": "Licence en sciences et techniques",
+      "diplome": {
+        "valeur": "Licence en sciences et techniques (LST)",
+        "annee": "2024-2025",
+        "sources": [
+          "fstm-guide"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2024-2025",
+        "sources": [
+          "fstm-guide"
+        ],
+        "note": "Tronc commun compris."
+      },
+      "metiers": [
+        "developpeur",
+        "administrateur-systemes-reseaux"
+      ],
+      "debouches": "Par exemple : génie mécanique, ingénierie informatique, réseaux et multimédia, sciences des données, génie de l'eau et de l'environnement, chimie appliquée."
+    },
+    {
+      "nom": "Cycle d'ingénieur",
+      "diplome": {
+        "valeur": "Cycle d'ingénieur",
+        "annee": null,
+        "sources": [
+          "fstm-ci",
+          "fstm-idsi"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fstm-idsi"
+        ],
+        "note": "Trois ans après un bac + 2. Durée lue sur la fiche de la filière data science."
+      },
+      "metiers": [
+        "ingenieur-intelligence-artificielle",
+        "data-scientist",
+        "developpeur",
+        "ingenieur-business-intelligence",
+        "ingenieur-genie-electrique",
+        "ingenieur-genie-chimique"
+      ],
+      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : concours national commun, ou concours de la faculté. Filières : génie électrique et contrôle industriel, logiciels et systèmes informatiques, data science et informatique, procédés et environnement, génie énergétique."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/node/3908234058",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstm-tc",
+      "titre": "FST Mohammedia : tronc commun et inscription 2026-2027",
+      "url": "https://www.fstm.ac.ma/formation_initiale/tronc_commun.php",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstm-guide",
+      "titre": "FST Mohammedia : guide des préinscriptions 2024-2025 (PDF)",
+      "url": "https://fstm.ac.ma/formation_initiale/files/Guide_Préinscriptions_Licence_ST_FSTM_2024-2025/Guide_Préinscriptions_Licence_ST_FSTM_2024-2025.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstm-ci",
+      "titre": "FST Mohammedia : cycle d'ingénieur",
+      "url": "https://www.fstm.ac.ma/formation_initiale/ci.php",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstm-idsi",
+      "titre": "FST Mohammedia : cycle d'ingénieur data science et informatique (PDF)",
+      "url": "https://www.fstm.ac.ma/formation_initiale/files/ci/FICHE_IDSI.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

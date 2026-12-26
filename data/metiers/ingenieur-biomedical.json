@@ -1,0 +1,119 @@
+{
+  "id": "ingenieur-biomedical",
+  "nom": "Ingénieur biomédical",
+  "en_gros": "À l'hôpital, il y a des machines partout : scanner, respirateur, moniteur du cœur. Cette personne les choisit, les règle et les fait réparer. Elle travaille pour la santé sans soigner directement les patients.",
+  "domaines": [
+    "ingenierie",
+    "sante"
+  ],
+  "moins_connu": true,
+  "resume": "S'occuper des machines qui servent à soigner et à examiner les patients.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "fsts-biomed",
+      "fsts-gmsi"
+    ],
+    "note": "Deux ans de tronc commun, puis trois ans de cycle d'ingénieur (six semestres)."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Un scanner affiche une erreur. Tu vas voir, avec l'équipe technique, avant l'arrivée des patients."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu contrôles des respirateurs et tu notes les résultats."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu expliques à des infirmières et des infirmiers comment utiliser un nouvel appareil."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu prépares l'achat d'une machine : besoins, prix, entretien."
+    }
+  ],
+  "a_aimer": [
+    "La santé, sans vouloir forcément soigner",
+    "L'électronique et les machines",
+    "La précision",
+    "Parler avec des médecins et des techniciens"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Gérer et entretenir les appareils de l'hôpital",
+      "Utiliser des capteurs et l'imagerie médicale",
+      "Développer des systèmes électroniques pour la santé",
+      "Contrôler la qualité et la sécurité"
+    ],
+    "annee": null,
+    "sources": [
+      "fsts-biomed"
+    ],
+    "note": "D'après les objectifs de la formation de la FST Settat."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Service biomédical d'un hôpital, entreprise du secteur biomédical, ou création de sa propre entreprise.",
+    "annee": null,
+    "sources": [
+      "fsts-biomed"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "C'est un métier d'ingénieur, pas de soignant : on y arrive par les études d'ingénieur, pas par la faculté de médecine.",
+    "annee": null,
+    "sources": [
+      "fsts-biomed"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur, bac + 5. À la FST Settat, il vient après le tronc commun génie électrique et systèmes embarqués.",
+    "annee": null,
+    "sources": [
+      "fsts-biomed",
+      "fsts-guide"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-biomedical.webp",
+    "alt": "Une grande machine d'imagerie médicale dans une salle d'hôpital",
+    "auteur": "MART PRODUCTION",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/photo-of-ct-scan-medical-equipment-7089013/"
+  },
+  "sources": [
+    {
+      "id": "fsts-biomed",
+      "titre": "FST Settat : cycle d'ingénieur biomédical",
+      "url": "https://www.fsts.ac.ma/filieres/cycle-ingenieur-ingenierie-biomedicale-instrumentation-maintenance",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-gmsi",
+      "titre": "FST Settat : tronc commun génie mécanique et systèmes industriels",
+      "url": "https://www.fsts.ac.ma/filieres/tronc-commun-genie-mecanique-systemes-industriels",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-guide",
+      "titre": "FST Settat : guide des formations 2026 (PDF)",
+      "url": "https://www.fsts.ac.ma/storage/documents/2026_guide_des_formations.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

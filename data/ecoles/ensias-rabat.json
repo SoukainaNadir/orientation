@@ -2,6 +2,7 @@
   "id": "ensias-rabat",
   "nom": "École nationale supérieure d'informatique et d'analyse des systèmes",
   "sigle": "ENSIAS",
+  "en_gros": "C'est une école publique d'ingénieurs en informatique. On n'y entre pas juste après le bac : il faut d'abord deux ans d'études, puis un concours. Ensuite, la formation dure trois ans.",
   "type": "ecole-ingenieurs",
   "secteur": "public",
   "ville": "rabat",
@@ -73,7 +74,10 @@
       "metiers": [
         "developpeur",
         "ingenieur-cybersecurite",
-        "data-scientist"
+        "data-scientist",
+        "ingenieur-intelligence-artificielle",
+        "ingenieur-business-intelligence",
+        "ingenieur-systemes-embarques"
       ],
       "debouches": "Filières citées par l'école : génie logiciel, sécurité des systèmes d'information, intelligence artificielle, business intelligence, web et mobile, systèmes embarqués, e-logistique, finance."
     }

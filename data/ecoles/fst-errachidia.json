@@ -1,0 +1,139 @@
+{
+  "id": "fst-errachidia",
+  "nom": "Faculté des sciences et techniques d'Errachidia",
+  "sigle": "FST Errachidia",
+  "en_gros": "C'est une faculté publique de sciences dans le sud-est du Maroc. Tu commences par des bases dans un parcours, puis tu choisis une spécialité. Elle propose aussi des filières d'ingénieur, dont une en intelligence artificielle.",
+  "type": "fst",
+  "secteur": "public",
+  "ville": "errachidia",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "sciences-recherche"
+  ],
+  "presentation": "Une faculté publique de l'Université Moulay Ismaïl. Son site cite six parcours de départ, treize licences et cinq filières d'ingénieur.",
+  "pour_qui": "Pour toi si tu habites vers Errachidia, ou si l'informatique, la géologie ou les énergies renouvelables t'attirent.",
+  "lien_officiel": "https://www.fste-umi.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 31.94058,
+      "lon": -4.45658
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "La méthode de sélection est à vérifier auprès de la faculté."
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "La liste des bacs acceptés n'a pas pu être lue sur le site de la faculté."
+    },
+    "conditions": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Deux premières années : le tronc commun",
+      "diplome": {
+        "valeur": "Tronc commun",
+        "annee": null,
+        "sources": [
+          "fste"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "La durée n'est pas écrite sur la page consultée."
+      },
+      "metiers": [],
+      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours proposés : génie informatique, génie physique, génie chimique, mathématiques et sciences des données, environnement et géosciences, génie biologique."
+    },
+    {
+      "nom": "Licence en sciences et techniques",
+      "diplome": {
+        "valeur": "Licence en sciences et techniques (LST)",
+        "annee": null,
+        "sources": [
+          "fste"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "La durée n'est pas écrite sur la page consultée."
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Par exemple : génie logiciel, énergie renouvelable, ingénierie géologique et minière, physiologie et santé, génie électrique et informatique industrielle."
+    },
+    {
+      "nom": "Cycle d'ingénieur",
+      "diplome": {
+        "valeur": "Cycle d'ingénieur",
+        "annee": null,
+        "sources": [
+          "fste"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "À confirmer auprès de la faculté."
+      },
+      "metiers": [
+        "ingenieur-intelligence-artificielle",
+        "ingenieur-telecoms",
+        "ingenieur-systemes-embarques",
+        "ingenieur-genie-chimique",
+        "developpeur"
+      ],
+      "debouches": "Filières : systèmes embarqués intelligents et télécommunications, logiciels et intelligence artificielle, finance et actuariat, génie chimique et procédés, génie informatique."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/335567615",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fste",
+      "titre": "FST Errachidia : site officiel",
+      "url": "https://www.fste-umi.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

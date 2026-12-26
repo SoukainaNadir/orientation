@@ -1,0 +1,118 @@
+{
+  "id": "metreur",
+  "nom": "Métreur-économiste de la construction",
+  "en_gros": "Combien va coûter cette maison ? C'est la question de ce métier. On lit les plans, on compte les mètres carrés, les portes, les sacs de ciment, puis on calcule le prix.",
+  "domaines": [
+    "architecture"
+  ],
+  "moins_connu": true,
+  "resume": "Calculer les quantités et le prix d'une construction à partir des plans.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 2,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "est-gc",
+      "est-bim"
+    ],
+    "note": "Deux ans pour un DUT génie civil, un an de plus pour le bachelor."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu lis les plans d'une école et tu comptes les surfaces à peindre."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu demandes à trois fournisseurs le prix du carrelage."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu remplis le tableau des dépenses : le projet est trop cher."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu proposes un autre matériau, moins cher et aussi solide."
+    }
+  ],
+  "a_aimer": [
+    "Les calculs simples mais précis",
+    "Lire des plans",
+    "Comparer et négocier",
+    "Le travail de bureau, avec quelques visites de chantier"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Lire et dessiner des plans",
+      "Estimer les coûts d'une construction",
+      "Préparer les réponses aux appels d'offres",
+      "Réduire les coûts de travail et de matériaux"
+    ],
+    "annee": null,
+    "sources": [
+      "est-gc",
+      "uca-gc"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Bureaux d'études, entreprises du bâtiment, cabinets d'architecture et de topographie, administrations et communes.",
+    "annee": null,
+    "sources": [
+      "est-gc"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Un bon calcul évite qu'un chantier s'arrête faute d'argent. L'EST Meknès cite ce métier parmi les débouchés de son bachelor.",
+    "annee": null,
+    "sources": [
+      "est-bim"
+    ]
+  },
+  "etudes": {
+    "valeur": "DUT génie civil dans une EST, puis éventuellement un bachelor.",
+    "annee": null,
+    "sources": [
+      "est-gc",
+      "est-bim"
+    ]
+  },
+  "image": {
+    "fichier": "metier-metreur.webp",
+    "alt": "Des mains sur un plan, avec une calculatrice à côté",
+    "auteur": "Pexels",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/an-architect-working-on-a-blueprint-11269741/"
+  },
+  "sources": [
+    {
+      "id": "est-gc",
+      "titre": "EST Meknès : DUT génie civil",
+      "url": "https://www.est.umi.ac.ma/formations/genie-civil/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "est-bim",
+      "titre": "EST Meknès : bachelor génie civil BTP et BIM",
+      "url": "https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uca-gc",
+      "titre": "Université Cadi Ayyad : licence génie civil, FST Marrakech (PDF)",
+      "url": "https://www.uca.ma/public/files/docs/site-161-70d39e4619459df837ab6e712bac7f2a-1407831511.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

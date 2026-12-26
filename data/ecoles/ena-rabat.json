@@ -2,6 +2,7 @@
   "id": "ena-rabat",
   "nom": "École nationale d'architecture de Rabat",
   "sigle": "ENA Rabat",
+  "en_gros": "C'est l'école publique où l'on devient architecte. Les études durent six ans. On apprend surtout en faisant des projets : dessins, plans et maquettes. On y entre après le bac, par un concours.",
   "type": "ena",
   "secteur": "public",
   "ville": "rabat",

@@ -1,0 +1,157 @@
+{
+  "id": "fst-al-hoceima",
+  "nom": "Faculté des sciences et techniques d'Al Hoceïma",
+  "sigle": "FST Al Hoceïma",
+  "en_gros": "C'est une faculté publique de sciences, au bord de la Méditerranée. Tu choisis un des sept parcours pour commencer. Ensuite, tu vas vers une licence ou vers l'une de ses trois filières d'ingénieur.",
+  "type": "fst",
+  "secteur": "public",
+  "ville": "al-hoceima",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "sciences-recherche"
+  ],
+  "presentation": "Une faculté publique de l'Université Abdelmalek Essaâdi. Les anciens parcours MIP et BCG y sont fermés aux nouvelles inscriptions : sept nouveaux parcours les remplacent.",
+  "pour_qui": "Pour toi si tu aimes les sciences et que tu cherches une faculté dans le nord. À regarder aussi si la mécatronique automobile ou la pharmacie industrielle t'attire.",
+  "lien_officiel": "https://fsth.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap."
+  },
+  "acces": {
+    "mode": {
+      "valeur": "sélection sur dossier",
+      "annee": null,
+      "sources": [
+        "uae-g2e"
+      ],
+      "note": "Indiqué pour la licence génie de l'eau et de l'environnement."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "uae-g2e"
+      ],
+      "note": "« Sciences physiques » est cité pour la licence génie de l'eau et de l'environnement."
+    },
+    "conditions": {
+      "valeur": "Exemple de la licence génie de l'eau et de l'environnement : bac SVT ou sciences physiques, étude du dossier, et un oral si besoin.",
+      "annee": null,
+      "sources": [
+        "uae-g2e"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Deux premières années : le tronc commun",
+      "diplome": {
+        "valeur": "Tronc commun",
+        "annee": null,
+        "sources": [
+          "fsth-tc"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "uae-g2e"
+        ],
+        "note": "Quatre semestres, d'après la page de la licence génie de l'eau."
+      },
+      "metiers": [],
+      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours proposés : génie biologique, environnement et géosciences, génie physique, génie chimique, génie informatique, mathématiques et sciences des données, génie électrique et systèmes embarqués."
+    },
+    {
+      "nom": "Licence en sciences et techniques",
+      "diplome": {
+        "valeur": "Licence en sciences et techniques (LST)",
+        "annee": null,
+        "sources": [
+          "fsth-lst",
+          "uae-g2e"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "uae-g2e"
+        ],
+        "note": "Déduit des six semestres du programme."
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Par exemple : mathématiques et informatique, données et développement logiciel, mécanique énergétique, eau et environnement, agroalimentaire, chimie pour la pharmacie."
+    },
+    {
+      "nom": "Cycle d'ingénieur",
+      "diplome": {
+        "valeur": "Cycle d'ingénieur",
+        "annee": null,
+        "sources": [
+          "fsth-ci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "À confirmer auprès de la faculté."
+      },
+      "metiers": [
+        "ingenieur-mecatronique",
+        "ingenieur-genie-chimique"
+      ],
+      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : il y a un concours. Filières : procédés industriels et environnement, génie mécatronique d'automobile, génie chimique et pharmaceutique."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "uae-g2e",
+      "titre": "Université Abdelmalek Essaâdi : licence génie de l'eau et de l'environnement (FST Al Hoceima)",
+      "url": "https://www.uae.ac.ma/formations/fsth/genie-de-leau-et-lenvironnement-0",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsth-tc",
+      "titre": "FST Al Hoceima : tronc commun",
+      "url": "https://fsth.ma/formations/tronc-commun/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsth-lst",
+      "titre": "FST Al Hoceima : licences",
+      "url": "https://fsth.ma/formations/licences/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsth-ci",
+      "titre": "FST Al Hoceima : cycles d'ingénieur",
+      "url": "https://fsth.ma/formations/cycles-ingenieur/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

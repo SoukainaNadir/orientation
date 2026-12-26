@@ -1,12 +1,47 @@
 {
   "id": "ingenieur-topographe",
   "nom": "Ingénieur topographe",
+  "en_gros": "C'est la personne qui mesure le terrain avec des appareils précis, puis en fait des plans et des cartes. Exemple : avant de tracer une route, il faut connaître chaque montée et chaque limite de parcelle.",
   "domaines": [
     "ingenierie",
     "architecture"
   ],
   "moins_connu": true,
   "resume": "Mesurer le terrain pour en faire des plans, des cartes et des données fiables.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "iav"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu installes ton appareil sur un terrain et tu mesures les distances et les hauteurs."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Un drone prend des photos de la zone."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Au bureau, tu transformes les mesures en plan."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu vérifies les limites du terrain avec les documents officiels."
+    }
+  ],
+  "a_aimer": [
+    "Être dehors",
+    "La géométrie",
+    "La précision",
+    "Les cartes et les outils modernes"
+  ],
   "quotidien": {
     "valeur": [
       "Collecter des mesures sur le terrain",

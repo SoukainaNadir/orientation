@@ -1,0 +1,205 @@
+{
+  "id": "fst-tanger",
+  "nom": "Faculté des sciences et techniques de Tanger",
+  "sigle": "FST Tanger",
+  "en_gros": "C'est une faculté publique de sciences. Elle a les huit parcours possibles en première année : c'est l'un des choix les plus larges. Après deux ans, tu continues en licence ou tu passes un concours pour le cycle d'ingénieur.",
+  "type": "fst",
+  "secteur": "public",
+  "ville": "tanger",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "sciences-recherche"
+  ],
+  "presentation": "Une faculté publique de l'Université Abdelmalek Essaâdi, créée en 1995. Elle propose huit parcours de départ, quinze licences et sept filières d'ingénieur, dont l'eau, l'aquaculture et la géoinformation.",
+  "pour_qui": "Pour toi si tu veux beaucoup de choix, ou si une filière rare t'attire : cartes numériques, eau, élevage de poissons.",
+  "lien_officiel": "https://fstt.uae.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 35.73693,
+      "lon": -5.89389
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "sélection sur dossier",
+      "annee": null,
+      "sources": [
+        "fstt-info"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "La page dit « baccalauréat », sans préciser lesquels."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat ou diplôme équivalent, étude du dossier et respect des critères d'admission.",
+      "annee": null,
+      "sources": [
+        "fstt-info",
+        "fstt-concours"
+      ],
+      "note": "Pour le cycle d'ingénieur, le concours 2026-2027 était ouvert aux diplômes de niveau bac + 2 ou bac + 3."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Deux premières années : le tronc commun",
+      "diplome": {
+        "valeur": "DEUST (bac + 2)",
+        "annee": null,
+        "sources": [
+          "fstt",
+          "fstt-tc"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "fstt",
+          "fstt-info"
+        ],
+        "note": "Quatre semestres."
+      },
+      "metiers": [],
+      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours proposés : génie biologique, environnement et géosciences, génie physique, génie chimique, génie informatique, mathématiques et sciences des données, génie mécanique et systèmes industriels, génie électrique et systèmes embarqués."
+    },
+    {
+      "nom": "Licence en sciences et techniques",
+      "diplome": {
+        "valeur": "Licence en sciences et techniques (LST)",
+        "annee": null,
+        "sources": [
+          "fstt",
+          "fstt-lst"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fstt"
+        ],
+        "note": "Bac + 3, tronc commun compris."
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Par exemple : génie civil, génie industriel, design industriel et productique, applications informatiques, ingénierie des données, systèmes embarqués, biotechnologie et santé."
+    },
+    {
+      "nom": "Cycle d'ingénieur",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur (bac + 5)",
+        "annee": null,
+        "sources": [
+          "fstt",
+          "fstt-ci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fstt-geo",
+          "fstt-lsi"
+        ],
+        "note": "Six semestres, après un bac + 2. Durée lue pour les filières géoinformation et logiciels."
+      },
+      "metiers": [
+        "geomaticien",
+        "ingenieur-intelligence-artificielle",
+        "developpeur",
+        "chef-de-projet-informatique",
+        "ingenieur-industriel",
+        "ingenieur-genie-electrique"
+      ],
+      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : concours en maths, physique, informatique ou biologie selon la filière, puis oral. Places en 2026 : électrique et management 24, industriel 35, logiciels et systèmes intelligents 30, géoinformation 35, agroalimentaire 24, eau 30, aquaculture 35."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/448927979",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-info",
+      "titre": "FST Tanger : tronc commun génie informatique",
+      "url": "https://fstt.uae.ac.ma/genie-informatique/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt",
+      "titre": "FST Tanger : présentation",
+      "url": "https://fstt.uae.ac.ma/presentation/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-tc",
+      "titre": "FST Tanger : les parcours DEUST",
+      "url": "https://fstt.uae.ac.ma/deust/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-lst",
+      "titre": "FST Tanger : les licences",
+      "url": "https://fstt.uae.ac.ma/cycle-licence/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-ci",
+      "titre": "FST Tanger : les cycles d'ingénieur",
+      "url": "https://fstt.uae.ac.ma/cycle-ingenieur/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-geo",
+      "titre": "FST Tanger : cycle d'ingénieur géoinformation",
+      "url": "https://fstt.uae.ac.ma/di-geoinformation-2024/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-lsi",
+      "titre": "FST Tanger : cycle d'ingénieur logiciels et systèmes intelligents",
+      "url": "https://fstt.uae.ac.ma/di-logiciels-et-systemes-intelligents-2024",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-concours",
+      "titre": "FST Tanger : concours du cycle d'ingénieur 2026-2027",
+      "url": "https://fstt.uae.ac.ma/appel-a-candidature-concours-dacces-a-la-1ere-annee-du-cycle-ingenieur-2026-2027/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

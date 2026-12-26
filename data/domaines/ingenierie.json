@@ -1,6 +1,7 @@
 {
   "id": "ingenierie",
   "nom": "Ingénierie",
+  "en_gros": "L'ingénierie, c'est trouver des solutions concrètes avec les sciences : construire un pont, créer un robot, faire marcher une usine. Pour devenir ingénieur, il faut en général cinq ans après le bac.",
   "icone": "cog",
   "couleur": "#4a5a78",
   "resume": "Résoudre des problèmes concrets avec les sciences et la technique.",

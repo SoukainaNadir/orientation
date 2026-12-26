@@ -1,0 +1,166 @@
+{
+  "id": "fst-marrakech",
+  "nom": "Faculté des sciences et techniques de Marrakech",
+  "sigle": "FST Marrakech",
+  "en_gros": "C'est une faculté publique de sciences, dans le quartier de Guéliz. Tu apprends d'abord les bases des sciences, puis tu te spécialises. Elle forme aussi des ingénieurs : bâtiment, réseaux, eau, énergie, aliments ou finance.",
+  "type": "fst",
+  "secteur": "public",
+  "ville": "marrakech",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "sciences-recherche"
+  ],
+  "presentation": "Une faculté publique de l'Université Cadi Ayyad. Ses filières d'ingénieur vont du génie civil aux énergies renouvelables, en passant par la sécurité des aliments et la finance.",
+  "pour_qui": "Pour toi si tu veux étudier les sciences à Marrakech et que tu hésites entre plusieurs métiers d'ingénieur.",
+  "lien_officiel": "https://www.fstg-marrakech.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 31.64375,
+      "lon": -8.02041
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Le site de la faculté n'a pas pu être lu : méthode de sélection à vérifier."
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "La liste des bacs acceptés n'a pas pu être lue sur le site de la faculté."
+    },
+    "conditions": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Deux premières années : le tronc commun",
+      "diplome": {
+        "valeur": "Tronc commun",
+        "annee": "2026-2027",
+        "sources": [
+          "fstg-tc"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "À confirmer : le site de la faculté n'a pas pu être lu."
+      },
+      "metiers": [],
+      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours trouvés pour 2026-2027 : génie physique, génie électrique et systèmes embarqués, mathématiques et sciences des données. La liste complète est à vérifier."
+    },
+    {
+      "nom": "Cycle d'ingénieur",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "uca-civil",
+          "uca-irisi",
+          "uca-er",
+          "uca-eau",
+          "uca-isa",
+          "uca-ifa"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "Les pages montrent cinq semestres de cours. L'une d'elles ajoute un dernier semestre de stage. Durée totale à confirmer."
+      },
+      "metiers": [
+        "ingenieur-genie-civil",
+        "conducteur-de-travaux",
+        "administrateur-systemes-reseaux",
+        "chef-de-projet-informatique",
+        "ingenieur-qualite"
+      ],
+      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : dossier, écrit et oral. Filières lues : génie civil, réseaux et systèmes d'information, énergies renouvelables et mobilité électrique, eau et géosciences, sécurité des aliments, finance et actuariat."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/299506190",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstg-tc",
+      "titre": "FST Marrakech : document des troncs communs 2026-2027 (PDF)",
+      "url": "https://www.fstg-marrakech.ac.ma/api/public/media/admin-media/student-resources/ph6HQoI571LwnctudFeOGkPm7nwjarqyv51mDadp.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uca-civil",
+      "titre": "Université Cadi Ayyad : génie civil (FST Marrakech)",
+      "url": "https://www.uca.ma/en/formations/initial-training/genie-civil",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uca-irisi",
+      "titre": "Université Cadi Ayyad : réseaux informatiques et systèmes d'information (FST Marrakech)",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/ingenierie-en-reseaux-informatique-et-systemes-dinformation-irisi",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uca-er",
+      "titre": "Université Cadi Ayyad : énergies renouvelables et mobilité électrique (FST Marrakech)",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/energies-renouvelables-et-mobilite-electrique",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uca-eau",
+      "titre": "Université Cadi Ayyad : ingénierie de l'eau et des géosciences (FST Marrakech)",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/ingenierie-de-leau-et-des-geosciences",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uca-isa",
+      "titre": "Université Cadi Ayyad : industrie et sécurité des aliments (FST Marrakech)",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/industrie-et-securite-des-aliments",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uca-ifa",
+      "titre": "Université Cadi Ayyad : ingénierie en finance et actuariat (FST Marrakech)",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/ingenierie-en-finance-et-actuariat-40",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

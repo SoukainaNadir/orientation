@@ -2,6 +2,7 @@
   "id": "fst-fes",
   "nom": "Faculté des sciences et techniques de Fès",
   "sigle": "FST Fès",
+  "en_gros": "C'est une faculté publique de sciences. Tu fais deux ans de bases, puis tu te spécialises. Avant, on choisissait entre quelques grands parcours, comme MIP. Aujourd'hui, il y en a sept, plus précis. Ensuite : licence, ou concours pour devenir ingénieur.",
   "type": "fst",
   "secteur": "public",
   "ville": "fes",
@@ -10,8 +11,8 @@
     "informatique",
     "sciences-recherche"
   ],
-  "presentation": "Une faculté publique de l'Université Sidi Mohamed Ben Abdellah, à accès sélectif. Les études commencent par un tronc commun de deux ans, suivi d'une spécialité. On peut s'arrêter à la licence, ou continuer en master ou en cycle ingénieur.",
-  "pour_qui": "Pour toi si tu aimes les sciences et que tu préfères choisir ta spécialité après deux ans plutôt que tout de suite après le bac.",
+  "presentation": "Une faculté publique de l'Université Sidi Mohamed Ben Abdellah, à accès sélectif. En première année, les parcours proches ont les mêmes cours. En deuxième année, chacun a ses propres cours.",
+  "pour_qui": "Pour toi si tu aimes les sciences et que tu veux préciser ton choix petit à petit, pas en une seule fois après le bac.",
   "lien_officiel": "https://fst-usmba.ac.ma/",
   "coordonnees": {
     "valeur": null,
@@ -51,6 +52,26 @@
   },
   "formations": [
     {
+      "nom": "Deux premières années : le tronc commun",
+      "diplome": {
+        "valeur": "DEUST (bac + 2)",
+        "annee": "2025-2026",
+        "sources": [
+          "guide"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": "2025-2026",
+        "sources": [
+          "guide"
+        ],
+        "note": "Quatre semestres."
+      },
+      "metiers": [],
+      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours proposés : génie mécanique et systèmes industriels, génie électrique et systèmes embarqués, mathématiques et sciences des données, génie informatique, génie chimique, génie biologique, environnement et géosciences. Les cinq premiers partagent la même première année. Les deux derniers aussi. L'ancienne page du site cite encore MIP et BCG."
+    },
+    {
       "nom": "Licence en sciences et techniques",
       "diplome": {
         "valeur": "Licence en sciences et techniques (LST)",
@@ -64,7 +85,8 @@
         "annee": "2025-2026",
         "sources": [
           "guide"
-        ]
+        ],
+        "note": "Tronc commun compris."
       },
       "metiers": [
         "developpeur"
@@ -88,9 +110,13 @@
       },
       "metiers": [
         "ingenieur-genie-civil",
-        "ingenieur-industriel"
+        "ingenieur-industriel",
+        "ingenieur-mecanique",
+        "ingenieur-mecatronique",
+        "ingenieur-genie-electrique",
+        "ingenieur-qualite"
       ],
-      "debouches": "Accès après deux années préparatoires, par le concours national commun ou par le concours de la faculté. Le guide cite notamment le génie civil et le génie mécanique."
+      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : concours national commun ou concours de la faculté. Filières du guide 2025, dont plusieurs en sigles : génie civil, génie mécanique, génie industriel, génie électrique, industries agroalimentaires, analyse et contrôle de la qualité."
     }
   ],
   "frais": {

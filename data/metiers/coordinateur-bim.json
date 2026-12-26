@@ -1,0 +1,117 @@
+{
+  "id": "coordinateur-bim",
+  "nom": "Coordinateur BIM",
+  "en_gros": "Avant de construire, on fabrique le bâtiment en 3D sur ordinateur. Cela s'appelle le BIM. Cette personne réunit les plans de tout le monde dans un seul modèle. Exemple : voir à l'écran qu'un tuyau traverse une poutre, avant le chantier.",
+  "domaines": [
+    "architecture",
+    "informatique"
+  ],
+  "moins_connu": true,
+  "resume": "Construire un bâtiment en 3D sur ordinateur avant de le construire en vrai.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "est-bim"
+    ],
+    "note": "Un bac + 2, puis un an de bachelor à l'EST Meknès."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu réunis dans un seul modèle 3D les plans de l'architecte et de l'électricien."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "L'ordinateur signale un problème : un tuyau passe dans un mur porteur."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu appelles les deux équipes pour trouver une solution."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu envoies à tout le monde la nouvelle version du modèle."
+    }
+  ],
+  "a_aimer": [
+    "La 3D et les logiciels",
+    "Les bâtiments",
+    "Repérer les erreurs",
+    "Faire travailler les gens ensemble"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Utiliser des logiciels de calcul et de modélisation en 3D",
+      "Participer à la conception des ouvrages",
+      "Travailler avec des équipes de plusieurs métiers",
+      "Faire respecter les normes"
+    ],
+    "annee": null,
+    "sources": [
+      "est-bim"
+    ],
+    "note": "D'après les compétences visées par le bachelor de l'EST Meknès."
+  },
+  "qualites": {
+    "valeur": [
+      "Travail en équipe",
+      "Communication",
+      "Autonomie"
+    ],
+    "annee": null,
+    "sources": [
+      "est-bim"
+    ]
+  },
+  "debouches": {
+    "valeur": "Équipes de chantier et de conception : architectes, bureaux d'études, bureaux de contrôle et entreprises de construction.",
+    "annee": null,
+    "sources": [
+      "uir-bim"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le BIM ne concerne pas que les architectes : ingénieurs, entreprises et gestionnaires de bâtiments l'utilisent aussi.",
+    "annee": null,
+    "sources": [
+      "uir-bim"
+    ]
+  },
+  "etudes": {
+    "valeur": "Bachelor génie civil BTP et BIM à l'EST Meknès, après un bac + 2. L'UIR propose aussi un master.",
+    "annee": null,
+    "sources": [
+      "est-bim",
+      "uir-bim"
+    ]
+  },
+  "image": {
+    "fichier": "metier-coordinateur-bim.webp",
+    "alt": "Les plans d'une maison affichés sur un écran d'ordinateur",
+    "auteur": "Pexels",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/architect-working-on-a-computer-15764116/"
+  },
+  "sources": [
+    {
+      "id": "est-bim",
+      "titre": "EST Meknès : bachelor génie civil BTP et BIM",
+      "url": "https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uir-bim",
+      "titre": "Université internationale de Rabat : master BIM (PDF)",
+      "url": "https://www.uir.ac.ma/upload/media/5ec3b3d1c05d5955039708.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

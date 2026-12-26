@@ -1,0 +1,151 @@
+{
+  "id": "fst-beni-mellal",
+  "nom": "Faculté des sciences et techniques de Béni Mellal",
+  "sigle": "FST Béni Mellal",
+  "en_gros": "C'est une faculté publique de sciences. Tu choisis un des huit parcours, tu apprends les bases, puis tu te spécialises. On peut s'arrêter à la licence, au bout de trois ans, ou viser le diplôme d'ingénieur.",
+  "type": "fst",
+  "secteur": "public",
+  "ville": "beni-mellal",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "sciences-recherche"
+  ],
+  "presentation": "Une faculté publique de l'Université Sultan Moulay Slimane. Son dépliant 2026-2027 parle d'une « nouvelle génération » de la licence, avec huit parcours dès le départ.",
+  "pour_qui": "Pour toi si tu aimes les sciences et que tu veux étudier dans la région de Béni Mellal, avec presque tous les parcours possibles.",
+  "lien_officiel": "https://fstbm.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap."
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "La faculté est « à accès régulé » : les places sont limitées. La méthode de sélection est à vérifier."
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "La liste des bacs acceptés n'a pas pu être lue sur le site de la faculté."
+    },
+    "conditions": {
+      "valeur": "Demande en ligne sur la plateforme CursusSup, du 31 juillet au 23 août 2026 pour la rentrée 2026. Réponse de la liste principale au plus tard le 31 août 2026, puis listes d'attente.",
+      "annee": "2026-2027",
+      "sources": [
+        "fstbm-flyer",
+        "fstbm-meca"
+      ],
+      "note": "Pour le cycle d'ingénieur mécatronique : mention Assez bien au DEUG ou au DEUST, ou Bien au DUT, et 23 ans au plus."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Deux premières années : le tronc commun",
+      "diplome": {
+        "valeur": "Tronc commun, première partie de la licence",
+        "annee": "2026-2027",
+        "sources": [
+          "fstbm-flyer",
+          "fstbm-guide"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": "2025-2026",
+        "sources": [
+          "fstbm-guide"
+        ],
+        "note": "Déduit du guide : la spécialité commence au cinquième semestre."
+      },
+      "metiers": [],
+      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours proposés : génie biologique, environnement et géosciences, génie mécanique et systèmes industriels, génie physique, mathématiques et sciences des données, génie informatique, génie électrique et systèmes embarqués, génie chimique."
+    },
+    {
+      "nom": "Licence en sciences et techniques",
+      "diplome": {
+        "valeur": "Licence en sciences et techniques (LST)",
+        "annee": "2025-2026",
+        "sources": [
+          "fstbm-guide"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "fstbm-guide"
+        ]
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Par exemple : génie informatique, objets connectés, génie mécanique, géo-informatique et eau, génie biomédical et santé, produits agroalimentaires."
+    },
+    {
+      "nom": "Cycle d'ingénieur",
+      "diplome": {
+        "valeur": "Cycle d'ingénieur",
+        "annee": "2025-2026",
+        "sources": [
+          "fstbm-guide"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "fstbm-guide"
+        ],
+        "note": "Trois ans après un bac + 2."
+      },
+      "metiers": [
+        "ingenieur-mecatronique",
+        "ingenieur-genie-electrique",
+        "ingenieur-systemes-embarques",
+        "ingenieur-qualite"
+      ],
+      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : concours national commun, ou dossier, écrit et oral avec une mention au bac + 2 et 23 ans au plus. Filières : génie électrique, mécatronique, énergétique, matériaux, environnement et climat, qualité agroalimentaire."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "fstbm-flyer",
+      "titre": "FST Béni Mellal : dépliant 2026-2027 (PDF)",
+      "url": "https://fstbm.ac.ma/web/content/1495317/FlayerFSTBM26-27.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstbm-guide",
+      "titre": "FST Béni Mellal : guide de l'étudiant 2025-2026 (PDF)",
+      "url": "https://fstbm.ac.ma/web/content/1495321/Guide_Etudiant.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstbm-meca",
+      "titre": "FST Béni Mellal : concours du cycle d'ingénieur mécatronique 2026-2027 (PDF)",
+      "url": "https://fstbm.ac.ma/web/content/1495211/FIPM1.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

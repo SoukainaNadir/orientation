@@ -1,11 +1,46 @@
 {
   "id": "architecte",
   "nom": "Architecte",
+  "en_gros": "C'est la personne qui imagine un bâtiment, le dessine, puis suit sa construction. Elle pense à la beauté, mais aussi à la lumière, à la solidité et au prix. Exemple : une école où il fait frais même en été.",
   "domaines": [
     "architecture"
   ],
   "moins_connu": false,
   "resume": "Concevoir des bâtiments et suivre leur construction.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 6,
+      "max": 6
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu dessines la façade d'une maison et tu essaies trois idées."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu rencontres la famille qui va y vivre."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Sur le chantier, une fenêtre est mal placée : tu trouves une solution."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu prépares le dossier pour demander le permis de construire."
+    }
+  ],
+  "a_aimer": [
+    "Dessiner et imaginer en 3D",
+    "L'art et la technique ensemble",
+    "Observer les lieux et les gens",
+    "Refaire un projet plusieurs fois"
+  ],
   "quotidien": {
     "valeur": [
       "Concevoir des bâtiments et des lotissements",
@@ -19,9 +54,17 @@
     ]
   },
   "qualites": {
-    "valeur": null,
+    "valeur": [
+      "Créativité",
+      "Curiosité et imagination",
+      "Sens du relationnel",
+      "Précision et rigueur",
+      "Résistance au stress"
+    ],
     "annee": null,
-    "sources": []
+    "sources": [
+      "uir-archi"
+    ]
   },
   "debouches": {
     "valeur": "À son compte, comme salarié, comme associé d'une société d'architectes, dans l'administration, une collectivité, un établissement public, ou dans l'enseignement.",
@@ -66,6 +109,13 @@
       "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "uir-archi",
+      "titre": "Université internationale de Rabat : architecte",
+      "url": "https://tawjihi.uir.ac.ma/fr/metiers/architecte",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

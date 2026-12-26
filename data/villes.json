@@ -5,6 +5,16 @@
     "region": "Souss-Massa"
   },
   {
+    "id": "al-hoceima",
+    "nom": "Al Hoceïma",
+    "region": "Tanger-Tétouan-Al Hoceïma"
+  },
+  {
+    "id": "beni-mellal",
+    "nom": "Béni Mellal",
+    "region": "Béni Mellal-Khénifra"
+  },
+  {
     "id": "berrechid",
     "nom": "Berrechid",
     "region": "Casablanca-Settat"
@@ -13,6 +23,11 @@
     "id": "casablanca",
     "nom": "Casablanca",
     "region": "Casablanca-Settat"
+  },
+  {
+    "id": "errachidia",
+    "nom": "Errachidia",
+    "region": "Drâa-Tafilalet"
   },
   {
     "id": "fes",
@@ -33,6 +48,11 @@
     "id": "meknes",
     "nom": "Meknès",
     "region": "Fès-Meknès"
+  },
+  {
+    "id": "mohammedia",
+    "nom": "Mohammedia",
+    "region": "Casablanca-Settat"
   },
   {
     "id": "ouarzazate",

@@ -1,0 +1,126 @@
+{
+  "id": "ingenieur-genie-electrique",
+  "nom": "Ingénieur en génie électrique",
+  "en_gros": "C'est la personne qui fait arriver l'électricité là où il faut, et qui fait marcher les machines toutes seules. Exemple : prévoir l'alimentation d'une usine pour que rien ne s'arrête en cas de panne.",
+  "domaines": [
+    "ingenierie"
+  ],
+  "moins_connu": false,
+  "resume": "Concevoir et gérer des installations électriques et des machines automatiques.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "fsts-elec",
+      "fsts-gmsi"
+    ],
+    "note": "Deux ans de tronc commun, puis trois ans de cycle d'ingénieur (six semestres)."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu regardes les mesures de la nuit : une machine a consommé plus d'électricité que d'habitude."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu vas sur place avec l'équipe de maintenance pour comprendre d'où vient le problème."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu dessines le schéma électrique d'une nouvelle ligne de production."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu vérifies que le schéma respecte les règles de sécurité."
+    }
+  ],
+  "a_aimer": [
+    "L'électricité et la physique",
+    "Les schémas et la logique",
+    "Les règles de sécurité",
+    "Travailler à la fois au bureau et sur le terrain"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Écrire les cahiers des charges d'une installation",
+      "Modéliser des composants électriques",
+      "Gérer un réseau de transport ou de distribution d'électricité",
+      "Anticiper les problèmes liés aux énergies renouvelables"
+    ],
+    "annee": null,
+    "sources": [
+      "jadida"
+    ],
+    "note": "D'après les compétences visées par l'ENSA El Jadida."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Industrie électrique, automobile, aéronautique, télécommunications, énergie et bureaux d'études.",
+    "annee": null,
+    "sources": [
+      "fsts-elec"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On y fait aussi beaucoup d'informatique : objets connectés, réseaux industriels et cybersécurité sont au programme.",
+    "annee": null,
+    "sources": [
+      "fsts-elec"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur, bac + 5. Par exemple, après le tronc commun génie électrique et systèmes embarqués d'une FST, ou en ENSA.",
+    "annee": null,
+    "sources": [
+      "fsts-elec",
+      "fsts-guide",
+      "jadida"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-genie-electrique.webp",
+    "alt": "Une personne casquée travaille sur une armoire électrique",
+    "auteur": "HONG SON",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/electrical-technician-working-on-power-panel-indoors-40812880/"
+  },
+  "sources": [
+    {
+      "id": "fsts-elec",
+      "titre": "FST Settat : cycle d'ingénieur systèmes électriques et systèmes embarqués",
+      "url": "https://www.fsts.ac.ma/filieres/cycle-ingenieur-ingenierie-systemes-electriques-systemes-embarques",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-gmsi",
+      "titre": "FST Settat : tronc commun génie mécanique et systèmes industriels",
+      "url": "https://www.fsts.ac.ma/filieres/tronc-commun-genie-mecanique-systemes-industriels",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "jadida",
+      "titre": "ENSA El Jadida : formation initiale et débouchés",
+      "url": "https://www.ensaj.ucd.ac.ma/formation-initiale-2/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-guide",
+      "titre": "FST Settat : guide des formations 2026 (PDF)",
+      "url": "https://www.fsts.ac.ma/storage/documents/2026_guide_des_formations.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

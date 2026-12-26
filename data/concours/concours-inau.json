@@ -1,6 +1,7 @@
 {
   "id": "concours-inau",
   "nom": "Concours d'accès à l'INAU (DINAU)",
+  "en_gros": "C'est l'examen pour entrer à l'INAU, l'école des métiers de la ville. L'institut choisit d'abord des dossiers, puis il y a une épreuve écrite.",
   "ecoles": [
     "inau-rabat"
   ],

@@ -1,0 +1,118 @@
+{
+  "id": "ingenieur-aeronautique",
+  "nom": "Ingénieur aéronautique",
+  "en_gros": "C'est la personne qui conçoit ou améliore des avions et leurs pièces. Tout doit être léger, solide et sûr. Exemple : tester sur ordinateur une pièce d'aile avant de la fabriquer.",
+  "domaines": [
+    "ingenierie",
+    "transport-logistique"
+  ],
+  "moins_connu": true,
+  "resume": "Concevoir des avions et leurs pièces, et veiller à leur sécurité.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "uir-aero"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu lances sur ordinateur la simulation d'une pièce d'aile."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu compares les résultats avec les règles de sécurité : tout doit être écrit et prouvé."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu passes à l'atelier suivre la fabrication d'une pièce."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu fais le point avec l'équipe, parfois en anglais."
+    }
+  ],
+  "a_aimer": [
+    "Les avions et l'espace",
+    "La physique et les maths",
+    "Respecter des règles très strictes",
+    "L'anglais"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Concevoir des pièces d'avion, d'hélicoptère ou de satellite",
+      "Faire des tests et des simulations",
+      "Créer des maquettes numériques",
+      "Superviser la fabrication et l'entretien",
+      "Chercher de nouveaux matériaux"
+    ],
+    "annee": null,
+    "sources": [
+      "uir-aero"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Esprit d'analyse et de synthèse",
+      "Organisation et méthode",
+      "Travail d'équipe",
+      "Précision"
+    ],
+    "annee": null,
+    "sources": [
+      "uir-aero"
+    ]
+  },
+  "debouches": {
+    "valeur": "Constructeurs d'avions, fabricants de moteurs et d'équipements, ou services de l'État.",
+    "annee": null,
+    "sources": [
+      "uir-aero"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Ce métier ne consiste pas à piloter : on travaille au bureau d'études, à l'atelier ou en maintenance.",
+    "annee": null,
+    "sources": [
+      "uir-aero",
+      "ensam-meca"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur, bac + 5 : un cycle préparatoire, puis trois ans de cycle d'ingénieur. L'ENSAM Casablanca propose une option avionique et systèmes aéronautiques.",
+    "annee": null,
+    "sources": [
+      "uir-aero",
+      "ensam-meca"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-aeronautique.webp",
+    "alt": "Un avion et son équipe d'entretien dans un hangar",
+    "auteur": "Pexels",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/aircraft-maintenance-crew-near-airplane-in-hangar-37616798/"
+  },
+  "sources": [
+    {
+      "id": "uir-aero",
+      "titre": "Université internationale de Rabat : ingénieur aéronautique",
+      "url": "https://tawjihi.uir.ac.ma/fr/metiers/ingenieur/ingenieur-aeronautique",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ensam-meca",
+      "titre": "ENSAM Casablanca : génie mécatronique pour l'automobile et l'aéronautique",
+      "url": "https://ensam-casa.ma/filieres/details?id=21",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

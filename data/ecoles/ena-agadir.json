@@ -2,6 +2,7 @@
   "id": "ena-agadir",
   "nom": "École nationale d'architecture d'Agadir",
   "sigle": "ENA Agadir",
+  "en_gros": "C'est l'école publique d'architecture du Sud. En six ans, on apprend à dessiner des bâtiments adaptés au climat et aux paysages de la région. On y entre après le bac, par un concours.",
   "type": "ena",
   "secteur": "public",
   "ville": "agadir",

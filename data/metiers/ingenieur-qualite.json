@@ -1,0 +1,107 @@
+{
+  "id": "ingenieur-qualite",
+  "nom": "Ingénieur qualité",
+  "en_gros": "C'est la personne qui vérifie que ce qui sort de l'usine est bien fait, à chaque fois. Quand il y a un défaut, elle cherche pourquoi et change la façon de travailler. Exemple : comprendre pourquoi une pièce sur cent casse.",
+  "domaines": [
+    "ingenierie"
+  ],
+  "moins_connu": true,
+  "resume": "Faire en sorte qu'un produit soit toujours bien fabriqué.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "uir-qualite"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu regardes les chiffres de la veille : combien de pièces ont été refusées, et pourquoi."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu vas voir l'équipe concernée et tu écoutes ce qu'elle a remarqué."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu visites un fournisseur pour contrôler sa façon de travailler."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu écris une consigne plus claire pour éviter la même erreur."
+    }
+  ],
+  "a_aimer": [
+    "Repérer les détails",
+    "Chercher la cause d'un problème",
+    "Expliquer sans accuser",
+    "Les chiffres et l'organisation"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Mettre en place les règles de qualité et les suivre",
+      "Former et sensibiliser les équipes",
+      "Organiser des contrôles, y compris chez les fournisseurs",
+      "Analyser les défauts et proposer des solutions"
+    ],
+    "annee": null,
+    "sources": [
+      "uir-qualite"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Rigueur et organisation",
+      "Sens du contact et de l'écoute",
+      "Curiosité",
+      "Travail d'équipe"
+    ],
+    "annee": null,
+    "sources": [
+      "uir-qualite"
+    ]
+  },
+  "debouches": {
+    "valeur": "Industrie, automobile et aéronautique, entre autres.",
+    "annee": null,
+    "sources": [
+      "uir-qualite"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On passe beaucoup de temps avec les gens : il faut parler avec tous les services, les sous-traitants et les fournisseurs.",
+    "annee": null,
+    "sources": [
+      "uir-qualite"
+    ]
+  },
+  "etudes": {
+    "valeur": "École d'ingénieurs, bac + 5.",
+    "annee": null,
+    "sources": [
+      "uir-qualite"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-qualite.webp",
+    "alt": "Une personne casquée inspecte une machine de près",
+    "auteur": "Pexels",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/factory-worker-in-a-safety-helmet-19895881/"
+  },
+  "sources": [
+    {
+      "id": "uir-qualite",
+      "titre": "Université internationale de Rabat : ingénieur qualité",
+      "url": "https://tawjihi.uir.ac.ma/fr/metiers/ingenieur/ingenieur-qualite",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

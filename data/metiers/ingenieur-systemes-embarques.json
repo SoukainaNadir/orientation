@@ -1,0 +1,140 @@
+{
+  "id": "ingenieur-systemes-embarques",
+  "nom": "Ingénieur en systèmes embarqués",
+  "en_gros": "Dans une montre connectée, une voiture ou une machine à laver, il y a un petit ordinateur caché. Cette personne crée cet ordinateur et le programme qui le fait marcher.",
+  "domaines": [
+    "informatique",
+    "ingenierie"
+  ],
+  "moins_connu": true,
+  "resume": "Créer les petits ordinateurs cachés dans les objets et les machines.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "inpt-guide"
+    ],
+    "note": "Trois ans de cycle d'ingénieur, après deux ans d'études au moins."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu branches une petite carte électronique et tu lui envoies ton programme."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Le capteur donne une température bizarre. Le code ou le fil ? Tu testes les deux."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu cherches comment faire durer la batterie plus longtemps."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu notes les tests réussis pour l'équipe."
+    }
+  ],
+  "a_aimer": [
+    "Bricoler et comprendre l'intérieur des objets",
+    "L'électronique et le code",
+    "La patience",
+    "Les petits détails"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Concevoir des circuits électroniques",
+      "Programmer de petits ordinateurs",
+      "Relier des objets à Internet",
+      "Tester et valider le matériel"
+    ],
+    "annee": null,
+    "sources": [
+      "inpt-sesnum",
+      "inpt-sesnum-comp"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Créativité",
+      "Résolution de problèmes",
+      "Esprit critique",
+      "Communication"
+    ],
+    "annee": null,
+    "sources": [
+      "inpt-sesnum-comp"
+    ]
+  },
+  "debouches": {
+    "valeur": "Automobile, aéronautique, téléphones et montres connectées, télécommunications, appareils médicaux et jeunes entreprises.",
+    "annee": null,
+    "sources": [
+      "inpt-sesnum"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "C'est un métier entre l'informatique et l'électronique : on y arrive par l'une ou par l'autre.",
+    "annee": null,
+    "sources": [
+      "inpt-sesnum-comp",
+      "fsts-elec"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur, par exemple à l'INPT, ou après le tronc commun génie électrique et systèmes embarqués d'une FST.",
+    "annee": null,
+    "sources": [
+      "inpt-guide",
+      "fsts-guide"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-systemes-embarques.webp",
+    "alt": "Une petite carte électronique posée à côté d'un tournevis",
+    "auteur": "Pexels",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/microcontroller-and-tools-on-dark-surface-35652456/"
+  },
+  "sources": [
+    {
+      "id": "inpt-guide",
+      "titre": "INPT : guide de l'école 2023 (PDF)",
+      "url": "https://www.inpt.ac.ma/sites/default/files/DocSite/com/guide_INPT_2023.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "inpt-sesnum",
+      "titre": "INPT : débouchés de la filière systèmes embarqués",
+      "url": "https://www.inpt.ac.ma/fr/fili%C3%A8re-ing%C3%A9nieur-des-syst%C3%A8mes-services-num%C3%A9riques-d%C3%A9bouch%C3%A9s",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "inpt-sesnum-comp",
+      "titre": "INPT : compétences de la filière systèmes embarqués",
+      "url": "http://www.inpt.ac.ma/fr/ing%C3%A9nieur-des-syst%C3%A8mes-services-num%C3%A9riques-comp%C3%A9tences",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-elec",
+      "titre": "FST Settat : cycle d'ingénieur systèmes électriques et systèmes embarqués",
+      "url": "https://www.fsts.ac.ma/filieres/cycle-ingenieur-ingenierie-systemes-electriques-systemes-embarques",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-guide",
+      "titre": "FST Settat : guide des formations 2026 (PDF)",
+      "url": "https://www.fsts.ac.ma/storage/documents/2026_guide_des_formations.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

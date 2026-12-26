@@ -2,6 +2,7 @@
   "id": "est-casablanca",
   "nom": "École supérieure de technologie de Casablanca",
   "sigle": "EST Casablanca",
+  "en_gros": "C'est une école publique où l'on apprend un métier technique en deux ans, avec des stages. Le diplôme s'appelle le DUT. Après, on peut travailler ou continuer ses études.",
   "type": "est",
   "secteur": "public",
   "ville": "casablanca",
@@ -71,7 +72,8 @@
         ]
       },
       "metiers": [
-        "developpeur"
+        "developpeur",
+        "administrateur-systemes-reseaux"
       ],
       "debouches": "Développement de logiciels, administration de systèmes, de réseaux ou de bases de données, ou poursuite d'études."
     },
