@@ -9,7 +9,7 @@
   "domaines": [
     "commerce-gestion"
   ],
-  "presentation": "Un centre public de classes préparatoires, à Nador, avec deux filières. En 2025-2026 : 72 élèves en première année.",
+  "presentation": "Un centre public de classes préparatoires, à Nador, avec deux filières. Au total, 72 places en première année en 2026-2027.",
   "pour_qui": "Pour toi si l'économie et la gestion t'attirent et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : ECS.",
   "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
   "coordonnees": {
@@ -29,41 +29,41 @@
       "specialites": [
         "cpge-economie"
       ],
-      "places": null,
+      "places": 36,
       "annee": "2026-2027",
       "acces": "après le bac",
       "sources": [
-        "cpge-acces",
-        "cpge-rapport"
-      ]
+        "cpge-annexes-2026"
+      ],
+      "note": "Recrute dans : Oriental. La filière ne s'ouvre pas dans ce centre si 20 personnes ou moins s'y inscrivent."
     },
     {
       "nom": "Économique et commerciale, voie technologique (ECT)",
       "specialites": [
         "cpge-economie"
       ],
-      "places": null,
+      "places": 36,
       "annee": "2026-2027",
       "acces": "après le bac",
       "sources": [
-        "cpge-acces",
-        "cpge-rapport"
-      ]
+        "cpge-annexes-2026"
+      ],
+      "note": "Recrute dans : Oriental. La filière ne s'ouvre pas dans ce centre si 20 personnes ou moins s'y inscrivent."
     }
   ],
   "image": null,
   "sources": [
     {
-      "id": "cpge-acces",
-      "titre": "Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027",
-      "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+      "id": "cpge-annexes-2026",
+      "titre": "Annexes de la note 055x26 : places par centre, parts par bac et calendrier 2026 (PDF en arabe)",
+      "url": "https://www.cpge.ac.ma/documents/Selection/2026/CPGE_NoteSelection_Annexes.pdf",
       "officielle": true,
       "consulte_le": "2026-12-26"
     },
     {
-      "id": "cpge-rapport",
-      "titre": "Portail des CPGE : rapport de rentrée 2025-2026 (PDF)",
-      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "id": "cpge-acces",
+      "titre": "Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027",
+      "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
       "officielle": true,
       "consulte_le": "2026-12-26"
     },

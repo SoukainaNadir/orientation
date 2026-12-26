@@ -11,7 +11,7 @@
     "informatique",
     "commerce-gestion"
   ],
-  "presentation": "Un centre public de classes préparatoires, à Guelmim, avec trois filières. En 2025-2026 : 130 élèves en première année.",
+  "presentation": "Un centre public de classes préparatoires, à Guelmim, avec trois filières. Au total, 131 places en première année en 2026-2027.",
   "pour_qui": "Pour toi si tu vises une école d'ingénieurs ou une école de commerce et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : PCSI, MPSI, ECS.",
   "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
   "coordonnees": {
@@ -31,54 +31,54 @@
       "specialites": [
         "cpge-mpsi"
       ],
-      "places": null,
+      "places": 35,
       "annee": "2026-2027",
       "acces": "après le bac",
       "sources": [
-        "cpge-acces",
-        "cpge-rapport"
-      ]
+        "cpge-annexes-2026"
+      ],
+      "note": "Recrute dans : Guelmim-Oued Noun."
     },
     {
       "nom": "Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI)",
       "specialites": [
         "cpge-pcsi"
       ],
-      "places": null,
+      "places": 60,
       "annee": "2026-2027",
       "acces": "après le bac",
       "sources": [
-        "cpge-acces",
-        "cpge-rapport"
-      ]
+        "cpge-annexes-2026"
+      ],
+      "note": "Recrute dans : Guelmim-Oued Noun et Laâyoune-Sakia El Hamra."
     },
     {
       "nom": "Économique et commerciale, voie scientifique (ECS)",
       "specialites": [
         "cpge-economie"
       ],
-      "places": null,
+      "places": 36,
       "annee": "2026-2027",
       "acces": "après le bac",
       "sources": [
-        "cpge-acces",
-        "cpge-rapport"
-      ]
+        "cpge-annexes-2026"
+      ],
+      "note": "Recrute dans : Guelmim-Oued Noun, Laâyoune-Sakia El Hamra et Dakhla-Oued Ed-Dahab. La filière ne s'ouvre pas dans ce centre si 20 personnes ou moins s'y inscrivent."
     }
   ],
   "image": null,
   "sources": [
     {
-      "id": "cpge-acces",
-      "titre": "Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027",
-      "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+      "id": "cpge-annexes-2026",
+      "titre": "Annexes de la note 055x26 : places par centre, parts par bac et calendrier 2026 (PDF en arabe)",
+      "url": "https://www.cpge.ac.ma/documents/Selection/2026/CPGE_NoteSelection_Annexes.pdf",
       "officielle": true,
       "consulte_le": "2026-12-26"
     },
     {
-      "id": "cpge-rapport",
-      "titre": "Portail des CPGE : rapport de rentrée 2025-2026 (PDF)",
-      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "id": "cpge-acces",
+      "titre": "Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027",
+      "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
       "officielle": true,
       "consulte_le": "2026-12-26"
     },

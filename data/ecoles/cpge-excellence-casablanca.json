@@ -30,9 +30,9 @@
       "annee": "2026-2027",
       "acces": "après le bac",
       "sources": [
-        "cpge-accueil"
+        "lem6-2026"
       ],
-      "note": "Le portail annonce des places en MP pour 2026-2027."
+      "note": "Première et deuxième années."
     },
     {
       "nom": "Économique et commerciale, voie technologique (ECT)",
@@ -43,18 +43,19 @@
       "annee": "2026-2027",
       "acces": "après le bac",
       "sources": [
-        "cpge-accueil"
+        "lem6-2026"
       ],
-      "note": "Le portail annonce des places en deuxième année. L'ouverture de la première année reste à vérifier."
+      "note": "Le lycée annonce des places en deuxième année. L'ouverture de la première année reste à vérifier."
     }
   ],
   "frais": {
-    "valeur": "Une classe avec bourse (cours, logement, repas) et une classe payante.",
-    "annee": "2023-2024",
+    "valeur": "Des bourses d'excellence couvrent les cours, le logement et les repas. Des places existent aussi sans bourse.",
+    "annee": "2026-2027",
     "sources": [
+      "lem6-2026",
       "lematin-2023"
     ],
-    "note": "Information de 2023, à confirmer. Montant à vérifier."
+    "note": "Annonce de 2026 pour l'entrée en deuxième année. Pour la première année, l'information date de 2023. Montant à vérifier."
   },
   "image": null,
   "sources": [
@@ -69,6 +70,13 @@
       "id": "cpge-rapport",
       "titre": "Portail des CPGE : rapport de rentrée 2025-2026 (PDF)",
       "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lem6-2026",
+      "titre": "Lycée d'excellence Mohammed VI de Casablanca : places en deuxième année 2026-2027 (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/Offres-places-lem6-casa-26-27.pdf",
       "officielle": true,
       "consulte_le": "2026-12-26"
     },
