@@ -48,8 +48,7 @@
     "seuil": {
       "valeur": null,
       "annee": null,
-      "sources": [],
-      "note": "Le répertoire de l'AMCI cite une mention au bac et un dossier artistique, pour les candidats étrangers."
+      "sources": []
     }
   },
   "formations": [
@@ -72,7 +71,8 @@
         "designer-graphique",
         "artiste-plasticien",
         "dessinateur-animation",
-        "photographe"
+        "photographe",
+        "architecte-interieur"
       ],
       "debouches": "Publicité, cinéma, télévision, photographie, illustration, web design, animation, architecture d'intérieur, enseignement."
     }

@@ -1,7 +1,7 @@
 {
   "id": "concours-medecine",
   "nom": "Concours commun médecine, pharmacie et médecine dentaire",
-  "en_gros": "C'est l'examen à passer pour entrer en médecine, en pharmacie ou en médecine dentaire. On regarde d'abord tes notes du bac. Si tu es dans la liste, tu passes un écrit, en juillet.",
+  "en_gros": "C'est l'examen à passer pour entrer en médecine, en pharmacie ou en médecine dentaire. On regarde d'abord tes notes du bac : il faut au moins 12/20 en 2026. Si tu es dans la liste, tu passes un écrit de 2 heures, en juillet.",
   "ecoles": [
     "fmp-rabat",
     "fmp-marrakech",
@@ -10,17 +10,27 @@
   ],
   "lien_officiel": "https://www.cursussup.gov.ma/",
   "epreuves": {
-    "valeur": null,
-    "annee": null,
-    "sources": []
-  },
-  "modalites": {
-    "valeur": "Candidature en ligne, présélection, puis une épreuve écrite. Il y a une liste principale et une liste d'attente.",
+    "valeur": [
+      "Sciences naturelles (SVT)",
+      "Physique",
+      "Chimie",
+      "Mathématiques"
+    ],
     "annee": "2026-2027",
     "sources": [
-      "uit-concours"
+      "lematin-places",
+      "tawjihnet"
     ],
-    "note": "Les matières, les seuils et les bacs acceptés sont à vérifier."
+    "note": "Un écrit de 2 heures. Chaque matière compte autant. Moins de 3/20 dans une matière élimine."
+  },
+  "modalites": {
+    "valeur": "Candidature en ligne sur CursusSup, présélection, puis une épreuve écrite. Il y a une liste principale et une liste d'attente.",
+    "annee": "2026-2027",
+    "sources": [
+      "uit-concours",
+      "lematin-places"
+    ],
+    "note": "Bacs acceptés en 2026 : sciences physiques, SVT, sciences mathématiques, obtenus en 2025 ou 2026. Présélection à partir de 12/20. 7 340 places : 5 790 en médecine, 1 090 en pharmacie, 460 en médecine dentaire. Source secondaire : Le Matin. À vérifier chaque année."
   },
   "sessions": [
     {
@@ -120,6 +130,27 @@
       "titre": "FMPMD Kénitra : calendrier du concours 2026-2027",
       "url": "https://fmpd.uit.ac.ma/",
       "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lematin-places",
+      "titre": "Le Matin : concours de médecine 2026, plus de 7 000 places",
+      "url": "https://lematin.ma/enseignement/concours-medecine-2026-plus-de-7000-places-ouvertes-au-maroc/351395",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lematin-seuil",
+      "titre": "Le Matin : seuil d'admission au concours de médecine 2026-2027",
+      "url": "https://lematin.ma/enseignement/concours-de-medecine-voici-le-seuil-dadmission-pour-lannee-2026-2027/352025",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "tawjihnet",
+      "titre": "Tawjihnet : présélection et seuil, médecine 2026-2027",
+      "url": "https://www.tawjihnet.net/preselection-seuil-medecine-fmp-fmd-2026-2027/amp/",
+      "officielle": false,
       "consulte_le": "2026-12-26"
     }
   ],

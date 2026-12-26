@@ -8,7 +8,8 @@
   "ville": "marrakech",
   "domaines": [
     "droit",
-    "statistique-economie"
+    "statistique-economie",
+    "transport-logistique"
   ],
   "presentation": "Une faculté publique de l'Université Cadi Ayyad. Le droit s'y étudie en français ou en arabe, à raison de quatre modules par semestre.",
   "pour_qui": "Pour toi si tu veux étudier le droit à Marrakech et que tu aimes comprendre et expliquer des règles.",
@@ -74,6 +75,28 @@
         "diplomate"
       ],
       "debouches": "Justice, finances et entreprises, ou poursuite en master de droit privé ou public."
+    },
+    {
+      "nom": "Licence en logistique",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "uca-logistique"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "uca-logistique",
+          "fsjes-lmd"
+        ]
+      },
+      "metiers": [
+        "responsable-logistique"
+      ],
+      "debouches": "Transport, entrepôts, achats et organisation des livraisons, dans les entreprises. L'accès se fait sur dossier."
     }
   ],
   "frais": {
@@ -88,6 +111,20 @@
       "url": "http://www4.fsjes.uca.ma/?page_id=1229",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "uca-logistique",
+      "titre": "Université Cadi Ayyad, Marrakech : logistique et supply chain management",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/logistique-et-supply-chain-management",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
     },
     {
       "id": "osm",

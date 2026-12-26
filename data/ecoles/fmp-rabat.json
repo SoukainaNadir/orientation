@@ -1,7 +1,7 @@
 {
   "id": "fmp-rabat",
   "nom": "Faculté de médecine et de pharmacie de Rabat",
-  "en_gros": "C'est une faculté publique pour devenir médecin ou pharmacien. On apprend d'abord comment marche le corps, puis on va à l'hôpital, de plus en plus souvent. Les études sont longues : 7 ans pour la médecine, 6 ans pour la pharmacie.",
+  "en_gros": "C'est une faculté publique pour devenir médecin ou pharmacien. On apprend d'abord comment marche le corps, puis on va à l'hôpital, de plus en plus souvent. Les études durent 6 ans, en médecine comme en pharmacie.",
   "sigle": "FMP Rabat",
   "type": "fmp",
   "secteur": "public",
@@ -24,10 +24,12 @@
   },
   "acces": {
     "mode": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "Un concours est annoncé par la faculté, mais la page officielle n'a pas pu être lue."
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "lematin-places"
+      ],
+      "note": "Concours commun à toutes les facultés publiques de médecine."
     },
     "bac_sciences_physiques": {
       "valeur": "oui",
@@ -45,9 +47,12 @@
       ]
     },
     "seuil": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
+      "valeur": "12/20 au concours de 2026, pour être présélectionné. Calcul : 75 % examen national, 25 % examen régional.",
+      "annee": "2026-2027",
+      "sources": [
+        "lematin-seuil"
+      ],
+      "note": "C'est un minimum : l'atteindre ne garantit pas une place. Il peut changer chaque année."
     }
   },
   "formations": [
@@ -61,11 +66,13 @@
         ]
       },
       "duree_annees": {
-        "valeur": 7,
-        "annee": null,
+        "valeur": 6,
+        "annee": "2026-2027",
         "sources": [
-          "formation"
-        ]
+          "lematin-reforme",
+          "lematin-places"
+        ],
+        "note": "Six ans depuis la réforme de 2022. Le document de la faculté indique encore 7 ans, la durée d'avant."
       },
       "metiers": [
         "medecin-generaliste"
@@ -134,6 +141,27 @@
       "url": "https://www.sante.gov.ma/Reglementation/MedPharma/Documents/loi%20n%C2%B0%2017-04%20(fr).pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "lematin-places",
+      "titre": "Le Matin : concours de médecine 2026, plus de 7 000 places",
+      "url": "https://lematin.ma/enseignement/concours-medecine-2026-plus-de-7000-places-ouvertes-au-maroc/351395",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lematin-seuil",
+      "titre": "Le Matin : seuil d'admission au concours de médecine 2026-2027",
+      "url": "https://lematin.ma/enseignement/concours-de-medecine-voici-le-seuil-dadmission-pour-lannee-2026-2027/352025",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lematin-reforme",
+      "titre": "Le Matin : la formation en médecine passe à 6 ans (2023)",
+      "url": "https://lematin.ma/express/2023/medecine-voici-details-nouveau-cursus-formation-6-ans/387969.html",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     },
     {
       "id": "osm",

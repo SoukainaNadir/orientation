@@ -31,18 +31,21 @@
       ]
     },
     "bac_sciences_physiques": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "Le concours est ouvert aux bacheliers, mais la page ne précise pas les séries acceptées."
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "insap-concours",
+        "etudiant-insap"
+      ],
+      "note": "Déduit de « baccalauréat ou équivalent », sans série précisée."
     },
     "conditions": {
-      "valeur": "Baccalauréat, 25 ans au plus à la date du concours. Préinscription en ligne obligatoire.",
-      "annee": "2025-2026",
+      "valeur": "Baccalauréat ou équivalent, 25 ans au plus. Préinscription en ligne obligatoire.",
+      "annee": "2026-2027",
       "sources": [
-        "insap-concours"
-      ],
-      "note": "Le répertoire de l'AMCI, pour les candidats étrangers, cite 21 ans."
+        "insap-concours",
+        "etudiant-insap"
+      ]
     },
     "seuil": {
       "valeur": null,
@@ -52,7 +55,7 @@
   },
   "formations": [
     {
-      "nom": "Cycle fondamental : archéologie, anthropologie et muséologie, conservation et restauration, patrimoine immatériel",
+      "nom": "Cycle fondamental : anthropologie et muséologie, archéologie et gestion des sites, patrimoine culturel subaquatique",
       "diplome": {
         "valeur": "Diplôme du cycle fondamental de l'INSAP",
         "annee": "2025-2026",
@@ -66,7 +69,8 @@
         "sources": [
           "insap-concours",
           "amci"
-        ]
+        ],
+        "note": "Filières ouvertes en 2026, selon une source secondaire. Le « patrimoine subaquatique », ce sont les vestiges sous l'eau."
       },
       "metiers": [
         "archeologue",
@@ -83,6 +87,13 @@
     "sources": []
   },
   "sources": [
+    {
+      "id": "etudiant-insap",
+      "titre": "Etudiant.ma : concours INSAP Rabat 2026-2027",
+      "url": "https://www.etudiant.ma/concours/concours-insap-rabat-2026-2027-ouverture-des-candidatures-au-cycle-fondamental",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
     {
       "id": "osm",
       "titre": "OpenStreetMap : position de l'école",

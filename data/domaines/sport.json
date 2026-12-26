@@ -1,6 +1,7 @@
 {
   "id": "sport",
   "nom": "Sport",
+  "en_gros": "Le sport, ce n'est pas seulement la compétition. On peut entraîner une équipe, enseigner, organiser des événements ou aider des personnes à bouger. Il faut aimer l'effort et le contact avec les gens.",
   "icone": "dumbbell",
   "couleur": "#b5611a",
   "resume": "Entraîner, enseigner, organiser ou soigner autour du sport.",

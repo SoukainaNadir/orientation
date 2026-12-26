@@ -1,7 +1,7 @@
 {
   "id": "enfi-sale",
   "nom": "École nationale forestière d'ingénieurs",
-  "en_gros": "C'est l'école publique qui forme aux métiers de la forêt. On y apprend à protéger les arbres, les sols et les animaux sauvages. On n'y entre pas directement après le bac : il faut d'abord passer par l'IAV Hassan II ou l'ENA de Meknès.",
+  "en_gros": "C'est l'école publique qui forme aux métiers de la forêt. On n'y entre pas juste après le bac. Il faut d'abord réussir deux années de préparation à l'IAV Hassan II (APESA) ou à l'ENA de Meknès, puis une sélection. En tout : environ 6 ans après le bac.",
   "sigle": "ENFI",
   "type": "institut-specialise",
   "secteur": "public",
@@ -25,23 +25,31 @@
   },
   "acces": {
     "mode": {
-      "valeur": null,
+      "valeur": "concours",
       "annee": null,
-      "sources": []
+      "sources": [
+        "etudiant-enfi"
+      ],
+      "note": "Une sélection après les deux années de préparation, pas après le bac."
     },
     "bac_sciences_physiques": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
-    },
-    "conditions": {
-      "valeur": "Le premier cycle de deux ans se fait à l'IAV Hassan II et à l'ENA de Meknès, avant l'entrée à l'ENFI.",
+      "valeur": "sous conditions",
       "annee": null,
       "sources": [
         "enfi-formation",
         "iav-prepa"
       ],
-      "note": "Il faut donc d'abord réussir l'accès à l'une de ces écoles. À confirmer auprès de l'ENFI."
+      "note": "Pas d'entrée directe après le bac. Avec un bac sciences physiques, on peut d'abord tenter l'APESA à l'IAV Hassan II."
+    },
+    "conditions": {
+      "valeur": "Accès après bac+2 : avoir réussi les deux années de préparation en agronomie, à l'IAV Hassan II (APESA) ou à l'ENA de Meknès, puis la sélection de l'ENFI.",
+      "annee": null,
+      "sources": [
+        "enfi-formation",
+        "iav-prepa",
+        "etudiant-enfi"
+      ],
+      "note": "Le chemin après le bac : 1. le concours de l'IAV ou de l'ENA de Meknès ; 2. deux ans de préparation ; 3. la sélection de l'ENFI ; 4. quatre ans d'école."
     },
     "seuil": {
       "valeur": null,
@@ -66,7 +74,7 @@
           "enfi-formation",
           "enfi-histoire"
         ],
-        "note": "Trois cycles de deux ans, premier cycle compris. À confirmer : les autres écoles d'agronomie annoncent 5 ans."
+        "note": "2 ans de préparation dans une autre école, puis 4 ans à l'ENFI, avec une formation militaire."
       },
       "metiers": [
         "ingenieur-forestier",
@@ -115,6 +123,13 @@
       "url": "https://iav.ac.ma/fr/cycle-preparatoire",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "etudiant-enfi",
+      "titre": "Etudiant.ma : ingénieur des Eaux et Forêts à l'ENFI",
+      "url": "https://www.etudiant.ma/formations/ingenieur-detat-des-eaux-et-forets-specialise-officier-de-reserve-des-far-pour-les-marocains-enfi-0979",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     },
     {
       "id": "osm",

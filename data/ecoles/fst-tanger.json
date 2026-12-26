@@ -9,7 +9,8 @@
   "domaines": [
     "ingenierie",
     "informatique",
-    "sciences-recherche"
+    "sciences-recherche",
+    "eau-energie-environnement"
   ],
   "presentation": "Une faculté publique de l'Université Abdelmalek Essaâdi, créée en 1995. Elle propose huit parcours de départ, quinze licences et sept filières d'ingénieur, dont l'eau, l'aquaculture et la géoinformation.",
   "pour_qui": "Pour toi si tu veux beaucoup de choix, ou si une filière rare t'attire : cartes numériques, eau, élevage de poissons.",
@@ -136,7 +137,9 @@
         "developpeur",
         "chef-de-projet-informatique",
         "ingenieur-industriel",
-        "ingenieur-genie-electrique"
+        "ingenieur-genie-electrique",
+        "ingenieur-traitement-de-l-eau",
+        "ingenieur-agroalimentaire"
       ],
       "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : concours en maths, physique, informatique ou biologie selon la filière, puis oral. Places en 2026 : électrique et management 24, industriel 35, logiciels et systèmes intelligents 30, géoinformation 35, agroalimentaire 24, eau 30, aquaculture 35. Au total, 220 places en première année en 2026-2027."
     }

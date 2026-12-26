@@ -1,0 +1,133 @@
+{
+  "id": "concours-inas",
+  "nom": "Concours d'accès à la licence de l'INAS",
+  "en_gros": "C'est l'examen pour entrer à l'institut du travail social de Tanger, avec n'importe quel bac. On s'inscrit en juillet. Après un premier tri, il y a un écrit puis un oral, début septembre.",
+  "ecoles": [
+    "inas-tanger"
+  ],
+  "lien_officiel": "https://social.gov.ma/annonces-et-concours/",
+  "epreuves": {
+    "valeur": [
+      "Écrit",
+      "Oral"
+    ],
+    "annee": "2026-2027",
+    "sources": [
+      "tawjihnet-inas"
+    ],
+    "note": "Les matières de l'écrit ne sont pas indiquées."
+  },
+  "modalites": {
+    "valeur": "Préinscription en ligne, présélection, écrit, puis oral pour celles et ceux qui réussissent l'écrit.",
+    "annee": "2026-2027",
+    "sources": [
+      "tawjihnet-inas"
+    ],
+    "note": "Bac de toute série, 24 ans au plus à la date de l'écrit."
+  },
+  "sessions": [
+    {
+      "annee": "2026",
+      "etapes": [
+        {
+          "type": "inscription",
+          "debut": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          },
+          "fin": {
+            "valeur": "2026-07-27",
+            "annee": "2026-2027",
+            "sources": [
+              "tawjihnet-inas"
+            ]
+          }
+        },
+        {
+          "type": "présélection",
+          "debut": {
+            "valeur": "2026-07-31",
+            "annee": "2026-2027",
+            "sources": [
+              "annonces"
+            ]
+          },
+          "fin": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          }
+        },
+        {
+          "type": "écrit",
+          "debut": {
+            "valeur": "2026-09-01",
+            "annee": "2026-2027",
+            "sources": [
+              "tawjihnet-inas"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-09-01",
+            "annee": "2026-2027",
+            "sources": [
+              "tawjihnet-inas"
+            ]
+          }
+        },
+        {
+          "type": "oral",
+          "debut": {
+            "valeur": "2026-09-08",
+            "annee": "2026-2027",
+            "sources": [
+              "tawjihnet-inas"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-09-08",
+            "annee": "2026-2027",
+            "sources": [
+              "tawjihnet-inas"
+            ]
+          }
+        },
+        {
+          "type": "résultats",
+          "debut": {
+            "valeur": "2026-09-09",
+            "annee": "2026-2027",
+            "sources": [
+              "annonces"
+            ]
+          },
+          "fin": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "annonces",
+      "titre": "Ministère du Développement social : annonces et concours (INAS)",
+      "url": "https://social.gov.ma/annonces-et-concours/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "tawjihnet-inas",
+      "titre": "Tawjihnet : concours INAS Tanger, licence 2026-2027",
+      "url": "https://www.tawjihnet.net/concours-inas-tanger-licence-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

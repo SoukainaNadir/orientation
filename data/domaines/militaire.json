@@ -1,6 +1,7 @@
 {
   "id": "militaire",
   "nom": "Militaire",
+  "en_gros": "Servir et protéger le pays, sur terre, en mer ou dans les airs. L'armée a aussi besoin de médecins, d'ingénieurs et de techniciens. La vie est en groupe, avec des règles strictes et du sport.",
   "icone": "shield",
   "couleur": "#5f6b3a",
   "resume": "Servir son pays dans l'armée, la marine, l'aviation ou un corps technique.",

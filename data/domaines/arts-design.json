@@ -1,6 +1,7 @@
 {
   "id": "arts-design",
   "nom": "Arts et design",
+  "en_gros": "Créer avec ses mains, son œil ou son corps : dessiner une affiche, inventer un objet, décorer un lieu, jouer au théâtre. Il faut aimer imaginer, mais aussi recommencer et montrer son travail.",
   "icone": "palette",
   "couleur": "#b13a6b",
   "resume": "Créer des images, des objets, des espaces ou des spectacles.",

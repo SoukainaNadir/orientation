@@ -97,14 +97,14 @@
       "id": "uir-web",
       "titre": "Université internationale de Rabat : ingénieur développement web et mobile",
       "url": "https://tawjihi.uir.ac.ma/fr/metiers/ingenieur/ingenieur-developpement-web-mobile",
-      "officielle": true,
+      "officielle": false,
       "consulte_le": "2026-12-24"
     },
     {
       "id": "uir-info",
       "titre": "Université internationale de Rabat : ingénieur informatique",
       "url": "https://tawjihi.uir.ac.ma/fr/metiers/ingenieur/ingenieur-informatique",
-      "officielle": true,
+      "officielle": false,
       "consulte_le": "2026-12-24"
     },
     {

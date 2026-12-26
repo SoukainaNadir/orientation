@@ -4,6 +4,7 @@ import { Link, NavLink, useNavigate } from 'react-router';
 import { annees as enAnnees, enDate, enArabe, t, virgule } from '../langue/langue.ts';
 import { domaines, types, villes } from '../modele/catalogue.ts';
 import type { Domaine, Ecole, Info, Localise, Metier, Source } from '../modele/schemas.ts';
+import { natureDe } from '../modele/sources.ts';
 import { useSuivi } from '../suivi/suivi.ts';
 import { IconeDomaine } from './icones.tsx';
 import { Mots } from './Mots.tsx';
@@ -102,6 +103,17 @@ export const AVerifier = () => (
   </>
 );
 
+export const SourceSecondaire = () => (
+  <p className="mt-1.5 text-sm font-medium text-safran-fonce">{t('Source secondaire, à vérifier')}</p>
+);
+
+const natures = {
+  officielle: 'Source officielle marocaine',
+  secondaire: 'Source secondaire',
+  'université privée': 'Source secondaire (université privée)',
+  position: 'Source non officielle, pour la position seulement',
+} as const;
+
 export const DatesIndicatives = ({ annee }: { annee: string }) => (
   <p className="my-2 inline-block rounded-md bg-safran-clair px-2 py-0.5 text-sm font-medium text-safran-fonce">
     {t('Dates {annee}, à titre indicatif', { annee })}
@@ -119,6 +131,7 @@ export function Donnee<T>({ nom, info, afficher }: { nom: string; info: Info<T>;
           <span className="font-medium">{afficher ? afficher(info.valeur) : <Mots>{String(info.valeur)}</Mots>}</span>
         )}
         {info.valeur !== null && info.annee && <span className="text-sm text-doux">{t(' (pour {annee})', { annee: info.annee })}</span>}
+        {info.secondaire && <SourceSecondaire />}
         {info.note && <p className="mt-1 text-sm text-doux"><Mots>{info.note}</Mots></p>}
       </dd>
     </div>
@@ -131,6 +144,7 @@ export function Texte<T>({ info, afficher }: { info: Info<T>; afficher?: (v: T) 
     <>
       {info.valeur === null ? <AVerifier /> : afficher ? afficher(info.valeur) : <p><Mots>{String(info.valeur)}</Mots></p>}
       {info.valeur !== null && info.annee && <p className="mt-2 text-sm text-doux">{t('Information pour {annee}.', { annee: info.annee })}</p>}
+      {info.secondaire && <SourceSecondaire />}
       {info.note && <p className="mt-2 text-sm text-doux"><Mots>{info.note}</Mots></p>}
     </>
   );
@@ -154,7 +168,7 @@ export function Sources({ fiche }: { fiche: { sources: Source[]; statut_verifica
               <ExternalLink aria-label={t('(nouvel onglet)')} className="mt-1 size-4 shrink-0" />
             </a>
             <p className="mt-0.5 text-sm text-doux">
-              {s.officielle ? t('Source officielle marocaine') : t('Source non officielle, pour la position seulement')}
+              {t(natures[natureDe(s.url) ?? 'officielle'])}
               {virgule}
               {s.consulte_le ? t('consultée le {date}', { date: enDate(s.consulte_le) }) : t('page pas encore consultée')}
             </p>

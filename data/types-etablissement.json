@@ -112,5 +112,11 @@
     "nom": "FLSH",
     "nom_complet": "Faculté des lettres et des sciences humaines",
     "couleur": "#6a4c93"
+  },
+  {
+    "id": "faculte-sciences",
+    "nom": "FS",
+    "nom_complet": "Faculté des sciences",
+    "couleur": "#1f6fa3"
   }
 ]

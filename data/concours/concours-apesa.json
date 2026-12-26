@@ -9,18 +9,38 @@
   "epreuves": {
     "valeur": null,
     "annee": null,
-    "sources": []
+    "sources": [],
+    "note": "Un test écrit. Les matières ne sont pas indiquées dans les sources lues."
   },
   "modalites": {
-    "valeur": null,
-    "annee": null,
-    "sources": [],
-    "note": "L'avis officiel de l'IAV n'a pas encore pu être lu."
+    "valeur": "Préinscription en ligne, présélection sur les notes du bac (national et régional), puis un test écrit.",
+    "annee": "2026-2027",
+    "sources": [
+      "9rayti-apesa",
+      "tawjihnet-apesa"
+    ],
+    "note": "Environ 480 places en 2026. Frais de dossier : 150 DH, non remboursés. Source secondaire : l'avis officiel n'est plus accessible."
   },
   "sessions": [
     {
       "annee": "2026",
       "etapes": [
+        {
+          "type": "inscription",
+          "debut": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          },
+          "fin": {
+            "valeur": "2026-07-13",
+            "annee": "2026-2027",
+            "sources": [
+              "9rayti-apesa",
+              "tawjihnet-apesa"
+            ]
+          }
+        },
         {
           "type": "écrit",
           "debut": {
@@ -55,6 +75,20 @@
       "url": "https://www.iav.ac.ma/fr/concours-dacces-lapesa-2026-2027",
       "officielle": true,
       "consulte_le": null
+    },
+    {
+      "id": "9rayti-apesa",
+      "titre": "9rayti : concours APESA 2026-2027",
+      "url": "https://www.9rayti.com/actualite/concours-apesa-iav-hassan-ii-2026-2027-candidatures-ouvertes-pour-les-bacheliers",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "tawjihnet-apesa",
+      "titre": "Tawjihnet : inscription APESA 2026-2027",
+      "url": "https://www.tawjihnet.net/inscription-apesa-iav-rabat-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
   "image": null,

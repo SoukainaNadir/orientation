@@ -27,15 +27,20 @@
       "note": "Présélection, puis épreuves écrite et orale."
     },
     "bac_sciences_physiques": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet-inas"
+      ],
+      "note": "Toutes les séries de bac sont acceptées."
     },
     "conditions": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "L'avis de concours existe, mais son texte n'a pas pu être lu. Les bacs acceptés et l'âge limite sont à vérifier."
+      "valeur": "Baccalauréat, toutes séries. 24 ans au plus à la date de l'écrit. Présélection, puis écrit et oral.",
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet-inas"
+      ],
+      "note": "L'avis officiel de 2025 est un scan que nous n'avons pas pu lire."
     },
     "seuil": {
       "valeur": null,
@@ -54,10 +59,12 @@
         ]
       },
       "duree_annees": {
-        "valeur": null,
+        "valeur": 3,
         "annee": null,
-        "sources": [],
-        "note": "La durée n'est pas indiquée sur les pages lues."
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Durée normale d'une licence au Maroc."
       },
       "metiers": [
         "assistant-social",
@@ -92,6 +99,20 @@
       "url": "https://social.gov.ma/wp-content/uploads/2025/06/Avis-Concours-dacces-Cycle-Licence-version-Fr.pdf",
       "officielle": true,
       "consulte_le": null
+    },
+    {
+      "id": "tawjihnet-inas",
+      "titre": "Tawjihnet : concours INAS Tanger, licence 2026-2027",
+      "url": "https://www.tawjihnet.net/concours-inas-tanger-licence-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
     }
   ],
   "image": null,

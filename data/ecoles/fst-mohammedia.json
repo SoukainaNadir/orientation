@@ -9,7 +9,8 @@
   "domaines": [
     "ingenierie",
     "informatique",
-    "sciences-recherche"
+    "sciences-recherche",
+    "eau-energie-environnement"
   ],
   "presentation": "Une faculté publique de l'Université Hassan II. Six parcours en première année, 14 spécialités de licence citées par son guide et cinq filières d'ingénieur.",
   "pour_qui": "Pour toi si tu aimes les sciences et l'informatique, et que tu veux garder deux possibilités : la licence ou le diplôme d'ingénieur.",
@@ -131,7 +132,9 @@
         "developpeur",
         "ingenieur-business-intelligence",
         "ingenieur-genie-electrique",
-        "ingenieur-genie-chimique"
+        "ingenieur-genie-chimique",
+        "ingenieur-environnement",
+        "ingenieur-efficacite-energetique"
       ],
       "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : concours national commun, ou concours de la faculté. Filières : génie électrique et contrôle industriel, logiciels et systèmes informatiques, data science et informatique, procédés et environnement, génie énergétique. Au total, 200 places en première année en 2026-2027."
     }

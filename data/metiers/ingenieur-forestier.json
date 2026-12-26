@@ -17,7 +17,7 @@
     "sources": [
       "enfi-formation"
     ],
-    "note": "Durée à confirmer."
+    "note": "2 ans de préparation, puis 4 ans à l'ENFI."
   },
   "journee_type": [
     {
@@ -78,12 +78,12 @@
     ]
   },
   "etudes": {
-    "valeur": "École nationale forestière d'ingénieurs à Salé : 6 ans, dont un premier cycle à l'IAV Hassan II et à l'ENA de Meknès.",
+    "valeur": "Deux années de préparation à l'IAV Hassan II (APESA) ou à l'ENA de Meknès, une sélection, puis quatre ans à l'École nationale forestière d'ingénieurs, à Salé.",
     "annee": null,
     "sources": [
       "enfi-formation"
     ],
-    "note": "Durée à confirmer."
+    "note": "On n'entre pas à l'ENFI juste après le bac."
   },
   "image": {
     "fichier": "metier-ingenieur-forestier.webp",

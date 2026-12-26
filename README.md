@@ -46,7 +46,14 @@ Les seuils, frais, dates, durées et conditions s'écrivent ainsi :
 - `sources` : les `id` des sources de la fiche qui donnent cette valeur.
 - `note` : facultatif, une précision affichée sous la valeur.
 
-Toutes les sources sont des sites officiels marocains (`.ac.ma`, `.gov.ma`, `.ma`) : une autre adresse est refusée. Seule exception : OpenStreetMap, avec `"officielle": false`, pour la position des écoles. Une valeur est refusée si aucune de ses sources n'a été consultée. Sans équivalent marocain, laisser `null`. Une source a `"consulte_le": null` tant que sa page n'a pas été ouverte.
+Les sources sont des sites officiels marocains (`.ac.ma`, `.gov.ma`, `.ma`), avec `"officielle": true`. Les exceptions portent `"officielle": false` et sont listées dans `src/modele/sources.ts` ; toute autre adresse est refusée :
+
+- **Sources secondaires** (9rayti, Tawjihnet, Etudiant.ma, Moutamadris, Dreamjob, Orientation-Chabab, Le Matin, Médias24) et **universités privées** (UIR, UPF, UPM) : en complément seulement. L'application affiche « Source secondaire », et la fiche reste « à vérifier » tant qu'une valeur ne repose que sur elles.
+- **OpenStreetMap** : pour la position des écoles seulement.
+
+Le répertoire de l'AMCI vise les candidats étrangers : il est refusé pour l'accès, les épreuves et le déroulement des concours. Toujours distinguer l'accès après le bac et l'accès après bac+2 (CPGE, année préparatoire…).
+
+Une valeur est refusée si aucune de ses sources n'a été consultée. Sans équivalent marocain, laisser `null`. Une source a `"consulte_le": null` tant que sa page n'a pas été ouverte.
 
 ### Où écrire les liens entre fiches
 
@@ -70,7 +77,7 @@ Pour une élève ou un élève de terminale qui ne connaît pas les études sup�
 | `journee_type` | métiers | « Une journée type » : au moins 3 moments, `{ "moment": "Le matin", "texte": "..." }` |
 | `a_aimer` | métiers | « Ce qu'il faut aimer » : au moins 2 éléments |
 
-`journee_type` et `a_aimer` sont des exemples rédigés, sans source : l'application affiche toujours « Exemple, à titre indicatif ». Toutes les autres informations viennent de sources marocaines officielles.
+`journee_type` et `a_aimer` sont des exemples rédigés, sans source : l'application affiche toujours « Exemple, à titre indicatif ». Toutes les autres informations viennent de sources marocaines.
 
 ### Le glossaire et la page « Comment ça marche après le bac »
 

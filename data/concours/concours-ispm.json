@@ -12,22 +12,28 @@
       "Physique-chimie",
       "Français"
     ],
-    "annee": "2025-2026",
+    "annee": "2026-2027",
     "sources": [
-      "ispm-avis"
-    ]
+      "ispm-avis",
+      "tawjihnet-ispm",
+      "dreamjob-ispm"
+    ],
+    "note": "Les mêmes que dans l'avis officiel de 2025. Pour 2026, confirmées par des sources secondaires."
   },
   "modalites": {
     "valeur": "Préinscription en ligne et dépôt du dossier, présélection sur la moyenne du bac, puis épreuve écrite.",
-    "annee": "2025-2026",
+    "annee": "2026-2027",
     "sources": [
       "ispm-avis",
-      "ispm-acces"
-    ]
+      "ispm-acces",
+      "tawjihnet-ispm",
+      "dreamjob-ispm"
+    ],
+    "note": "Présélection à partir de 12/20 en 2026 (75 % examen national, 25 % examen régional), selon des sources secondaires."
   },
   "sessions": [
     {
-      "annee": "2025",
+      "annee": "2026",
       "etapes": [
         {
           "type": "inscription",
@@ -37,20 +43,22 @@
             "sources": []
           },
           "fin": {
-            "valeur": "2025-08-15",
-            "annee": "2025-2026",
+            "valeur": "2026-08-17",
+            "annee": "2026-2027",
             "sources": [
-              "ispm-avis"
+              "tawjihnet-ispm",
+              "dreamjob-ispm"
             ]
           }
         },
         {
           "type": "présélection",
           "debut": {
-            "valeur": "2025-09-06",
-            "annee": "2025-2026",
+            "valeur": "2026-09-01",
+            "annee": "2026-2027",
             "sources": [
-              "ispm-avis"
+              "tawjihnet-ispm",
+              "dreamjob-ispm"
             ]
           },
           "fin": {
@@ -62,17 +70,19 @@
         {
           "type": "écrit",
           "debut": {
-            "valeur": "2025-09-13",
-            "annee": "2025-2026",
+            "valeur": "2026-09-06",
+            "annee": "2026-2027",
             "sources": [
-              "ispm-avis"
+              "tawjihnet-ispm",
+              "dreamjob-ispm"
             ]
           },
           "fin": {
-            "valeur": "2025-09-13",
-            "annee": "2025-2026",
+            "valeur": "2026-09-06",
+            "annee": "2026-2027",
             "sources": [
-              "ispm-avis"
+              "tawjihnet-ispm",
+              "dreamjob-ispm"
             ]
           }
         }
@@ -92,6 +102,20 @@
       "titre": "ISPM Agadir : modalités d'admission",
       "url": "https://www.ispm.ac.ma/acces-a-lispm/",
       "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "tawjihnet-ispm",
+      "titre": "Tawjihnet : concours ISPM Agadir 2026-2027",
+      "url": "https://www.tawjihnet.net/concours-ispm-agadir-licence-s1-2026-2027/amp/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "dreamjob-ispm",
+      "titre": "Dreamjob : concours ISPM Agadir 2026-2027",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ispm-agadir-2026-2027/",
+      "officielle": false,
       "consulte_le": "2026-12-26"
     }
   ],

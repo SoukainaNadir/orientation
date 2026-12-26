@@ -102,7 +102,7 @@
       "debouches": "Officier mécanicien, compagnies maritimes, ports, chantiers, bureaux d'études."
     },
     {
-      "nom": "Ingénieur en architecture navale",
+      "nom": "Ingénieur en architecture navale (en cours de mise en place, à vérifier)",
       "diplome": {
         "valeur": "Cycle ingénieur",
         "annee": null,
@@ -124,7 +124,7 @@
       "debouches": "Bureaux d'études, chantiers navals, énergies en mer."
     },
     {
-      "nom": "Licence en hydrographie",
+      "nom": "Licence en hydrographie (en cours de mise en place, à vérifier)",
       "diplome": {
         "valeur": "Licence, niveau bac+3",
         "annee": null,

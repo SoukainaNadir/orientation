@@ -1,0 +1,231 @@
+{
+  "id": "fs-tetouan",
+  "nom": "Faculté des sciences de Tétouan",
+  "en_gros": "C'est une faculté publique pour étudier les sciences après le bac : maths, physique, chimie, biologie, géologie ou informatique. Une licence dure trois ans. Ensuite, on peut continuer en master ou tenter une école d'ingénieurs.",
+  "sigle": "FS Tétouan",
+  "type": "faculte-sciences",
+  "secteur": "public",
+  "ville": "tetouan",
+  "domaines": [
+    "sciences-recherche",
+    "eau-energie-environnement",
+    "informatique"
+  ],
+  "presentation": "Une faculté publique ouverte en 1983, de l'Université Abdelmalek Essaâdi. Pour 2023-2024, elle annonçait douze nouvelles licences, dont biotechnologie et santé, eau et environnement, et développement logiciel.",
+  "pour_qui": "Pour toi si tu aimes comprendre comment le monde marche et que tu sais travailler en autonomie : dans une faculté, on organise soi-même une grande partie de son travail.",
+  "lien_officiel": "https://www.fst.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 35.56143,
+      "lon": -5.36241
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "inscription directe",
+      "annee": "2023-2024",
+      "sources": [
+        "brochure"
+      ],
+      "note": "La faculté se dit « à accès ouvert ». Une étude du dossier est prévue pour les licences de maths et d'informatique."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2023-2024",
+      "sources": [
+        "brochure"
+      ],
+      "note": "Sur étude du dossier pour les licences de maths et d'informatique."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat sciences physiques, SVT ou sciences mathématiques pour la plupart des licences.",
+      "annee": "2023-2024",
+      "sources": [
+        "brochure"
+      ],
+      "note": "Brochure de 2023-2024 : à confirmer pour cette année."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licences de biologie et biotechnologie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "brochure"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "brochure",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "biologiste",
+        "biotechnologiste"
+      ],
+      "debouches": "Laboratoires, hôpitaux, sécurité des aliments, enseignement, ou poursuite en master."
+    },
+    {
+      "nom": "Licences de chimie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "brochure"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "brochure",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "chimiste"
+      ],
+      "debouches": "Contrôle de la qualité, industrie chimique, médicaments, agroalimentaire, ou poursuite en master."
+    },
+    {
+      "nom": "Licences de géologie, eau et environnement",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "brochure"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "brochure",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "geologue",
+        "ingenieur-environnement"
+      ],
+      "debouches": "Bureaux d'études, aménagement, environnement. Pour devenir ingénieur, il faut continuer après la licence."
+    },
+    {
+      "nom": "Licences de physique",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "brochure"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "brochure",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "physicien"
+      ],
+      "debouches": "Industrie, énergie, enseignement, recherche, ou poursuite en master."
+    },
+    {
+      "nom": "Licences de mathématiques",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "brochure"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "brochure",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "mathematicien"
+      ],
+      "debouches": "Master et doctorat, écoles d'ingénieurs, ou vie active."
+    },
+    {
+      "nom": "Licence en informatique et développement logiciel",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "brochure"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "brochure",
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Développement de logiciels, gestion de projets, sécurité informatique, ou poursuite en master."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "brochure",
+      "titre": "Faculté des sciences de Tétouan : offre de formation 2023-2024 (PDF)",
+      "url": "https://www.fst.ac.ma/site/sites/default/files/Brochure%20Facult%C3%A9%20des%20Sciences%20de%20T%C3%A9touan%20%202023-2024-act.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/600908280",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

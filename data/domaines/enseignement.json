@@ -1,6 +1,7 @@
 {
   "id": "enseignement",
   "nom": "Enseignement",
+  "en_gros": "Aider les autres à apprendre : des petits de maternelle, des collégiens, des lycéens ou des étudiants. Il faut aimer expliquer, écouter et avoir de la patience. On travaille aussi beaucoup avant et après la classe.",
   "icone": "book-open",
   "couleur": "#2b7a62",
   "resume": "Transmettre des connaissances et accompagner des élèves.",

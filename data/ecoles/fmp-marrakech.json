@@ -49,9 +49,12 @@
       ]
     },
     "seuil": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
+      "valeur": "12/20 au concours de 2026, pour être présélectionné. Calcul : 75 % examen national, 25 % examen régional.",
+      "annee": "2026-2027",
+      "sources": [
+        "lematin-seuil"
+      ],
+      "note": "C'est un minimum : l'atteindre ne garantit pas une place. Il peut changer chaque année."
     }
   },
   "formations": [
@@ -71,7 +74,7 @@
         "sources": [
           "fmpm-guide"
         ],
-        "note": "6 ans d'études, puis la soutenance de la thèse. Le répertoire de l'AMCI indique 7 ans."
+        "note": "6 ans d'études, puis la soutenance de la thèse."
       },
       "metiers": [
         "medecin-generaliste"
@@ -170,11 +173,18 @@
       "consulte_le": "2026-12-24"
     },
     {
-      "id": "amci",
-      "titre": "AMCI : répertoire des établissements 2025-2026",
-      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
+      "id": "lematin-places",
+      "titre": "Le Matin : concours de médecine 2026, plus de 7 000 places",
+      "url": "https://lematin.ma/enseignement/concours-medecine-2026-plus-de-7000-places-ouvertes-au-maroc/351395",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lematin-seuil",
+      "titre": "Le Matin : seuil d'admission au concours de médecine 2026-2027",
+      "url": "https://lematin.ma/enseignement/concours-de-medecine-voici-le-seuil-dadmission-pour-lannee-2026-2027/352025",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     },
     {
       "id": "osm",

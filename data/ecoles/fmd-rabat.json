@@ -32,24 +32,28 @@
     },
     "bac_sciences_physiques": {
       "valeur": "oui",
-      "annee": "2019-2020",
+      "annee": "2026-2027",
       "sources": [
-        "fmd-guide"
-      ],
-      "note": "Déduit de « Sciences expérimentales », qui regroupe la filière Sciences Physiques."
+        "fmd-guide",
+        "lematin-places"
+      ]
     },
     "conditions": {
-      "valeur": "Baccalauréat Sciences expérimentales, Sciences mathématiques A ou B, ou Sciences agronomiques. Préinscription en ligne, présélection sur les notes du bac, puis épreuves écrites.",
-      "annee": "2019-2020",
+      "valeur": "Baccalauréat sciences physiques, SVT ou sciences mathématiques. Candidature en ligne, présélection sur les notes du bac, puis écrit.",
+      "annee": "2026-2027",
       "sources": [
-        "fmd-guide"
+        "fmd-guide",
+        "lematin-places"
       ],
-      "note": "Guide ancien : les règles du concours 2026-2027 sont à vérifier."
+      "note": "Le guide de la faculté (2019-2020) accepte aussi le bac sciences agronomiques : à vérifier pour cette année."
     },
     "seuil": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
+      "valeur": "12/20 au concours de 2026, pour être présélectionné. Calcul : 75 % examen national, 25 % examen régional.",
+      "annee": "2026-2027",
+      "sources": [
+        "lematin-seuil"
+      ],
+      "note": "C'est un minimum : l'atteindre ne garantit pas une place. Il peut changer chaque année."
     }
   },
   "formations": [
@@ -122,6 +126,20 @@
       "url": "https://fmd.um5.ac.ma/?q=news%2Fconcours-dacc%C3%A8s-aux-facult%C3%A9s-de-m%C3%A9decine-de-pharmacie-et-de-m%C3%A9decine-dentaire-au-titre-de",
       "officielle": true,
       "consulte_le": null
+    },
+    {
+      "id": "lematin-places",
+      "titre": "Le Matin : concours de médecine 2026, plus de 7 000 places",
+      "url": "https://lematin.ma/enseignement/concours-medecine-2026-plus-de-7000-places-ouvertes-au-maroc/351395",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lematin-seuil",
+      "titre": "Le Matin : seuil d'admission au concours de médecine 2026-2027",
+      "url": "https://lematin.ma/enseignement/concours-de-medecine-voici-le-seuil-dadmission-pour-lannee-2026-2027/352025",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     },
     {
       "id": "osm",
