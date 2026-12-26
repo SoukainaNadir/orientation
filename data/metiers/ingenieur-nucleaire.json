@@ -1,0 +1,84 @@
+{
+  "id": "ingenieur-nucleaire",
+  "nom": "Ingénieur en sciences nucléaires",
+  "en_gros": "Il ou elle utilise l'énergie des atomes pour des choses utiles : produits pour soigner et voir les maladies, étude de l'eau, contrôle dans l'industrie. La sécurité passe avant tout.",
+  "domaines": [
+    "sciences-recherche"
+  ],
+  "moins_connu": true,
+  "resume": "Utiliser les techniques nucléaires en sécurité.",
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu contrôles les mesures de radioactivité avant d'entrer dans le laboratoire."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu prépares une expérience autour du réacteur de recherche."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu analyses de l'eau pour savoir d'où elle vient."
+    }
+  ],
+  "a_aimer": [
+    "La physique et la chimie",
+    "Les règles de sécurité",
+    "Les grands équipements",
+    "Travailler avec d'autres métiers"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Faire de la recherche dans le domaine nucléaire",
+      "Appliquer ces techniques à la santé, à l'eau, à l'agriculture ou à l'industrie",
+      "Gérer les déchets radioactifs",
+      "Veiller à la sûreté"
+    ],
+    "annee": null,
+    "sources": [
+      "cnesten"
+    ],
+    "note": "D'après les missions du CNESTEN."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "CNESTEN, le centre national de recherche nucléaire, qui a un réacteur de recherche à la Maâmora.",
+    "annee": null,
+    "sources": [
+      "cnesten"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Les études demandées sont à vérifier auprès du CNESTEN. Il emploie des docteurs, des ingénieurs et des techniciens."
+  },
+  "image": {
+    "fichier": "metier-ingenieur-nucleaire.webp",
+    "alt": "Une personne de dos surveille des écrans dans une salle de contrôle",
+    "auteur": "Sergey Sergeev",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/engineer-at-control-room-monitoring-screens-32845700/"
+  },
+  "sources": [
+    {
+      "id": "cnesten",
+      "titre": "CNESTEN : brochure de présentation (PDF)",
+      "url": "https://www.cnesten.org.ma/storage/2023/06/Brochure-CNESTEN-Fr.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,113 @@
+{
+  "id": "chimiste",
+  "nom": "Chimiste",
+  "en_gros": "Il ou elle étudie de quoi les choses sont faites et comment elles se transforment. Exemple : vérifier qu'un médicament contient la bonne dose, ou qu'une eau est propre.",
+  "domaines": [
+    "sciences-recherche"
+  ],
+  "moins_connu": false,
+  "resume": "Analyser et transformer la matière.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 8
+    },
+    "annee": null,
+    "sources": [
+      "fs-tetouan",
+      "lmd"
+    ],
+    "note": "3 ans pour une licence, 5 pour un master, au moins 8 pour un doctorat."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu reçois un échantillon de médicament et tu prépares l'analyse."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "La machine sépare les produits. Tu lis le graphique."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Un résultat surprend : tu refais la mesure avant de conclure."
+    }
+  ],
+  "a_aimer": [
+    "La chimie et les travaux pratiques",
+    "La précision",
+    "Respecter les règles de sécurité",
+    "Résoudre des problèmes"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Analyser des matériaux, des médicaments ou des aliments",
+      "Vérifier qu'une méthode d'analyse est fiable",
+      "Contrôler la qualité des produits",
+      "Surveiller l'environnement"
+    ],
+    "annee": null,
+    "sources": [
+      "uca-chimie"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Industrie chimique, pharmacie, agroalimentaire, laboratoires de contrôle qualité, recherche.",
+    "annee": null,
+    "sources": [
+      "uca-chimie",
+      "fs-tetouan"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "etudes": {
+    "valeur": "Licence de chimie dans une faculté des sciences, puis master. Pour faire de la recherche, un doctorat.",
+    "annee": null,
+    "sources": [
+      "uca-chimie",
+      "fs-tetouan",
+      "lmd"
+    ]
+  },
+  "image": {
+    "fichier": "metier-chimiste.webp",
+    "alt": "Une personne verse un liquide vert dans un flacon",
+    "auteur": "cottonbro studio",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/man-mixing-chemicals-in-a-flask-6208943/"
+  },
+  "sources": [
+    {
+      "id": "fs-tetouan",
+      "titre": "Faculté des sciences de Tétouan : offre de formation 2023-2024 (PDF)",
+      "url": "https://www.fst.ac.ma/site/sites/default/files/Brochure%20Facult%C3%A9%20des%20Sciences%20de%20T%C3%A9touan%20%202023-2024-act.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "uca-chimie",
+      "titre": "Faculté des sciences Semlalia, Marrakech : licence analyse chimique et qualité",
+      "url": "https://www.uca.ma/fssm/fr/departement/chimie/licenceprofessionnelle-analyse-chimique-et-qualite",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

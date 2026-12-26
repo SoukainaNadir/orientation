@@ -1,0 +1,99 @@
+{
+  "id": "biologiste",
+  "nom": "Biologiste",
+  "en_gros": "Il ou elle étudie le vivant : cellules, microbes, plantes, animaux. Exemple : comprendre pourquoi une bactérie résiste à un médicament. On travaille souvent au laboratoire, parfois dans la nature.",
+  "domaines": [
+    "sciences-recherche"
+  ],
+  "moins_connu": false,
+  "resume": "Étudier le vivant, de la cellule à la nature.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 8
+    },
+    "annee": null,
+    "sources": [
+      "fs-tetouan",
+      "lmd"
+    ],
+    "note": "3 ans pour une licence, 5 pour un master, au moins 8 pour un doctorat."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu prépares des boîtes où poussent des bactéries et tu notes ce qui a changé."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Au microscope, tu compares deux échantillons."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu traces tes résultats sur l'ordinateur et tu en parles avec l'équipe."
+    }
+  ],
+  "a_aimer": [
+    "Les SVT et la chimie",
+    "Observer et se poser des questions",
+    "Recommencer quand l'expérience rate",
+    "Le laboratoire"
+  ],
+  "quotidien": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Santé et sécurité des aliments, enseignement, recherche, ou suite des études en école d'ingénieurs.",
+    "annee": null,
+    "sources": [
+      "fs-tetouan"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "En licence, on étudie la microbiologie, la génétique et l'écologie, mais aussi des statistiques.",
+    "annee": null,
+    "sources": [
+      "fs-tetouan"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence de biologie dans une faculté des sciences, puis master. Pour faire de la recherche, un doctorat.",
+    "annee": null,
+    "sources": [
+      "fs-tetouan",
+      "lmd"
+    ]
+  },
+  "image": {
+    "fichier": "metier-biologiste.webp",
+    "alt": "Un scientifique regarde dans un microscope, à côté de boîtes de culture",
+    "auteur": "Edward Jenner",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/man-using-a-microscope-inside-the-laboratory-4033020/"
+  },
+  "sources": [
+    {
+      "id": "fs-tetouan",
+      "titre": "Faculté des sciences de Tétouan : offre de formation 2023-2024 (PDF)",
+      "url": "https://www.fst.ac.ma/site/sites/default/files/Brochure%20Facult%C3%A9%20des%20Sciences%20de%20T%C3%A9touan%20%202023-2024-act.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

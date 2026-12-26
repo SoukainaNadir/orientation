@@ -1,11 +1,47 @@
 {
   "id": "officier-de-marine",
   "nom": "Officier de marine",
+  "en_gros": "C'est un ou une chef sur un navire de la Marine Royale. L'officier surveille la mer, calcule la route et dirige une équipe. Il peut vivre à bord pendant plusieurs jours ou plus.",
   "domaines": [
     "militaire"
   ],
   "moins_connu": true,
   "resume": "Naviguer, surveiller les côtes et diriger une équipe à bord.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 4,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "map-ern"
+    ],
+    "note": "4 ans pour le cycle licence, 5 ans pour le cycle ingénieur. Source : MAP."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Sur la passerelle, tu prends ton tour de garde et tu regardes le radar."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu calcules la route du navire avec ton équipe."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Exercice de secours : une personne est tombée à la mer."
+    },
+    {
+      "moment": "La nuit",
+      "texte": "Un autre tour de garde, sous les étoiles."
+    }
+  ],
+  "a_aimer": [
+    "La mer et les voyages",
+    "La physique et la technique",
+    "Vivre en groupe dans un petit espace",
+    "Être loin de chez soi un moment"
+  ],
   "quotidien": {
     "valeur": [
       "Surveiller la navigation au radar et calculer la route",

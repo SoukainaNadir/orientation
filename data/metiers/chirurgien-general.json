@@ -1,0 +1,147 @@
+{
+  "id": "chirurgien-general",
+  "nom": "Chirurgien général",
+  "en_gros": "C'est le médecin qui opère. Le chirurgien général s'occupe surtout du ventre : appendicite, hernie, estomac, foie. Il voit aussi le patient avant et après l'opération, pour l'informer et le surveiller.",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": false,
+  "resume": "Opérer, surtout les organes du ventre.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 11,
+      "max": 12
+    },
+    "annee": null,
+    "sources": [
+      "fmpm-guide",
+      "formation"
+    ],
+    "note": "Total calculé : 6 ou 7 ans de médecine selon la faculté, puis 5 ans de spécialité."
+  },
+  "journee_type": [
+    {
+      "moment": "Tôt le matin",
+      "texte": "Tu passes voir les personnes opérées la veille."
+    },
+    {
+      "moment": "Le matin",
+      "texte": "Au bloc : avec ton équipe, tu opères pendant plusieurs heures."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu reçois des patients et tu leur expliques l'opération prévue."
+    },
+    {
+      "moment": "Parfois la nuit",
+      "texte": "Une appendicite aux urgences : il faut opérer sans attendre."
+    }
+  ],
+  "a_aimer": [
+    "Le travail précis avec les mains",
+    "Rester concentré longtemps, debout",
+    "Travailler en équipe",
+    "Voir un résultat concret"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Opérer l'estomac, l'intestin, le foie ou la vésicule",
+      "Choisir la technique : petites incisions avec caméra ou opération classique",
+      "Travailler avec plusieurs spécialistes",
+      "S'occuper aussi des urgences"
+    ],
+    "annee": null,
+    "sources": [
+      "hck-chirurgie",
+      "fmpc-programme"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Hôpital public, clinique ou cabinet privé.",
+    "annee": null,
+    "sources": [
+      "loi-medecine"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On choisit sa spécialité après le doctorat de médecine, pas après le bac. Le nouveau décret prévoit ensuite au moins 3 ans de travail dans le public.",
+    "annee": "2026",
+    "sources": [
+      "decret-2026"
+    ],
+    "note": "Pour les premières promotions, la durée prévue est plus longue : de 4 à 6 ans."
+  },
+  "etudes": {
+    "valeur": "Doctorat en médecine, puis une spécialité de 5 ans. On y entre par le concours de résidanat, ou après deux ans d'internat à l'hôpital.",
+    "annee": "2024",
+    "sources": [
+      "fmpm-guide"
+    ],
+    "note": "Un nouveau décret est sorti en 2026 : la durée est à confirmer auprès de la faculté."
+  },
+  "image": {
+    "fichier": "metier-chirurgien-general.webp",
+    "alt": "Deux personnes en tenue de chirurgie règlent la lampe du bloc opératoire",
+    "auteur": "cottonbro studio",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/surgeons-working-on-a-patient-in-an-operating-room-7583384/"
+  },
+  "sources": [
+    {
+      "id": "fmpm-guide",
+      "titre": "FMP Marrakech : guide de l'étudiant 2024 (PDF)",
+      "url": "https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "formation",
+      "titre": "FMP Rabat : formation au diplôme de docteur en médecine (PDF)",
+      "url": "https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "hck-chirurgie",
+      "titre": "Hôpital universitaire Cheikh Khalifa, Casablanca : pôle chirurgie",
+      "url": "https://www.hck.ma/fr/pole/pole-chirurgie/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fmpc-programme",
+      "titre": "FMP Casablanca : programme de l'internat et du résidanat (PDF)",
+      "url": "https://www.fmpc.ac.ma/wp-content/uploads/2025/03/programme-internat-residanat-2021.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-medecine",
+      "titre": "Loi 131-13 sur l'exercice de la médecine (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/22/la%20loi%20relative%20%C3%A0%20l'exercice%20de%20la%20m%C3%A9decine-1711117195702.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "decret-2026",
+      "titre": "Décret 2-26-342 sur les études de médecine, internat et résidanat (ministère de la Fonction publique, en arabe)",
+      "url": "https://mmsp.gov.ma/sites/default/files/publications/D%C3%A9cret%20n%C2%B0%202.26.342.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fmpc-residanat",
+      "titre": "FMP Casablanca : concours de résidanat 2026, spécialités ouvertes (PDF)",
+      "url": "https://www.fmpc.ac.ma/wp-content/uploads/2026/06/Concours-R%C3%A9sidanat-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

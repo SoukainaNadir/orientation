@@ -1,0 +1,128 @@
+{
+  "id": "oncologue",
+  "nom": "Oncologue",
+  "en_gros": "C'est le médecin des cancers. Il confirme la maladie, choisit le traitement avec d'autres spécialistes et accompagne la personne pendant des mois ou des années.",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": false,
+  "resume": "Soigner les cancers et accompagner les malades.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 10,
+      "max": 11
+    },
+    "annee": null,
+    "sources": [
+      "fmpm-guide",
+      "formation"
+    ],
+    "note": "Total calculé : 6 ou 7 ans de médecine selon la faculté, puis 4 ans de spécialité."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Réunion : avec chirurgiens et radiologues, vous choisissez le meilleur traitement pour chaque patient."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu annonces un diagnostic. Tu prends le temps d'expliquer."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu passes voir les patients venus pour leur chimiothérapie."
+    }
+  ],
+  "a_aimer": [
+    "Le contact humain, même dans les moments durs",
+    "La science qui avance vite",
+    "Travailler avec d'autres spécialistes",
+    "Trouver les mots justes"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Confirmer le diagnostic et l'annoncer au patient",
+      "Choisir la stratégie en réunion avec d'autres spécialistes",
+      "Prescrire chimiothérapie, immunothérapie ou autres traitements",
+      "Suivre le patient, y compris pour soulager la douleur"
+    ],
+    "annee": null,
+    "sources": [
+      "hck-onco"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Hôpital public, clinique ou cabinet privé.",
+    "annee": null,
+    "sources": [
+      "loi-medecine"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La radiothérapie, qui soigne avec des rayons, est une spécialité à part.",
+    "annee": null,
+    "sources": [
+      "fmpc-residanat",
+      "hck-onco"
+    ]
+  },
+  "etudes": {
+    "valeur": "Doctorat en médecine, puis une spécialité de 4 ans. On y entre par le concours de résidanat, ou après deux ans d'internat à l'hôpital.",
+    "annee": "2024",
+    "sources": [
+      "fmpm-guide"
+    ],
+    "note": "Un nouveau décret est sorti en 2026 : la durée est à confirmer auprès de la faculté."
+  },
+  "image": {
+    "fichier": "metier-oncologue.webp",
+    "alt": "Une médecin prend la tension d'une femme qui porte un foulard",
+    "auteur": "Thirdman",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-doctor-taking-the-woman-s-blood-pressure-7659566/"
+  },
+  "sources": [
+    {
+      "id": "fmpm-guide",
+      "titre": "FMP Marrakech : guide de l'étudiant 2024 (PDF)",
+      "url": "https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "formation",
+      "titre": "FMP Rabat : formation au diplôme de docteur en médecine (PDF)",
+      "url": "https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "hck-onco",
+      "titre": "Hôpital universitaire Cheikh Khalifa, Casablanca : cancérologie",
+      "url": "https://www.hck.ma/fr/pole/pole-oncologie-hematologie/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-medecine",
+      "titre": "Loi 131-13 sur l'exercice de la médecine (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/22/la%20loi%20relative%20%C3%A0%20l'exercice%20de%20la%20m%C3%A9decine-1711117195702.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "fmpc-residanat",
+      "titre": "FMP Casablanca : concours de résidanat 2026, spécialités ouvertes (PDF)",
+      "url": "https://www.fmpc.ac.ma/wp-content/uploads/2026/06/Concours-R%C3%A9sidanat-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

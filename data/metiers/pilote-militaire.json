@@ -1,11 +1,36 @@
 {
   "id": "pilote-militaire",
   "nom": "Pilote militaire",
+  "en_gros": "C'est la personne qui pilote les avions des Forces Royales Air. Elle ne fait pas que des missions de combat : elle transporte du matériel, des personnes, et aide même à faire tomber la pluie.",
   "domaines": [
     "militaire"
   ],
   "moins_connu": true,
   "resume": "Piloter un avion des Forces Royales Air pour des missions très variées.",
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Réunion : météo, trajet, rôle de chacun."
+    },
+    {
+      "moment": "Avant le vol",
+      "texte": "Tu fais le tour de l'avion et tu vérifies chaque point d'une longue liste."
+    },
+    {
+      "moment": "En vol",
+      "texte": "Tu suis les instruments et tu parles avec la tour de contrôle."
+    },
+    {
+      "moment": "Au retour",
+      "texte": "Vous reparlez du vol pour progresser."
+    }
+  ],
+  "a_aimer": [
+    "L'aviation",
+    "Les maths et la physique",
+    "Garder son sang-froid",
+    "Une grande discipline, et une bonne forme physique"
+  ],
   "quotidien": {
     "valeur": [
       "Transporter du matériel et des personnes",

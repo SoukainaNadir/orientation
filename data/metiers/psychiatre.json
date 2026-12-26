@@ -1,0 +1,128 @@
+{
+  "id": "psychiatre",
+  "nom": "Psychiatre",
+  "en_gros": "C'est le médecin de la santé mentale. Il aide les personnes qui souffrent de dépression, d'angoisse ou d'autres troubles. Il écoute, pose un diagnostic et peut donner des médicaments.",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": false,
+  "resume": "Soigner la souffrance psychique : dépression, angoisses, troubles mentaux.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 10,
+      "max": 11
+    },
+    "annee": null,
+    "sources": [
+      "fmpm-guide",
+      "formation"
+    ],
+    "note": "Total calculé : 6 ou 7 ans de médecine selon la faculté, puis 4 ans de spécialité."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "À l'hôpital, tu parles avec chaque patient et avec l'équipe."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu rencontres une famille qui ne comprend pas la maladie d'un proche."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "En consultation : tu écoutes, tu poses des questions, tu ajustes un traitement."
+    }
+  ],
+  "a_aimer": [
+    "Écouter sans juger",
+    "Comprendre les émotions et les comportements",
+    "La patience : aller mieux prend du temps",
+    "Garder une bonne distance avec les histoires difficiles"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Soigner la dépression, l'anxiété ou les TOC",
+      "Suivre des patients à l'hôpital, la journée ou en séjour complet",
+      "Proposer des thérapies et des ateliers : musique, cuisine, sport"
+    ],
+    "annee": null,
+    "sources": [
+      "chu-marrakech"
+    ],
+    "note": "D'après l'activité de l'hôpital Ibn Nafis, à Marrakech."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Hôpital public, clinique ou cabinet privé.",
+    "annee": null,
+    "sources": [
+      "loi-medecine"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le psychiatre est médecin : il fait d'abord des études de médecine, et la psychiatrie est une spécialité du résidanat.",
+    "annee": null,
+    "sources": [
+      "fmpc-residanat",
+      "fmpm-guide"
+    ]
+  },
+  "etudes": {
+    "valeur": "Doctorat en médecine, puis une spécialité de 4 ans. On y entre par le concours de résidanat, ou après deux ans d'internat à l'hôpital.",
+    "annee": "2024",
+    "sources": [
+      "fmpm-guide"
+    ],
+    "note": "Un nouveau décret est sorti en 2026 : la durée est à confirmer auprès de la faculté."
+  },
+  "image": {
+    "fichier": "metier-psychiatre.webp",
+    "alt": "Une personne prend des notes pendant qu'une autre parle, allongée",
+    "auteur": "SHVETS production",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/crop-psychotherapist-taking-notes-during-psychotherapy-session-with-patient-7176033/"
+  },
+  "sources": [
+    {
+      "id": "fmpm-guide",
+      "titre": "FMP Marrakech : guide de l'étudiant 2024 (PDF)",
+      "url": "https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "formation",
+      "titre": "FMP Rabat : formation au diplôme de docteur en médecine (PDF)",
+      "url": "https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "chu-marrakech",
+      "titre": "CHU Mohammed VI de Marrakech : rapport d'activité 2022 (PDF)",
+      "url": "https://www.chumarrakech.ma/images/Rapports/Rapport-activite-CHU-Marrakech-2022.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-medecine",
+      "titre": "Loi 131-13 sur l'exercice de la médecine (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/22/la%20loi%20relative%20%C3%A0%20l'exercice%20de%20la%20m%C3%A9decine-1711117195702.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "fmpc-residanat",
+      "titre": "FMP Casablanca : concours de résidanat 2026, spécialités ouvertes (PDF)",
+      "url": "https://www.fmpc.ac.ma/wp-content/uploads/2026/06/Concours-R%C3%A9sidanat-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

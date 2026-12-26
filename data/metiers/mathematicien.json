@@ -1,0 +1,106 @@
+{
+  "id": "mathematicien",
+  "nom": "Mathématicien",
+  "en_gros": "Il ou elle résout des problèmes avec des nombres, des formes et de la logique. Certains cherchent de nouvelles idées, d'autres aident une banque ou une entreprise de transport à mieux décider.",
+  "domaines": [
+    "sciences-recherche"
+  ],
+  "moins_connu": true,
+  "resume": "Résoudre des problèmes avec les maths.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 8
+    },
+    "annee": null,
+    "sources": [
+      "fs-tetouan",
+      "lmd"
+    ],
+    "note": "3 ans pour une licence, 5 pour un master, au moins 8 pour un doctorat."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Un tableau, une craie, un problème : tu cherches une piste."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu testes ton idée avec un programme."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu expliques ta méthode à des collègues qui ne sont pas matheux."
+    }
+  ],
+  "a_aimer": [
+    "Les maths, bien sûr",
+    "La logique et les énigmes",
+    "Le calme et la réflexion",
+    "L'informatique"
+  ],
+  "quotidien": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Banques, assurances, conseil, production, logistique et transport, ou enseignement et recherche après d'autres études.",
+    "annee": null,
+    "sources": [
+      "uca-maths"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On ne fait pas que des maths : la licence comprend aussi de l'informatique et de la physique.",
+    "annee": null,
+    "sources": [
+      "uca-maths"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence de mathématiques dans une faculté des sciences, puis master. Pour faire de la recherche, un doctorat.",
+    "annee": null,
+    "sources": [
+      "uca-maths",
+      "lmd"
+    ]
+  },
+  "image": {
+    "fichier": "metier-mathematicien.webp",
+    "alt": "Une personne de dos devant un grand tableau rempli de formules",
+    "auteur": "Vitaly Gariev",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/back-view-of-teacher-writing-equations-on-large-chalkboard-39190888/"
+  },
+  "sources": [
+    {
+      "id": "fs-tetouan",
+      "titre": "Faculté des sciences de Tétouan : offre de formation 2023-2024 (PDF)",
+      "url": "https://www.fst.ac.ma/site/sites/default/files/Brochure%20Facult%C3%A9%20des%20Sciences%20de%20T%C3%A9touan%20%202023-2024-act.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "uca-maths",
+      "titre": "Université Cadi Ayyad : licence sciences mathématiques et applications",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/sciences-mathematiques-et-applications",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

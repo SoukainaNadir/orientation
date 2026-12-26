@@ -1,0 +1,131 @@
+{
+  "id": "pediatre",
+  "nom": "Pédiatre",
+  "en_gros": "C'est le médecin des enfants, du bébé à l'adolescent. Il soigne les maladies et vérifie que l'enfant grandit bien. Il parle aussi beaucoup avec les parents, qui sont souvent inquiets.",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": false,
+  "resume": "Soigner les enfants, de la naissance à l'adolescence.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 10,
+      "max": 11
+    },
+    "annee": null,
+    "sources": [
+      "fmpm-guide",
+      "formation"
+    ],
+    "note": "Total calculé : 6 ou 7 ans de médecine selon la faculté, puis 4 ans de spécialité."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "À l'hôpital, tu passes voir les enfants malades et tu rassures leurs parents."
+    },
+    {
+      "moment": "À midi",
+      "texte": "Tu fais le point avec l'équipe sur un bébé né trop tôt."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "En consultation : tu pèses, tu mesures, tu contrôles les vaccins."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Un enfant arrive avec une forte fièvre. Tu l'examines tout de suite."
+    }
+  ],
+  "a_aimer": [
+    "Le contact avec les enfants",
+    "Expliquer calmement aux parents",
+    "Observer : un bébé ne peut pas dire où il a mal",
+    "La patience"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Soigner les enfants en consultation ou à l'hôpital",
+      "S'occuper des urgences des nouveau-nés et des enfants",
+      "Suivre les maladies longues et apprendre à la famille à vivre avec",
+      "Accompagner les premiers mois de la vie"
+    ],
+    "annee": null,
+    "sources": [
+      "hck-medical"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Hôpital public, clinique ou cabinet privé.",
+    "annee": null,
+    "sources": [
+      "loi-medecine"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La pédiatrie a elle-même des branches : nouveau-nés, reins, sang ou cancers de l'enfant.",
+    "annee": null,
+    "sources": [
+      "hck-medical"
+    ]
+  },
+  "etudes": {
+    "valeur": "Doctorat en médecine, puis une spécialité de 4 ans. On y entre par le concours de résidanat, ou après deux ans d'internat à l'hôpital.",
+    "annee": "2024",
+    "sources": [
+      "fmpm-guide"
+    ],
+    "note": "Un nouveau décret est sorti en 2026 : la durée est à confirmer auprès de la faculté."
+  },
+  "image": {
+    "fichier": "metier-pediatre.webp",
+    "alt": "Un médecin écoute le cœur d'un enfant avec un stéthoscope",
+    "auteur": "Vitaly Gariev",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/doctor-examining-child-with-stethoscope-39192341/"
+  },
+  "sources": [
+    {
+      "id": "fmpm-guide",
+      "titre": "FMP Marrakech : guide de l'étudiant 2024 (PDF)",
+      "url": "https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "formation",
+      "titre": "FMP Rabat : formation au diplôme de docteur en médecine (PDF)",
+      "url": "https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "hck-medical",
+      "titre": "Hôpital universitaire Cheikh Khalifa, Casablanca : spécialités médicales",
+      "url": "https://www.hck.ma/fr/pole/pole-specialites-medicales/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-medecine",
+      "titre": "Loi 131-13 sur l'exercice de la médecine (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/22/la%20loi%20relative%20%C3%A0%20l'exercice%20de%20la%20m%C3%A9decine-1711117195702.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "fmpc-residanat",
+      "titre": "FMP Casablanca : concours de résidanat 2026, spécialités ouvertes (PDF)",
+      "url": "https://www.fmpc.ac.ma/wp-content/uploads/2026/06/Concours-R%C3%A9sidanat-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

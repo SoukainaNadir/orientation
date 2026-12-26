@@ -1,0 +1,92 @@
+{
+  "id": "erg-marrakech",
+  "nom": "École Royale de Gendarmerie de Marrakech",
+  "en_gros": "C'est l'école où l'on devient gendarme, en 2 ans. On y apprend la vie militaire, mais aussi à accueillir et protéger la population.",
+  "sigle": null,
+  "type": "ecole-militaire",
+  "secteur": "public",
+  "ville": "marrakech",
+  "domaines": [
+    "militaire"
+  ],
+  "presentation": "L'école de la Gendarmerie Royale. La formation a une partie militaire et une partie civile (source : MAP).",
+  "pour_qui": "Pour toi si tu veux protéger les autres, que tu aimes le terrain et que la discipline te convient.",
+  "lien_officiel": null,
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Aucune position fiable trouvée."
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "À vérifier auprès de la Gendarmerie Royale."
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "conditions": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Le niveau d'études, l'âge et les épreuves sont à vérifier."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Formation de gendarme",
+      "diplome": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "map-gendarme-2",
+          "map-gendarme"
+        ],
+        "note": "Source : MAP."
+      },
+      "metiers": [
+        "gendarme"
+      ],
+      "debouches": "Brigades de la Gendarmerie Royale, puis métiers spécialisés comme maître-chien."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "map-gendarme-2",
+      "titre": "Agence MAP : portrait de l'officier Maha Bouguern",
+      "url": "https://www.mapnews.ma/fr/dossier/lofficier-maha-bouguern-un-engagement-quotidien-contre-la-violence-faite-aux-femmes",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "map-gendarme",
+      "titre": "Agence MAP : portrait de la gendarme Fatima Zahra Khallouki",
+      "url": "http://www.mapexpress.ma/actualite/societe-et-regions/gendarme-fatima-zahra-khallouki-feminite-rime-discipline/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

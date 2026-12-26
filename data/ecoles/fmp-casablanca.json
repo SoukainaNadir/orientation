@@ -1,0 +1,183 @@
+{
+  "id": "fmp-casablanca",
+  "nom": "Faculté de médecine et de pharmacie de Casablanca",
+  "en_gros": "C'est une faculté publique pour devenir médecin ou pharmacien. On y entre par un concours, après le bac. Après le doctorat, un autre concours permet de choisir une spécialité : cœur, enfants, chirurgie…",
+  "sigle": "FMP Casablanca",
+  "type": "fmp",
+  "secteur": "public",
+  "ville": "casablanca",
+  "domaines": [
+    "sante"
+  ],
+  "presentation": "Une faculté publique qui forme des médecins et des pharmaciens. En 2026, elle a ouvert 352 postes avec contrat à son concours de résidanat, la porte d'entrée des spécialités.",
+  "pour_qui": "Pour toi si tu aimes la biologie et le contact humain, et que des études longues ne te font pas peur.",
+  "lien_officiel": "https://www.fmpc.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.57432,
+      "lon": -7.62209
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "fmpc-communique"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Le communiqué officiel est un PDF que nous n'avons pas pu lire."
+    },
+    "conditions": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Les bacs acceptés sont à vérifier dans le communiqué de la faculté."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Médecine générale",
+      "diplome": {
+        "valeur": "Doctorat en médecine",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 7,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "medecin-generaliste"
+      ],
+      "debouches": "Exercer la médecine générale, ou préparer une spécialité."
+    },
+    {
+      "nom": "Pharmacie",
+      "diplome": {
+        "valeur": "Doctorat en pharmacie",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "pharmacien"
+      ],
+      "debouches": "Officine, laboratoire ou industrie du médicament."
+    },
+    {
+      "nom": "Spécialités médicales (après le doctorat)",
+      "diplome": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "4 ans selon la faculté de Marrakech, en plus des années de médecine."
+      },
+      "metiers": [
+        "cardiologue",
+        "pediatre",
+        "neurologue",
+        "psychiatre",
+        "dermatologue",
+        "radiologue",
+        "anesthesiste-reanimateur",
+        "urgentiste",
+        "oncologue",
+        "medecin-biologiste"
+      ],
+      "debouches": "Médecin spécialiste, à l'hôpital, en clinique ou en cabinet."
+    },
+    {
+      "nom": "Spécialités chirurgicales (après le doctorat)",
+      "diplome": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "5 ans selon la faculté de Marrakech, en plus des années de médecine."
+      },
+      "metiers": [
+        "chirurgien-general",
+        "chirurgien-orthopediste",
+        "neurochirurgien",
+        "gynecologue-obstetricien",
+        "ophtalmologue",
+        "orl"
+      ],
+      "debouches": "Chirurgien dans la spécialité choisie, à l'hôpital, en clinique ou en cabinet."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "fmpc-communique",
+      "titre": "FMP Casablanca : communiqué du concours d'accès 2026-2027",
+      "url": "https://www.fmpc.ac.ma/communique-concours-dacces-aux-facultes-de-medecine-et-de-pharmacie-et-aux-facultes-de-medecine-dentaire-annee-universitaire-2026-2027/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fmpc-residanat",
+      "titre": "FMP Casablanca : concours de résidanat 2026, spécialités ouvertes (PDF)",
+      "url": "https://www.fmpc.ac.ma/wp-content/uploads/2026/06/Concours-R%C3%A9sidanat-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/214267809",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

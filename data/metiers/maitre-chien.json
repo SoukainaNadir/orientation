@@ -1,0 +1,95 @@
+{
+  "id": "maitre-chien",
+  "nom": "Maître-chien",
+  "en_gros": "C'est un ou une gendarme qui travaille en équipe avec un chien. Le chien a un flair incroyable : il peut trouver des explosifs. Le maître-chien l'entraîne, le soigne et comprend ses réactions.",
+  "domaines": [
+    "militaire"
+  ],
+  "moins_connu": true,
+  "resume": "Former un duo avec un chien pour des missions de sécurité.",
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu nourris et tu brosses ton chien, puis vous courez ensemble."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Entraînement : tu caches un objet, il doit le retrouver."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Mission sur le terrain : vous contrôlez un lieu avant un événement."
+    }
+  ],
+  "a_aimer": [
+    "Les animaux",
+    "La patience et la répétition",
+    "L'effort physique",
+    "Travailler dehors"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Veiller sur le chien et le dresser",
+      "L'entraîner à utiliser son flair",
+      "Préparer des exercices, par exemple de recherche d'explosifs",
+      "Intervenir sur le terrain avec lui"
+    ],
+    "annee": null,
+    "sources": [
+      "map-maitre-chien"
+    ],
+    "note": "Source : MAP."
+  },
+  "qualites": {
+    "valeur": [
+      "Patience",
+      "Endurance",
+      "Mental solide",
+      "Affection et autorité"
+    ],
+    "annee": null,
+    "sources": [
+      "map-maitre-chien"
+    ],
+    "note": "Source : MAP."
+  },
+  "debouches": {
+    "valeur": "Gendarmerie Royale, par exemple la détection d'explosifs.",
+    "annee": null,
+    "sources": [
+      "map-maitre-chien"
+    ],
+    "note": "Source : MAP."
+  },
+  "bon_a_savoir": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "etudes": {
+    "valeur": "D'abord entrer dans la Gendarmerie, puis passer une sélection et suivre 6 mois de formation avec un examen.",
+    "annee": null,
+    "sources": [
+      "map-maitre-chien"
+    ],
+    "note": "D'après un seul parcours. Source : MAP."
+  },
+  "image": {
+    "fichier": "metier-maitre-chien.webp",
+    "alt": "Un berger allemand à l'entraînement avec un dresseur protégé",
+    "auteur": "manu mangalassery",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/german-shepherd-attacking-a-dog-trainer-5095300/"
+  },
+  "sources": [
+    {
+      "id": "map-maitre-chien",
+      "titre": "Agence MAP : une maître-chien de la Gendarmerie royale (2021)",
+      "url": "https://www.mapexpress.ma/actualite/societe-et-regions/boutaina-mezrane-jeune-maitre-chien-gendarmerie-royale-exemple-bravoure-dabnegation/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

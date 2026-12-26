@@ -1,0 +1,87 @@
+{
+  "id": "technicien-police-scientifique",
+  "nom": "Expert de la police scientifique",
+  "en_gros": "Il ou elle fait parler les indices : une trace, un cheveu, un faux billet. Son travail au laboratoire aide la police et la justice à trouver la vérité.",
+  "domaines": [
+    "sciences-recherche"
+  ],
+  "moins_connu": true,
+  "resume": "Analyser les indices pour aider la justice.",
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Des échantillons arrivent d'une scène de crime. Tu les enregistres un par un."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu compares un ADN avec celui d'un suspect."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu écris un rapport clair, que le juge pourra lire."
+    }
+  ],
+  "a_aimer": [
+    "La chimie, la physique et la génétique",
+    "Les enquêtes",
+    "La rigueur : une erreur peut accuser à tort",
+    "La discrétion"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Chercher et analyser les traces",
+      "Faire des analyses génétiques",
+      "Repérer les faux documents et les faux billets",
+      "Analyser armes, explosifs, drogues ou poisons"
+    ],
+    "annee": null,
+    "sources": [
+      "map-police-sci"
+    ],
+    "note": "Source : MAP."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Laboratoires de police scientifique de la Sûreté nationale, par exemple à Casablanca.",
+    "annee": null,
+    "sources": [
+      "map-police-sci"
+    ],
+    "note": "Source : MAP."
+  },
+  "bon_a_savoir": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "etudes": {
+    "valeur": "Des études supérieures en génétique, en physique ou en chimie, puis l'entrée dans la police.",
+    "annee": null,
+    "sources": [
+      "map-police-sci"
+    ],
+    "note": "Le diplôme exact et le concours sont à vérifier. Source : MAP."
+  },
+  "image": {
+    "fichier": "metier-technicien-police-scientifique.webp",
+    "alt": "Une main gantée pose un numéro à côté d'un indice",
+    "auteur": "TREEDEO.ST",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/hand-putting-evidence-number-on-pavement-on-crime-scene-16954318/"
+  },
+  "sources": [
+    {
+      "id": "map-police-sci",
+      "titre": "Agence MAP : entretien avec la directrice du laboratoire national de police scientifique (2021)",
+      "url": "https://www.mapnews.ma/fr/actualites/social/cinq-questions-%C3%A0-la-directrice-du-laboratoire-national-de-la-police-scientifique",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

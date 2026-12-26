@@ -1,0 +1,139 @@
+{
+  "id": "anesthesiste-reanimateur",
+  "nom": "Anesthésiste-réanimateur",
+  "en_gros": "C'est le médecin qui endort le patient avant une opération et veille sur lui jusqu'au réveil. En réanimation, il s'occupe aussi des personnes les plus gravement malades.",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": true,
+  "resume": "Endormir, surveiller et réveiller les patients ; sauver les cas graves.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 10,
+      "max": 11
+    },
+    "annee": null,
+    "sources": [
+      "fmpm-guide",
+      "formation"
+    ],
+    "note": "Total calculé : 6 ou 7 ans de médecine selon la faculté, puis 4 ans de spécialité."
+  },
+  "journee_type": [
+    {
+      "moment": "La veille",
+      "texte": "Tu rencontres la personne qui va être opérée et tu réponds à ses peurs."
+    },
+    {
+      "moment": "Le matin",
+      "texte": "Au bloc : tu l'endors, puis tu surveilles son cœur et sa respiration."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "En réanimation, tu suis des patients branchés à des machines."
+    },
+    {
+      "moment": "Certaines nuits",
+      "texte": "Tu es de garde, prêt à intervenir."
+    }
+  ],
+  "a_aimer": [
+    "Rester calme et attentif",
+    "La chimie des médicaments et le fonctionnement du corps",
+    "Réagir très vite",
+    "Travailler en équipe, un peu dans l'ombre"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Voir le patient avant l'opération",
+      "Assurer l'anesthésie au bloc",
+      "Prendre en charge les patients en danger de mort",
+      "Assurer des gardes la nuit, le week-end et les jours fériés"
+    ],
+    "annee": null,
+    "sources": [
+      "hck-reanimation"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Hôpital public, clinique ou cabinet privé.",
+    "annee": null,
+    "sources": [
+      "loi-medecine"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On choisit sa spécialité après le doctorat de médecine, pas après le bac. Le nouveau décret prévoit ensuite au moins 3 ans de travail dans le public.",
+    "annee": "2026",
+    "sources": [
+      "decret-2026"
+    ],
+    "note": "Pour les premières promotions, la durée prévue est plus longue : de 4 à 6 ans."
+  },
+  "etudes": {
+    "valeur": "Doctorat en médecine, puis une spécialité de 4 ans. On y entre par le concours de résidanat, ou après deux ans d'internat à l'hôpital.",
+    "annee": "2024",
+    "sources": [
+      "fmpm-guide"
+    ],
+    "note": "Un nouveau décret est sorti en 2026 : la durée est à confirmer auprès de la faculté."
+  },
+  "image": {
+    "fichier": "metier-anesthesiste-reanimateur.webp",
+    "alt": "Des masques d'anesthésie au premier plan, pendant une opération",
+    "auteur": "Anna Shvets",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/oxygen-masks-in-operating-room-6291291/"
+  },
+  "sources": [
+    {
+      "id": "fmpm-guide",
+      "titre": "FMP Marrakech : guide de l'étudiant 2024 (PDF)",
+      "url": "https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "formation",
+      "titre": "FMP Rabat : formation au diplôme de docteur en médecine (PDF)",
+      "url": "https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "hck-reanimation",
+      "titre": "Hôpital universitaire Cheikh Khalifa, Casablanca : réanimation",
+      "url": "https://www.hck.ma/fr/pole/reanimation/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-medecine",
+      "titre": "Loi 131-13 sur l'exercice de la médecine (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/22/la%20loi%20relative%20%C3%A0%20l'exercice%20de%20la%20m%C3%A9decine-1711117195702.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "decret-2026",
+      "titre": "Décret 2-26-342 sur les études de médecine, internat et résidanat (ministère de la Fonction publique, en arabe)",
+      "url": "https://mmsp.gov.ma/sites/default/files/publications/D%C3%A9cret%20n%C2%B0%202.26.342.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fmpc-residanat",
+      "titre": "FMP Casablanca : concours de résidanat 2026, spécialités ouvertes (PDF)",
+      "url": "https://www.fmpc.ac.ma/wp-content/uploads/2026/06/Concours-R%C3%A9sidanat-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

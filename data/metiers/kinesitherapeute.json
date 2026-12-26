@@ -1,0 +1,112 @@
+{
+  "id": "kinesitherapeute",
+  "nom": "Kinésithérapeute",
+  "en_gros": "Le « kiné » aide les gens à bouger à nouveau : après une fracture, une opération, un accident ou un mal de dos. Il utilise ses mains, des exercices et des appareils.",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": false,
+  "resume": "Rééduquer le corps par le mouvement.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu masses et tu étires le dos d'une personne qui a mal."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Une joueuse de foot reprend appui sur sa jambe après une opération."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu aides une personne âgée à remarcher, pas après pas."
+    }
+  ],
+  "a_aimer": [
+    "Le corps, le sport et le mouvement",
+    "Travailler avec ses mains",
+    "Encourager les autres",
+    "Rester debout et actif toute la journée"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Faire un bilan et construire un plan de traitement",
+      "Rééduquer par le massage, les exercices et les appareils",
+      "Conseiller et prévenir",
+      "Suivre les progrès du patient"
+    ],
+    "annee": null,
+    "sources": [
+      "ispits-reeducation",
+      "loi-reeducation"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Hôpitaux et services publics, ou privé : à son compte, en groupe ou comme salarié.",
+    "annee": null,
+    "sources": [
+      "loi-reeducation"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Dans le privé, il faut une autorisation de l'administration, avec le diplôme demandé.",
+    "annee": null,
+    "sources": [
+      "loi-reeducation"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence professionnelle dans un ISPITS, filière kinésithérapie, en 3 ans.",
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ],
+    "note": "Les villes où cette filière est ouverte sont à vérifier auprès des ISPITS."
+  },
+  "image": {
+    "fichier": "metier-kinesitherapeute.webp",
+    "alt": "Une kinésithérapeute aide un homme à garder l'équilibre",
+    "auteur": "Kampus Production",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-woman-guiding-a-man-on-his-physical-therapy-6111585/"
+  },
+  "sources": [
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ispits-reeducation",
+      "titre": "ISPITS, ministère de la Santé : rééducation et réhabilitation",
+      "url": "http://ispits.sante.gov.ma/Pages/R%C3%A9%C3%A9ducation-et-r%C3%A9habilitation.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-reeducation",
+      "titre": "Loi 45-13 sur les professions de rééducation (ministère de la Justice, PDF)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2025/10/23/Dahir%20n%C2%BA%201-19-119%20portant%20promulgation%20de%20la%20loi%20n%C2%B0%2045-13%20relative%20%C3%A0%20l'exercice%20des%20professions%20de%20r%C3%A9%C3%A9ducation-1761208890894.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

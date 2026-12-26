@@ -1,0 +1,111 @@
+{
+  "id": "psychomotricien",
+  "nom": "Psychomotricien",
+  "en_gros": "Il ou elle aide à mieux relier le corps et la tête. Exemple : un enfant très agité ou maladroit, qui apprend à se calmer et à coordonner ses gestes grâce au jeu et au mouvement.",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": true,
+  "resume": "Aider par le jeu et le mouvement.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu observes comment un enfant saute, dessine et attrape une balle."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu fais un parcours de jeux pour travailler son équilibre."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu prépares un petit groupe de relaxation, puis tu parles avec les parents."
+    }
+  ],
+  "a_aimer": [
+    "Le jeu, le mouvement et la créativité",
+    "Les enfants",
+    "Observer",
+    "La psychologie"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Faire un bilan des gestes et du mouvement",
+      "Stimuler les tout-petits",
+      "Rééduquer les troubles du développement",
+      "Aider en cas de troubles émotionnels"
+    ],
+    "annee": null,
+    "sources": [
+      "ispits-reeducation"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Hôpitaux et services publics, ou privé : à son compte, en groupe ou comme salarié.",
+    "annee": null,
+    "sources": [
+      "loi-reeducation"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Dans le privé, il faut une autorisation de l'administration, avec le diplôme demandé.",
+    "annee": null,
+    "sources": [
+      "loi-reeducation"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence professionnelle dans un ISPITS, filière psychomotricité, en 3 ans.",
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ],
+    "note": "Les villes où cette filière est ouverte sont à vérifier auprès des ISPITS."
+  },
+  "image": {
+    "fichier": "metier-psychomotricien.webp",
+    "alt": "Un enfant et un adulte construisent une tour en cubes de bois",
+    "auteur": "Karola G",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/photo-of-a-kid-and-another-person-placing-wooden-blocks-7269702/"
+  },
+  "sources": [
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ispits-reeducation",
+      "titre": "ISPITS, ministère de la Santé : rééducation et réhabilitation",
+      "url": "http://ispits.sante.gov.ma/Pages/R%C3%A9%C3%A9ducation-et-r%C3%A9habilitation.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-reeducation",
+      "titre": "Loi 45-13 sur les professions de rééducation (ministère de la Justice, PDF)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2025/10/23/Dahir%20n%C2%BA%201-19-119%20portant%20promulgation%20de%20la%20loi%20n%C2%B0%2045-13%20relative%20%C3%A0%20l'exercice%20des%20professions%20de%20r%C3%A9%C3%A9ducation-1761208890894.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

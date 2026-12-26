@@ -1,0 +1,112 @@
+{
+  "id": "orthoprothesiste",
+  "nom": "Orthoprothésiste",
+  "en_gros": "Il ou elle fabrique des appareils pour le corps : une jambe artificielle, une attelle, un corset. C'est un métier entre le soin et l'atelier : on rencontre le patient, puis on fabrique sur mesure.",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": true,
+  "resume": "Fabriquer des prothèses et des appareils sur mesure.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu rencontres un patient et tu prends les mesures de sa jambe."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "À l'atelier : tu fais un moule en plâtre."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Une personne essaie sa prothèse. Tu règles, elle remarche, tu règles encore."
+    }
+  ],
+  "a_aimer": [
+    "Fabriquer de ses mains",
+    "Les matériaux et la mécanique",
+    "Le contact avec les patients",
+    "Le travail bien fini"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Évaluer le besoin du patient",
+      "Fabriquer et adapter prothèses et orthèses",
+      "Gérer un atelier de fabrication",
+      "Apprendre au patient à vivre avec son appareil"
+    ],
+    "annee": null,
+    "sources": [
+      "ispits-reeducation",
+      "loi-reeducation"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Hôpitaux et services publics, ou privé : à son compte, en groupe ou comme salarié.",
+    "annee": null,
+    "sources": [
+      "loi-reeducation"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Dans le privé, il faut une autorisation de l'administration, avec le diplôme demandé.",
+    "annee": null,
+    "sources": [
+      "loi-reeducation"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence professionnelle dans un ISPITS, filière orthoprothèse, en 3 ans.",
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ],
+    "note": "Les villes où cette filière est ouverte sont à vérifier auprès des ISPITS."
+  },
+  "image": {
+    "fichier": "metier-orthoprothesiste.webp",
+    "alt": "Un moule en plâtre d'une jambe, dans un atelier",
+    "auteur": "ThisIsEngineering",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/orthotic-technician-making-cast-3913006/"
+  },
+  "sources": [
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ispits-reeducation",
+      "titre": "ISPITS, ministère de la Santé : rééducation et réhabilitation",
+      "url": "http://ispits.sante.gov.ma/Pages/R%C3%A9%C3%A9ducation-et-r%C3%A9habilitation.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-reeducation",
+      "titre": "Loi 45-13 sur les professions de rééducation (ministère de la Justice, PDF)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2025/10/23/Dahir%20n%C2%BA%201-19-119%20portant%20promulgation%20de%20la%20loi%20n%C2%B0%2045-13%20relative%20%C3%A0%20l'exercice%20des%20professions%20de%20r%C3%A9%C3%A9ducation-1761208890894.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

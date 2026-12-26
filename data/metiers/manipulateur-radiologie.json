@@ -1,0 +1,102 @@
+{
+  "id": "manipulateur-radiologie",
+  "nom": "Technicien de radiologie",
+  "en_gros": "C'est la personne qui installe le patient et fait les images : radio, scanner, IRM. Le médecin radiologue les lit ensuite. Elle peut aussi travailler avec les rayons qui soignent les cancers.",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": true,
+  "resume": "Réaliser les images médicales et utiliser les rayons en sécurité.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu accueilles un patient inquiet et tu lui expliques l'examen."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu règles le scanner et tu prends les images depuis la salle de commande."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Une radio en urgence, puis tu vérifies les appareils."
+    }
+  ],
+  "a_aimer": [
+    "La technique et les machines",
+    "La physique : rayons X, aimants",
+    "Rassurer les patients",
+    "Respecter les règles de sécurité"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Réaliser les images radiologiques",
+      "Appliquer les traitements par rayons",
+      "Mesurer les doses",
+      "Protéger les patients et l'équipe des rayons"
+    ],
+    "annee": null,
+    "sources": [
+      "isss-radiologie"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Centres de radiologie, de radiothérapie et de médecine nucléaire, entreprises de matériel médical.",
+    "annee": null,
+    "sources": [
+      "isss-radiologie"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "etudes": {
+    "valeur": "Licence professionnelle dans un ISPITS, filière radiologie, en 3 ans.",
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ],
+    "note": "Les villes où cette filière est ouverte sont à vérifier auprès des ISPITS."
+  },
+  "image": {
+    "fichier": "metier-manipulateur-radiologie.webp",
+    "alt": "Un soignant installe une personne dans un appareil d'imagerie",
+    "auteur": "MART PRODUCTION",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/photo-of-doctor-operating-mri-scanner-7089286/"
+  },
+  "sources": [
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "isss-radiologie",
+      "titre": "ISSS Settat : licence radiologie médicale et techniques de rayonnements (PDF)",
+      "url": "https://www.isss.uh1.ac.ma/wp-content/uploads/2021/07/Poster-FC-Licence-Radiologie-Medicale-et-Techniques-de-Rayonnements-.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

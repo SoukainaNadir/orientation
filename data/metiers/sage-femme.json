@@ -1,0 +1,108 @@
+{
+  "id": "sage-femme",
+  "nom": "Sage-femme",
+  "en_gros": "La sage-femme suit la grossesse et aide à mettre le bébé au monde quand tout se passe bien. Si un problème apparaît, elle appelle le médecin. Après la naissance, elle s'occupe de la maman et du bébé.",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": false,
+  "resume": "Suivre la grossesse, la naissance et les premiers jours du bébé.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Au début de la garde",
+      "texte": "Tu fais le tour des futures mamans et tu écoutes le cœur des bébés."
+    },
+    {
+      "moment": "Pendant des heures",
+      "texte": "Tu accompagnes un accouchement : tu rassures, tu guides, tu surveilles."
+    },
+    {
+      "moment": "À la naissance",
+      "texte": "Tu accueilles le bébé et tu le poses contre sa maman."
+    },
+    {
+      "moment": "Ensuite",
+      "texte": "Tu montres à une jeune maman comment nourrir et laver son bébé."
+    }
+  ],
+  "a_aimer": [
+    "Vivre des moments très forts",
+    "Rassurer et encourager",
+    "Garder son calme",
+    "Accepter les nuits et les week-ends"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Diagnostiquer et surveiller la grossesse",
+      "Pratiquer les accouchements sans complication",
+      "Repérer les risques et appeler le médecin si besoin",
+      "Conseiller et soigner la mère et le nouveau-né"
+    ],
+    "annee": null,
+    "sources": [
+      "loi-sage-femme"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Services de santé publics, ou privé : à son compte ou comme salariée.",
+    "annee": null,
+    "sources": [
+      "loi-sage-femme"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Avec au moins 3 ans d'expérience, on peut ouvrir une maison de naissance.",
+    "annee": null,
+    "sources": [
+      "loi-sage-femme"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence professionnelle dans un ISPITS, filière sage-femme, en 3 ans.",
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ],
+    "note": "Les villes où cette filière est ouverte sont à vérifier auprès des ISPITS."
+  },
+  "image": {
+    "fichier": "metier-sage-femme.webp",
+    "alt": "Une équipe en tenue d'hôpital accueille un nouveau-né",
+    "auteur": "Lemniscate L",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/nurses-with-newborn-14751440/"
+  },
+  "sources": [
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-sage-femme",
+      "titre": "Loi sur la profession de sage-femme (ministère de la Justice, PDF)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/05/07/Exercice%20de%20la%20profession%20de%20sage-femme-1715070679904.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

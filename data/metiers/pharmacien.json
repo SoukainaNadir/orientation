@@ -1,11 +1,43 @@
 {
   "id": "pharmacien",
   "nom": "Pharmacien",
+  "en_gros": "C'est le spécialiste des médicaments. À la pharmacie, il lit l'ordonnance, vérifie qu'il n'y a pas de danger et explique comment prendre le traitement. D'autres pharmaciens travaillent là où l'on fabrique les médicaments.",
   "domaines": [
     "sante"
   ],
   "moins_connu": false,
   "resume": "Délivrer les médicaments et conseiller les patients.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 6,
+      "max": 6
+    },
+    "annee": "2024",
+    "sources": [
+      "fmpm-guide"
+    ],
+    "note": "6 ans d'études, puis une thèse."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu ranges la livraison et tu vérifies les stocks."
+    },
+    {
+      "moment": "Dans la journée",
+      "texte": "Tu lis des ordonnances, tu donnes des conseils pour une toux ou une brûlure."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Deux médicaments ne vont pas ensemble : tu appelles le médecin."
+    }
+  ],
+  "a_aimer": [
+    "La chimie et la biologie",
+    "Conseiller et rassurer",
+    "La rigueur : une erreur de dose est grave",
+    "Gérer un commerce"
+  ],
   "quotidien": {
     "valeur": [
       "Analyser l'ordonnance avant de délivrer un médicament",

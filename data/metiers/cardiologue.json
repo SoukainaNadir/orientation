@@ -1,0 +1,139 @@
+{
+  "id": "cardiologue",
+  "nom": "Cardiologue",
+  "en_gros": "C'est le médecin du cœur. Il vérifie que le cœur bat bien et que le sang circule comme il faut. Exemple : une personne s'essouffle vite dans les escaliers, le cardiologue cherche pourquoi et propose un traitement.",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": false,
+  "resume": "Soigner le cœur et les vaisseaux.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 10,
+      "max": 11
+    },
+    "annee": null,
+    "sources": [
+      "fmpm-guide",
+      "formation"
+    ],
+    "note": "Total calculé : 6 ou 7 ans de médecine selon la faculté, puis 4 ans de spécialité."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu reçois des patients. Tu écoutes leur cœur et tu enregistres ses battements avec un appareil."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu regardes le cœur bouger sur un écran, grâce à une échographie."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu passes voir les patients hospitalisés et tu adaptes leur traitement."
+    },
+    {
+      "moment": "Parfois la nuit",
+      "texte": "Tu es de garde : une personne arrive avec une forte douleur à la poitrine, il faut agir vite."
+    }
+  ],
+  "a_aimer": [
+    "Comprendre comment marche le corps, un peu comme une machine",
+    "La physique appliquée au vivant : pression, électricité, débit",
+    "Garder son calme dans l'urgence",
+    "Suivre les mêmes patients pendant des années"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Dépister et diagnostiquer les maladies du cœur et des vaisseaux",
+      "Traiter les patients et suivre leur état",
+      "Prendre en charge les urgences du cœur, de jour comme de nuit",
+      "Travailler avec les chirurgiens du cœur"
+    ],
+    "annee": null,
+    "sources": [
+      "hck-cardio"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Hôpital public, clinique ou cabinet privé.",
+    "annee": null,
+    "sources": [
+      "loi-medecine"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On choisit sa spécialité après le doctorat de médecine, pas après le bac. Le nouveau décret prévoit ensuite au moins 3 ans de travail dans le public.",
+    "annee": "2026",
+    "sources": [
+      "decret-2026"
+    ],
+    "note": "Pour les premières promotions, la durée prévue est plus longue : de 4 à 6 ans."
+  },
+  "etudes": {
+    "valeur": "Doctorat en médecine, puis une spécialité de 4 ans. On y entre par le concours de résidanat, ou après deux ans d'internat à l'hôpital.",
+    "annee": "2024",
+    "sources": [
+      "fmpm-guide"
+    ],
+    "note": "Un nouveau décret est sorti en 2026 : la durée est à confirmer auprès de la faculté."
+  },
+  "image": {
+    "fichier": "metier-cardiologue.webp",
+    "alt": "Une personne allongée pendant un examen du cœur",
+    "auteur": "Pavel Danilyuk",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-man-having-a-heart-examination-7108345/"
+  },
+  "sources": [
+    {
+      "id": "fmpm-guide",
+      "titre": "FMP Marrakech : guide de l'étudiant 2024 (PDF)",
+      "url": "https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "formation",
+      "titre": "FMP Rabat : formation au diplôme de docteur en médecine (PDF)",
+      "url": "https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "hck-cardio",
+      "titre": "Hôpital universitaire Cheikh Khalifa, Casablanca : pôle cardiovasculaire",
+      "url": "https://www.hck.ma/fr/pole/pole-cardiovasculaire/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-medecine",
+      "titre": "Loi 131-13 sur l'exercice de la médecine (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/22/la%20loi%20relative%20%C3%A0%20l'exercice%20de%20la%20m%C3%A9decine-1711117195702.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "decret-2026",
+      "titre": "Décret 2-26-342 sur les études de médecine, internat et résidanat (ministère de la Fonction publique, en arabe)",
+      "url": "https://mmsp.gov.ma/sites/default/files/publications/D%C3%A9cret%20n%C2%B0%202.26.342.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fmpc-residanat",
+      "titre": "FMP Casablanca : concours de résidanat 2026, spécialités ouvertes (PDF)",
+      "url": "https://www.fmpc.ac.ma/wp-content/uploads/2026/06/Concours-R%C3%A9sidanat-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

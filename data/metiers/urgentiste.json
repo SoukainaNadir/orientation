@@ -1,0 +1,139 @@
+{
+  "id": "urgentiste",
+  "nom": "Médecin urgentiste",
+  "en_gros": "C'est le médecin des urgences. Il reçoit toutes sortes de patients : accident, malaise, forte douleur. Il repère d'abord les cas les plus graves, donne les premiers soins, puis oriente vers le bon service.",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": false,
+  "resume": "Accueillir et soigner en premier, quand c'est urgent.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 10,
+      "max": 11
+    },
+    "annee": null,
+    "sources": [
+      "fmpm-guide",
+      "formation"
+    ],
+    "note": "Total calculé : 6 ou 7 ans de médecine selon la faculté, puis 4 ans de spécialité."
+  },
+  "journee_type": [
+    {
+      "moment": "Au début",
+      "texte": "Tu fais le point avec l'équipe qui termine sa garde."
+    },
+    {
+      "moment": "Ensuite",
+      "texte": "Les patients arrivent sans rendez-vous. Tu commences par les plus graves."
+    },
+    {
+      "moment": "À tout moment",
+      "texte": "Un accident : toute l'équipe se rassemble autour du blessé."
+    },
+    {
+      "moment": "À la fin",
+      "texte": "Tu décides qui rentre à la maison et qui reste à l'hôpital."
+    }
+  ],
+  "a_aimer": [
+    "L'action et l'imprévu",
+    "Décider vite",
+    "Le travail d'équipe",
+    "Accepter les nuits et les week-ends"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Examiner chaque arrivant et juger la gravité",
+      "Donner les soins urgents",
+      "Orienter vers un autre service ou faire sortir le patient",
+      "Remettre ordonnances et certificats"
+    ],
+    "annee": null,
+    "sources": [
+      "hck-urgences"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Hôpital public, clinique ou cabinet privé.",
+    "annee": null,
+    "sources": [
+      "loi-medecine"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On choisit sa spécialité après le doctorat de médecine, pas après le bac. Le nouveau décret prévoit ensuite au moins 3 ans de travail dans le public.",
+    "annee": "2026",
+    "sources": [
+      "decret-2026"
+    ],
+    "note": "Pour les premières promotions, la durée prévue est plus longue : de 4 à 6 ans."
+  },
+  "etudes": {
+    "valeur": "Doctorat en médecine, puis une spécialité de 4 ans. On y entre par le concours de résidanat, ou après deux ans d'internat à l'hôpital.",
+    "annee": "2024",
+    "sources": [
+      "fmpm-guide"
+    ],
+    "note": "Un nouveau décret est sorti en 2026 : la durée est à confirmer auprès de la faculté."
+  },
+  "image": {
+    "fichier": "metier-urgentiste.webp",
+    "alt": "Deux soignants à côté d'un brancard, devant une ambulance ouverte",
+    "auteur": "Mikhail Nilov",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/paramedics-pulling-a-stretcher-out-of-an-ambulance-28123694/"
+  },
+  "sources": [
+    {
+      "id": "fmpm-guide",
+      "titre": "FMP Marrakech : guide de l'étudiant 2024 (PDF)",
+      "url": "https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "formation",
+      "titre": "FMP Rabat : formation au diplôme de docteur en médecine (PDF)",
+      "url": "https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "hck-urgences",
+      "titre": "Hôpital universitaire Cheikh Khalifa, Casablanca : urgences",
+      "url": "https://www.hck.ma/fr/pole/pole-urgences-reanimation/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-medecine",
+      "titre": "Loi 131-13 sur l'exercice de la médecine (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/22/la%20loi%20relative%20%C3%A0%20l'exercice%20de%20la%20m%C3%A9decine-1711117195702.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "decret-2026",
+      "titre": "Décret 2-26-342 sur les études de médecine, internat et résidanat (ministère de la Fonction publique, en arabe)",
+      "url": "https://mmsp.gov.ma/sites/default/files/publications/D%C3%A9cret%20n%C2%B0%202.26.342.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fmpc-residanat",
+      "titre": "FMP Casablanca : concours de résidanat 2026, spécialités ouvertes (PDF)",
+      "url": "https://www.fmpc.ac.ma/wp-content/uploads/2026/06/Concours-R%C3%A9sidanat-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

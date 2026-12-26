@@ -1,0 +1,113 @@
+{
+  "id": "biotechnologiste",
+  "nom": "Biotechnologiste",
+  "en_gros": "Il ou elle utilise le vivant pour créer des choses utiles. Exemple : obtenir au laboratoire des plantes plus résistantes à la sécheresse ou aux maladies.",
+  "domaines": [
+    "sciences-recherche"
+  ],
+  "moins_connu": true,
+  "resume": "Utiliser le vivant pour créer des solutions utiles.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "lmd"
+    ],
+    "note": "Licence puis master."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Au laboratoire, tu repiques de petites plantes dans des tubes."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu testes la qualité de semences."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu visites une pépinière et tu compares les résultats sur le terrain."
+    }
+  ],
+  "a_aimer": [
+    "Les SVT",
+    "Les plantes et l'environnement",
+    "Innover",
+    "Alterner laboratoire et terrain"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Améliorer et protéger les plantes",
+      "Contrôler la qualité des semences et des produits",
+      "Suivre les nouveautés et les appliquer",
+      "Aider à une agriculture plus durable"
+    ],
+    "annee": null,
+    "sources": [
+      "uca-biotech"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Semences, pépinières, protection des plantes, produits agricoles, création d'entreprise ou doctorat.",
+    "annee": null,
+    "sources": [
+      "uca-biotech"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La biotechnologie sert aussi à la pharmacie. La formation de Marrakech, elle, vise l'agriculture.",
+    "annee": null,
+    "sources": [
+      "uca-biotech",
+      "fs-tetouan"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence de biologie, puis un master de biotechnologie, comme celui de Marrakech.",
+    "annee": null,
+    "sources": [
+      "uca-biotech",
+      "lmd"
+    ]
+  },
+  "image": {
+    "fichier": "metier-biotechnologiste.webp",
+    "alt": "De petites plantes poussent dans des tubes de laboratoire",
+    "auteur": "Mikhail Nilov",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/micropropagation-of-plants-8851075/"
+  },
+  "sources": [
+    {
+      "id": "lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "uca-biotech",
+      "titre": "Université Cadi Ayyad : master biotechnologie et développement durable des agro-ressources",
+      "url": "https://www.uca.ma/fssm/fr/departement/biologie/master-biotechnologie-et-developpement-durable-des-agroressources",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fs-tetouan",
+      "titre": "Faculté des sciences de Tétouan : offre de formation 2023-2024 (PDF)",
+      "url": "https://www.fst.ac.ma/site/sites/default/files/Brochure%20Facult%C3%A9%20des%20Sciences%20de%20T%C3%A9touan%20%202023-2024-act.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

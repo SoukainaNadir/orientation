@@ -1,0 +1,84 @@
+{
+  "id": "opticien-lunetier",
+  "nom": "Opticien lunetier",
+  "en_gros": "C'est la personne qui prépare tes lunettes. Elle suit l'ordonnance, t'aide à choisir une monture, monte les verres et règle le tout sur ton visage. C'est à la fois de la santé, de la technique et du commerce.",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": false,
+  "resume": "Préparer, adapter et vendre lunettes et lentilles.",
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu accueilles un client et tu l'aides à choisir sa monture."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "À l'atelier, tu tailles les verres à la bonne forme."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu règles des lunettes qui glissent, puis tu gères les commandes."
+    }
+  ],
+  "a_aimer": [
+    "L'optique, une partie de la physique",
+    "Le contact avec les clients",
+    "La précision",
+    "La mode, un peu"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Délivrer les lunettes et lentilles qui corrigent ou protègent la vue",
+      "Adapter et ajuster",
+      "Vendre les produits d'entretien"
+    ],
+    "annee": null,
+    "sources": [
+      "loi-reeducation"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Hôpitaux et services publics, ou privé : à son compte, en groupe ou comme salarié.",
+    "annee": null,
+    "sources": [
+      "loi-reeducation"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Dans le privé, il faut une autorisation de l'administration, avec le diplôme demandé.",
+    "annee": null,
+    "sources": [
+      "loi-reeducation"
+    ]
+  },
+  "etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "La formation et sa durée sont à vérifier : la loi demande un diplôme, sans donner la durée des études."
+  },
+  "image": {
+    "fichier": "metier-opticien-lunetier.webp",
+    "alt": "Une opticienne présente des lunettes dans son magasin",
+    "auteur": "Cesar Lalangui Eras",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/optician-in-store-displaying-eyeglasses-collection-32593248/"
+  },
+  "sources": [
+    {
+      "id": "loi-reeducation",
+      "titre": "Loi 45-13 sur les professions de rééducation (ministère de la Justice, PDF)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2025/10/23/Dahir%20n%C2%BA%201-19-119%20portant%20promulgation%20de%20la%20loi%20n%C2%B0%2045-13%20relative%20%C3%A0%20l'exercice%20des%20professions%20de%20r%C3%A9%C3%A9ducation-1761208890894.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

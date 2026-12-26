@@ -1,0 +1,127 @@
+{
+  "id": "medecin-biologiste",
+  "nom": "Médecin biologiste",
+  "en_gros": "C'est le médecin du laboratoire. Quand tu fais une prise de sang, il vérifie les résultats et aide à trouver la maladie. Il voit moins les patients, mais son travail sert à tous les autres médecins.",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": true,
+  "resume": "Diriger les analyses de sang et trouver les maladies au laboratoire.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 10,
+      "max": 11
+    },
+    "annee": null,
+    "sources": [
+      "fmpm-guide",
+      "formation"
+    ],
+    "note": "Total calculé : 6 ou 7 ans de médecine selon la faculté, puis 4 ans de spécialité."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Les prélèvements arrivent. Tu contrôles que les machines donnent des résultats fiables."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Un résultat est anormal : tu le vérifies et tu appelles le médecin du patient."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Au microscope, tu cherches quelle bactérie cause une infection."
+    }
+  ],
+  "a_aimer": [
+    "Les sciences de la vie et la chimie",
+    "Le laboratoire et les machines",
+    "La rigueur",
+    "Chercher la cause cachée"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Analyser le sang : chimie, cellules, groupe sanguin",
+      "Chercher les microbes",
+      "Suivre l'échantillon, du prélèvement au résultat validé",
+      "Faire des analyses de toxicologie et de génétique"
+    ],
+    "annee": null,
+    "sources": [
+      "hck-imagerie"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Hôpital public, clinique ou cabinet privé.",
+    "annee": null,
+    "sources": [
+      "loi-medecine"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On peut aussi y arriver par la pharmacie : les analyses biologiques sont ouvertes aux deux au résidanat de Casablanca.",
+    "annee": "2026",
+    "sources": [
+      "fmpc-residanat"
+    ]
+  },
+  "etudes": {
+    "valeur": "Doctorat en médecine, puis une spécialité de 4 ans. On y entre par le concours de résidanat, ou après deux ans d'internat à l'hôpital.",
+    "annee": "2024",
+    "sources": [
+      "fmpm-guide"
+    ],
+    "note": "Un nouveau décret est sorti en 2026 : la durée est à confirmer auprès de la faculté."
+  },
+  "image": {
+    "fichier": "metier-medecin-biologiste.webp",
+    "alt": "Des mains gantées tiennent un tube de prélèvement",
+    "auteur": "EL Aesthetics | Ola El-Armouche",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/laboratory-technician-handling-blood-sample-tube-38068748/"
+  },
+  "sources": [
+    {
+      "id": "fmpm-guide",
+      "titre": "FMP Marrakech : guide de l'étudiant 2024 (PDF)",
+      "url": "https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "formation",
+      "titre": "FMP Rabat : formation au diplôme de docteur en médecine (PDF)",
+      "url": "https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "hck-imagerie",
+      "titre": "Hôpital universitaire Cheikh Khalifa, Casablanca : imagerie et analyses",
+      "url": "https://www.hck.ma/fr/pole/pole-imagerie-analyses/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-medecine",
+      "titre": "Loi 131-13 sur l'exercice de la médecine (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/22/la%20loi%20relative%20%C3%A0%20l'exercice%20de%20la%20m%C3%A9decine-1711117195702.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "fmpc-residanat",
+      "titre": "FMP Casablanca : concours de résidanat 2026, spécialités ouvertes (PDF)",
+      "url": "https://www.fmpc.ac.ma/wp-content/uploads/2026/06/Concours-R%C3%A9sidanat-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

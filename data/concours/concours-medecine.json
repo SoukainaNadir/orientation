@@ -1,10 +1,12 @@
 {
   "id": "concours-medecine",
   "nom": "Concours commun médecine, pharmacie et médecine dentaire",
+  "en_gros": "C'est l'examen à passer pour entrer en médecine, en pharmacie ou en médecine dentaire. On regarde d'abord tes notes du bac. Si tu es dans la liste, tu passes un écrit, en juillet.",
   "ecoles": [
     "fmp-rabat",
     "fmp-marrakech",
-    "fmd-rabat"
+    "fmd-rabat",
+    "fmp-casablanca"
   ],
   "lien_officiel": "https://www.cursussup.gov.ma/",
   "epreuves": {
@@ -13,12 +15,84 @@
     "sources": []
   },
   "modalites": {
-    "valeur": null,
-    "annee": null,
-    "sources": [],
-    "note": "Les pages officielles n'ont pas encore pu être lues."
+    "valeur": "Candidature en ligne, présélection, puis une épreuve écrite. Il y a une liste principale et une liste d'attente.",
+    "annee": "2026-2027",
+    "sources": [
+      "uit-concours"
+    ],
+    "note": "Les matières, les seuils et les bacs acceptés sont à vérifier."
   },
-  "sessions": [],
+  "sessions": [
+    {
+      "annee": "2026",
+      "etapes": [
+        {
+          "type": "inscription",
+          "debut": {
+            "valeur": "2026-06-19",
+            "annee": "2026-2027",
+            "sources": [
+              "uit-concours"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-07-10",
+            "annee": "2026-2027",
+            "sources": [
+              "uit-concours"
+            ]
+          }
+        },
+        {
+          "type": "présélection",
+          "debut": {
+            "valeur": "2026-07-16",
+            "annee": "2026-2027",
+            "sources": [
+              "uit-concours"
+            ]
+          },
+          "fin": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          }
+        },
+        {
+          "type": "écrit",
+          "debut": {
+            "valeur": "2026-07-18",
+            "annee": "2026-2027",
+            "sources": [
+              "uit-concours"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-07-18",
+            "annee": "2026-2027",
+            "sources": [
+              "uit-concours"
+            ]
+          }
+        },
+        {
+          "type": "résultats",
+          "debut": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          },
+          "fin": {
+            "valeur": "2026-07-21",
+            "annee": "2026-2027",
+            "sources": [
+              "uit-concours"
+            ]
+          }
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "id": "annonce",
@@ -33,6 +107,20 @@
       "url": "https://www.enssup.gov.ma/en/concours-commun-d-acces-aux-formations-de-medecine-medecine-dentaire-et-pharmacie",
       "officielle": true,
       "consulte_le": null
+    },
+    {
+      "id": "fmpc-communique",
+      "titre": "FMP Casablanca : communiqué du concours d'accès 2026-2027",
+      "url": "https://www.fmpc.ac.ma/communique-concours-dacces-aux-facultes-de-medecine-et-de-pharmacie-et-aux-facultes-de-medecine-dentaire-annee-universitaire-2026-2027/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uit-concours",
+      "titre": "FMPMD Kénitra : calendrier du concours 2026-2027",
+      "url": "https://fmpd.uit.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "image": null,

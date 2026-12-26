@@ -1,11 +1,48 @@
 {
   "id": "officier-armee-de-terre",
   "nom": "Officier de l'armée de terre",
+  "en_gros": "C'est un ou une chef militaire. L'officier dirige un groupe de soldats, prépare les missions et veille sur son équipe. Il apprend à commander en même temps qu'il fait des études.",
   "domaines": [
     "militaire"
   ],
   "moins_connu": false,
   "resume": "Commander une unité et préparer ses missions sur le terrain.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 4,
+      "max": 4
+    },
+    "annee": "2022",
+    "sources": [
+      "map-arm-2022",
+      "map-arm-terre"
+    ],
+    "note": "Source : MAP."
+  },
+  "journee_type": [
+    {
+      "moment": "Tôt le matin",
+      "texte": "Sport avec ta section, quel que soit le temps."
+    },
+    {
+      "moment": "Le matin",
+      "texte": "Tu expliques l'exercice du jour avec une carte."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Sur le terrain, tu guides ton équipe et tu corriges."
+    },
+    {
+      "moment": "Le soir",
+      "texte": "Tu écris le bilan et tu prépares le lendemain."
+    }
+  ],
+  "a_aimer": [
+    "Diriger et prendre des responsabilités",
+    "Le sport et la vie dehors",
+    "Les règles et la vie en groupe",
+    "Servir son pays"
+  ],
   "quotidien": {
     "valeur": null,
     "annee": null,
