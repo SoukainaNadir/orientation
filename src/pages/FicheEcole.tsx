@@ -208,7 +208,7 @@ function EnBref({ ecole, concours }: { ecole: Ecole; concours: Concours[] }) {
                 </li>
               ))}
             </ul>
-            {formations.some((f) => f.duree_annees.secondaire) && <SourceSecondaire />}
+            {formations.some((f) => (f.duree_annees as Info<number>).secondaire) && <SourceSecondaire />}
           </Ligne>
         )}
         {diplomes.length === 1 ? (
@@ -216,7 +216,7 @@ function EnBref({ ecole, concours }: { ecole: Ecole; concours: Concours[] }) {
         ) : (
           <Ligne nom={t('Diplômes')}>
             <ul>{diplomes.map((d) => <li key={d.valeur}>{d.valeur === null ? <AVerifier /> : <Mots>{d.valeur}</Mots>}</li>)}</ul>
-            {diplomes.some((d) => d.secondaire) && <SourceSecondaire />}
+            {diplomes.some((d: Info<string>) => d.secondaire) && <SourceSecondaire />}
           </Ligne>
         )}
       </dl>
