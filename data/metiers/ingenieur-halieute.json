@@ -1,0 +1,124 @@
+{
+  "id": "ingenieur-halieute",
+  "nom": "Ingénieur halieute",
+  "en_gros": "« Halieute » vient de la pêche. C'est la personne qui étudie les poissons, organise la pêche et développe l'aquaculture, c'est-à-dire l'élevage de poissons ou de coquillages. Exemple : aider une ferme marine à élever des huîtres.",
+  "domaines": [
+    "agronomie-veterinaire",
+    "eau-energie-environnement"
+  ],
+  "moins_connu": true,
+  "resume": "Pêcher et élever du poisson sans vider la mer.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "iav-organisation"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Tôt le matin",
+      "texte": "Tu vas au port quand les bateaux rentrent. Tu notes les espèces et les tailles de poisson."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu visites une ferme aquacole et tu vérifies la qualité de l'eau."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu entres tes mesures dans l'ordinateur et tu compares avec l'an dernier."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu prépares une réunion avec une coopérative de pêcheurs."
+    }
+  ],
+  "a_aimer": [
+    "La mer et les animaux marins",
+    "La biologie",
+    "Alterner entre le port, le laboratoire et le bureau",
+    "Protéger la nature tout en aidant les gens à en vivre"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Étudier les milieux marins et les eaux douces",
+      "Aider à gérer les ressources de pêche de façon durable",
+      "Suivre des projets d'aquaculture",
+      "Limiter les pertes et garantir l'hygiène des produits"
+    ],
+    "annee": null,
+    "sources": [
+      "iav-halieutique",
+      "iav-halieutique-depliant"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Fermes marines ou continentales, écloseries, bureaux de conseil, transformation du poisson, fonction publique, recherche, création d'entreprise.",
+    "annee": null,
+    "sources": [
+      "fstt-aquacole"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Pendant les études, il y a des stages au port, dans un village de pêcheurs, en aquaculture et même en mer.",
+    "annee": null,
+    "sources": [
+      "iav-halieutique-depliant"
+    ]
+  },
+  "etudes": {
+    "valeur": "IAV Hassan II : deux ans de cycle préparatoire, puis trois ans en halieutique et aquaculture. La FST de Tanger a aussi un cycle ingénieur en aquaculture.",
+    "annee": null,
+    "sources": [
+      "iav-halieutique-depliant",
+      "fstt-aquacole"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-halieute.webp",
+    "alt": "Des barques de pêche bleues dans le port d'Essaouira",
+    "auteur": "Cornelis Johannes (Kees) van Leeuwen",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/blue-fishing-boats-at-essaouira-harbor-37442059/"
+  },
+  "sources": [
+    {
+      "id": "iav-organisation",
+      "titre": "IAV Hassan II : organisation de la formation",
+      "url": "https://iav.ac.ma/fr/presentation-du-systeme-academique-a-l-iav",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-halieutique",
+      "titre": "IAV Hassan II : ingénierie halieutique",
+      "url": "http://www.iav.ac.ma/fr/ingenierie-halieutique",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-halieutique-depliant",
+      "titre": "IAV Hassan II : dépliant halieutique et aquaculture (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/inline-files/De%CC%81pliantDHA.pdf%20%283%29_0.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-aquacole",
+      "titre": "FST de Tanger : ingénierie aquacole et gestion des exploitations",
+      "url": "https://www.uae.ac.ma/en/node/5463",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

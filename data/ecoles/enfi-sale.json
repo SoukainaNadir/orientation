@@ -1,6 +1,7 @@
 {
   "id": "enfi-sale",
   "nom": "École nationale forestière d'ingénieurs",
+  "en_gros": "C'est l'école publique qui forme aux métiers de la forêt. On y apprend à protéger les arbres, les sols et les animaux sauvages. On n'y entre pas directement après le bac : il faut d'abord passer par l'IAV Hassan II ou l'ENA de Meknès.",
   "sigle": "ENFI",
   "type": "institut-specialise",
   "secteur": "public",
@@ -68,7 +69,8 @@
         "note": "Trois cycles de deux ans, premier cycle compris. À confirmer : les autres écoles d'agronomie annoncent 5 ans."
       },
       "metiers": [
-        "ingenieur-forestier"
+        "ingenieur-forestier",
+        "gestionnaire-espaces-naturels"
       ],
       "debouches": "Administration des Eaux et Forêts, parcs nationaux, études et recherche."
     }

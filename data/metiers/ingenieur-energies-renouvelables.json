@@ -1,0 +1,111 @@
+{
+  "id": "ingenieur-energies-renouvelables",
+  "nom": "Ingénieur en énergies renouvelables",
+  "en_gros": "Le soleil et le vent peuvent donner de l'électricité. Ce métier consiste à imaginer ces installations, à les construire et à les surveiller. Exemple : calculer combien de panneaux il faut pour alimenter une école.",
+  "domaines": [
+    "eau-energie-environnement",
+    "ingenierie"
+  ],
+  "moins_connu": false,
+  "resume": "Produire de l'électricité avec le soleil, le vent ou l'eau.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "ensat"
+    ],
+    "note": "Calcul : deux années après le bac, puis six semestres de cycle ingénieur."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu es dans une centrale solaire. Tu vérifies que tous les panneaux produisent bien."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Une rangée produit moins : il y a du sable dessus."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Au bureau, tu calcules la taille d'une nouvelle installation pour un village."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu fais le point avec l'équipe de chantier."
+    }
+  ],
+  "a_aimer": [
+    "La physique et l'électricité",
+    "Les projets concrets",
+    "Travailler dehors et sur ordinateur",
+    "Agir pour le climat"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Concevoir des installations solaires ou éoliennes",
+      "Calculer leur taille selon les besoins",
+      "Suivre leur production",
+      "Conduire des projets, surtout en zone rurale"
+    ],
+    "annee": null,
+    "sources": [
+      "ensat",
+      "uiz-energies"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Centrales solaires, éoliennes et hydroélectriques, Masen, bureaux d'études, entreprises privées, collectivités locales.",
+    "annee": null,
+    "sources": [
+      "ensat",
+      "uiz-energies"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On peut aussi commencer avec une licence professionnelle (bac+3), pour installer et entretenir les équipements.",
+    "annee": null,
+    "sources": [
+      "uiz-energies"
+    ]
+  },
+  "etudes": {
+    "valeur": "Cycle ingénieur, par exemple génie énergétique et environnement industriel à l'ENSA de Tanger, après deux ans d'études en maths et physique.",
+    "annee": null,
+    "sources": [
+      "ensat"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-energies-renouvelables.webp",
+    "alt": "Une personne avec un casque inspecte des panneaux solaires",
+    "auteur": "Gustavo Fring",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/solar-technician-inspecting-solar-panel-4254171/"
+  },
+  "sources": [
+    {
+      "id": "ensat",
+      "titre": "ENSA Tanger : génie énergétique et environnement industriel",
+      "url": "https://www.uae.ac.ma/formations/ensat/genie-energetique-et-environnement-industriel-options-2-efficacite-energetique-et",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uiz-energies",
+      "titre": "Université Ibn Zohr : exploitation des énergies renouvelables",
+      "url": "https://www.uiz.ac.ma/node/229",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,138 @@
+{
+  "id": "ingenieur-environnement",
+  "nom": "Ingénieur environnement",
+  "en_gros": "Avant de construire une usine ou une route, il faut savoir si elle va abîmer la nature. Ce métier consiste à le mesurer et à proposer des solutions. On s'occupe aussi des déchets et de la pollution de l'eau.",
+  "domaines": [
+    "eau-energie-environnement",
+    "ingenierie"
+  ],
+  "moins_connu": false,
+  "resume": "Aider les usines, les villes et les chantiers à moins polluer.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "ensah",
+      "iav-organisation"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu visites une usine et tu regardes où vont ses déchets."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu prends des échantillons d'eau près du site."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu compares les résultats avec ce que la loi autorise."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu proposes des solutions au directeur, avec leur prix."
+    }
+  ],
+  "a_aimer": [
+    "La nature et la chimie",
+    "Enquêter et mesurer",
+    "Lire et écrire des rapports",
+    "Convaincre avec des preuves"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Étudier l'effet d'un projet sur la nature",
+      "Prévenir la pollution",
+      "Organiser le traitement des déchets et des eaux usées",
+      "Réaliser des audits et suivre les normes"
+    ],
+    "annee": null,
+    "sources": [
+      "ensah",
+      "igead",
+      "ensat"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Bureaux d'études, industrie, collectivités locales, administrations, organismes de gestion de l'eau et des déchets.",
+    "annee": null,
+    "sources": [
+      "ensah",
+      "igead"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Dans une entreprise, ce poste est souvent lié à la qualité et à la sécurité.",
+    "annee": null,
+    "sources": [
+      "ensat",
+      "igead"
+    ],
+    "note": "Déduit des métiers cités : responsable QSE, coordinateur HSE."
+  },
+  "etudes": {
+    "valeur": "Plusieurs chemins : cycle ingénieur dans une ENSA (Al Hoceïma, Tanger), filière ressources naturelles à l'IAV Hassan II, ou licence puis master à la Faculté des Sciences de Tétouan.",
+    "annee": null,
+    "sources": [
+      "ensah",
+      "ensat",
+      "iav-ressources",
+      "igead"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-environnement.webp",
+    "alt": "Des mains gantées prélèvent un échantillon dans un laboratoire",
+    "auteur": "Sergei Starostin",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/scientist-extracting-sample-from-bottle-in-laboratory-29226621/"
+  },
+  "sources": [
+    {
+      "id": "ensah",
+      "titre": "ENSA Al Hoceïma : génie de l'eau et de l'environnement",
+      "url": "https://www.uae.ac.ma/formations/ensah/genie-de-leau-et-de-lenvironnement-0",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-organisation",
+      "titre": "IAV Hassan II : organisation de la formation",
+      "url": "https://iav.ac.ma/fr/presentation-du-systeme-academique-a-l-iav",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "igead",
+      "titre": "Faculté des Sciences de Tétouan : master eau, assainissement et déchets",
+      "url": "https://www.uae.ac.ma/formations/fs/ingenierie-et-gestion-de-leau-de-lassainissement-et-des-dechets-0",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ensat",
+      "titre": "ENSA Tanger : génie énergétique et environnement industriel",
+      "url": "https://www.uae.ac.ma/formations/ensat/genie-energetique-et-environnement-industriel-options-2-efficacite-energetique-et",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-ressources",
+      "titre": "IAV Hassan II : ressources naturelles et environnement (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/2020-06/Ressources-Naturelles-et-environnement-Modifi%C3%A9.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

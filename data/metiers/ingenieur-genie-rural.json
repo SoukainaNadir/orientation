@@ -1,0 +1,117 @@
+{
+  "id": "ingenieur-genie-rural",
+  "nom": "Ingénieur du génie rural",
+  "en_gros": "Ce métier sert à équiper la campagne : arrosage des champs, petits barrages, eau potable, pistes. On calcule, on dessine, puis on suit le chantier. Exemple : faire arriver l'eau à un village qui n'en a pas.",
+  "domaines": [
+    "agronomie-veterinaire",
+    "eau-energie-environnement",
+    "ingenierie"
+  ],
+  "moins_connu": true,
+  "resume": "Amener l'eau aux champs et aux villages, et construire ce dont la campagne a besoin.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "iav-organisation"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu es sur un chantier : on pose les tuyaux d'un réseau d'irrigation. Tu vérifies la pente."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu parles avec les agriculteurs qui vont utiliser l'eau."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Au bureau, tu calcules la taille d'une pompe."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu mets à jour les plans et tu prépares la suite des travaux."
+    }
+  ],
+  "a_aimer": [
+    "La physique et les maths appliquées",
+    "Construire du concret",
+    "Les chantiers et la campagne",
+    "Résoudre des problèmes"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Concevoir des réseaux d'irrigation et de drainage",
+      "Travailler sur des barrages et la gestion de l'eau",
+      "Prévoir l'eau potable et l'assainissement",
+      "Concevoir des pistes et des ouvrages ruraux"
+    ],
+    "annee": null,
+    "sources": [
+      "iav-genie-rural-brochure"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Ministères, offices agricoles régionaux, agences de bassin, régies d'eau et d'électricité, collectivités, bureaux d'études, entreprises de travaux, ONG.",
+    "annee": null,
+    "sources": [
+      "iav-genie-rural-brochure"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Trois options existent : irrigation et environnement, eau potable et infrastructures, énergie et agroéquipements.",
+    "annee": null,
+    "sources": [
+      "iav-genie-rural"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur en génie rural à l'IAV Hassan II : deux ans de cycle préparatoire, puis trois ans de cycle ingénieur.",
+    "annee": null,
+    "sources": [
+      "iav-genie-rural-brochure",
+      "iav-organisation"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-genie-rural.webp",
+    "alt": "Un grand système d'arrosage dans un champ au coucher du soleil",
+    "auteur": "Giulia Botan",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/irrigation-system-in-an-agricultural-field-26903736/"
+  },
+  "sources": [
+    {
+      "id": "iav-organisation",
+      "titre": "IAV Hassan II : organisation de la formation",
+      "url": "https://iav.ac.ma/fr/presentation-du-systeme-academique-a-l-iav",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-genie-rural-brochure",
+      "titre": "IAV Hassan II : brochure génie rural (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/2020-06/Brochure%20G%C3%A9nie%20rural.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-genie-rural",
+      "titre": "IAV Hassan II : génie rural",
+      "url": "https://iav.ac.ma/fr/genie-rural",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

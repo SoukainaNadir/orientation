@@ -1,0 +1,124 @@
+{
+  "id": "architecte-paysagiste",
+  "nom": "Paysagiste",
+  "en_gros": "C'est la personne qui dessine les jardins et les parcs, choisit les plantes et suit les travaux. Il faut à la fois de l'imagination et une bonne connaissance des plantes. Exemple : transformer un terrain vide en jardin de quartier.",
+  "domaines": [
+    "agronomie-veterinaire",
+    "architecture"
+  ],
+  "moins_connu": true,
+  "resume": "Imaginer et créer des jardins, des parcs et des espaces verts.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "iav-organisation"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu visites un terrain : soleil, pente, arbres déjà là, passage des gens."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu dessines un premier plan, avec des allées, de l'ombre et des bancs."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu choisis des plantes qui demandent peu d'eau."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu passes sur un chantier pour voir si les arbres sont bien plantés."
+    }
+  ],
+  "a_aimer": [
+    "Dessiner et imaginer",
+    "Les plantes et la nature",
+    "Voir ton idée devenir réelle",
+    "Travailler dehors et sur ordinateur"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Aménager des jardins et des espaces verts",
+      "Suivre la réalisation des projets",
+      "Organiser l'entretien des espaces verts",
+      "Donner des conseils techniques"
+    ],
+    "annee": null,
+    "sources": [
+      "iav-horticulture-brochure",
+      "fso-paysage"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Création, réalisation, entretien et gestion d'espaces verts, conseil technique.",
+    "annee": null,
+    "sources": [
+      "fso-paysage"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "À l'IAV, ce n'est pas une école d'architecture : on y devient ingénieur, avec une spécialité « architecture du paysage ».",
+    "annee": null,
+    "sources": [
+      "iav-organisation"
+    ]
+  },
+  "etudes": {
+    "valeur": "IAV Hassan II, filière Architecture du paysage : deux ans de cycle préparatoire à Rabat, puis trois ans de cycle ingénieur. À Oujda, la Faculté des Sciences propose une licence en espaces verts.",
+    "annee": null,
+    "sources": [
+      "iav-horticulture",
+      "fso-paysage"
+    ]
+  },
+  "image": {
+    "fichier": "metier-architecte-paysagiste.webp",
+    "alt": "Une fontaine en zellige au milieu d'un jardin marocain",
+    "auteur": "Faruk Tokluoğlu",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/fountain-in-a-moroccan-garden-13811715/"
+  },
+  "sources": [
+    {
+      "id": "iav-organisation",
+      "titre": "IAV Hassan II : organisation de la formation",
+      "url": "https://iav.ac.ma/fr/presentation-du-systeme-academique-a-l-iav",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-horticulture-brochure",
+      "titre": "IAV Hassan II : brochure horticulture (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/2020-06/Brochure%20Horticulture.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fso-paysage",
+      "titre": "Faculté des Sciences d'Oujda : horticulture ornementale et espaces verts",
+      "url": "https://www.ump.ma/fr/fso-7/horticulture-ornementale-et-espaces-verts",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-horticulture",
+      "titre": "IAV Hassan II : horticulture, protection des plantes et paysage",
+      "url": "https://iav.ac.ma/fr/horticulture",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

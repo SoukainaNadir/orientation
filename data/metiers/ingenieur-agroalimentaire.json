@@ -1,0 +1,124 @@
+{
+  "id": "ingenieur-agroalimentaire",
+  "nom": "Ingénieur en agroalimentaire",
+  "en_gros": "C'est le métier de ceux qui fabriquent nos aliments en usine : yaourts, jus, conserves, huile. On règle les machines, on contrôle la qualité et on invente de nouveaux produits. Le but : que ce soit bon, sain et sans gaspillage.",
+  "domaines": [
+    "agronomie-veterinaire",
+    "ingenierie"
+  ],
+  "moins_connu": true,
+  "resume": "Transformer les produits de la ferme en aliments sûrs et bons.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "iav-organisation"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu fais le tour de l'usine : températures, propreté, vitesse des machines."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Le laboratoire t'envoie ses résultats. Un lot de jus est trop acide, il faut comprendre pourquoi."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Avec l'équipe, tu goûtes une nouvelle recette et tu notes ce qu'il faut changer."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu prépares la production du lendemain."
+    }
+  ],
+  "a_aimer": [
+    "La chimie et la biologie, avec des résultats concrets",
+    "Comprendre comment marche une machine",
+    "La rigueur et l'hygiène",
+    "Travailler en équipe"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Suivre la production et améliorer les procédés",
+      "Contrôler la qualité des matières premières et des produits",
+      "Créer ou améliorer des produits alimentaires",
+      "Valoriser les restes de fabrication"
+    ],
+    "annee": null,
+    "sources": [
+      "iav-iaa",
+      "iav-iaa-brochure"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Industries alimentaires, laboratoires de contrôle qualité, distribution, import-export, fournisseurs d'équipements, création d'entreprise.",
+    "annee": null,
+    "sources": [
+      "iav-iaa-brochure"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La formation prévoit deux stages en entreprise, de six puis huit semaines.",
+    "annee": null,
+    "sources": [
+      "iav-iaa"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur en industries agricoles et alimentaires à l'IAV Hassan II, après l'APESA et une deuxième année préparatoire.",
+    "annee": null,
+    "sources": [
+      "iav-organisation",
+      "iav-prepa"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-agroalimentaire.webp",
+    "alt": "Une personne travaille dans une fromagerie",
+    "auteur": "Anna Shvets",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/woman-working-in-cheese-factory-5953716/"
+  },
+  "sources": [
+    {
+      "id": "iav-organisation",
+      "titre": "IAV Hassan II : organisation de la formation",
+      "url": "https://iav.ac.ma/fr/presentation-du-systeme-academique-a-l-iav",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-iaa",
+      "titre": "IAV Hassan II : industries agricoles et alimentaires",
+      "url": "https://iav.ac.ma/fr/industries-agricoles-et-alimentaires",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-iaa-brochure",
+      "titre": "IAV Hassan II : brochure industries agro-alimentaires (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/2020-06/Industries-Agro-Alimentaires.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-prepa",
+      "titre": "IAV Hassan II : cycle préparatoire",
+      "url": "https://iav.ac.ma/fr/cycle-preparatoire",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

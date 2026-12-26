@@ -1,0 +1,112 @@
+{
+  "id": "ingenieur-efficacite-energetique",
+  "nom": "Ingénieur en efficacité énergétique",
+  "en_gros": "L'énergie la moins chère, c'est celle qu'on ne gaspille pas. Ce métier consiste à chercher où une usine ou un hôtel perd de l'énergie, puis à corriger. Exemple : récupérer la chaleur d'un four pour chauffer l'eau.",
+  "domaines": [
+    "eau-energie-environnement",
+    "ingenierie"
+  ],
+  "moins_connu": true,
+  "resume": "Aider une usine ou un bâtiment à consommer moins d'énergie.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "ensat"
+    ],
+    "note": "Calcul : deux années après le bac, puis six semestres de cycle ingénieur."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu visites un hôtel et tu mesures ce que consomme chaque machine."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu découvres que la climatisation tourne la nuit dans des salles vides."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu calcules combien l'hôtel peut économiser."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu présentes trois solutions, de la plus simple à la plus chère."
+    }
+  ],
+  "a_aimer": [
+    "Chercher les gaspillages",
+    "La physique et les calculs",
+    "Expliquer et convaincre",
+    "L'écologie concrète"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Faire des audits d'énergie et d'environnement",
+      "Suivre la consommation avec des logiciels",
+      "Proposer et conduire des travaux d'amélioration",
+      "Rédiger des rapports et appliquer les normes"
+    ],
+    "annee": null,
+    "sources": [
+      "ensat"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Industrie alimentaire, automobile et aéronautique, centrales électriques, bureaux d'études, services sécurité et environnement.",
+    "annee": null,
+    "sources": [
+      "ensat",
+      "ensc"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Ce métier existe dans des secteurs très différents, car toutes les entreprises consomment de l'énergie.",
+    "annee": null,
+    "sources": [
+      "ensat"
+    ],
+    "note": "Déduit des secteurs cités par l'école."
+  },
+  "etudes": {
+    "valeur": "Cycle ingénieur : option efficacité énergétique et digitalisation à l'ENSA de Tanger, ou eau et énergie à l'ENSC de Kénitra.",
+    "annee": null,
+    "sources": [
+      "ensat",
+      "ensc"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-efficacite-energetique.webp",
+    "alt": "Une personne avec un casque contrôle une armoire électrique",
+    "auteur": "Vyvan BÙI VY VÂN",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/engineer-inspecting-electrical-control-panel-39174676/"
+  },
+  "sources": [
+    {
+      "id": "ensat",
+      "titre": "ENSA Tanger : génie énergétique et environnement industriel",
+      "url": "https://www.uae.ac.ma/formations/ensat/genie-energetique-et-environnement-industriel-options-2-efficacite-energetique-et",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ensc",
+      "titre": "ENSC Kénitra : technologie de l'eau et de l'énergie",
+      "url": "https://ensc.uit.ac.ma/technologie-de-leau-et-de-lenergie/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

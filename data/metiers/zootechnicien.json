@@ -1,0 +1,116 @@
+{
+  "id": "zootechnicien",
+  "nom": "Zootechnicien",
+  "en_gros": "C'est un métier d'ingénieur qui aide les éleveurs à mieux élever leurs animaux. On s'occupe de leur nourriture, de leur reproduction et de la qualité du lait ou de la viande. Pour soigner un animal malade, c'est le vétérinaire qui intervient.",
+  "domaines": [
+    "agronomie-veterinaire"
+  ],
+  "moins_connu": true,
+  "resume": "Améliorer l'élevage des vaches, moutons, chèvres ou volailles.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "iav-organisation"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu visites un élevage de vaches laitières. Tu regardes ce qu'elles mangent et combien de lait elles donnent."
+    },
+    {
+      "moment": "À midi",
+      "texte": "Tu discutes avec l'éleveur : le fourrage coûte cher, il cherche une autre solution."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Au bureau, tu compares plusieurs rations et leur prix."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu prépares tes conseils pour la prochaine visite."
+    }
+  ],
+  "a_aimer": [
+    "Les animaux, surtout ceux de la ferme",
+    "Aller sur le terrain, même quand il fait chaud ou froid",
+    "Les chiffres et la biologie",
+    "Discuter et convaincre"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Conseiller les éleveurs sur la conduite de leur troupeau",
+      "Améliorer la reproduction et la génétique des animaux",
+      "Suivre la qualité et la traçabilité du lait ou de la viande",
+      "Gérer les pâturages de façon durable"
+    ],
+    "annee": null,
+    "sources": [
+      "ena-animales",
+      "iav-animale"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Exploitations et entreprises agricoles, organisations d'éleveurs, ministère de l'Agriculture, Crédit Agricole, banques et assurances, ONG.",
+    "annee": null,
+    "sources": [
+      "iav-animale"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On peut aussi travailler dans l'agro-industrie, sur la production, la qualité ou la transformation.",
+    "annee": null,
+    "sources": [
+      "iav-animale"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur agronome, avec l'option production animale à l'IAV Hassan II ou la filière productions animales et pastoralisme à l'ENA de Meknès.",
+    "annee": null,
+    "sources": [
+      "iav-organisation",
+      "ena-animales"
+    ]
+  },
+  "image": {
+    "fichier": "metier-zootechnicien.webp",
+    "alt": "Un berger et son troupeau de moutons au bord d'une route au Maroc",
+    "auteur": "Tom D'Arby",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/man-herding-sheep-by-a-road-6659304/"
+  },
+  "sources": [
+    {
+      "id": "iav-organisation",
+      "titre": "IAV Hassan II : organisation de la formation",
+      "url": "https://iav.ac.ma/fr/presentation-du-systeme-academique-a-l-iav",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ena-animales",
+      "titre": "ENA Meknès : productions animales et pastoralisme",
+      "url": "https://www.enameknes.ac.ma/filiere-productions-animales-et-pastoralisme/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-animale",
+      "titre": "IAV Hassan II : ingénierie de production animale (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/2020-06/Production-Animale-Modif%C3%A9e.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
