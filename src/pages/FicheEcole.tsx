@@ -1,9 +1,9 @@
 import { ExternalLink, MapPin, Star } from 'lucide-react';
 import { Link, useParams } from 'react-router';
-import { Bandeau, Bientot, Donnee, Donnees, EnGros, LigneFiche, LigneMetier, Pile, Section, Sources } from '../composants/base.tsx';
+import { Bandeau, Bientot, Donnee, Donnees, EnGros, Filiere, LigneFiche, LigneMetier, LigneReseau, Pile, Section, Sources, TITRES } from '../composants/base.tsx';
 import { Mots } from '../composants/Mots.tsx';
-import { compter, enArabe, majuscule, t, virgule } from '../langue/langue.ts';
-import { concoursDeLEcole, domaines, ecoles, metiersDeLEcole, types, villes } from '../modele/catalogue.ts';
+import { compter, enArabe, enumerer, majuscule, t, virgule } from '../langue/langue.ts';
+import { concoursDeLEcole, domaines, ecoles, filieresDeLEcole, metiersDeLEcole, reseaux, types, villes } from '../modele/catalogue.ts';
 import { ajouterEcole, modifierEcole, retirerEcole, STATUTS, useSuivi, type Statut } from '../suivi/suivi.ts';
 import { Introuvable } from './Introuvable.tsx';
 
@@ -15,6 +15,7 @@ export function FicheEcole() {
   const domaine = domaines.get(ecole.domaines[0]!);
   const concours = concoursDeLEcole(ecole.id);
   const metiers = metiersDeLEcole(ecole);
+  const reseau = reseaux.get(ecole.reseau ?? '');
   const ville = villes.get(ecole.ville);
 
   return (
@@ -59,6 +60,7 @@ export function FicheEcole() {
 
       <Section titre={t('Y entrer')}>
         <Donnees>
+          <Donnee nom={t("Moment d'entrée")} info={ecole.acces.niveaux} afficher={(v) => majuscule(enumerer(v.map((n) => t(n))))} />
           <Donnee nom={t('Bac Sciences Physiques accepté')} info={ecole.acces.bac_sciences_physiques} afficher={(v) => majuscule(t(v))} />
           <Donnee nom={t("Mode d'accès")} info={ecole.acces.mode} afficher={(v) => <Mots>{majuscule(t(v))}</Mots>} />
           <Donnee nom={t('Conditions')} info={ecole.acces.conditions} />
@@ -66,6 +68,8 @@ export function FicheEcole() {
           <Donnee nom={t('Frais')} info={ecole.frais} />
         </Donnees>
       </Section>
+
+      {reseau && <Section titre={t('Son réseau')}><LigneReseau reseau={reseau} /></Section>}
 
       {concours.length > 0 && (
         <Section titre={t('Concours')}>
@@ -87,6 +91,20 @@ export function FicheEcole() {
           ))}
         </div>
       </Section>
+
+      {filieresDeLEcole(ecole).map(({ liste, filieres }) => {
+        const annees = [...new Set(filieres.map((f) => f.annee))];
+        return (
+          <Section key={liste} titre={t(TITRES[liste])}>
+            <ul className="divide-y divide-trait rounded-2xl bg-white px-4 py-1">
+              {filieres.map((f) => <Filiere key={f.nom} filiere={f} />)}
+            </ul>
+            <p className="mt-2 text-sm text-doux">
+              {annees.length === 1 && annees[0] ? t('Liste pour {annee}, à vérifier.', { annee: annees[0] }) : t("Liste relevée sur le site de l'école, sans année indiquée. À vérifier.")}
+            </p>
+          </Section>
+        );
+      })}
 
       <Section titre={t('Métiers possibles')}>
         {metiers.length ? <Pile>{metiers.map((m) => <LigneMetier key={m.id} metier={m} />)}</Pile> : <Bientot>{t('Les fiches métiers arrivent bientôt.')}</Bientot>}

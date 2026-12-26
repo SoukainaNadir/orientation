@@ -1,8 +1,8 @@
 {
   "id": "irfc-sale",
   "nom": "Institut royal de formation des cadres",
-  "en_gros": "C'est un institut public installé dans un grand centre sportif. On y apprend à entraîner des sportifs, en trois ans. Les conditions d'entrée sont à vérifier auprès de l'institut.",
   "sigle": "IRFC",
+  "en_gros": "C'est un institut public installé dans un grand centre sportif. On y apprend à entraîner des sportifs, en trois ans. Les conditions d'entrée sont à vérifier auprès de l'institut.",
   "type": "institut-sport",
   "secteur": "public",
   "ville": "sale",
@@ -18,6 +18,11 @@
     "sources": []
   },
   "acces": {
+    "niveaux": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
     "mode": {
       "valeur": null,
       "annee": null,
@@ -70,6 +75,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "amci",
@@ -86,7 +92,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

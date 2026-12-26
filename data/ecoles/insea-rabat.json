@@ -1,8 +1,8 @@
 {
   "id": "insea-rabat",
   "nom": "Institut national de statistique et d'économie appliquée",
-  "en_gros": "C'est une école publique d'ingénieurs pour qui aime les maths et les chiffres. On n'y entre pas juste après le bac. Le chemin le plus courant : deux ans de classe préparatoire (CPGE), puis le concours national commun. L'école dure ensuite trois ans.",
   "sigle": "INSEA",
+  "en_gros": "C'est une école publique d'ingénieurs pour qui aime les maths et les chiffres. On n'y entre pas juste après le bac. Le chemin le plus courant : deux ans de classe préparatoire (CPGE), puis le concours national commun. L'école dure ensuite trois ans.",
   "type": "ecole-ingenieurs",
   "secteur": "public",
   "ville": "rabat",
@@ -24,6 +24,17 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après bac+2",
+        "après bac+3"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "parcours-2026",
+        "concours-2026"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2026-2027",
@@ -94,6 +105,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "insea",
@@ -145,7 +157,6 @@
       "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

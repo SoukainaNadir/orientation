@@ -1,8 +1,8 @@
 {
   "id": "academie-arts-traditionnels",
   "nom": "Académie des arts traditionnels",
-  "en_gros": "C'est une école où l'on apprend à fabriquer à la main ce qui fait la beauté des monuments marocains : zellige, plâtre, bois, bijoux. On y entre après un bac+2, pas juste après le bac. La moitié du temps se passe à l'atelier.",
   "sigle": "AAT",
+  "en_gros": "C'est une école où l'on apprend à fabriquer à la main ce qui fait la beauté des monuments marocains : zellige, plâtre, bois, bijoux. On y entre après un bac+2, pas juste après le bac. La moitié du temps se passe à l'atelier.",
   "type": "ecole-art",
   "secteur": "public",
   "ville": "casablanca",
@@ -25,6 +25,16 @@
     "note": "Position de la mosquée Hassan II, adresse de l'académie."
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac",
+        "après bac+2"
+      ],
+      "annee": null,
+      "sources": [
+        "aat-acces"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": null,
@@ -84,6 +94,7 @@
     ],
     "note": "Pages non datées ou de 2019 : à confirmer."
   },
+  "image": null,
   "sources": [
     {
       "id": "aat-acces",
@@ -114,7 +125,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

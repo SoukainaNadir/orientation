@@ -1,8 +1,8 @@
 {
   "id": "aiac-casablanca",
   "nom": "Académie internationale Mohammed VI de l'aviation civile",
-  "en_gros": "C'est l'école publique des métiers des aéroports et de la navigation aérienne. Elle forme notamment les contrôleurs aériens. On y entre après les classes préparatoires, ou avec une licence scientifique pour le master.",
   "sigle": "AIAC",
+  "en_gros": "C'est l'école publique des métiers des aéroports et de la navigation aérienne. Elle forme notamment les contrôleurs aériens. On y entre après les classes préparatoires, ou avec une licence scientifique pour le master.",
   "type": "ecole-ingenieurs",
   "secteur": "public",
   "ville": "casablanca",
@@ -15,11 +15,27 @@
   "pour_qui": "Pour toi si les avions te passionnent, avec un bon niveau en maths, en physique et en anglais.",
   "lien_officiel": "https://aiac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 33.38093,
+      "lon": -7.56847
+    },
     "annee": null,
-    "sources": []
+    "sources": [
+      "wikidata"
+    ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après bac+2",
+        "après bac+3"
+      ],
+      "annee": null,
+      "sources": [
+        "aiac-2026",
+        "onda-formation"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": null,
@@ -147,6 +163,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "aiac-2026",
@@ -161,9 +178,15 @@
       "url": "https://www.onda.ma/Je-d%C3%A9couvre-ONDA/AIAC/Cursus/Initiale",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "wikidata",
+      "titre": "Wikidata : position de l'école",
+      "url": "https://www.wikidata.org/wiki/Q2822420",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

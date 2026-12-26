@@ -1,8 +1,8 @@
 {
   "id": "fs-agadir",
   "nom": "Faculté des sciences d'Agadir",
-  "en_gros": "C'est une faculté publique pour étudier les sciences après le bac : maths, physique, chimie, biologie, géologie ou informatique. Une licence dure trois ans. On peut ensuite continuer en master, puis en doctorat.",
   "sigle": "FS Agadir",
+  "en_gros": "C'est une faculté publique pour étudier les sciences après le bac : maths, physique, chimie, biologie, géologie ou informatique. Une licence dure trois ans. On peut ensuite continuer en master, puis en doctorat.",
   "type": "faculte-sciences",
   "secteur": "public",
   "ville": "agadir",
@@ -15,11 +15,27 @@
   "pour_qui": "Pour toi si tu aimes comprendre comment le monde marche et que tu sais travailler en autonomie : dans une faculté, on organise soi-même une grande partie de son travail.",
   "lien_officiel": "https://www.uiz.ac.ma/faculte-des-sciences-agadir",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 30.40662,
+      "lon": -9.54476
+    },
     "annee": null,
-    "sources": []
+    "sources": [
+      "osm"
+    ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "uiz-physique",
+        "uiz-terre",
+        "uiz-maths"
+      ]
+    },
     "mode": {
       "valeur": null,
       "annee": null,
@@ -205,6 +221,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "uiz-liste",
@@ -240,9 +257,15 @@
       "url": "https://fsjes.uca.ma/systeme-pedagogique/",
       "officielle": true,
       "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/381114501",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

@@ -1,8 +1,8 @@
 {
   "id": "inas-tanger",
   "nom": "Institut national de l'action sociale de Tanger",
-  "en_gros": "C'est un institut public pour apprendre à aider les personnes en difficulté. On y prépare une licence après le bac. Il y a d'abord un tri des candidatures, puis un écrit et un oral.",
   "sigle": "INAS",
+  "en_gros": "C'est un institut public pour apprendre à aider les personnes en difficulté. On y prépare une licence après le bac. Il y a d'abord un tri des candidatures, puis un écrit et un oral.",
   "type": "institut-specialise",
   "secteur": "public",
   "ville": "tanger",
@@ -18,6 +18,15 @@
     "sources": []
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet-inas"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2026-2027",
@@ -78,6 +87,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "annonces",
@@ -115,7 +125,6 @@
       "consulte_le": "2026-12-25"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

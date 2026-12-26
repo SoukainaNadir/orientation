@@ -23,6 +23,16 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après bac+2"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "ecole",
+        "annonce"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2026-2027",
@@ -87,6 +97,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "ecole",
@@ -110,7 +121,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

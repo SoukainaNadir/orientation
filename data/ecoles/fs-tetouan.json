@@ -1,8 +1,8 @@
 {
   "id": "fs-tetouan",
   "nom": "Faculté des sciences de Tétouan",
-  "en_gros": "C'est une faculté publique pour étudier les sciences après le bac : maths, physique, chimie, biologie, géologie ou informatique. Une licence dure trois ans. Ensuite, on peut continuer en master ou tenter une école d'ingénieurs.",
   "sigle": "FS Tétouan",
+  "en_gros": "C'est une faculté publique pour étudier les sciences après le bac : maths, physique, chimie, biologie, géologie ou informatique. Une licence dure trois ans. Ensuite, on peut continuer en master ou tenter une école d'ingénieurs.",
   "type": "faculte-sciences",
   "secteur": "public",
   "ville": "tetouan",
@@ -25,6 +25,15 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2023-2024",
+      "sources": [
+        "brochure"
+      ]
+    },
     "mode": {
       "valeur": "inscription directe",
       "annee": "2023-2024",
@@ -202,6 +211,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "brochure",
@@ -225,7 +235,6 @@
       "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

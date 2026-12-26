@@ -4,6 +4,7 @@
   "sigle": "FST Errachidia",
   "en_gros": "C'est une faculté publique de sciences dans le sud-est du Maroc. Tu commences par des bases dans un parcours, puis tu choisis une spécialité. Elle propose aussi des filières d'ingénieur, dont une en intelligence artificielle.",
   "type": "fst",
+  "reseau": "fst",
   "secteur": "public",
   "ville": "errachidia",
   "domaines": [
@@ -25,6 +26,16 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac",
+        "après bac+2"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "note-fst"
+      ]
+    },
     "mode": {
       "valeur": "sélection sur dossier",
       "annee": "2026-2027",
@@ -75,7 +86,7 @@
         "note": "Quatre semestres."
       },
       "metiers": [],
-      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours ouverts en 2026-2027 : génie biologique (300 places), environnement et géosciences (200 places), génie physique (300 places), mathématiques et sciences des données (200 places), génie informatique (300 places), génie chimique (300 places)."
+      "debouches": "Une licence, ou un concours pour devenir ingénieur. La liste des parcours et leurs places est plus bas."
     },
     {
       "nom": "Licence en sciences et techniques",
@@ -98,7 +109,7 @@
       "metiers": [
         "developpeur"
       ],
-      "debouches": "Par exemple : génie logiciel, énergie renouvelable, ingénierie géologique et minière, physiologie et santé, génie électrique et informatique industrielle."
+      "debouches": "Un master, un emploi, ou une candidature en cycle d'ingénieur. La liste des licences est plus bas."
     },
     {
       "nom": "Cycle d'ingénieur",
@@ -125,7 +136,299 @@
         "ingenieur-genie-chimique",
         "developpeur"
       ],
-      "debouches": "Filières : systèmes embarqués intelligents et télécommunications, logiciels et intelligence artificielle, finance et actuariat, génie chimique et procédés, génie informatique. Au total, 150 places en première année en 2026-2027."
+      "debouches": "Au total, 150 places en première année en 2026-2027. La liste des filières est plus bas."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Génie biologique",
+      "specialites": [
+        "biologie"
+      ],
+      "places": 300,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie de l'environnement et géosciences",
+      "specialites": [
+        "eau-environnement",
+        "geosciences"
+      ],
+      "places": 200,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie physique",
+      "specialites": [
+        "physique"
+      ],
+      "places": 300,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Mathématiques et sciences des données",
+      "specialites": [
+        "mathematiques",
+        "data-ia"
+      ],
+      "places": 200,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": 300,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie chimique",
+      "specialites": [
+        "genie-chimique"
+      ],
+      "places": 300,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    }
+  ],
+  "licences": [
+    {
+      "nom": "Génie logiciel",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fste"
+      ]
+    },
+    {
+      "nom": "Mathématiques appliquées aux sciences de l'ingénieur",
+      "specialites": [
+        "mathematiques"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fste"
+      ]
+    },
+    {
+      "nom": "Génie des matériaux avancés",
+      "specialites": [
+        "materiaux"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fste"
+      ]
+    },
+    {
+      "nom": "Méthodes d'analyse chimique et contrôle de qualité",
+      "specialites": [
+        "chimie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fste"
+      ]
+    },
+    {
+      "nom": "Chimie et génie chimique pour l'environnement et le développement durable",
+      "specialites": [
+        "chimie",
+        "genie-chimique",
+        "eau-environnement"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fste"
+      ]
+    },
+    {
+      "nom": "Biologie végétale appliquée",
+      "specialites": [
+        "biologie",
+        "agriculture"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fste"
+      ]
+    },
+    {
+      "nom": "Physiologie et santé",
+      "specialites": [
+        "biologie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fste"
+      ]
+    },
+    {
+      "nom": "Géomatique, environnement et valorisation du patrimoine géologique",
+      "specialites": [
+        "geomatique",
+        "geosciences",
+        "eau-environnement"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fste"
+      ]
+    },
+    {
+      "nom": "Ingénierie géologique et minière",
+      "specialites": [
+        "geosciences"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fste"
+      ]
+    },
+    {
+      "nom": "Sciences de l'ingénieur",
+      "specialites": [
+        "physique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fste"
+      ]
+    },
+    {
+      "nom": "Énergie renouvelable",
+      "specialites": [
+        "energie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fste"
+      ]
+    },
+    {
+      "nom": "Ingénierie mécanique et énergétique",
+      "specialites": [
+        "genie-mecanique",
+        "energie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fste"
+      ]
+    },
+    {
+      "nom": "Génie électrique et informatique industrielle",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fste"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Systèmes embarqués intelligents et télécommunications",
+      "specialites": [
+        "systemes-embarques",
+        "reseaux-telecoms"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fste"
+      ]
+    },
+    {
+      "nom": "Ingénierie logicielle et intelligence artificielle",
+      "specialites": [
+        "genie-informatique",
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fste"
+      ]
+    },
+    {
+      "nom": "Ingénierie de la finance et de l'actuariat",
+      "specialites": [
+        "finance-comptabilite",
+        "mathematiques"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fste"
+      ]
+    },
+    {
+      "nom": "Génie chimique et procédés",
+      "specialites": [
+        "genie-chimique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fste"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fste"
+      ]
     }
   ],
   "frais": {

@@ -5,9 +5,29 @@
     "region": "Souss-Massa"
   },
   {
+    "id": "ait-melloul",
+    "nom": "Aït Melloul",
+    "region": "Souss-Massa"
+  },
+  {
     "id": "al-hoceima",
     "nom": "Al Hoceïma",
     "region": "Tanger-Tétouan-Al Hoceïma"
+  },
+  {
+    "id": "azilal",
+    "nom": "Azilal",
+    "region": "Béni Mellal-Khénifra"
+  },
+  {
+    "id": "azrou",
+    "nom": "Azrou",
+    "region": "Fès-Meknès"
+  },
+  {
+    "id": "benguerir",
+    "nom": "Benguerir",
+    "region": "Marrakech-Safi"
   },
   {
     "id": "beni-mellal",
@@ -15,14 +35,24 @@
     "region": "Béni Mellal-Khénifra"
   },
   {
+    "id": "benslimane",
+    "nom": "Benslimane",
+    "region": "Casablanca-Settat"
+  },
+  {
+    "id": "berkane",
+    "nom": "Berkane",
+    "region": "Oriental"
+  },
+  {
     "id": "berrechid",
     "nom": "Berrechid",
     "region": "Casablanca-Settat"
   },
   {
-    "id": "ait-melloul",
-    "nom": "Aït Melloul",
-    "region": "Souss-Massa"
+    "id": "boujdour",
+    "nom": "Boujdour",
+    "region": "Laâyoune-Sakia El Hamra"
   },
   {
     "id": "casablanca",
@@ -30,9 +60,44 @@
     "region": "Casablanca-Settat"
   },
   {
+    "id": "chefchaouen",
+    "nom": "Chefchaouen",
+    "region": "Tanger-Tétouan-Al Hoceïma"
+  },
+  {
+    "id": "dakhla",
+    "nom": "Dakhla",
+    "region": "Dakhla-Oued Ed-Dahab"
+  },
+  {
+    "id": "driouch",
+    "nom": "Driouch",
+    "region": "Oriental"
+  },
+  {
+    "id": "el-jadida",
+    "nom": "El Jadida",
+    "region": "Casablanca-Settat"
+  },
+  {
+    "id": "el-kelaa-des-sraghna",
+    "nom": "El Kelâa des Sraghna",
+    "region": "Marrakech-Safi"
+  },
+  {
     "id": "errachidia",
     "nom": "Errachidia",
     "region": "Drâa-Tafilalet"
+  },
+  {
+    "id": "es-semara",
+    "nom": "Es-Semara",
+    "region": "Laâyoune-Sakia El Hamra"
+  },
+  {
+    "id": "essaouira",
+    "nom": "Essaouira",
+    "region": "Marrakech-Safi"
   },
   {
     "id": "fes",
@@ -40,14 +105,64 @@
     "region": "Fès-Meknès"
   },
   {
+    "id": "figuig",
+    "nom": "Figuig",
+    "region": "Oriental"
+  },
+  {
+    "id": "fkih-ben-salah",
+    "nom": "Fquih Ben Salah",
+    "region": "Béni Mellal-Khénifra"
+  },
+  {
     "id": "guelmim",
     "nom": "Guelmim",
     "region": "Guelmim-Oued Noun"
   },
   {
+    "id": "ifrane",
+    "nom": "Ifrane",
+    "region": "Fès-Meknès"
+  },
+  {
+    "id": "inezgane",
+    "nom": "Inezgane",
+    "region": "Souss-Massa"
+  },
+  {
+    "id": "jerada",
+    "nom": "Jerada",
+    "region": "Oriental"
+  },
+  {
     "id": "kenitra",
     "nom": "Kénitra",
     "region": "Rabat-Salé-Kénitra"
+  },
+  {
+    "id": "khemisset",
+    "nom": "Khémisset",
+    "region": "Rabat-Salé-Kénitra"
+  },
+  {
+    "id": "khenifra",
+    "nom": "Khénifra",
+    "region": "Béni Mellal-Khénifra"
+  },
+  {
+    "id": "khouribga",
+    "nom": "Khouribga",
+    "region": "Béni Mellal-Khénifra"
+  },
+  {
+    "id": "laayoune",
+    "nom": "Laâyoune",
+    "region": "Laâyoune-Sakia El Hamra"
+  },
+  {
+    "id": "larache",
+    "nom": "Larache",
+    "region": "Tanger-Tétouan-Al Hoceïma"
   },
   {
     "id": "marrakech",
@@ -60,14 +175,34 @@
     "region": "Fès-Meknès"
   },
   {
+    "id": "midelt",
+    "nom": "Midelt",
+    "region": "Drâa-Tafilalet"
+  },
+  {
     "id": "mohammedia",
     "nom": "Mohammedia",
+    "region": "Casablanca-Settat"
+  },
+  {
+    "id": "nador",
+    "nom": "Nador",
+    "region": "Oriental"
+  },
+  {
+    "id": "nouaceur",
+    "nom": "Nouaceur",
     "region": "Casablanca-Settat"
   },
   {
     "id": "ouarzazate",
     "nom": "Ouarzazate",
     "region": "Drâa-Tafilalet"
+  },
+  {
+    "id": "ouezzane",
+    "nom": "Ouezzane",
+    "region": "Tanger-Tétouan-Al Hoceïma"
   },
   {
     "id": "oujda",
@@ -80,9 +215,19 @@
     "region": "Rabat-Salé-Kénitra"
   },
   {
+    "id": "safi",
+    "nom": "Safi",
+    "region": "Marrakech-Safi"
+  },
+  {
     "id": "sale",
     "nom": "Salé",
     "region": "Rabat-Salé-Kénitra"
+  },
+  {
+    "id": "sefrou",
+    "nom": "Sefrou",
+    "region": "Fès-Meknès"
   },
   {
     "id": "settat",
@@ -90,9 +235,39 @@
     "region": "Casablanca-Settat"
   },
   {
+    "id": "sidi-bennour",
+    "nom": "Sidi Bennour",
+    "region": "Casablanca-Settat"
+  },
+  {
+    "id": "sidi-ifni",
+    "nom": "Sidi Ifni",
+    "region": "Guelmim-Oued Noun"
+  },
+  {
+    "id": "sidi-kacem",
+    "nom": "Sidi Kacem",
+    "region": "Rabat-Salé-Kénitra"
+  },
+  {
+    "id": "sidi-slimane",
+    "nom": "Sidi Slimane",
+    "region": "Rabat-Salé-Kénitra"
+  },
+  {
+    "id": "tan-tan",
+    "nom": "Tan-Tan",
+    "region": "Guelmim-Oued Noun"
+  },
+  {
     "id": "tanger",
     "nom": "Tanger",
     "region": "Tanger-Tétouan-Al Hoceïma"
+  },
+  {
+    "id": "taounate",
+    "nom": "Taounate",
+    "region": "Fès-Meknès"
   },
   {
     "id": "taourirt",
@@ -100,8 +275,48 @@
     "region": "Oriental"
   },
   {
+    "id": "taroudant",
+    "nom": "Taroudant",
+    "region": "Souss-Massa"
+  },
+  {
+    "id": "tata",
+    "nom": "Tata",
+    "region": "Souss-Massa"
+  },
+  {
+    "id": "taza",
+    "nom": "Taza",
+    "region": "Fès-Meknès"
+  },
+  {
+    "id": "temara",
+    "nom": "Témara",
+    "region": "Rabat-Salé-Kénitra"
+  },
+  {
     "id": "tetouan",
     "nom": "Tétouan",
     "region": "Tanger-Tétouan-Al Hoceïma"
+  },
+  {
+    "id": "tinghir",
+    "nom": "Tinghir",
+    "region": "Drâa-Tafilalet"
+  },
+  {
+    "id": "tiznit",
+    "nom": "Tiznit",
+    "region": "Souss-Massa"
+  },
+  {
+    "id": "youssoufia",
+    "nom": "Youssoufia",
+    "region": "Marrakech-Safi"
+  },
+  {
+    "id": "zagora",
+    "nom": "Zagora",
+    "region": "Drâa-Tafilalet"
   }
 ]

@@ -1,8 +1,8 @@
 {
   "id": "iav-hassan-2",
   "nom": "Institut agronomique et vétérinaire Hassan II",
-  "en_gros": "C'est la grande école publique de l'agriculture et des animaux, à Rabat. On y devient vétérinaire ou ingénieur. Tout le monde commence par la même année, l'APESA, puis on choisit sa voie selon son classement.",
   "sigle": "IAV Hassan II",
+  "en_gros": "C'est la grande école publique de l'agriculture et des animaux, à Rabat. On y devient vétérinaire ou ingénieur. Tout le monde commence par la même année, l'APESA, puis on choisit sa voie selon son classement.",
   "type": "institut-specialise",
   "secteur": "public",
   "ville": "rabat",
@@ -25,6 +25,16 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "9rayti-apesa",
+        "tawjihnet-apesa"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2026-2027",
@@ -220,6 +230,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "brochure-veto",
@@ -327,7 +338,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

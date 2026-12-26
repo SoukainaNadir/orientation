@@ -3,120 +3,126 @@
     "id": "ensa",
     "nom": "ENSA",
     "nom_complet": "École nationale des sciences appliquées",
-    "couleur": "#2f5fb3"
+    "couleur": "#1f5fd0"
   },
   {
     "id": "fmp",
     "nom": "FMP",
     "nom_complet": "Faculté de médecine et de pharmacie",
-    "couleur": "#1c7c86"
+    "couleur": "#008c95"
   },
   {
     "id": "encg",
     "nom": "ENCG",
     "nom_complet": "École nationale de commerce et de gestion",
-    "couleur": "#b0472f"
+    "couleur": "#d13b2a"
   },
   {
     "id": "ena",
     "nom": "ENA",
     "nom_complet": "École nationale d'architecture",
-    "couleur": "#a3552b"
+    "couleur": "#8d9410"
   },
   {
     "id": "institut-specialise",
     "nom": "Institut",
     "nom_complet": "Institut spécialisé",
-    "couleur": "#5b4a8a"
+    "couleur": "#77777f"
   },
   {
     "id": "fsjes",
     "nom": "FSJES",
     "nom_complet": "Faculté des sciences juridiques, économiques et sociales",
-    "couleur": "#7a3f73"
+    "couleur": "#b06fc4"
   },
   {
     "id": "esef",
     "nom": "ESEF",
     "nom_complet": "École supérieure de l'éducation et de la formation",
-    "couleur": "#2b7a62"
+    "couleur": "#46b08a"
   },
   {
     "id": "ens",
     "nom": "ENS",
     "nom_complet": "École normale supérieure",
-    "couleur": "#4f6b1f"
+    "couleur": "#4c5f12"
   },
   {
     "id": "est",
     "nom": "EST",
     "nom_complet": "École supérieure de technologie",
-    "couleur": "#8a6410"
+    "couleur": "#c97a00"
   },
   {
     "id": "ensam",
     "nom": "ENSAM",
     "nom_complet": "École nationale supérieure d'arts et métiers",
-    "couleur": "#4a5a78"
+    "couleur": "#59687d"
   },
   {
     "id": "fst",
     "nom": "FST",
     "nom_complet": "Faculté des sciences et techniques",
-    "couleur": "#3f7a4a"
+    "couleur": "#2f8f3a"
   },
   {
     "id": "ecole-ingenieurs",
     "nom": "École d'ingénieurs",
     "nom_complet": "Autre école d'ingénieurs",
-    "couleur": "#8a3f6b"
+    "couleur": "#16265c"
   },
   {
     "id": "fmd",
     "nom": "FMD",
     "nom_complet": "Faculté de médecine dentaire",
-    "couleur": "#3f8fa8"
+    "couleur": "#4fb0c6"
   },
   {
     "id": "ispits",
     "nom": "ISPITS",
     "nom_complet": "Institut supérieur des professions infirmières et techniques de santé",
-    "couleur": "#2e8b6f"
+    "couleur": "#d6368c"
   },
   {
     "id": "ecole-militaire",
     "nom": "École militaire",
     "nom_complet": "École militaire",
-    "couleur": "#5f6b3a"
+    "couleur": "#3f4a36"
   },
   {
     "id": "ecole-art",
     "nom": "École d'art",
     "nom_complet": "École d'art",
-    "couleur": "#b13a6b"
+    "couleur": "#e0785c"
   },
   {
     "id": "institut-tourisme",
     "nom": "Tourisme",
     "nom_complet": "Institut de tourisme et d'hôtellerie",
-    "couleur": "#6b5a1e"
+    "couleur": "#b59a4a"
   },
   {
     "id": "institut-sport",
     "nom": "Sport",
     "nom_complet": "Institut du sport",
-    "couleur": "#c0392b"
+    "couleur": "#7d1f1f"
   },
   {
     "id": "flsh",
     "nom": "FLSH",
     "nom_complet": "Faculté des lettres et des sciences humaines",
-    "couleur": "#6a4c93"
+    "couleur": "#7f96c9"
   },
   {
     "id": "faculte-sciences",
     "nom": "FS",
     "nom_complet": "Faculté des sciences",
-    "couleur": "#1f6fa3"
+    "couleur": "#7a5230"
+  },
+  {
+    "id": "cpge",
+    "nom": "CPGE",
+    "nom_complet": "Classes préparatoires aux grandes écoles",
+    "couleur": "#7a35c0"
   }
 ]

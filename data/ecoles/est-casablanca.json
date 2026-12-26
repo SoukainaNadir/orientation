@@ -24,6 +24,15 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "presentation"
+      ]
+    },
     "mode": {
       "valeur": "sélection sur dossier",
       "annee": null,
@@ -97,11 +106,218 @@
       "debouches": "L'école forme des techniciens supérieurs polyvalents."
     }
   ],
+  "dut": [
+    {
+      "nom": "Génie des procédés industriels",
+      "specialites": [
+        "genie-chimique"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "dut-2026"
+      ]
+    },
+    {
+      "nom": "Génie mécanique et productique",
+      "specialites": [
+        "genie-mecanique"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "dut-2026"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "dut-2026"
+      ]
+    },
+    {
+      "nom": "Génie électrique",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "dut-2026"
+      ]
+    },
+    {
+      "nom": "Banque, finance, assurance",
+      "specialites": [
+        "finance-comptabilite"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "dut-2026"
+      ]
+    },
+    {
+      "nom": "E-business et management",
+      "specialites": [
+        "commerce-marketing",
+        "gestion-management"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "dut-2026"
+      ]
+    },
+    {
+      "nom": "Management digital des organisations",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "dut-2026"
+      ]
+    },
+    {
+      "nom": "Gestion financière et comptable",
+      "specialites": [
+        "finance-comptabilite"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "dut-2026"
+      ]
+    }
+  ],
+  "bachelors": [
+    {
+      "nom": "Développement d'applications et intelligence artificielle",
+      "specialites": [
+        "genie-informatique",
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "formation-initiale"
+      ]
+    },
+    {
+      "nom": "Cybersécurité, ingénierie des systèmes et intelligence artificielle",
+      "specialites": [
+        "cybersecurite",
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "formation-initiale"
+      ]
+    },
+    {
+      "nom": "Ingénierie électronique, automatique et intelligence artificielle",
+      "specialites": [
+        "genie-electrique",
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "formation-initiale"
+      ]
+    },
+    {
+      "nom": "Génie de l'eau, de l'énergie et de l'environnement",
+      "specialites": [
+        "eau-environnement",
+        "energie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "formation-initiale"
+      ]
+    },
+    {
+      "nom": "E-business et management digital",
+      "specialites": [
+        "commerce-marketing",
+        "gestion-management"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "formation-initiale"
+      ]
+    },
+    {
+      "nom": "Gestion financière et comptable",
+      "specialites": [
+        "finance-comptabilite"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "formation-initiale"
+      ]
+    },
+    {
+      "nom": "E-commerce et marketing digital",
+      "specialites": [
+        "commerce-marketing"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "formation-initiale"
+      ]
+    },
+    {
+      "nom": "Comptabilité, finance et audit",
+      "specialites": [
+        "finance-comptabilite",
+        "audit-controle"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "formation-initiale"
+      ]
+    },
+    {
+      "nom": "Entrepreneuriat digital",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "formation-initiale"
+      ]
+    }
+  ],
   "frais": {
     "valeur": null,
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "presentation",
@@ -130,9 +346,15 @@
       "url": "https://www.openstreetmap.org/way/140654869",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "formation-initiale",
+      "titre": "EST Casablanca : formation initiale",
+      "url": "https://www.est-uh2c.ac.ma/formation/formation-initiale/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

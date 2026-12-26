@@ -1,8 +1,8 @@
 {
   "id": "est-agadir",
   "nom": "École supérieure de technologie d'Agadir",
-  "en_gros": "C'est une école publique avec des études courtes : deux ans après le bac. On y apprend la gestion d'une entreprise de façon concrète, avec un projet et un stage à la fin.",
   "sigle": "EST Agadir",
+  "en_gros": "C'est une école publique avec des études courtes : deux ans après le bac. On y apprend la gestion d'une entreprise de façon concrète, avec un projet et un stage à la fin.",
   "type": "est",
   "secteur": "public",
   "ville": "agadir",
@@ -13,12 +13,26 @@
   "pour_qui": "Pour toi si tu préfères une formation courte et concrète.",
   "lien_officiel": "https://www.esta.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 30.4066,
+      "lon": -9.57953
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position non trouvée sur OpenStreetMap."
+    "sources": [
+      "wikidata"
+    ],
+    "note": "Position approximative."
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "dut-tm"
+      ]
+    },
     "mode": {
       "valeur": null,
       "annee": null,
@@ -70,11 +84,191 @@
       "debouches": "Comptabilité, analyse financière, trésorerie, assistance de direction ou affaires internationales, dans le public ou le privé."
     }
   ],
+  "dut": [
+    {
+      "nom": "Génie bio-industriel",
+      "specialites": [
+        "biologie",
+        "agroalimentaire"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Génie électrique et maintenance",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Génie électrique, systèmes automatisés",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Systèmes, réseaux et télécommunications",
+      "specialites": [
+        "reseaux-telecoms"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Techniques de communication et de commercialisation",
+      "specialites": [
+        "commerce-marketing"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Techniques de management",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "accueil"
+      ]
+    }
+  ],
+  "bachelors": [
+    {
+      "nom": "Génie agroalimentaire et environnement durable",
+      "specialites": [
+        "agroalimentaire",
+        "eau-environnement"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Énergies renouvelables et systèmes énergétiques intelligents",
+      "specialites": [
+        "energie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Systèmes informatiques embarqués",
+      "specialites": [
+        "systemes-embarques"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Génie logiciel et innovation numérique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "E-business et marketing digital",
+      "specialites": [
+        "commerce-marketing"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Gestion des systèmes décisionnels et logistique",
+      "specialites": [
+        "gestion-management",
+        "logistique-transport"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Marketing et communication digitale",
+      "specialites": [
+        "commerce-marketing"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Audit et contrôle de gestion",
+      "specialites": [
+        "audit-controle"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    }
+  ],
   "frais": {
     "valeur": null,
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "dut-tm",
@@ -89,9 +283,22 @@
       "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "accueil",
+      "titre": "EST Agadir : liste des formations",
+      "url": "https://www.esta.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "wikidata",
+      "titre": "Wikidata : position de l'école",
+      "url": "https://www.wikidata.org/wiki/Q3578466",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

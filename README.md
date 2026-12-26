@@ -26,12 +26,40 @@ Les fiches sont dans `data/`, un fichier par fiche :
 | `data/domaines/` | Domaines |
 | `data/metiers/` | Métiers |
 | `data/ecoles/` | Écoles |
+| `data/reseaux/` | Réseaux d'écoles (FST…) : les informations communes, écrites une seule fois |
 | `data/concours/` | Concours et leurs sessions |
 
 1. Copier une fiche existante du même dossier.
 2. Donner au fichier le nom de l'`id`, par exemple `ensa-agadir.json` pour `"id": "ensa-agadir"`. Ne plus changer cet `id` ensuite : les listes enregistrées sur les téléphones l'utilisent.
 3. Remplir les champs. Une nouvelle ville va d'abord dans `data/villes.json`, un nouveau type dans `data/types-etablissement.json`.
 4. Lancer `npm run catalogue`. La commande signale les erreurs et met à jour `LIENS_A_VERIFIER.md`.
+
+### Une école qui fait partie d'un réseau : la fiche courte
+
+Le réseau (`data/reseaux/fst.json` sert de modèle) porte les informations communes : accès, formations, frais. L'école garde une fiche courte (modèles : `fst-taourirt.json`, `fst-guelmim.json`) :
+
+- `"reseau": "fst"`, avec le même `type` que le réseau ;
+- obligatoires : `id`, `nom`, `sigle`, `type`, `secteur`, `ville`, `presentation`, `lien_officiel`, `coordonnees`, `image`, `sources` et la vérification ;
+- facultatifs, repris du réseau s'ils sont absents : `domaines`, `pour_qui`, `acces` (en entier ou champ par champ), `formations`, `frais`.
+
+Les sources citées par une information commune sont ajoutées toutes seules à la fiche de l'école. Un concours commun à tout un réseau s'écrit une fois, avec `"reseaux": ["ensa"]` dans la fiche concours : chaque nouvelle école du réseau y est reliée sans modifier ce fichier.
+
+### Les filières d'une école
+
+Des listes facultatives alimentent le filtre « Spécialité » et la mini-fiche de la carte : `troncs_communs`, `dut`, `filieres` (cas général : CPGE, ENCG, facultés de médecine…), `licences`, `bachelors`, `cycles_ingenieur`.
+
+```json
+"cycles_ingenieur": [
+  { "nom": "Géoinformation", "specialites": ["geomatique"], "places": 35, "annee": "2026-2027", "acces": "après bac+2", "sources": ["fstt-concours"] }
+]
+```
+
+- `nom` : l'intitulé de l'école, sans sigle.
+- `specialites` : un ou plusieurs `id` de `data/specialites.json`, la liste commune à toutes les écoles.
+- `places` : `null` si aucune source ne donne le nombre.
+- `acces` : facultatif, `"après le bac"`, `"après bac+2"` ou `"après bac+3"`.
+
+`acces.niveaux`, avec les mêmes valeurs, indique à quel moment on peut entrer dans l'école : le filtre « Moment d'entrée » s'en sert.
 
 ### Les informations sourcées
 
@@ -49,7 +77,7 @@ Les seuils, frais, dates, durées et conditions s'écrivent ainsi :
 Les sources sont des sites officiels marocains (`.ac.ma`, `.gov.ma`, `.ma`), avec `"officielle": true`. Les exceptions portent `"officielle": false` et sont listées dans `src/modele/sources.ts` ; toute autre adresse est refusée :
 
 - **Sources secondaires** (9rayti, Tawjihnet, Etudiant.ma, Moutamadris, Dreamjob, Orientation-Chabab, Le Matin, Médias24) et **universités privées** (UIR, UPF, UPM) : en complément seulement. L'application affiche « Source secondaire », et la fiche reste « à vérifier » tant qu'une valeur ne repose que sur elles.
-- **OpenStreetMap** : pour la position des écoles seulement.
+- **OpenStreetMap et Wikidata** : pour la position des écoles seulement.
 
 Le répertoire de l'AMCI vise les candidats étrangers : il est refusé pour l'accès, les épreuves et le déroulement des concours. Toujours distinguer l'accès après le bac et l'accès après bac+2 (CPGE, année préparatoire…).
 
@@ -64,7 +92,8 @@ Chaque lien est écrit une seule fois. L'application calcule le sens inverse.
 | Métier et domaine | `domaines` dans la fiche métier |
 | École et domaine | `domaines` dans la fiche école |
 | École et métier | `metiers` dans une formation de la fiche école |
-| Concours et école | `ecoles` dans la fiche concours |
+| Concours et école | `ecoles` ou `reseaux` dans la fiche concours |
+| École et réseau | `reseau` dans la fiche école |
 
 ### Les rubriques simples
 
@@ -98,7 +127,7 @@ Arabe standard simple, sans tournure qui suppose un genre : « إضافة » plu
 
 ## Travailler à plusieurs en même temps
 
-Chaque lot ne touche que ses propres fiches, dans `data/<dossier>/` et `data/ar/<dossier>/`. Les fichiers communs (`src/`, `scripts/`, `data/*.json`, `data/ar/*.json`, `data/points-a-regarder.md`, README) se modifient à part, dans un seul lot. `LIENS_A_VERIFIER.md` est regénéré à chaque construction : ne pas l'inclure dans un lot, le regénérer après la fusion.
+Chaque lot ne touche que ses propres fiches, dans `data/<dossier>/` et `data/ar/<dossier>/`. Les villes, les types et les spécialités des prochains réseaux (CPGE, ENSA, EST, ENCG, FMP, ISPITS) sont déjà dans les fichiers communs. Les fichiers communs (`src/`, `scripts/`, `data/*.json`, `data/ar/*.json`, `data/points-a-regarder.md`, README) se modifient à part, dans un seul lot. `LIENS_A_VERIFIER.md` est regénéré à chaque construction : ne pas l'inclure dans un lot, le regénérer après la fusion.
 
 ## Vérifier une fiche
 

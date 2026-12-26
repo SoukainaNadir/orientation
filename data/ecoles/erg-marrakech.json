@@ -1,8 +1,8 @@
 {
   "id": "erg-marrakech",
   "nom": "École Royale de Gendarmerie de Marrakech",
-  "en_gros": "C'est l'école où l'on devient gendarme, en 2 ans. On y apprend la vie militaire, mais aussi à accueillir et protéger la population.",
   "sigle": null,
+  "en_gros": "C'est l'école où l'on devient gendarme, en 2 ans. On y apprend la vie militaire, mais aussi à accueillir et protéger la population.",
   "type": "ecole-militaire",
   "secteur": "public",
   "ville": "marrakech",
@@ -19,6 +19,11 @@
     "note": "Aucune position fiable trouvée."
   },
   "acces": {
+    "niveaux": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
     "mode": {
       "valeur": null,
       "annee": null,
@@ -70,6 +75,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "map-gendarme-2",
@@ -86,7 +92,6 @@
       "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

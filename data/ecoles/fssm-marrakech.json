@@ -1,8 +1,8 @@
 {
   "id": "fssm-marrakech",
   "nom": "Faculté des sciences Semlalia de Marrakech",
-  "en_gros": "C'est une faculté publique pour étudier les sciences après le bac : maths, informatique, physique, chimie, biologie ou géologie. On commence par une base commune, puis on choisit sa spécialité. Une licence dure trois ans.",
   "sigle": "FSSM",
+  "en_gros": "C'est une faculté publique pour étudier les sciences après le bac : maths, informatique, physique, chimie, biologie ou géologie. On commence par une base commune, puis on choisit sa spécialité. Une licence dure trois ans.",
   "type": "faculte-sciences",
   "secteur": "public",
   "ville": "marrakech",
@@ -25,6 +25,11 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
     "mode": {
       "valeur": null,
       "annee": null,
@@ -133,6 +138,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "fssm",
@@ -170,7 +176,6 @@
       "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

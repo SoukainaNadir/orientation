@@ -1,8 +1,8 @@
 {
   "id": "flsh-agadir",
   "nom": "Faculté des lettres et des sciences humaines d'Agadir",
-  "en_gros": "C'est une faculté publique d'Agadir où l'on étudie les lettres et la société. Après deux ans de sociologie, on peut y apprendre à accompagner des enfants ou des personnes en difficulté.",
   "sigle": "FLSH Agadir",
+  "en_gros": "C'est une faculté publique d'Agadir où l'on étudie les lettres et la société. Après deux ans de sociologie, on peut y apprendre à accompagner des enfants ou des personnes en difficulté.",
   "type": "flsh",
   "secteur": "public",
   "ville": "agadir",
@@ -24,6 +24,15 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après bac+2"
+      ],
+      "annee": null,
+      "sources": [
+        "accompagnement"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": null,
@@ -105,6 +114,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "accompagnement",
@@ -128,7 +138,6 @@
       "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

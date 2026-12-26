@@ -1,8 +1,8 @@
 {
   "id": "fsjes-rabat-souissi",
   "nom": "Faculté des sciences juridiques, économiques et sociales de Souissi",
-  "en_gros": "C'est une faculté publique où l'on étudie le droit, en français ou en arabe. La licence dure trois ans. On y travaille beaucoup seul : il faut lire, apprendre et s'organiser.",
   "sigle": "FSJES Souissi",
+  "en_gros": "C'est une faculté publique où l'on étudie le droit, en français ou en arabe. La licence dure trois ans. On y travaille beaucoup seul : il faut lire, apprendre et s'organiser.",
   "type": "fsjes",
   "secteur": "public",
   "ville": "rabat",
@@ -24,6 +24,15 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2019-2020",
+      "sources": [
+        "guide"
+      ]
+    },
     "mode": {
       "valeur": "inscription directe",
       "annee": "2019-2020",
@@ -89,6 +98,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "guide",
@@ -112,7 +122,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

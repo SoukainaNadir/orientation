@@ -37,8 +37,10 @@ function lireDossier<T extends z.ZodType<{ id: string; nom: string; image: { fic
 
 const domaines = lireDossier('domaines', s.domaine);
 const metiers = lireDossier('metiers', s.metier);
-const ecoles = lireDossier('ecoles', s.ecole);
+const reseaux = lireDossier('reseaux', s.reseau);
+const ecolesEcrites = lireDossier('ecoles', s.ecoleEcrite);
 const concours = lireDossier('concours', s.concours);
+const specialites = lire('data/specialites.json', z.array(s.specialite)) ?? [];
 const types = lire('data/types-etablissement.json', z.array(s.typeEtablissement)) ?? [];
 const villes = lire('data/villes.json', z.array(s.ville)) ?? [];
 const checklist = lire('data/checklist.json', s.checklist);
@@ -49,14 +51,75 @@ const apresBac = lire('data/apres-bac.json', s.apresBac);
 function relier(origine: string, champ: string, ids: string[], cibles: { id: string }[]) {
   for (const id of ids) if (!cibles.some((c) => c.id === id)) erreurs.push(`${origine} : ${champ} inconnu : ${id}`);
 }
+
+/** Complète une fiche d'école avec les informations communes de son réseau, et avec les sources qu'elles citent. */
+function heriter(e: s.EcoleEcrite, reseau: s.Reseau | undefined): s.EcoleEcrite {
+  if (!reseau) return e;
+  const sources = [...e.sources];
+  const reprendre = <T>(noeud: T): T => {
+    if (Array.isArray(noeud)) return noeud.map(reprendre) as T;
+    if (!noeud || typeof noeud !== 'object') return noeud;
+    return Object.fromEntries(
+      Object.entries(noeud).map(([cle, v]) => {
+        if (cle !== 'sources') return [cle, reprendre(v)];
+        return [cle, (v as string[]).map((id) => {
+          const source = reseau.sources.find((x) => x.id === id)!;
+          const connue = sources.find((x) => x.url === source.url && x.consulte_le);
+          if (connue) return connue.id;
+          const copie = { ...source, id: `reseau-${id}` };
+          sources.push(copie);
+          return copie.id;
+        })];
+      }),
+    ) as T;
+  };
+  const { acces } = reseau;
+  return {
+    ...e,
+    domaines: e.domaines ?? reseau.domaines,
+    pour_qui: e.pour_qui ?? reseau.pour_qui,
+    acces: {
+      niveaux: e.acces?.niveaux ?? reprendre(acces.niveaux),
+      mode: e.acces?.mode ?? reprendre(acces.mode),
+      bac_sciences_physiques: e.acces?.bac_sciences_physiques ?? reprendre(acces.bac_sciences_physiques),
+      conditions: e.acces?.conditions ?? reprendre(acces.conditions),
+      seuil: e.acces?.seuil ?? reprendre(acces.seuil),
+    },
+    formations: e.formations ?? reprendre(reseau.formations),
+    frais: e.frais ?? reprendre(reseau.frais),
+    sources,
+  };
+}
+
+const ecoles = ecolesEcrites.flatMap((e) => {
+  const reseau = reseaux.find((r) => r.id === e.reseau);
+  if (e.reseau && !reseau) erreurs.push(`école ${e.id} : réseau inconnu : ${e.reseau}`);
+  if (reseau && reseau.type !== e.type) erreurs.push(`école ${e.id} : son type « ${e.type} » n'est pas celui du réseau, « ${reseau.type} »`);
+  const complete = s.ecole.safeParse(heriter(e, reseau));
+  if (complete.success) return [complete.data];
+  for (const i of complete.error.issues) erreurs.push(`école ${e.id} : ${i.path.join('.') || 'fiche'} : ${i.message}`);
+  return [];
+});
+
+for (const x of specialites) relier(`spécialité ${x.id}`, 'domaine', [x.domaine], domaines);
+for (const r of reseaux) {
+  relier(`réseau ${r.id}`, 'domaine', r.domaines, domaines);
+  relier(`réseau ${r.id}`, 'type', [r.type], types);
+  relier(`réseau ${r.id}`, 'métier', r.formations.flatMap((f) => f.metiers), metiers);
+}
 for (const m of metiers) relier(`métier ${m.id}`, 'domaine', m.domaines, domaines);
 for (const e of ecoles) {
   relier(`école ${e.id}`, 'domaine', e.domaines, domaines);
   relier(`école ${e.id}`, 'type', [e.type], types);
   relier(`école ${e.id}`, 'ville', [e.ville], villes);
+  relier(`école ${e.id}`, 'spécialité', s.LISTES.flatMap((l) => (e[l] ?? []).flatMap((f) => f.specialites)), specialites);
   relier(`école ${e.id}`, 'métier', e.formations.flatMap((f) => f.metiers), metiers);
 }
-for (const c of concours) relier(`concours ${c.id}`, 'école', c.ecoles, ecoles);
+for (const c of concours) {
+  relier(`concours ${c.id}`, 'école', c.ecoles, ecoles);
+  relier(`concours ${c.id}`, 'réseau', c.reseaux ?? [], reseaux);
+  if (c.ecoles.length === 0 && !c.reseaux?.length) erreurs.push(`concours ${c.id} : aucune école ni aucun réseau`);
+}
 
 if (checklist) {
   const ids = checklist.groupes.flatMap((g) => g.elements.map((e) => e.id));
@@ -86,6 +149,11 @@ if (apresBac) for (const v of apresBac.voies) relier(`après le bac, ${v.id}`, '
 
 function signaler(noeud: unknown, sources: s.Source[]) {
   if (!noeud || typeof noeud !== 'object') return;
+  if ('specialites' in noeud) {
+    const f = noeud as s.Filiere;
+    if (!f.sources.some((id) => natureDe(sources.find((x) => x.id === id)?.url ?? '') === 'officielle')) f.secondaire = true;
+    return;
+  }
   if ('valeur' in noeud) {
     const info = noeud as s.Info<unknown>;
     const natures = info.sources.map((id) => natureDe(sources.find((x) => x.id === id)?.url ?? ''));
@@ -94,7 +162,7 @@ function signaler(noeud: unknown, sources: s.Source[]) {
   }
   for (const v of Object.values(noeud)) signaler(v, sources);
 }
-if (erreurs.length === 0) for (const f of [...domaines, ...metiers, ...ecoles, ...concours, ...(apresBac ? [apresBac] : [])]) signaler(f, f.sources);
+if (erreurs.length === 0) for (const f of [...domaines, ...metiers, ...reseaux, ...ecolesEcrites, ...ecoles, ...concours, ...(apresBac ? [apresBac] : [])]) signaler(f, f.sources);
 
 // --- Traductions arabes : un fichier par fiche dans data/ar/, tous facultatifs.
 
@@ -107,7 +175,7 @@ function traduire<T>(nom: keyof typeof modeles, chemin: string, fr: T): { fiche:
   return { fiche: fusionner(modele, fr, ar, chemin, bilan) as T, bilan };
 }
 
-function traduireDossier<T extends { id: string; nom: string }>(nom: 'domaines' | 'metiers' | 'ecoles' | 'concours', fiches: T[]) {
+function traduireDossier<T extends { id: string; nom: string }>(nom: 'domaines' | 'metiers' | 'ecoles' | 'reseaux' | 'concours', fiches: T[]) {
   if (existsSync(`data/ar/${nom}`))
     for (const f of readdirSync(`data/ar/${nom}`).filter((f) => f.endsWith('.json')))
       if (!fiches.some((x) => `${x.id}.json` === f)) erreurs.push(`data/ar/${nom}/${f} : aucune fiche française ne porte cet id`);
@@ -120,10 +188,20 @@ function traduireDossier<T extends { id: string; nom: string }>(nom: 'domaines' 
     .sort((a, b) => a.nom.localeCompare(b.nom, 'ar'));
 }
 
+const reseauxArabes = traduireDossier('reseaux', reseaux);
+const ecolesArabes = traduireDossier('ecoles', ecolesEcrites).map((e) => {
+  const reseau = reseauxArabes.find((r) => r.id === e.reseau);
+  // Les textes repris du réseau comptent dans l'état de la traduction.
+  const traduction = !reseau || reseau.traduction === e.traduction ? e.traduction : 'partielle';
+  return { ...heriter(e, reseau), traduction } as s.Ecole;
+});
+
 const arabe = {
   domaines: traduireDossier('domaines', domaines),
   metiers: traduireDossier('metiers', metiers),
-  ecoles: traduireDossier('ecoles', ecoles),
+  ecoles: ecolesArabes,
+  reseaux: reseauxArabes,
+  specialites: traduire('specialites', 'data/ar/specialites.json', specialites).fiche,
   concours: traduireDossier('concours', concours),
   types: traduire('types', 'data/ar/types-etablissement.json', types).fiche,
   villes: traduire('villes', 'data/ar/villes.json', villes).fiche,
@@ -144,7 +222,7 @@ if (erreurs.length > 0 || !checklist || !questionnaire || !glossaire || !apresBa
   process.exit(1);
 }
 
-const catalogue: s.Catalogue = { domaines, metiers, ecoles, concours, types, villes, checklist, questionnaire, glossaire, apresBac };
+const catalogue: s.Catalogue = { domaines, metiers, ecoles, reseaux, concours, specialites, types, villes, checklist, questionnaire, glossaire, apresBac };
 mkdirSync('src/genere', { recursive: true });
 // Espaces insécables avant « : ; ? ! % » et dans les guillemets, pour éviter une ponctuation seule en début de ligne.
 const ecrire = (fichier: string, contenu: unknown) =>
@@ -156,6 +234,12 @@ ecrire('catalogue.ar.json', arabe);
 
 function valeursPour(noeud: unknown, idSource: string, chemin: string[] = []): string[] {
   if (!noeud || typeof noeud !== 'object') return [];
+  if ('specialites' in noeud) {
+    const f = noeud as s.Filiere;
+    if (!f.sources.includes(idSource)) return [];
+    const precisions = [f.places && `${f.places} places`, f.annee].filter(Boolean).join(', ');
+    return [`${chemin[0]!.replaceAll('_', ' ')} : ${f.nom}${precisions && ` (${precisions})`}`];
+  }
   if ('valeur' in noeud) {
     const { valeur, sources } = noeud as s.Info<unknown>;
     if (valeur === null || !sources.includes(idSource)) return [];
@@ -169,7 +253,8 @@ function valeursPour(noeud: unknown, idSource: string, chemin: string[] = []): s
 const mentions = { officielle: '', position: '', secondaire: ' **(source secondaire)**', 'université privée': ' **(source secondaire, université privée)**' };
 const sections: string[] = [];
 for (const [titre, fiches] of [
-  ['Écoles', ecoles],
+  ['Réseaux', reseaux],
+  ['Écoles', ecolesEcrites],
   ['Concours', concours],
   ['Métiers', metiers],
   ['Domaines', domaines],
@@ -197,7 +282,7 @@ writeFileSync(
   `# Liens à vérifier\n\nFichier généré par \`npm run catalogue\` : ne pas le modifier à la main.\nSous chaque lien figurent les informations à contrôler sur la page.\n\n${readFileSync('data/points-a-regarder.md', 'utf8')}\n${sections.join('\n').trim() || 'Toutes les fiches sont vérifiées.'}\n`,
 );
 
-console.log(`${domaines.length} domaines, ${metiers.length} métiers, ${ecoles.length} écoles, ${concours.length} concours : fiches valides.`);
-const completes = [arabe.domaines, arabe.metiers, arabe.ecoles, arabe.concours].flat().filter((f) => f.traduction === 'complete').length;
-console.log(`Arabe : ${completes} fiches entièrement traduites sur ${domaines.length + metiers.length + ecoles.length + concours.length}.`);
+console.log(`${domaines.length} domaines, ${metiers.length} métiers, ${ecoles.length} écoles, ${reseaux.length} réseaux, ${concours.length} concours : fiches valides.`);
+const completes = [arabe.domaines, arabe.metiers, arabe.ecoles, arabe.reseaux, arabe.concours].flat().filter((f) => f.traduction === 'complete').length;
+console.log(`Arabe : ${completes} fiches entièrement traduites sur ${domaines.length + metiers.length + ecoles.length + reseaux.length + concours.length}.`);
 if (avertissements.length > 0) console.warn(`Traductions à revoir (le français s'affiche à la place) :\n- ${avertissements.join('\n- ')}`);

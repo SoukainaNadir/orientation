@@ -1,8 +1,8 @@
 {
   "id": "esba-casablanca",
   "nom": "École supérieure des beaux-arts de Casablanca",
-  "en_gros": "C'est l'école d'art de la ville de Casablanca. On y apprend les arts plastiques, l'aménagement d'intérieur ou la création publicitaire. On y entre après le bac, sur concours.",
   "sigle": "ESBA",
+  "en_gros": "C'est l'école d'art de la ville de Casablanca. On y apprend les arts plastiques, l'aménagement d'intérieur ou la création publicitaire. On y entre après le bac, sur concours.",
   "type": "ecole-art",
   "secteur": "public",
   "ville": "casablanca",
@@ -13,11 +13,25 @@
   "pour_qui": "Pour toi si tu veux créer des images ou aménager des espaces, dans une petite école.",
   "lien_officiel": null,
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 33.5921,
+      "lon": -7.6233
+    },
     "annee": null,
-    "sources": []
+    "sources": [
+      "wikidata"
+    ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2020",
+      "sources": [
+        "casablanca"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2020",
@@ -73,6 +87,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "casablanca",
@@ -80,9 +95,15 @@
       "url": "https://www.casablancacity.ma/fr/actualite/779/casablanca-ville-denseignement-de-la-musique-de-lart-et-des-beaux-arts",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "wikidata",
+      "titre": "Wikidata : position de l'école",
+      "url": "https://www.wikidata.org/wiki/Q20863591",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

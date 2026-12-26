@@ -1,8 +1,8 @@
 {
   "id": "flash-ait-melloul",
   "nom": "Faculté des langues, arts et sciences humaines d'Aït Melloul",
-  "en_gros": "C'est une faculté publique près d'Agadir. On peut y apprendre deux choses à la fois : la culture et le travail social. La licence dure trois ans, avec un peu de psychologie, de sociologie et d'histoire de l'art.",
   "sigle": "FLASH Aït Melloul",
+  "en_gros": "C'est une faculté publique près d'Agadir. On peut y apprendre deux choses à la fois : la culture et le travail social. La licence dure trois ans, avec un peu de psychologie, de sociologie et d'histoire de l'art.",
   "type": "flsh",
   "secteur": "public",
   "ville": "ait-melloul",
@@ -14,11 +14,21 @@
   "pour_qui": "Pour toi si tu hésites entre aider les autres et travailler dans la culture.",
   "lien_officiel": "https://flash.uiz.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 30.35338,
+      "lon": -9.47262
+    },
     "annee": null,
-    "sources": []
+    "sources": [
+      "osm"
+    ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
     "mode": {
       "valeur": null,
       "annee": null,
@@ -71,6 +81,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "uiz-social",
@@ -78,9 +89,15 @@
       "url": "https://www.uiz.ac.ma/node/936",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/node/14055349407",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

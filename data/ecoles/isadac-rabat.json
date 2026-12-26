@@ -1,8 +1,8 @@
 {
   "id": "isadac-rabat",
   "nom": "Institut supérieur d'art dramatique et d'animation culturelle",
-  "en_gros": "C'est l'école publique du théâtre. On y apprend à jouer, à créer des décors ou à organiser la vie culturelle. On y entre après le bac, sur concours.",
   "sigle": "ISADAC",
+  "en_gros": "C'est l'école publique du théâtre. On y apprend à jouer, à créer des décors ou à organiser la vie culturelle. On y entre après le bac, sur concours.",
   "type": "ecole-art",
   "secteur": "public",
   "ville": "rabat",
@@ -23,6 +23,15 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "isadac-procedure"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": null,
@@ -121,6 +130,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "isadac-procedure",
@@ -172,7 +182,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }
