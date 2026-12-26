@@ -1,8 +1,8 @@
 {
   "id": "fsjes-sale",
   "nom": "Faculté des sciences juridiques, économiques et sociales de Salé",
-  "en_gros": "C'est une faculté publique où l'on peut étudier le droit en français, avec n'importe quel bac et sans concours. La licence dure trois ans et se termine par un projet.",
   "sigle": "FSJES Salé",
+  "en_gros": "C'est une faculté publique où l'on peut étudier le droit en français, avec n'importe quel bac et sans concours. La licence dure trois ans et se termine par un projet.",
   "type": "fsjes",
   "secteur": "public",
   "ville": "sale",
@@ -20,6 +20,16 @@
     "note": "Position non trouvée sur OpenStreetMap."
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2025-2026",
+      "sources": [
+        "droit-francais",
+        "avis-2025"
+      ]
+    },
     "mode": {
       "valeur": "inscription directe",
       "annee": null,
@@ -91,6 +101,7 @@
       "avis-2025"
     ]
   },
+  "image": null,
   "sources": [
     {
       "id": "droit-francais",
@@ -114,7 +125,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

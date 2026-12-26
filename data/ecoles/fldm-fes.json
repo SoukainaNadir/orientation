@@ -1,8 +1,8 @@
 {
   "id": "fldm-fes",
   "nom": "Faculté des lettres et des sciences humaines Dhar El Mahraz de Fès",
-  "en_gros": "C'est une faculté publique de Fès où l'on étudie les langues et la société. On peut par exemple y préparer une licence d'anglais ou de psychologie, en trois ans après le bac.",
   "sigle": "FLDM Fès",
+  "en_gros": "C'est une faculté publique de Fès où l'on étudie les langues et la société. On peut par exemple y préparer une licence d'anglais ou de psychologie, en trois ans après le bac.",
   "type": "flsh",
   "secteur": "public",
   "ville": "fes",
@@ -19,6 +19,16 @@
     "sources": []
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "anglais",
+        "psychologie"
+      ]
+    },
     "mode": {
       "valeur": null,
       "annee": null,
@@ -121,6 +131,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "anglais",
@@ -144,7 +155,6 @@
       "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

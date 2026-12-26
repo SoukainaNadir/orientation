@@ -78,5 +78,9 @@
   "faculte-sciences": {
     "nom": "كلية العلوم",
     "nom_complet": "كلية العلوم"
+  },
+  "cpge": {
+    "nom": "CPGE",
+    "nom_complet": "الأقسام التحضيرية للمدارس العليا"
   }
 }

@@ -1,10 +1,10 @@
 import { Star, WifiOff, X } from 'lucide-react';
 import { Component, lazy, Suspense, useCallback, useState, useSyncExternalStore, type ReactNode } from 'react';
 import { Link, useSearchParams } from 'react-router';
-import { Bientot, LigneEcole, Pile, Titre } from '../composants/base.tsx';
+import { Bientot, LigneEcole, Pile, Titre, TITRES } from '../composants/base.tsx';
 import { Filtres } from '../composants/Filtres.tsx';
-import { t, virgule } from '../langue/langue.ts';
-import { ecoles, types, villes } from '../modele/catalogue.ts';
+import { compter, t, virgule } from '../langue/langue.ts';
+import { ecoles, filieresDeLEcole, types, villes } from '../modele/catalogue.ts';
 import { filtrer } from '../modele/filtres.ts';
 import type { Ecole } from '../modele/schemas.ts';
 import { ajouterEcole, useSuivi } from '../suivi/suivi.ts';
@@ -76,10 +76,10 @@ export default function Carte() {
             <Suspense fallback={null}>
               <MoteurCarte ecoles={liste} choisie={choisie?.id ?? null} choisir={choisir} enPanne={enPanne} />
             </Suspense>
-            {choisie && <MiniFiche ecole={choisie} fermer={() => choisir(null)} />}
+            {choisie && <MiniFiche key={choisie.id} ecole={choisie} specialite={p.get('specialite')} fermer={() => choisir(null)} />}
           </div>
           <p className="px-5 pt-2 text-sm text-doux">
-            {t('Positions relevées dans OpenStreetMap, à vérifier.')}
+            {t('Positions relevées dans OpenStreetMap ou Wikidata, à vérifier.')}
             {sansPosition > 0 && t(' Sans repère sur la carte, faute de position : {n}.', { n: sansPosition })}
           </p>
         </Secours>
@@ -96,10 +96,17 @@ export default function Carte() {
   );
 }
 
-function MiniFiche({ ecole, fermer }: { ecole: Ecole; fermer: () => void }) {
+/** La mini-fiche va à l'essentiel : par où on commence et où ça mène. Les licences restent sur la fiche complète. */
+const ESSENTIELLES = ['troncs_communs', 'dut', 'filieres', 'cycles_ingenieur'];
+
+function MiniFiche({ ecole, specialite, fermer }: { ecole: Ecole; specialite: string | null; fermer: () => void }) {
   const suivie = useSuivi().ecoles[ecole.id];
+  const listes = filieresDeLEcole(ecole).filter(
+    // Une licence ou un bachelor n'apparaît que si le filtre « Spécialité » a trouvé l'école grâce à elle.
+    (l) => ESSENTIELLES.includes(l.liste) || l.filieres.some((f) => specialite && f.specialites.includes(specialite)),
+  );
   return (
-    <article className="absolute inset-x-3 bottom-8 rounded-2xl bg-white p-4 shadow-lg">
+    <article className="absolute inset-x-3 bottom-8 z-10 flex max-h-[calc(100%-2.75rem)] flex-col rounded-2xl bg-white p-4 shadow-lg">
       <button type="button" aria-label={t('Fermer')} onClick={fermer} className="absolute top-1 end-1 grid size-11 place-items-center text-doux">
         <X aria-hidden className="size-5" />
       </button>
@@ -107,6 +114,28 @@ function MiniFiche({ ecole, fermer }: { ecole: Ecole; fermer: () => void }) {
       <p className="mt-1 text-sm text-doux">
         {types.get(ecole.type)?.nom_complet}{virgule}{villes.get(ecole.ville)?.nom}{virgule}{t(ecole.secteur)}
       </p>
+      {listes.length > 0 && (
+        <div tabIndex={0} role="region" aria-label={t('Filières')} className="mt-3 min-h-0 overflow-y-auto border-y border-trait">
+          {listes.map(({ liste, filieres }) => {
+            const trouvees = specialite ? filieres.filter((f) => f.specialites.includes(specialite)) : [];
+            return (
+              <section key={liste} className="py-2">
+                <h3 className="text-sm font-semibold">{t(TITRES[liste])}</h3>
+                <ul className="text-sm">
+                  {(ESSENTIELLES.includes(liste) ? filieres : trouvees).map((f, i) => (
+                    <li key={f.nom} className="inline">
+                      {i > 0 && <span aria-hidden className="text-doux"> · </span>}
+                      {/* Isolé : un nom en français se mélangerait aux nombres dans la version arabe. */}
+                      <bdi className={trouvees.includes(f) ? 'rounded-sm bg-safran-clair font-semibold' : ''}>{f.nom}</bdi>
+                      {f.places && <span className="whitespace-nowrap text-doux"> ({compter(f.places, 'place')})</span>}
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            );
+          })}
+        </div>
+      )}
       <div className="mt-3 flex flex-wrap gap-2">
         <Link to={`/ecoles/${ecole.id}`} className="inline-flex min-h-11 items-center rounded-full bg-majorelle px-4 font-semibold text-white">{t('Voir la fiche')}</Link>
         <button

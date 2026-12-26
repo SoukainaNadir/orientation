@@ -4,6 +4,7 @@
   "sigle": "FST Mohammedia",
   "en_gros": "C'est une faculté publique de sciences. Pendant deux ans, tu apprends les bases dans un parcours que tu choisis dès l'inscription, par exemple génie informatique. Ensuite, tu continues en licence, ou tu passes un concours pour devenir ingénieur.",
   "type": "fst",
+  "reseau": "fst",
   "secteur": "public",
   "ville": "mohammedia",
   "domaines": [
@@ -26,6 +27,16 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac",
+        "après bac+2"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "note-fst"
+      ]
+    },
     "mode": {
       "valeur": "sélection sur dossier",
       "annee": "2026-2027",
@@ -79,7 +90,7 @@
         "note": "Quatre semestres."
       },
       "metiers": [],
-      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours ouverts en 2026-2027 : génie biologique (300 places), génie physique (200 places), mathématiques et sciences des données (150 places), génie informatique (300 places), génie électrique et systèmes embarqués (100 places), génie chimique (300 places)."
+      "debouches": "Une licence, ou un concours pour devenir ingénieur. La liste des parcours et leurs places est plus bas."
     },
     {
       "nom": "Licence en sciences et techniques",
@@ -104,7 +115,7 @@
         "developpeur",
         "administrateur-systemes-reseaux"
       ],
-      "debouches": "Par exemple : génie mécanique, ingénierie informatique, réseaux et multimédia, sciences des données, génie de l'eau et de l'environnement, chimie appliquée."
+      "debouches": "Un master, un emploi, ou une candidature en cycle d'ingénieur. La liste des licences est plus bas."
     },
     {
       "nom": "Cycle d'ingénieur",
@@ -136,7 +147,318 @@
         "ingenieur-environnement",
         "ingenieur-efficacite-energetique"
       ],
-      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : concours national commun, ou concours de la faculté. Filières : génie électrique et contrôle industriel, logiciels et systèmes informatiques, data science et informatique, procédés et environnement, génie énergétique. Au total, 200 places en première année en 2026-2027."
+      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : concours national commun, ou concours de la faculté. Au total, 200 places en première année en 2026-2027. La liste des filières est plus bas."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Génie biologique",
+      "specialites": [
+        "biologie"
+      ],
+      "places": 300,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie physique",
+      "specialites": [
+        "physique"
+      ],
+      "places": 200,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Mathématiques et sciences des données",
+      "specialites": [
+        "mathematiques",
+        "data-ia"
+      ],
+      "places": 150,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": 300,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie électrique et systèmes embarqués",
+      "specialites": [
+        "genie-electrique",
+        "systemes-embarques"
+      ],
+      "places": 100,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie chimique",
+      "specialites": [
+        "genie-chimique"
+      ],
+      "places": 300,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    }
+  ],
+  "licences": [
+    {
+      "nom": "Systèmes intelligents et télécommunications",
+      "specialites": [
+        "reseaux-telecoms"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstm-lst"
+      ]
+    },
+    {
+      "nom": "Génie électrique et informatique industrielle",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstm-lst"
+      ]
+    },
+    {
+      "nom": "Mathématiques, sciences des données et informatique",
+      "specialites": [
+        "mathematiques",
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstm-lst"
+      ]
+    },
+    {
+      "nom": "Sciences des données et informatique décisionnelle",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstm-lst"
+      ]
+    },
+    {
+      "nom": "Informatique, réseau et multimédia",
+      "specialites": [
+        "genie-informatique",
+        "reseaux-telecoms",
+        "web-multimedia"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstm-lst"
+      ]
+    },
+    {
+      "nom": "Ingénierie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstm-lst"
+      ]
+    },
+    {
+      "nom": "Ingénierie logicielle et systèmes d'information",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstm-lst"
+      ]
+    },
+    {
+      "nom": "Physique appliquée",
+      "specialites": [
+        "physique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstm-lst"
+      ]
+    },
+    {
+      "nom": "Génie mécanique",
+      "specialites": [
+        "genie-mecanique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstm-lst"
+      ]
+    },
+    {
+      "nom": "Génie biologique et agroalimentaire",
+      "specialites": [
+        "biologie",
+        "agroalimentaire"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstm-lst"
+      ]
+    },
+    {
+      "nom": "Bioanalyse et contrôle qualité en bio-industrie",
+      "specialites": [
+        "biologie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstm-lst"
+      ]
+    },
+    {
+      "nom": "Techniques d'analyse et contrôle qualité",
+      "specialites": [
+        "chimie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstm-lst"
+      ]
+    },
+    {
+      "nom": "Chimie appliquée",
+      "specialites": [
+        "chimie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstm-lst"
+      ]
+    },
+    {
+      "nom": "Génie de l'eau et de l'environnement",
+      "specialites": [
+        "eau-environnement"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstm-lst"
+      ]
+    },
+    {
+      "nom": "Génie des procédés industriels",
+      "specialites": [
+        "genie-chimique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstm-lst"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Génie électrique et contrôle industriel",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fstm-ci"
+      ]
+    },
+    {
+      "nom": "Ingénierie logicielle et intégration des systèmes informatiques",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fstm-ci"
+      ]
+    },
+    {
+      "nom": "Ingénierie data science et informatique",
+      "specialites": [
+        "data-ia",
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fstm-ci"
+      ]
+    },
+    {
+      "nom": "Génie des procédés et de l'environnement",
+      "specialites": [
+        "genie-chimique",
+        "eau-environnement"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fstm-ci"
+      ]
+    },
+    {
+      "nom": "Génie énergétique",
+      "specialites": [
+        "energie"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fstm-ci"
+      ]
     }
   ],
   "frais": {
@@ -185,6 +507,13 @@
       "id": "fstm-idsi",
       "titre": "FST Mohammedia : cycle d'ingénieur data science et informatique (PDF)",
       "url": "https://www.fstm.ac.ma/formation_initiale/files/ci/FICHE_IDSI.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstm-lst",
+      "titre": "FST Mohammedia : licences en sciences et techniques",
+      "url": "https://www.fstm.ac.ma/formation_initiale/lst.php",
       "officielle": true,
       "consulte_le": "2026-12-26"
     }

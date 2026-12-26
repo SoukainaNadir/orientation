@@ -17,4 +17,8 @@
 - **INAS Tanger :** l'âge, les bacs et les dates de l'écrit et de l'oral viennent de Tawjihnet. Le début des inscriptions diffère selon les sites (1er ou 7 juillet 2026).
 - **École militaire de santé (ERSSM) :** l'âge, la taille et le seuil viennent de 9rayti : à confirmer sur recrutement.far.ma.
 - **ISEM :** l'ouverture de l'architecture navale et de la licence en hydrographie n'est pas confirmée.
-- **Facultés des sciences :** la brochure de Tétouan date de 2023-2024. L'accès à Marrakech et la position de celle d'Agadir restent à trouver.
+- **Facultés des sciences :** la brochure de Tétouan date de 2023-2024. L'accès à Marrakech reste à trouver.
+- **FST, licences et cycles d'ingénieur :** les places des troncs communs viennent de la note du ministère. Les listes de licences et de cycles d'ingénieur viennent des sites des facultés, souvent sans année. À Fès, le guide 2025 et la page « Formation initiale » ne donnent pas la même liste : la fiche suit le guide.
+- **FST Taourirt et Guelmim :** la liste des licences reste à trouver, comme celle des cycles d'ingénieur de Taourirt.
+- **EST Casablanca :** l'avis aux bacheliers en liste d'attente 2026-2027 donne des « places disponibles » par DUT. Rien ne dit s'il s'agit du total ou des places restantes : la fiche ne les affiche pas.
+- **Positions relevées sur OpenStreetMap :** le repère de la FST Guelmim et celui de la faculté des langues d'Aït Melloul ont été posés par des contributeurs, sans contour du bâtiment.

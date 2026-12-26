@@ -1,8 +1,8 @@
 {
   "id": "ens-casablanca",
   "nom": "École normale supérieure de Casablanca",
-  "en_gros": "C'est une école publique pour devenir professeur, au primaire, au collège ou au lycée. On y prépare une licence d'éducation. L'annonce de 2026 concerne des personnes qui ont déjà réussi une première année d'études.",
   "sigle": "ENS Casablanca",
+  "en_gros": "C'est une école publique pour devenir professeur, au primaire, au collège ou au lycée. On y prépare une licence d'éducation. L'annonce de 2026 concerne des personnes qui ont déjà réussi une première année d'études.",
   "type": "ens",
   "secteur": "public",
   "ville": "casablanca",
@@ -23,6 +23,12 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "L'accès trouvé se fait après un bac+1. L'accès juste après le bac est à vérifier."
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2026-2027",
@@ -79,6 +85,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "preinscription-2026",
@@ -102,7 +109,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

@@ -4,6 +4,7 @@
   "sigle": "FST Marrakech",
   "en_gros": "C'est une faculté publique de sciences, dans le quartier de Guéliz. Tu apprends d'abord les bases des sciences, puis tu te spécialises. Elle forme aussi des ingénieurs : bâtiment, réseaux, eau, énergie, aliments ou finance.",
   "type": "fst",
+  "reseau": "fst",
   "secteur": "public",
   "ville": "marrakech",
   "domaines": [
@@ -26,6 +27,18 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac",
+        "après bac+2",
+        "après bac+3"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "note-fst",
+        "fstg-ing"
+      ]
+    },
     "mode": {
       "valeur": "sélection sur dossier",
       "annee": "2026-2027",
@@ -77,7 +90,7 @@
         "note": "Quatre semestres."
       },
       "metiers": [],
-      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours ouverts en 2026-2027 : génie biologique (350 places), environnement et géosciences (250 places), génie physique (150 places), mathématiques et sciences des données (150 places), génie informatique (300 places), génie électrique et systèmes embarqués (150 places), génie chimique (200 places)."
+      "debouches": "Une licence, ou un concours pour devenir ingénieur. La liste des parcours et leurs places est plus bas."
     },
     {
       "nom": "Licence en sciences et techniques",
@@ -101,7 +114,7 @@
       "metiers": [
         "developpeur"
       ],
-      "debouches": "Par exemple : développement informatique, cybersécurité, génie civil, eau et environnement, bio-analyses, productions végétales, ressources minières, chimie des matériaux."
+      "debouches": "Un master, un emploi, ou une candidature en cycle d'ingénieur. La liste des licences est plus bas."
     },
     {
       "nom": "Cycle d'ingénieur",
@@ -139,7 +152,324 @@
         "hydrogeologue",
         "ingenieur-agroalimentaire"
       ],
-      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : concours national commun, ou admission avec une licence. Filières : génie civil, réseaux et systèmes d'information, sécurité informatique, énergies renouvelables et mobilité électrique, eau et géosciences, matériaux et procédés, sécurité des aliments, finance et actuariat. Au total, 220 places en première année en 2026-2027."
+      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : concours national commun, ou admission avec une licence. Au total, 220 places en première année en 2026-2027. La liste des filières est plus bas."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Génie biologique",
+      "specialites": [
+        "biologie"
+      ],
+      "places": 350,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie de l'environnement et géosciences",
+      "specialites": [
+        "eau-environnement",
+        "geosciences"
+      ],
+      "places": 250,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie physique",
+      "specialites": [
+        "physique"
+      ],
+      "places": 150,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Mathématiques et sciences des données",
+      "specialites": [
+        "mathematiques",
+        "data-ia"
+      ],
+      "places": 150,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": 300,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie électrique et systèmes embarqués",
+      "specialites": [
+        "genie-electrique",
+        "systemes-embarques"
+      ],
+      "places": 150,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie chimique",
+      "specialites": [
+        "genie-chimique"
+      ],
+      "places": 200,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    }
+  ],
+  "licences": [
+    {
+      "nom": "Mathématiques appliquées aux sciences des données",
+      "specialites": [
+        "mathematiques",
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstg-ing"
+      ]
+    },
+    {
+      "nom": "Informatique, électronique, électrotechnique et automatique",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstg-ing"
+      ]
+    },
+    {
+      "nom": "Chimie des matériaux",
+      "specialites": [
+        "chimie",
+        "materiaux"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstg-ing"
+      ]
+    },
+    {
+      "nom": "Bio-analyses",
+      "specialites": [
+        "biologie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstg-ing"
+      ]
+    },
+    {
+      "nom": "Ingénierie des productions végétales",
+      "specialites": [
+        "agriculture",
+        "biologie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstg-ing"
+      ]
+    },
+    {
+      "nom": "Géologie appliquée aux ressources minières",
+      "specialites": [
+        "geosciences"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstg-ing"
+      ]
+    },
+    {
+      "nom": "Eau et environnement",
+      "specialites": [
+        "eau-environnement"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstg-ing"
+      ]
+    },
+    {
+      "nom": "Développement informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstg-ing"
+      ]
+    },
+    {
+      "nom": "Cybersécurité",
+      "specialites": [
+        "cybersecurite"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstg-ing"
+      ]
+    },
+    {
+      "nom": "Génie civil, bâtiment et travaux publics",
+      "specialites": [
+        "genie-civil"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstg-ing"
+      ]
+    },
+    {
+      "nom": "Physique appliquée et ingénierie",
+      "specialites": [
+        "physique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fstg-ing"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Ingénierie en finance et actuariat",
+      "specialites": [
+        "finance-comptabilite",
+        "mathematiques"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fstg-ing"
+      ]
+    },
+    {
+      "nom": "Énergies renouvelables et mobilité électrique",
+      "specialites": [
+        "energie"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fstg-ing"
+      ]
+    },
+    {
+      "nom": "Génie des matériaux et procédés",
+      "specialites": [
+        "materiaux",
+        "genie-chimique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fstg-ing"
+      ]
+    },
+    {
+      "nom": "Industrie et sécurité des aliments",
+      "specialites": [
+        "agroalimentaire"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fstg-ing"
+      ]
+    },
+    {
+      "nom": "Ingénierie de l'eau et des géosciences",
+      "specialites": [
+        "eau-environnement",
+        "geosciences"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fstg-ing"
+      ]
+    },
+    {
+      "nom": "Réseaux informatiques et systèmes d'information",
+      "specialites": [
+        "reseaux-telecoms",
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fstg-ing"
+      ]
+    },
+    {
+      "nom": "Sécurité informatique",
+      "specialites": [
+        "cybersecurite"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fstg-ing"
+      ]
+    },
+    {
+      "nom": "Génie civil, bâtiment et travaux publics",
+      "specialites": [
+        "genie-civil"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fstg-ing"
+      ]
     }
   ],
   "frais": {

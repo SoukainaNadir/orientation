@@ -1,0 +1,140 @@
+{
+  "genie-informatique": {
+    "nom": "هندسة المعلوميات والبرمجيات"
+  },
+  "data-ia": {
+    "nom": "البيانات والذكاء الاصطناعي"
+  },
+  "cybersecurite": {
+    "nom": "الأمن السيبراني"
+  },
+  "reseaux-telecoms": {
+    "nom": "الشبكات والاتصالات"
+  },
+  "web-multimedia": {
+    "nom": "الويب والوسائط المتعددة"
+  },
+  "systemes-embarques": {
+    "nom": "الأنظمة المدمجة والأشياء المتصلة"
+  },
+  "genie-electrique": {
+    "nom": "الهندسة الكهربائية والإلكترونية"
+  },
+  "genie-mecanique": {
+    "nom": "الهندسة الميكانيكية"
+  },
+  "mecatronique": {
+    "nom": "الميكاترونيك"
+  },
+  "genie-industriel": {
+    "nom": "الهندسة الصناعية"
+  },
+  "genie-civil": {
+    "nom": "الهندسة المدنية والبناء"
+  },
+  "genie-chimique": {
+    "nom": "الهندسة الكيميائية والعمليات"
+  },
+  "materiaux": {
+    "nom": "المواد"
+  },
+  "biomedical": {
+    "nom": "الهندسة الطبية الحيوية"
+  },
+  "aeronautique": {
+    "nom": "الطيران"
+  },
+  "textile": {
+    "nom": "النسيج"
+  },
+  "logistique-transport": {
+    "nom": "اللوجستيك والنقل"
+  },
+  "eau-environnement": {
+    "nom": "الماء والبيئة"
+  },
+  "energie": {
+    "nom": "الطاقة"
+  },
+  "agroalimentaire": {
+    "nom": "الصناعات الغذائية"
+  },
+  "agriculture": {
+    "nom": "الزراعة والنباتات"
+  },
+  "aquaculture": {
+    "nom": "تربية الأحياء المائية"
+  },
+  "mathematiques": {
+    "nom": "الرياضيات"
+  },
+  "physique": {
+    "nom": "الفيزياء"
+  },
+  "chimie": {
+    "nom": "الكيمياء ومراقبة الجودة"
+  },
+  "biologie": {
+    "nom": "البيولوجيا والتكنولوجيا الحيوية"
+  },
+  "geosciences": {
+    "nom": "علوم الأرض والمعادن"
+  },
+  "geomatique": {
+    "nom": "الجيوماتيك والخرائط الرقمية"
+  },
+  "cpge-mpsi": {
+    "nom": "أقسام تحضيرية MPSI ثم MP"
+  },
+  "cpge-pcsi": {
+    "nom": "أقسام تحضيرية PCSI ثم PSI"
+  },
+  "cpge-tsi": {
+    "nom": "أقسام تحضيرية TSI"
+  },
+  "commerce-marketing": {
+    "nom": "التجارة والتسويق"
+  },
+  "gestion-management": {
+    "nom": "التدبير والإدارة"
+  },
+  "finance-comptabilite": {
+    "nom": "المالية والمحاسبة"
+  },
+  "audit-controle": {
+    "nom": "الافتحاص ومراقبة التدبير"
+  },
+  "ressources-humaines": {
+    "nom": "الموارد البشرية"
+  },
+  "commerce-international": {
+    "nom": "التجارة الدولية"
+  },
+  "cpge-economie": {
+    "nom": "أقسام تحضيرية اقتصادية وتجارية"
+  },
+  "medecine": {
+    "nom": "الطب"
+  },
+  "pharmacie": {
+    "nom": "الصيدلة"
+  },
+  "medecine-dentaire": {
+    "nom": "طب الأسنان"
+  },
+  "soins-infirmiers": {
+    "nom": "العلاجات التمريضية"
+  },
+  "sage-femme": {
+    "nom": "القبالة"
+  },
+  "reeducation": {
+    "nom": "الترويض"
+  },
+  "techniques-sante": {
+    "nom": "تقنيات الصحة"
+  },
+  "assistance-sociale-sante": {
+    "nom": "المساعدة الاجتماعية"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "id": "ispits-rabat",
   "nom": "Institut supérieur des professions infirmières et techniques de santé de Rabat",
-  "en_gros": "C'est une école publique pour apprendre à soigner les patients. En trois ans, on y prépare une licence en soins infirmiers. Pour y entrer, il y a une présélection sur les notes du bac, puis un concours.",
   "sigle": "ISPITS Rabat",
+  "en_gros": "C'est une école publique pour apprendre à soigner les patients. En trois ans, on y prépare une licence en soins infirmiers. Pour y entrer, il y a une présélection sur les notes du bac, puis un concours.",
   "type": "ispits",
   "secteur": "public",
   "ville": "rabat",
@@ -23,6 +23,15 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2025-2026",
+      "sources": [
+        "ispits-communique"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2025-2026",
@@ -147,6 +156,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "ispits-communique",
@@ -198,7 +208,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

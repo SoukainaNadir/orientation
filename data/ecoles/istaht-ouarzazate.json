@@ -1,8 +1,8 @@
 {
   "id": "istaht-ouarzazate",
   "nom": "Institut spécialisé de technologie appliquée hôtelière et touristique de Ouarzazate",
-  "en_gros": "C'est une école publique pour apprendre un métier du tourisme dans le Sud : guide de montagne et de désert, cuisine marocaine, tourisme en ligne. On y entre par un concours.",
   "sigle": "ISTAHT Ouarzazate",
+  "en_gros": "C'est une école publique pour apprendre un métier du tourisme dans le Sud : guide de montagne et de désert, cuisine marocaine, tourisme en ligne. On y entre par un concours.",
   "type": "institut-tourisme",
   "secteur": "public",
   "ville": "ouarzazate",
@@ -23,6 +23,15 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2025-2026",
+      "sources": [
+        "istaht-2025"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2025-2026",
@@ -114,6 +123,7 @@
     "sources": [],
     "note": "Le ministère annonce l'hébergement et la restauration gratuits. Les autres frais restent à vérifier."
   },
+  "image": null,
   "sources": [
     {
       "id": "istaht-2025",
@@ -137,7 +147,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

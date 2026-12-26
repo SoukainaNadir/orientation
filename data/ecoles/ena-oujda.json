@@ -19,6 +19,15 @@
     "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap."
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "admission"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": null,
@@ -78,6 +87,7 @@
       "accueil"
     ]
   },
+  "image": null,
   "sources": [
     {
       "id": "accueil",
@@ -108,7 +118,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

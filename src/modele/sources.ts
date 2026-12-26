@@ -10,7 +10,7 @@ const appartient = (hote: string, domaines: string[]) => domaines.some((d) => ho
 /** `undefined` pour un site qui n'est pas admis. */
 export function natureDe(url: string): Nature | undefined {
   const hote = new URL(url).hostname;
-  if (hote === 'www.openstreetmap.org') return 'position';
+  if (hote === 'www.openstreetmap.org' || hote === 'www.wikidata.org') return 'position';
   if (appartient(hote, secondaires)) return 'secondaire';
   if (appartient(hote, universitesPrivees)) return 'université privée';
   return hote.endsWith('.ma') ? 'officielle' : undefined;

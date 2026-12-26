@@ -1,8 +1,8 @@
 {
   "id": "fmd-rabat",
   "nom": "Faculté de médecine dentaire de Rabat",
-  "en_gros": "C'est une faculté publique pour devenir dentiste, en 6 ans. On apprend la biologie et les gestes précis, puis on soigne de vrais patients, avec l'aide des professeurs.",
   "sigle": "FMD Rabat",
+  "en_gros": "C'est une faculté publique pour devenir dentiste, en 6 ans. On apprend la biologie et les gestes précis, puis on soigne de vrais patients, avec l'aide des professeurs.",
   "type": "fmd",
   "secteur": "public",
   "ville": "rabat",
@@ -23,6 +23,16 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "fmd-guide",
+        "lematin-places"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2019-2020",
@@ -105,6 +115,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "fmd-guide",
@@ -149,7 +160,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

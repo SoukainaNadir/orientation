@@ -22,13 +22,34 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - **INAS Tanger :** l'âge, les bacs et les dates de l'écrit et de l'oral viennent de Tawjihnet. Le début des inscriptions diffère selon les sites (1er ou 7 juillet 2026).
 - **École militaire de santé (ERSSM) :** l'âge, la taille et le seuil viennent de 9rayti : à confirmer sur recrutement.far.ma.
 - **ISEM :** l'ouverture de l'architecture navale et de la licence en hydrographie n'est pas confirmée.
-- **Facultés des sciences :** la brochure de Tétouan date de 2023-2024. L'accès à Marrakech et la position de celle d'Agadir restent à trouver.
+- **Facultés des sciences :** la brochure de Tétouan date de 2023-2024. L'accès à Marrakech reste à trouver.
+- **FST, licences et cycles d'ingénieur :** les places des troncs communs viennent de la note du ministère. Les listes de licences et de cycles d'ingénieur viennent des sites des facultés, souvent sans année. À Fès, le guide 2025 et la page « Formation initiale » ne donnent pas la même liste : la fiche suit le guide.
+- **FST Taourirt et Guelmim :** la liste des licences reste à trouver, comme celle des cycles d'ingénieur de Taourirt.
+- **EST Casablanca :** l'avis aux bacheliers en liste d'attente 2026-2027 donne des « places disponibles » par DUT. Rien ne dit s'il s'agit du total ou des places restantes : la fiche ne les affiche pas.
+- **Positions relevées sur OpenStreetMap :** le repère de la FST Guelmim et celui de la faculté des langues d'Aït Melloul ont été posés par des contributeurs, sans contour du bâtiment.
+
+## Réseaux
+
+### Facultés des sciences et techniques
+
+- [ ] [Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)](https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf)
+  - acces / niveaux : après le bac, après bac+2
+  - acces / mode : sélection sur dossier
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours.
+  - formations / diplome : DEUST (bac + 2)
+  - formations / duree annees : 2
+  - formations / diplome : Licence en sciences et techniques (LST)
+  - formations / duree annees : 3
+  - formations / diplome : Diplôme d'ingénieur d'État
+  - formations / duree annees : 3
 
 ## Écoles
 
 ### Académie des arts traditionnels
 
 - [ ] [Académie des arts traditionnels : conditions d'accès](https://www.aat.ac.ma/fr/admissions/conditions-d%E2%80%99acc%C3%A8s)
+  - acces / niveaux : après le bac, après bac+2
   - acces / mode : concours
   - acces / bac sciences physiques : sous conditions
   - acces / conditions : Nationalité marocaine, 25 ans au plus, bac scientifique ou technique et diplôme bac+2, comme un DUT. Présélection sur notes, écrits de mathématiques, physique, chimie, français et dessin, puis entretien. Calligraphie : 18 à 30 ans, niveau bac.
@@ -43,9 +64,11 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Académie internationale Mohammed VI de l'aviation civile
 
 - [ ] [AIAC : note aux candidats du CNC 2026 (PDF)](https://aiac.ma/assets/files/Note-pourlescandidatsquichoisissentlAIAC.pdf)
+  - acces / niveaux : après bac+2, après bac+3
   - acces / mode : concours
   - acces / conditions : Cycle ingénieur : concours national commun après les classes préparatoires. Pour le contrôle aérien et l'électronique de sécurité : tests psychotechniques, oraux en français et en anglais, visite médicale. Master : licence scientifique ou technique et concours.
 - [ ] [ONDA : formation initiale de l'AIAC](https://www.onda.ma/Je-d%C3%A9couvre-ONDA/AIAC/Cursus/Initiale)
+  - acces / niveaux : après bac+2, après bac+3
   - acces / mode : concours
   - acces / bac sciences physiques : sous conditions
   - acces / conditions : Cycle ingénieur : concours national commun après les classes préparatoires. Pour le contrôle aérien et l'électronique de sécurité : tests psychotechniques, oraux en français et en anglais, visite médicale. Master : licence scientifique ou technique et concours.
@@ -77,11 +100,13 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/808448053)
   - coordonnees : 33.9823338, -6.8655667
 - [ ] [Haut-Commissariat au Plan : École des sciences de l'information](https://www.hcp.ma/Ecole-des-Sciences-de-l-Information_a739.html)
+  - acces / niveaux : après bac+2, après bac+3
   - acces / mode : concours
   - acces / bac sciences physiques : sous conditions
   - acces / conditions : Cycle ingénieur : réussir le concours national commun, après les classes préparatoires. Master en management de l'information : licence et concours.
   - formations / diplome : Diplôme d'ingénieur d'État
 - [ ] [École des sciences de l'information : master en management de l'information](http://www.esi.ac.ma/en/formation-initiale/cycle-master/ms-mi/)
+  - acces / niveaux : après bac+2, après bac+3
   - acces / mode : concours
   - acces / conditions : Cycle ingénieur : réussir le concours national commun, après les classes préparatoires. Master en management de l'information : licence et concours.
   - acces / seuil : Pour le master en management de l'information : 12/20 de moyenne au moins.
@@ -93,6 +118,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### École nationale d'agriculture de Meknès
 
 - [ ] [ENA Meknès : admission avec un bac marocain](https://www.enameknes.ac.ma/admission-candidats-marocains-avec-bac-national/)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Bac marocain de l'année en Sciences Physiques, SVT, Sciences mathématiques, Sciences agronomiques, ou bac professionnel Gestion des exploitations agricoles. 23 ans au maximum au 31 décembre 2026.
@@ -110,6 +136,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### École nationale d'architecture d'Agadir
 
 - [ ] [ENA Agadir : admission](https://enaagadir.ac.ma/admission/)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional. Moins de 25 ans à la date du concours. Présélection sur les notes du régional et du bac.
@@ -123,6 +150,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ENA Oujda : accueil et inscriptions 2026-2027](https://www.enaoujda.ac.ma/)
   - frais : Frais de concours : 100 DH. Frais de scolarité : à vérifier.
 - [ ] [ENA Oujda : admission](https://www.enaoujda.ac.ma/formation/admission)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Nationalité marocaine, moins de 22 ans à la date du concours, baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional et à l'examen national. Présélection sur ces notes.
@@ -134,6 +162,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### École nationale d'architecture de Rabat
 
 - [ ] [ENA Rabat : modalités d'accès](https://www.enarabat.ac.ma/modalite-dacces-modalite-dacces/)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat scientifique, technique ou économique, marocain ou étranger. Moins de 22 ans à la date du concours. Présélection sur la moyenne du bac.
@@ -154,6 +183,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / diplome : Diplôme de l'ENCG (DENCG)
   - formations / duree annees : 5
 - [ ] [ENCG Casablanca : admission à l'ENCG](https://www.encgcasa.ma/etudiant/admission-%C3%A0-lencg/)
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat Sciences expérimentales, Sciences mathématiques A ou B, filières techniques, économiques ou de gestion, ou bac étranger. Présélection par ordre de mérite.
 - [ ] [ENCG Casablanca : avis aux candidats TAFEM 2026 (PDF)](https://encgcasa.ma/documents/516/avis_aux_candidats_TAFEM_2026.pdf)
@@ -169,6 +199,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - acces / mode : concours
 - [ ] [Université Hassan Ier : ENCG de Settat](https://www.uh1.ac.ma/composantes/sciences-juridiques-politiques-economiques-et-de-gestion/ecole-nationale-de-commerce-et-de-gestion-de-settat/)
 - [ ] [ENCG Marrakech : conditions d'accès, TAFEM et TAFSEM (PDF)](https://www.uca.ma/public/files/docs/site-158-4ea1895e76441128dd0a323af0766bf2-452054704.pdf)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat Sciences expérimentales, Sciences mathématiques, Sciences économiques, gestion comptable ou bac professionnel de gestion. Présélection sur les notes du bac, puis test écrit (TAFEM).
@@ -189,15 +220,28 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ENSA Marrakech : consignes du concours commun 2026-2027 (PDF)](https://ensa-marrakech.uca.ma/wp-content/uploads/2026/07/Consignes_2026_2027.pdf)
   - acces / mode : concours
 - [ ] [ENSA Safi : cycle préparatoire (PDF)](https://ensas.uca.ma/contenu/filieres/new/cp.pdf)
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat scientifique ou technique, avec une présélection nationale.
   - formations / diplome : Diplôme d'ingénieur d'État
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/317572788)
   - coordonnees : 31.64727, -8.02061
+- [ ] [ENSA Marrakech : formations initiales (en français)](https://ensa-marrakech.uca.ma/formations/formations-initiales/)
+  - troncs communs : Cycle préparatoire : enseignements généraux et techniques
+  - cycles ingenieur : Cyber-défense et systèmes de télécommunications embarqués
+  - cycles ingenieur : Génie informatique
+  - cycles ingenieur : Génie industriel et logistique
+  - cycles ingenieur : Réseaux, systèmes et services programmables
+  - cycles ingenieur : Systèmes électroniques embarqués et commande des systèmes
+  - cycles ingenieur : Data sciences et intelligence artificielle
+  - cycles ingenieur : Génie biomédical et hospitalier
+  - cycles ingenieur : Ingénierie financière innovante
+  - cycles ingenieur : Ingénierie mécatronique
 
 ### École nationale forestière d'ingénieurs
 
 - [ ] [ENFI : formation](https://enfi.ac.ma/formation/)
+  - acces / niveaux : après bac+2
   - acces / bac sciences physiques : sous conditions
   - acces / conditions : Accès après bac+2 : avoir réussi les deux années de préparation en agronomie, à l'IAV Hassan II (APESA) ou à l'ENA de Meknès, puis la sélection de l'ENFI.
   - formations / duree annees : 6
@@ -207,9 +251,11 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 6
 - [ ] [ENFI : missions](https://enfi.ac.ma/mission-vision/)
 - [ ] [IAV Hassan II : cycle préparatoire](https://iav.ac.ma/fr/cycle-preparatoire)
+  - acces / niveaux : après bac+2
   - acces / bac sciences physiques : sous conditions
   - acces / conditions : Accès après bac+2 : avoir réussi les deux années de préparation en agronomie, à l'IAV Hassan II (APESA) ou à l'ENA de Meknès, puis la sélection de l'ENFI.
 - [ ] [Etudiant.ma : ingénieur des Eaux et Forêts à l'ENFI](https://www.etudiant.ma/formations/ingenieur-detat-des-eaux-et-forets-specialise-officier-de-reserve-des-far-pour-les-marocains-enfi-0979) **(source secondaire)**
+  - acces / niveaux : après bac+2
   - acces / mode : concours
   - acces / conditions : Accès après bac+2 : avoir réussi les deux années de préparation en agronomie, à l'IAV Hassan II (APESA) ou à l'ENA de Meknès, puis la sélection de l'ENFI.
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/315869687)
@@ -218,11 +264,21 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### École nationale supérieure d'arts et métiers de Casablanca
 
 - [ ] [ENSAM Casablanca : présentation](https://ensam-casa.ma/presentation)
+  - acces / niveaux : après le bac, après bac+2
   - formations / duree annees : 5
+  - cycles ingenieur : Génie des systèmes industriels
+  - cycles ingenieur : Génie des systèmes mécaniques industriels
+  - cycles ingenieur : Génie électromécanique
+  - cycles ingenieur : Intelligence artificielle et génie informatique
+  - cycles ingenieur : Cybersécurité et cloud computing
+  - cycles ingenieur : Génie mécatronique pour l'automobile et l'aéronautique
+  - cycles ingenieur : Management des systèmes électriques intelligents
 - [ ] [ENSAM Casablanca : deux années préparatoires](https://ensam-casa.ma/filieres/details?id=47)
+  - acces / niveaux : après le bac, après bac+2
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat scientifique ou technique : sciences mathématiques A ou B, sciences physiques, SVT, sciences et technologies électriques ou mécaniques, ou bac professionnel. Présélection, puis concours.
+  - troncs communs : Deux années préparatoires intégrées
 - [ ] [ENSAM Casablanca : règlement des études (PDF)](https://ensam-casa.ma/assets/pj/R%C3%A8glement-des-Etudes-ENSAM-Casa_1760444220_68ee3f3c8dcb5.pdf)
   - formations / diplome : Diplôme d'ingénieur d'État
   - formations / duree annees : 5
@@ -232,10 +288,12 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### École nationale supérieure d'informatique et d'analyse des systèmes
 
 - [ ] [ENSIAS : grande école d'ingénieurs](https://ensias.um5.ac.ma/article/grande-ecole-ding%C3%A9nieurs)
+  - acces / niveaux : après bac+2
   - acces / conditions : Après une classe préparatoire, ou avec un DEUG ou DEUST (mathématiques, informatique, physique) ou un DUT en informatique. Pour ces diplômes : mention Assez bien obtenue en deux ans, ou Bien en trois ans, et moins de 22 ans au 31 décembre 2026.
   - formations / diplome : Diplôme d'ingénieur d'État
   - formations / duree annees : 3
 - [ ] [ENSIAS : annonce du concours 2026-2027 (PDF)](https://ensias.um5.ac.ma/sites/ensias.um5.ac.ma/files/Annonce%20concours%202026-2027_VF.pdf)
+  - acces / niveaux : après bac+2
   - acces / mode : concours
   - acces / bac sciences physiques : sous conditions
   - acces / conditions : Après une classe préparatoire, ou avec un DEUG ou DEUST (mathématiques, informatique, physique) ou un DUT en informatique. Pour ces diplômes : mention Assez bien obtenue en deux ans, ou Bien en trois ans, et moins de 22 ans au 31 décembre 2026.
@@ -269,6 +327,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Maroc.ma : allocution royale aux lauréats des écoles militaires](https://maroc.ma/fr/discours-messages-royaux/lallocution-de-sm-le-roi-mohammed-vi-lors-de-la-ceremonie-de-prestation-de-serment-par-les-officiers)
 - [ ] [Forces Armées Royales : portail de recrutement](https://recrutement.far.ma/Concours?categorieId=3) (page pas encore ouverte)
 - [ ] [9rayti : concours ERSSM 2026 (médecine, dentaire, pharmacie)](https://www.9rayti.com/actualite/erssm-2026-concours-des-eleves-officiers-medecine-dentaire-pharmacie) **(source secondaire)**
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Nationalité marocaine, célibataire, de 18 à 22 ans au 31 décembre. Taille minimale : 1,65 m pour les garçons, 1,60 m pour les filles. Bac de l'année en sciences physiques, SVT ou sciences mathématiques. Visite médicale, tests physiques et psychotechniques, entretien.
@@ -277,6 +336,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### École Royale Navale de Casablanca
 
 - [ ] [Agence MAP : l'École Royale Navale de Casablanca](https://www.mapexpress.ma/actualite/societe-et-regions/lecole-royale-navale-casablanca-femmes-barre/)
+  - acces / niveaux : après le bac
   - acces / conditions : Après le baccalauréat.
   - formations / diplome : Ingénieur d'État
   - formations / duree annees : 5
@@ -293,11 +353,13 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### École supérieure de l'éducation et de la formation d'Agadir
 
 - [ ] [ESEF Agadir : licence d'éducation, physique et chimie](https://esef.uiz.ac.ma/en/education-license-secondary-teaching-physics-and-chemistry/)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / conditions : Baccalauréat ou diplôme équivalent, 21 ans au maximum. Étude du dossier, puis concours d'entrée.
   - formations / diplome : Licence d'éducation
   - formations / duree annees : 3
 - [ ] [ESEF Agadir : licence d'éducation, enseignement primaire](https://esef.uiz.ac.ma/en/education-license-primary-teaching-primary-education/)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / conditions : Baccalauréat ou diplôme équivalent, 21 ans au maximum. Étude du dossier, puis concours d'entrée.
   - formations / diplome : Licence d'éducation
@@ -317,6 +379,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - acces / mode : concours
   - formations / diplome : Licence d'éducation
 - [ ] [ESEF Berrechid : présentation](https://www-esef.uh1.ac.ma/?page_id=692)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / conditions : Baccalauréat ou diplôme équivalent, et baccalauréat scientifique pour la physique-chimie. Sélection sur dossier, puis entretien.
   - formations / diplome : Licence d'éducation
@@ -324,6 +387,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / diplome : Licence d'éducation
   - formations / duree annees : 3
 - [ ] [ESEF Berrechid : enseignement secondaire, sciences physiques et chimiques](https://www-esef.uh1.ac.ma/?p=757)
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat ou diplôme équivalent, et baccalauréat scientifique pour la physique-chimie. Sélection sur dossier, puis entretien.
   - formations / diplome : Licence d'éducation
@@ -333,6 +397,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### École supérieure de technologie d'Agadir
 
 - [ ] [EST Agadir : DUT Techniques de management](https://www.esta.ac.ma/?page_id=121)
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat Sciences physiques, Sciences de la vie et de la Terre, Sciences mathématiques, Sciences économiques ou Sciences de gestion comptable.
   - formations / diplome : Diplôme universitaire de technologie (DUT)
@@ -340,10 +405,27 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
   - formations / diplome : Diplôme universitaire de technologie (DUT)
   - formations / duree annees : 2
+- [ ] [EST Agadir : liste des formations](https://www.esta.ac.ma/)
+  - dut : Génie bio-industriel
+  - dut : Génie électrique et maintenance
+  - dut : Génie électrique, systèmes automatisés
+  - dut : Systèmes, réseaux et télécommunications
+  - dut : Génie informatique
+  - dut : Techniques de communication et de commercialisation
+  - dut : Techniques de management
+  - bachelors : Génie agroalimentaire et environnement durable
+  - bachelors : Énergies renouvelables et systèmes énergétiques intelligents
+  - bachelors : Systèmes informatiques embarqués
+  - bachelors : Génie logiciel et innovation numérique
+  - bachelors : E-business et marketing digital
+  - bachelors : Gestion des systèmes décisionnels et logistique
+  - bachelors : Marketing et communication digitale
+  - bachelors : Audit et contrôle de gestion
 
 ### École supérieure de technologie de Casablanca
 
 - [ ] [EST Casablanca : présentation](https://www.est-uh2c.ac.ma/estc/pr%C3%A9sentation/)
+  - acces / niveaux : après le bac
   - acces / mode : sélection sur dossier
   - acces / conditions : Baccalauréat scientifique, technique ou tertiaire selon la filière. 22 ans au plus au 31 décembre de l'année du concours.
   - formations / duree annees : 2
@@ -353,28 +435,74 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [EST Casablanca : avis aux bacheliers en liste d'attente 2026-2027 (PDF)](https://www.est-uh2c.ac.ma/media/documents/Avis_aux_bacheliers_des_Listes_d_attentes_publi%C3%A9__26-27.pdf)
   - formations / diplome : Diplôme universitaire de technologie (DUT)
   - formations / diplome : Diplôme universitaire de technologie (DUT)
+  - dut : Génie des procédés industriels (2026-2027)
+  - dut : Génie mécanique et productique (2026-2027)
+  - dut : Génie informatique (2026-2027)
+  - dut : Génie électrique (2026-2027)
+  - dut : Banque, finance, assurance (2026-2027)
+  - dut : E-business et management (2026-2027)
+  - dut : Management digital des organisations (2026-2027)
+  - dut : Gestion financière et comptable (2026-2027)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/140654869)
   - coordonnees : 33.54141, -7.6553
+- [ ] [EST Casablanca : formation initiale](https://www.est-uh2c.ac.ma/formation/formation-initiale/)
+  - bachelors : Développement d'applications et intelligence artificielle
+  - bachelors : Cybersécurité, ingénierie des systèmes et intelligence artificielle
+  - bachelors : Ingénierie électronique, automatique et intelligence artificielle
+  - bachelors : Génie de l'eau, de l'énergie et de l'environnement
+  - bachelors : E-business et management digital
+  - bachelors : Gestion financière et comptable
+  - bachelors : E-commerce et marketing digital
+  - bachelors : Comptabilité, finance et audit
+  - bachelors : Entrepreneuriat digital
 
 ### École supérieure de technologie de Meknès
 
 - [ ] [EST Meknès : DUT génie civil](https://www.est.umi.ac.ma/formations/genie-civil/)
+  - acces / niveaux : après le bac, après bac+2
   - acces / mode : sélection sur dossier
   - acces / bac sciences physiques : oui
   - acces / conditions : Pour le DUT génie civil : bac sciences mathématiques, sciences physiques, SVT ou technologies mécaniques. Le bachelor demande un bac + 2, une présélection et un écrit.
   - formations / diplome : Diplôme universitaire de technologie (DUT)
   - formations / duree annees : 2
+  - dut : Génie civil (30 places)
 - [ ] [EST Meknès : bachelor génie civil BTP et BIM](https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/)
+  - acces / niveaux : après le bac, après bac+2
   - acces / conditions : Pour le DUT génie civil : bac sciences mathématiques, sciences physiques, SVT ou technologies mécaniques. Le bachelor demande un bac + 2, une présélection et un écrit.
   - formations / diplome : Bachelor (bac + 3)
   - formations / duree annees : 1
+  - bachelors : Génie civil BTP et BIM (40 places)
 - [ ] [EST Meknès : accueil](https://www.est.umi.ac.ma/)
   - formations / diplome : Diplôme universitaire de technologie (DUT)
   - formations / duree annees : 2
+- [ ] [EST Meknès : les DUT](https://www.est.umi.ac.ma/type-formation/dut/)
+  - dut : Génie civil (30 places)
+  - dut : Génie électrique et technologies émergentes
+  - dut : Génie informatique
+  - dut : Intelligence artificielle et technologies émergentes
+  - dut : Développement web et multimédia
+  - dut : Génie thermique et énergétique
+  - dut : Techniques de management
+  - dut : Finance, banque et assurance
+  - dut : Techniques de commercialisation et de communication
+  - dut : Publicité et marketing digital
+- [ ] [EST Meknès : les bachelors](https://www.est.umi.ac.ma/type-formation/bachelor/)
+  - bachelors : Génie civil BTP et BIM (40 places)
+  - bachelors : Ingénierie des systèmes électriques
+  - bachelors : Développement mobile et objets connectés
+  - bachelors : Ingénierie logicielle
+  - bachelors : Intelligence artificielle et sciences de données
+  - bachelors : Électronique des systèmes embarqués
+  - bachelors : Métiers de la transition énergétique et digitalisation
+  - bachelors : Finance, comptabilité et systèmes de contrôle
+  - bachelors : Ingénierie et innovation financière
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/307417838)
+  - coordonnees : 33.85698, -5.57994
 
 ### École supérieure des beaux-arts de Casablanca
 
 - [ ] [Ville de Casablanca : l'enseignement de la musique et des beaux-arts](https://www.casablancacity.ma/fr/actualite/779/casablanca-ville-denseignement-de-la-musique-de-lart-et-des-beaux-arts)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat, entre 17 et 25 ans.
@@ -382,6 +510,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### École supérieure des métiers de l'architecture et du bâtiment
 
 - [ ] [Université privée de Fès, ESMAB : design et architecture d'intérieur](https://upf.ac.ma/etab_esmab_form_dai.aspx) **(source secondaire, université privée)**
+  - acces / niveaux : après le bac
   - acces / mode : sélection sur dossier
   - acces / bac sciences physiques : oui
   - acces / conditions : Tout baccalauréat ou diplôme équivalent. Dossier avec les notes, les motivations et des travaux, puis entretien oral.
@@ -391,10 +520,12 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Université Abdelmalek Essaâdi : École supérieure Roi Fahd de traduction](https://www.uae.ac.ma/etablissements/esrft)
   - acces / mode : concours
 - [ ] [École Roi Fahd de traduction, Tanger : traduction arabe, anglais, français](https://www.uae.ac.ma/formations/esrft/arabic-english-french-translation-0)
+  - acces / niveaux : après bac+3
   - acces / bac sciences physiques : sous conditions
   - acces / conditions : Licence ou diplôme équivalent et très bon niveau dans la langue choisie. Le dossier compte : mentions et nombre d'années d'études.
   - formations / duree annees : 2
 - [ ] [École Roi Fahd de traduction, Tanger : traduction, communication et médias](https://www.uae.ac.ma/formations/esrft/traduction-communication-et-medias)
+  - acces / niveaux : après bac+3
   - acces / conditions : Licence ou diplôme équivalent et très bon niveau dans la langue choisie. Le dossier compte : mentions et nombre d'années d'études.
   - formations / diplome : Master spécialisé
   - formations / duree annees : 2
@@ -405,6 +536,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Faculté de médecine dentaire de Rabat
 
 - [ ] [FMD Rabat : guide de l'étudiant 2019-2020 (PDF)](https://fmd.um5.ac.ma/sites/fmd.um5.ac.ma/files/guide2020_0.pdf)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat sciences physiques, SVT ou sciences mathématiques. Candidature en ligne, présélection sur les notes du bac, puis écrit.
@@ -417,6 +549,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 6
 - [ ] [FMD Rabat : concours d'accès 2026-2027](https://fmd.um5.ac.ma/?q=news%2Fconcours-dacc%C3%A8s-aux-facult%C3%A9s-de-m%C3%A9decine-de-pharmacie-et-de-m%C3%A9decine-dentaire-au-titre-de) (page pas encore ouverte)
 - [ ] [Le Matin : concours de médecine 2026, plus de 7 000 places](https://lematin.ma/enseignement/concours-medecine-2026-plus-de-7000-places-ouvertes-au-maroc/351395) **(source secondaire)**
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat sciences physiques, SVT ou sciences mathématiques. Candidature en ligne, présélection sur les notes du bac, puis écrit.
 - [ ] [Le Matin : seuil d'admission au concours de médecine 2026-2027](https://lematin.ma/enseignement/concours-de-medecine-voici-le-seuil-dadmission-pour-lannee-2026-2027/352025) **(source secondaire)**
@@ -434,6 +567,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 6
 - [ ] [FMP Casablanca : concours de résidanat 2026, spécialités ouvertes (PDF)](https://www.fmpc.ac.ma/wp-content/uploads/2026/06/Concours-R%C3%A9sidanat-2026.pdf)
 - [ ] [Le Matin : concours de médecine 2026, plus de 7 000 places](https://lematin.ma/enseignement/concours-medecine-2026-plus-de-7000-places-ouvertes-au-maroc/351395) **(source secondaire)**
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat sciences physiques, SVT ou sciences mathématiques, obtenu en 2025 ou en 2026. Présélection sur les notes du bac, puis écrit.
   - formations / duree annees : 6
@@ -447,11 +581,13 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Faculté de médecine et de pharmacie de Marrakech
 
 - [ ] [FMP Marrakech : formation initiale en médecine](https://fmpm.uca.ma/?page_id=7283)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat Sciences expérimentales, Sciences mathématiques A ou B, Sciences agronomiques, ou diplôme équivalent.
   - formations / diplome : Doctorat en médecine
 - [ ] [FMP Marrakech : formation initiale en pharmacie](https://fmpm.uca.ma/?page_id=7489)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat Sciences expérimentales, Sciences mathématiques A ou B, Sciences agronomiques, ou diplôme équivalent.
@@ -474,6 +610,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Faculté de médecine et de pharmacie de Rabat
 
 - [ ] [FMP Rabat : formation au diplôme de docteur en médecine (PDF)](https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf)
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat Sciences expérimentales, Sciences mathématiques, Sciences agronomiques ou équivalent, dans la limite des places disponibles.
   - formations / diplome : Docteur en médecine
@@ -498,10 +635,13 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Université Ibn Zohr, Agadir : métiers de la culture et travail social](https://www.uiz.ac.ma/node/936)
   - formations / diplome : Licence professionnelle
   - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/14055349407)
+  - coordonnees : 30.35338, -9.47262
 
 ### Faculté des lettres et des sciences humaines d'Agadir
 
 - [ ] [Université Ibn Zohr, Agadir : licence accompagnement social](https://www.uiz.ac.ma/node/174)
+  - acces / niveaux : après bac+2
   - acces / mode : concours
   - acces / bac sciences physiques : sous conditions
   - acces / conditions : Quatre semestres validés en sociologie, puis concours.
@@ -516,21 +656,25 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Faculté des lettres et des sciences humaines de Marrakech
 
 - [ ] [Faculté des lettres de Marrakech : licence de psychologie (en arabe)](https://flsh.uca.ma/psychologie-sociale-du-travail-et-des-organisations/)
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat.
   - formations / diplome : Licence
   - formations / duree annees : 3
 - [ ] [Faculté des lettres de Marrakech : licence de sociologie (en arabe)](https://flsh.uca.ma/sociologie-appliquee-aux-dynamiques-societale/)
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat.
   - formations / diplome : Licence
   - formations / duree annees : 3
 - [ ] [Faculté des lettres de Marrakech : licence d'études françaises](https://flsh.uca.ma/sciences-du-langage-communication-et-societe/)
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat.
   - formations / diplome : Licence
   - formations / duree annees : 3
 - [ ] [Faculté des lettres de Marrakech : licence d'études hispaniques (en espagnol)](https://flsh.uca.ma/cultura-hispanica-y-traduccion/)
+  - acces / niveaux : après le bac
   - acces / conditions : Baccalauréat.
   - formations / diplome : Licence
   - formations / duree annees : 3
@@ -548,11 +692,13 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Faculté des lettres et des sciences humaines Dhar El Mahraz de Fès
 
 - [ ] [Faculté des lettres Dhar El Mahraz, Fès : études anglaises](https://www.fldm.usmba.ac.ma/formation/cycle-licence-fondamentale/l-l-anglaises/)
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat. En psychologie, l'université peut limiter l'âge du bac.
   - formations / diplome : Licence d'études fondamentales
   - formations / duree annees : 3
 - [ ] [Faculté des lettres Dhar El Mahraz, Fès : licence de psychologie (en arabe)](https://www.fldm.usmba.ac.ma/formation/cycle-licence-fondamentale/psychologie/)
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat. En psychologie, l'université peut limiter l'âge du bac.
   - formations / diplome : Licence d'études fondamentales
@@ -577,16 +723,19 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / diplome : Licence
   - formations / duree annees : 3
 - [ ] [Université Ibn Zohr : licence de physique, Agadir](https://www.uiz.ac.ma/node/140)
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat scientifique. La licence de physique accepte aussi un bac technique.
   - formations / diplome : Licence
   - formations / duree annees : 3
 - [ ] [Université Ibn Zohr : licence sciences de la Terre et de l'Univers, Agadir](https://www.uiz.ac.ma/node/138)
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat scientifique. La licence de physique accepte aussi un bac technique.
   - formations / diplome : Licence
   - formations / duree annees : 3
 - [ ] [Université Ibn Zohr : licence de mathématiques, Agadir](https://www.uiz.ac.ma/node/139)
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat scientifique. La licence de physique accepte aussi un bac technique.
   - formations / diplome : Licence
@@ -598,10 +747,13 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
   - formations / duree annees : 3
   - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/381114501)
+  - coordonnees : 30.40662, -9.54476
 
 ### Faculté des sciences de Tétouan
 
 - [ ] [Faculté des sciences de Tétouan : offre de formation 2023-2024 (PDF)](https://www.fst.ac.ma/site/sites/default/files/Brochure%20Facult%C3%A9%20des%20Sciences%20de%20T%C3%A9touan%20%202023-2024-act.pdf)
+  - acces / niveaux : après le bac
   - acces / mode : inscription directe
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat sciences physiques, SVT ou sciences mathématiques pour la plupart des licences.
@@ -630,6 +782,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Faculté des sciences et techniques d'Al Hoceïma
 
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)](https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf)
+  - acces / niveaux : après le bac, après bac+2
   - acces / mode : sélection sur dossier
   - acces / bac sciences physiques : oui
   - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 520.
@@ -639,6 +792,13 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
   - formations / diplome : Diplôme d'ingénieur d'État
   - formations / duree annees : 3
+  - troncs communs : Génie biologique (70 places, 2026-2027)
+  - troncs communs : Génie de l'environnement et géosciences (70 places, 2026-2027)
+  - troncs communs : Génie physique (70 places, 2026-2027)
+  - troncs communs : Mathématiques et sciences des données (70 places, 2026-2027)
+  - troncs communs : Génie informatique (100 places, 2026-2027)
+  - troncs communs : Génie électrique et systèmes embarqués (70 places, 2026-2027)
+  - troncs communs : Génie chimique (70 places, 2026-2027)
 - [ ] [Université Abdelmalek Essaâdi : licence génie de l'eau et de l'environnement (FST Al Hoceima)](https://www.uae.ac.ma/formations/fsth/genie-de-leau-et-lenvironnement-0)
   - acces / mode : sélection sur dossier
   - acces / bac sciences physiques : oui
@@ -650,14 +810,28 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / diplome : DEUST (bac + 2)
 - [ ] [FST Al Hoceima : licences](https://fsth.ma/formations/licences/)
   - formations / diplome : Licence en sciences et techniques (LST)
+  - licences : Mathématiques et informatique
+  - licences : Électronique, électrotechnique et automatique
+  - licences : Mécanique énergétique
+  - licences : Physique et ingénierie des matériaux
+  - licences : Génie de l'eau et de l'environnement
+  - licences : Sciences agroalimentaires et techniques de commerce
+  - licences : Techniques d'analyse et contrôle de qualité
+  - licences : Chimie appliquée aux industries chimiques et pharmaceutiques
+  - licences : Géorisques et environnement
+  - licences : Ingénierie de données et développement logiciel
 - [ ] [FST Al Hoceima : cycles d'ingénieur](https://fsth.ma/formations/cycles-ingenieur/)
   - formations / diplome : Diplôme d'ingénieur d'État
+  - cycles ingenieur : Procédés industriels et environnement
+  - cycles ingenieur : Génie mécatronique d'automobile
+  - cycles ingenieur : Génie chimique et pharmaceutique
 
 ### Faculté des sciences et techniques d'Errachidia
 
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/335567615)
   - coordonnees : 31.94058, -4.45658
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)](https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf)
+  - acces / niveaux : après le bac, après bac+2
   - acces / mode : sélection sur dossier
   - acces / bac sciences physiques : oui
   - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 1 600.
@@ -667,14 +841,39 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
   - formations / diplome : Diplôme d'ingénieur d'État
   - formations / duree annees : 3
+  - troncs communs : Génie biologique (300 places, 2026-2027)
+  - troncs communs : Génie de l'environnement et géosciences (200 places, 2026-2027)
+  - troncs communs : Génie physique (300 places, 2026-2027)
+  - troncs communs : Mathématiques et sciences des données (200 places, 2026-2027)
+  - troncs communs : Génie informatique (300 places, 2026-2027)
+  - troncs communs : Génie chimique (300 places, 2026-2027)
 - [ ] [FST Errachidia : site officiel](https://www.fste-umi.ac.ma/)
   - formations / diplome : DEUST (bac + 2)
   - formations / diplome : Licence en sciences et techniques (LST)
   - formations / diplome : Diplôme d'ingénieur d'État
+  - licences : Génie logiciel
+  - licences : Mathématiques appliquées aux sciences de l'ingénieur
+  - licences : Génie des matériaux avancés
+  - licences : Méthodes d'analyse chimique et contrôle de qualité
+  - licences : Chimie et génie chimique pour l'environnement et le développement durable
+  - licences : Biologie végétale appliquée
+  - licences : Physiologie et santé
+  - licences : Géomatique, environnement et valorisation du patrimoine géologique
+  - licences : Ingénierie géologique et minière
+  - licences : Sciences de l'ingénieur
+  - licences : Énergie renouvelable
+  - licences : Ingénierie mécanique et énergétique
+  - licences : Génie électrique et informatique industrielle
+  - cycles ingenieur : Systèmes embarqués intelligents et télécommunications
+  - cycles ingenieur : Ingénierie logicielle et intelligence artificielle
+  - cycles ingenieur : Ingénierie de la finance et de l'actuariat
+  - cycles ingenieur : Génie chimique et procédés
+  - cycles ingenieur : Génie informatique
 
 ### Faculté des sciences et techniques de Béni Mellal
 
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)](https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf)
+  - acces / niveaux : après le bac, après bac+2
   - acces / mode : sélection sur dossier
   - acces / bac sciences physiques : oui
   - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 1 600.
@@ -684,6 +883,14 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
   - formations / diplome : Diplôme d'ingénieur d'État
   - formations / duree annees : 3
+  - troncs communs : Génie biologique (200 places, 2026-2027)
+  - troncs communs : Génie de l'environnement et géosciences (200 places, 2026-2027)
+  - troncs communs : Génie mécanique et systèmes industriels (200 places, 2026-2027)
+  - troncs communs : Génie physique (200 places, 2026-2027)
+  - troncs communs : Mathématiques et sciences des données (100 places, 2026-2027)
+  - troncs communs : Génie informatique (300 places, 2026-2027)
+  - troncs communs : Génie électrique et systèmes embarqués (200 places, 2026-2027)
+  - troncs communs : Génie chimique (200 places, 2026-2027)
 - [ ] [FST Béni Mellal : dépliant 2026-2027 (PDF)](https://fstbm.ac.ma/web/content/1495317/FlayerFSTBM26-27.pdf)
   - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 1 600.
   - formations / diplome : DEUST (bac + 2)
@@ -696,10 +903,31 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
   - formations / diplome : Diplôme d'ingénieur d'État
   - formations / duree annees : 3
+  - licences : Ingénierie en électronique et télécommunication (2025-2026)
+  - licences : Électronique et internet des objets connectés (2025-2026)
+  - licences : Radiophysique médicale (2025-2026)
+  - licences : Génie chimique et contrôle de qualité (2025-2026)
+  - licences : Ingénierie des systèmes électriques (2025-2026)
+  - licences : Génie informatique (2025-2026)
+  - licences : Mathématiques et sciences des données (2025-2026)
+  - licences : Génie mécanique et systèmes industriels (2025-2026)
+  - licences : Géo-informatique et eau (2025-2026)
+  - licences : Technologie et qualité des produits agroalimentaires (2025-2026)
+  - licences : Génie biomédical et santé (2025-2026)
+  - licences : Mathématiques appliquées aux sciences de données (2025-2026)
+  - cycles ingenieur : Génie électrique, option systèmes embarqués et informatique industrielle (2025-2026)
+  - cycles ingenieur : Production mécatronique (2025-2026)
+  - cycles ingenieur : Génie énergétique (2025-2026)
+  - cycles ingenieur : Matériaux avancés pour le photovoltaïque et la mobilité électrique (2025-2026)
+  - cycles ingenieur : Génie de l'environnement, changement climatique et intelligence artificielle (2025-2026)
+  - cycles ingenieur : Management de la qualité et de la sécurité de la production agroalimentaire (2025-2026)
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/846672283)
+  - coordonnees : 32.37554, -6.31972
 
 ### Faculté des sciences et techniques de Fès
 
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)](https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf)
+  - acces / niveaux : après le bac, après bac+2
   - acces / mode : sélection sur dossier
   - acces / bac sciences physiques : oui
   - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 1 350.
@@ -709,6 +937,13 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
   - formations / diplome : Diplôme d'ingénieur d'État
   - formations / duree annees : 3
+  - troncs communs : Génie biologique (320 places, 2026-2027)
+  - troncs communs : Génie de l'environnement et géosciences (100 places, 2026-2027)
+  - troncs communs : Génie mécanique et systèmes industriels (250 places, 2026-2027)
+  - troncs communs : Mathématiques et sciences des données (100 places, 2026-2027)
+  - troncs communs : Génie informatique (220 places, 2026-2027)
+  - troncs communs : Génie électrique et systèmes embarqués (130 places, 2026-2027)
+  - troncs communs : Génie chimique (230 places, 2026-2027)
 - [ ] [FST Fès : formation initiale](https://fst-usmba.ac.ma/formation-initiale/)
   - acces / mode : sélection sur dossier
   - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 1 350.
@@ -720,23 +955,44 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 2
   - formations / diplome : Licence en sciences et techniques (LST)
   - formations / duree annees : 3
+  - licences : Génie industriel (2025-2026)
+  - licences : Conception mécanique digitale (2025-2026)
+  - licences : Systèmes informatiques embarqués (2025-2026)
+  - licences : Mathématiques (2025-2026)
+  - licences : Génie informatique (2025-2026)
+  - licences : Cybersécurité (2025-2026)
+  - licences : Génie des procédés chimiques (2025-2026)
+  - licences : Chimie industrielle, analyse et contrôle de qualité (2025-2026)
+  - licences : Sciences biologiques appliquées et santé (2025-2026)
+  - licences : Bioprocédés, hygiène et sécurité alimentaire (2025-2026)
+  - licences : Biotechnologie et valorisation des ressources végétales (2025-2026)
+  - licences : Géo-ressources et environnement (2025-2026)
+  - cycles ingenieur : Systèmes intelligents, communicants et mobiles (2025-2026)
+  - cycles ingenieur : Systèmes mécatroniques et ingénierie automobile (2025-2026)
+  - cycles ingenieur : Génie mécanique (2025-2026)
+  - cycles ingenieur : Industries agroalimentaires (2025-2026)
+  - cycles ingenieur : Sciences analytiques, chimiométrie et qualimétrie (2025-2026)
+  - cycles ingenieur : Génie civil (2025-2026)
 
 ### Faculté des sciences et techniques de Guelmim
 
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)](https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf)
-  - acces / mode : sélection sur dossier
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 180.
+  - acces / niveaux : après le bac
   - formations / diplome : DEUST (bac + 2)
   - formations / duree annees : 2
   - formations / diplome : Licence en sciences et techniques (LST)
   - formations / duree annees : 3
+  - troncs communs : Mathématiques et sciences des données (60 places, 2026-2027)
+  - troncs communs : Génie informatique (120 places, 2026-2027)
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/14209476701)
+  - coordonnees : 29.01204, -10.07727
 
 ### Faculté des sciences et techniques de Marrakech
 
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/299506190)
   - coordonnees : 31.64375, -8.02041
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)](https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf)
+  - acces / niveaux : après le bac, après bac+2, après bac+3
   - acces / mode : sélection sur dossier
   - acces / bac sciences physiques : oui
   - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 1 550.
@@ -746,14 +1002,41 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
   - formations / diplome : Diplôme d'ingénieur d'État
   - formations / duree annees : 3
+  - troncs communs : Génie biologique (350 places, 2026-2027)
+  - troncs communs : Génie de l'environnement et géosciences (250 places, 2026-2027)
+  - troncs communs : Génie physique (150 places, 2026-2027)
+  - troncs communs : Mathématiques et sciences des données (150 places, 2026-2027)
+  - troncs communs : Génie informatique (300 places, 2026-2027)
+  - troncs communs : Génie électrique et systèmes embarqués (150 places, 2026-2027)
+  - troncs communs : Génie chimique (200 places, 2026-2027)
 - [ ] [FST Marrakech : document des troncs communs 2026-2027 (PDF)](https://www.fstg-marrakech.ac.ma/api/public/media/admin-media/student-resources/ph6HQoI571LwnctudFeOGkPm7nwjarqyv51mDadp.pdf)
   - formations / diplome : DEUST (bac + 2)
 - [ ] [FST Marrakech : les sept troncs communs](https://www.fstg-marrakech.ac.ma/api/public/troncs-communs)
   - formations / diplome : DEUST (bac + 2)
 - [ ] [FST Marrakech : les formations](https://www.fstg-marrakech.ac.ma/api/public/formations)
+  - acces / niveaux : après le bac, après bac+2, après bac+3
   - formations / diplome : Licence en sciences et techniques (LST)
   - formations / duree annees : 3
   - formations / diplome : Diplôme d'ingénieur d'État
+  - licences : Mathématiques appliquées aux sciences des données
+  - licences : Informatique, électronique, électrotechnique et automatique
+  - licences : Chimie des matériaux
+  - licences : Bio-analyses
+  - licences : Ingénierie des productions végétales
+  - licences : Géologie appliquée aux ressources minières
+  - licences : Eau et environnement
+  - licences : Développement informatique
+  - licences : Cybersécurité
+  - licences : Génie civil, bâtiment et travaux publics
+  - licences : Physique appliquée et ingénierie
+  - cycles ingenieur : Ingénierie en finance et actuariat
+  - cycles ingenieur : Énergies renouvelables et mobilité électrique
+  - cycles ingenieur : Génie des matériaux et procédés
+  - cycles ingenieur : Industrie et sécurité des aliments
+  - cycles ingenieur : Ingénierie de l'eau et des géosciences
+  - cycles ingenieur : Réseaux informatiques et systèmes d'information
+  - cycles ingenieur : Sécurité informatique
+  - cycles ingenieur : Génie civil, bâtiment et travaux publics
 - [ ] [Université Cadi Ayyad : génie civil (FST Marrakech)](https://www.uca.ma/en/formations/initial-training/genie-civil)
   - formations / diplome : Diplôme d'ingénieur d'État
 - [ ] [Université Cadi Ayyad : réseaux informatiques et systèmes d'information (FST Marrakech)](https://www.uca.ma/fr/formations/formation-initiale/ingenierie-en-reseaux-informatique-et-systemes-dinformation-irisi)
@@ -772,6 +1055,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/3908234058)
   - coordonnees : 33.7064, -7.35335
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)](https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf)
+  - acces / niveaux : après le bac, après bac+2
   - acces / mode : sélection sur dossier
   - acces / bac sciences physiques : oui
   - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 1 350.
@@ -781,6 +1065,12 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
   - formations / diplome : Diplôme d'ingénieur d'État
   - formations / duree annees : 3
+  - troncs communs : Génie biologique (300 places, 2026-2027)
+  - troncs communs : Génie physique (200 places, 2026-2027)
+  - troncs communs : Mathématiques et sciences des données (150 places, 2026-2027)
+  - troncs communs : Génie informatique (300 places, 2026-2027)
+  - troncs communs : Génie électrique et systèmes embarqués (100 places, 2026-2027)
+  - troncs communs : Génie chimique (300 places, 2026-2027)
 - [ ] [FST Mohammedia : tronc commun et inscription 2026-2027](https://www.fstm.ac.ma/formation_initiale/tronc_commun.php)
   - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 1 350.
 - [ ] [FST Mohammedia : guide des préinscriptions 2024-2025 (PDF)](https://fstm.ac.ma/formation_initiale/files/Guide_Préinscriptions_Licence_ST_FSTM_2024-2025/Guide_Préinscriptions_Licence_ST_FSTM_2024-2025.pdf)
@@ -791,15 +1081,37 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
 - [ ] [FST Mohammedia : cycle d'ingénieur](https://www.fstm.ac.ma/formation_initiale/ci.php)
   - formations / diplome : Diplôme d'ingénieur d'État
+  - cycles ingenieur : Génie électrique et contrôle industriel
+  - cycles ingenieur : Ingénierie logicielle et intégration des systèmes informatiques
+  - cycles ingenieur : Ingénierie data science et informatique
+  - cycles ingenieur : Génie des procédés et de l'environnement
+  - cycles ingenieur : Génie énergétique
 - [ ] [FST Mohammedia : cycle d'ingénieur data science et informatique (PDF)](https://www.fstm.ac.ma/formation_initiale/files/ci/FICHE_IDSI.pdf)
   - formations / diplome : Diplôme d'ingénieur d'État
   - formations / duree annees : 3
+- [ ] [FST Mohammedia : licences en sciences et techniques](https://www.fstm.ac.ma/formation_initiale/lst.php)
+  - licences : Systèmes intelligents et télécommunications
+  - licences : Génie électrique et informatique industrielle
+  - licences : Mathématiques, sciences des données et informatique
+  - licences : Sciences des données et informatique décisionnelle
+  - licences : Informatique, réseau et multimédia
+  - licences : Ingénierie informatique
+  - licences : Ingénierie logicielle et systèmes d'information
+  - licences : Physique appliquée
+  - licences : Génie mécanique
+  - licences : Génie biologique et agroalimentaire
+  - licences : Bioanalyse et contrôle qualité en bio-industrie
+  - licences : Techniques d'analyse et contrôle qualité
+  - licences : Chimie appliquée
+  - licences : Génie de l'eau et de l'environnement
+  - licences : Génie des procédés industriels
 
 ### Faculté des sciences et techniques de Settat
 
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/450191118)
   - coordonnees : 33.03087, -7.61624
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)](https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf)
+  - acces / niveaux : après le bac, après bac+2
   - acces / mode : sélection sur dossier
   - acces / bac sciences physiques : oui
   - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 1 600.
@@ -809,6 +1121,12 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
   - formations / diplome : Diplôme d'ingénieur d'État
   - formations / duree annees : 3
+  - troncs communs : Génie biologique (300 places, 2026-2027)
+  - troncs communs : Génie mécanique et systèmes industriels (160 places, 2026-2027)
+  - troncs communs : Mathématiques et sciences des données (100 places, 2026-2027)
+  - troncs communs : Génie informatique (440 places, 2026-2027)
+  - troncs communs : Génie électrique et systèmes embarqués (300 places, 2026-2027)
+  - troncs communs : Génie chimique (300 places, 2026-2027)
 - [ ] [FST Settat : guide des formations 2026 (PDF)](https://www.fsts.ac.ma/storage/documents/2026_guide_des_formations.pdf)
   - acces / mode : sélection sur dossier
   - acces / bac sciences physiques : oui
@@ -832,12 +1150,34 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
 - [ ] [FST Settat : cycle d'ingénieur systèmes électriques et systèmes embarqués](https://www.fsts.ac.ma/filieres/cycle-ingenieur-ingenierie-systemes-electriques-systemes-embarques)
   - formations / duree annees : 3
+- [ ] [FST Settat : les licences](https://www.fsts.ac.ma/filieres/niveaux/licence)
+  - licences : Génie civil
+  - licences : Génie digital et intelligence artificielle
+  - licences : Génie informatique
+  - licences : Mathématiques et sciences de données
+  - licences : Génie chimique, environnement et digitalisation
+  - licences : Mécatronique
+  - licences : Génie des procédés, techniques d'analyse et contrôle qualité
+  - licences : Sciences biomédicales
+  - licences : Agriculture et développement durable
+  - licences : Électronique, électrotechnique et automatique
+  - licences : Géophysique appliquée, matériaux et ingénierie minière
+  - licences : Systèmes intelligents et objets connectés
+  - licences : Système d'information et transformation digitale
+  - licences : Technologie agroalimentaire
+- [ ] [FST Settat : les cycles d'ingénieur](https://www.fsts.ac.ma/filieres/niveaux/cycle-ingenieur)
+  - cycles ingenieur : Génie informatique
+  - cycles ingenieur : Procédés et ingénierie chimique
+  - cycles ingenieur : Ingénierie biomédicale : instrumentation et maintenance
+  - cycles ingenieur : Ingénierie de conception et productique
+  - cycles ingenieur : Systèmes électriques et systèmes embarqués
 
 ### Faculté des sciences et techniques de Tanger
 
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/448927979)
   - coordonnees : 35.73693, -5.89389
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)](https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf)
+  - acces / niveaux : après le bac, après bac+2, après bac+3
   - acces / mode : sélection sur dossier
   - acces / bac sciences physiques : oui
   - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 1 600.
@@ -847,12 +1187,28 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
   - formations / diplome : Diplôme d'ingénieur d'État
   - formations / duree annees : 3
+  - troncs communs : Génie biologique (200 places, 2026-2027)
+  - troncs communs : Génie de l'environnement et géosciences (150 places, 2026-2027)
+  - troncs communs : Génie mécanique et systèmes industriels (200 places, 2026-2027)
+  - troncs communs : Génie physique (200 places, 2026-2027)
+  - troncs communs : Mathématiques et sciences des données (150 places, 2026-2027)
+  - troncs communs : Génie informatique (300 places, 2026-2027)
+  - troncs communs : Génie électrique et systèmes embarqués (200 places, 2026-2027)
+  - troncs communs : Génie chimique (200 places, 2026-2027)
 - [ ] [FST Tanger : tronc commun génie informatique](https://fstt.uae.ac.ma/genie-informatique/)
   - acces / mode : sélection sur dossier
   - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 1 600.
   - formations / duree annees : 2
 - [ ] [FST Tanger : concours du cycle d'ingénieur 2026-2027](https://fstt.uae.ac.ma/appel-a-candidature-concours-dacces-a-la-1ere-annee-du-cycle-ingenieur-2026-2027/)
+  - acces / niveaux : après le bac, après bac+2, après bac+3
   - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 1 600.
+  - cycles ingenieur : Génie électrique et management industriel (24 places, 2026-2027)
+  - cycles ingenieur : Génie industriel (35 places, 2026-2027)
+  - cycles ingenieur : Logiciels et systèmes intelligents (30 places, 2026-2027)
+  - cycles ingenieur : Géoinformation (35 places, 2026-2027)
+  - cycles ingenieur : Génie agroalimentaire (24 places, 2026-2027)
+  - cycles ingenieur : Ingénierie et management de l'eau (30 places, 2026-2027)
+  - cycles ingenieur : Ingénierie aquacole et gestion des exploitations (35 places, 2026-2027)
 - [ ] [FST Tanger : présentation](https://fstt.uae.ac.ma/presentation/)
   - formations / diplome : DEUST (bac + 2)
   - formations / duree annees : 2
@@ -863,6 +1219,21 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / diplome : DEUST (bac + 2)
 - [ ] [FST Tanger : les licences](https://fstt.uae.ac.ma/cycle-licence/)
   - formations / diplome : Licence en sciences et techniques (LST)
+  - licences : Biotechnologie et santé
+  - licences : Biotechnologies végétales
+  - licences : Design industriel et productique
+  - licences : Génie énergétique
+  - licences : Génie industriel
+  - licences : Génie civil
+  - licences : Génie électrique
+  - licences : Génie mathématique
+  - licences : Génie des procédés
+  - licences : Ingénierie des données
+  - licences : Développement d'applications informatiques
+  - licences : Risques et ressources naturels
+  - licences : Systèmes embarqués
+  - licences : Statistique et science des données
+  - licences : Techniques d'analyses chimiques
 - [ ] [FST Tanger : les cycles d'ingénieur](https://fstt.uae.ac.ma/cycle-ingenieur/)
   - formations / diplome : Diplôme d'ingénieur d'État
 - [ ] [FST Tanger : cycle d'ingénieur géoinformation](https://fstt.uae.ac.ma/di-geoinformation-2024/)
@@ -873,19 +1244,12 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Faculté des sciences et techniques de Taourirt
 
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)](https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf)
-  - acces / mode : sélection sur dossier
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 100.
-  - formations / diplome : DEUST (bac + 2)
-  - formations / duree annees : 2
-  - formations / diplome : Licence en sciences et techniques (LST)
-  - formations / duree annees : 3
-  - formations / diplome : Diplôme d'ingénieur d'État
-  - formations / duree annees : 3
+  - troncs communs : Génie informatique (100 places, 2026-2027)
 
 ### Faculté des sciences juridiques, économiques et sociales Aïn Sebaâ
 
 - [ ] [FSJES Aïn Sebaâ : pré-candidatures en 1re année 2025 (PDF)](https://fsjesas.univh2c.ma/wp-content/uploads/2025/08/OUVERTURE-DES-PRE-CANDIDATURES-EN-LIGNE-1-ere-annee-TC-1.pdf)
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat. Pré-inscription en ligne, puis dépôt du dossier à la faculté.
 - [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
@@ -912,12 +1276,14 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Faculté des sciences juridiques, économiques et sociales de Salé
 
 - [ ] [FSJES Salé : licence de droit en français (PDF)](https://fsjes-sale.um5.ac.ma/sites/default/files/Droit%20en%20fran%C3%A7ait.pdf)
+  - acces / niveaux : après le bac
   - acces / mode : inscription directe
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat toutes séries ou diplôme équivalent. Pré-inscription en ligne, puis dépôt du dossier.
   - formations / diplome : Licence d'études fondamentales en droit
   - formations / duree annees : 3
 - [ ] [FSJES Salé : avis d'inscription 2025-2026 (PDF)](https://fsjes-sale.um5.ac.ma/sites/default/files/AVIS%20INSCRIPTION%202025%202026.pdf)
+  - acces / niveaux : après le bac
   - acces / conditions : Baccalauréat toutes séries ou diplôme équivalent. Pré-inscription en ligne, puis dépôt du dossier.
   - frais : 100 dirhams d'assurance à l'inscription.
 - [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
@@ -926,6 +1292,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Faculté des sciences juridiques, économiques et sociales de Souissi
 
 - [ ] [FSJES Souissi : guide 2019-2020 (PDF)](https://www.um5.ac.ma/um5/sites/default/files/docs/academique/Livret%20FSJES-Souissi.pdf)
+  - acces / niveaux : après le bac
   - acces / mode : inscription directe
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat ou diplôme équivalent. L'inscription dépend du lieu : Yacoub El Mansour à Rabat et la préfecture de Skhirat-Témara.
@@ -991,9 +1358,11 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [IAV Hassan II : brochure industries agro-alimentaires (PDF)](https://iav.ac.ma/sites/default/files/2020-06/Industries-Agro-Alimentaires.pdf)
 - [ ] [IAV Hassan II : brochure génie rural (PDF)](https://iav.ac.ma/sites/default/files/2020-06/Brochure%20G%C3%A9nie%20rural.pdf)
 - [ ] [9rayti : concours APESA 2026-2027](https://www.9rayti.com/actualite/concours-apesa-iav-hassan-ii-2026-2027-candidatures-ouvertes-pour-les-bacheliers) **(source secondaire)**
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat de l'année : sciences physiques, SVT, sciences mathématiques A ou B, ou sciences agronomiques. Moins de 23 ans au 1er septembre. Présélection sur les notes du bac, puis test écrit.
 - [ ] [Tawjihnet : inscription APESA 2026-2027](https://www.tawjihnet.net/inscription-apesa-iav-rabat-2026-2027/) **(source secondaire)**
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat de l'année : sciences physiques, SVT, sciences mathématiques A ou B, ou sciences agronomiques. Moins de 23 ans au 1er septembre. Présélection sur les notes du bac, puis test écrit.
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1085659597)
@@ -1002,10 +1371,12 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Institut des métiers de sport de Kénitra
 
 - [ ] [Institut des métiers de sport de Kénitra : pré-inscription 2025-2026](https://ims.uit.ac.ma/pre-inscription-imsk-2025-2026/)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Encadrement sportif et santé : bac Sciences mathématiques, Sciences physiques, SVT ou Sciences agricoles. Étude du dossier, écrit, épreuve sportive et entretien.
 - [ ] [Institut des métiers de sport de Kénitra : licence encadrement sportif et santé](https://ims.uit.ac.ma/licence-professionnelle-encadrement-sportif-et-sante/)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Encadrement sportif et santé : bac Sciences mathématiques, Sciences physiques, SVT ou Sciences agricoles. Étude du dossier, écrit, épreuve sportive et entretien.
@@ -1024,11 +1395,13 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Institut des sciences du sport de Settat
 
 - [ ] [Institut des sciences du sport de Settat : licence entraînement sportif](https://www.i2s.uh1.ac.ma/LES)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Bac Sciences mathématiques, Sciences physiques, SVT ou Sciences agricoles. Présélection sur les notes du bac, puis écrit, épreuve sportive et entretien. En management : écrit et entretien. En analyse de la performance : toutes séries.
   - formations / diplome : Licence entraînement sportif
 - [ ] [Institut des sciences du sport de Settat : licence management du sport](https://www.i2s.uh1.ac.ma/LMS)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Bac Sciences mathématiques, Sciences physiques, SVT ou Sciences agricoles. Présélection sur les notes du bac, puis écrit, épreuve sportive et entretien. En management : écrit et entretien. En analyse de la performance : toutes séries.
@@ -1038,12 +1411,14 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - acces / bac sciences physiques : oui
   - formations / diplome : Licence activité physique adaptée et santé
 - [ ] [Institut des sciences du sport de Settat : licence analyse de la performance](https://www.i2s.uh1.ac.ma/LAPS)
+  - acces / niveaux : après le bac
   - acces / conditions : Bac Sciences mathématiques, Sciences physiques, SVT ou Sciences agricoles. Présélection sur les notes du bac, puis écrit, épreuve sportive et entretien. En management : écrit et entretien. En analyse de la performance : toutes séries.
   - formations / diplome : Licence en analyse de la performance sportive
 
 ### Institut national d'aménagement et d'urbanisme
 
 - [ ] [INAU : cursus académique (PDF)](https://inau.ac.ma/wp-content/uploads/2020/06/Flyer-cursus-INAU.pdf)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat en sciences physiques, sciences mathématiques, SVT, sciences agronomiques, sciences économiques ou arts appliqués, ou diplôme équivalent. Présélection, puis épreuve écrite.
@@ -1051,9 +1426,11 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [INAU : la formation académique](https://inau.ac.ma/la-formation-academique-a-linau/)
 - [ ] [INAU : concours 2026-2027, présélection](https://inau.ac.ma/concours-de-linau-2026/)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / conditions : Baccalauréat en sciences physiques, sciences mathématiques, SVT, sciences agronomiques, sciences économiques ou arts appliqués, ou diplôme équivalent. Présélection, puis épreuve écrite.
 - [ ] [INAU : concours DINAU 2026, épreuves écrites](https://inau.ac.ma/concours-dinau-2026-epreuves-ecrites/)
+  - acces / niveaux : après le bac
   - acces / conditions : Baccalauréat en sciences physiques, sciences mathématiques, SVT, sciences agronomiques, sciences économiques ou arts appliqués, ou diplôme équivalent. Présélection, puis épreuve écrite.
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/13517101216)
   - coordonnees : 33.98741, -6.86099
@@ -1066,6 +1443,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / diplome : Licence professionnelle en action sociale
 - [ ] [INAS : avis du concours de licence 2025 (PDF)](https://social.gov.ma/wp-content/uploads/2025/06/Avis-Concours-dacces-Cycle-Licence-version-Fr.pdf) (page pas encore ouverte)
 - [ ] [Tawjihnet : concours INAS Tanger, licence 2026-2027](https://www.tawjihnet.net/concours-inas-tanger-licence-2026-2027/) **(source secondaire)**
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat, toutes séries. 24 ans au plus à la date de l'écrit. Présélection, puis écrit et oral.
 - [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
@@ -1082,10 +1460,12 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [INSEA : concours d'entrée en deuxième année, juillet 2025 (PDF)](https://insea.ac.ma/files/Affiche__Concours_Parallle_INSEA_2me_anne_19_juillet_2025.pdf)
   - formations / diplome : Diplôme d'ingénieur d'État
 - [ ] [INSEA : les parcours d'admission en 2026 (PDF)](https://insea.ac.ma/files/Diffrents_parcours_admission_INSEA_2026.pdf)
+  - acces / niveaux : après bac+2, après bac+3
   - acces / mode : concours
   - acces / bac sciences physiques : sous conditions
   - acces / conditions : Accès après bac+2 : classe préparatoire (MP, PSI ou TSI) et concours national commun. Autre voie : DEUG, DEUST ou équivalent en maths ou informatique, mention Bien ou Très bien, 24 ans au plus, puis écrit. Accès après bac+3, en deuxième année : licence en économie, maths ou informatique, mention Bien ou Très bien, puis concours.
 - [ ] [INSEA et ESI : concours parallèle de première année, 16 juillet 2026 (PDF)](https://insea.ac.ma/files/Concours_Parallele_INSEA-ESI_1A_16_juillet_2026_Affiche.pdf)
+  - acces / niveaux : après bac+2, après bac+3
   - acces / mode : concours
   - acces / conditions : Accès après bac+2 : classe préparatoire (MP, PSI ou TSI) et concours national commun. Autre voie : DEUG, DEUST ou équivalent en maths ou informatique, mention Bien ou Très bien, 24 ans au plus, puis écrit. Accès après bac+3, en deuxième année : licence en économie, maths ou informatique, mention Bien ou Très bien, puis concours.
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/152609313)
@@ -1094,6 +1474,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Institut national des beaux-arts de Tétouan
 
 - [ ] [INBA Tétouan : admission](https://inba.ma/index.php/admission/)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat de toute série ou diplôme équivalent. Épreuves pratiques et théoriques : aptitude artistique, culture générale et motivation.
@@ -1106,10 +1487,12 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Institut national des postes et télécommunications
 
 - [ ] [INPT : conditions d'admission](http://www.inpt.ac.ma/fr/conditions-d%E2%80%99admission)
+  - acces / niveaux : après bac+2
   - acces / mode : concours
   - acces / bac sciences physiques : sous conditions
   - acces / conditions : Après une classe préparatoire, par le concours commun des écoles d'ingénieurs. Ou avec un DEUG, un DEUST ou un DEUP, par un concours de l'école.
 - [ ] [INPT : guide de l'école 2023 (PDF)](https://www.inpt.ac.ma/sites/default/files/DocSite/com/guide_INPT_2023.pdf)
+  - acces / niveaux : après bac+2
   - acces / mode : concours
   - acces / bac sciences physiques : sous conditions
   - acces / conditions : Après une classe préparatoire, par le concours commun des écoles d'ingénieurs. Ou avec un DEUG, un DEUST ou un DEUP, par un concours de l'école.
@@ -1117,15 +1500,19 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [INPT : livret d'accueil 2024-2025 (PDF)](https://www.inpt.ac.ma/sites/default/files/DocSite/com/livret_d_accueil_INPT_2024-2025.pdf)
   - formations / diplome : Diplôme d'ingénieur d'État
   - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1014619931)
+  - coordonnees : 33.98037, -6.8676
 
 ### Institut national des sciences de l'archéologie et du patrimoine
 
 - [ ] [Etudiant.ma : concours INSAP Rabat 2026-2027](https://www.etudiant.ma/concours/concours-insap-rabat-2026-2027-ouverture-des-candidatures-au-cycle-fondamental) **(source secondaire)**
+  - acces / niveaux : après le bac
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat ou équivalent, 25 ans au plus. Préinscription en ligne obligatoire.
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1025713628)
   - coordonnees : 33.9774002, -6.8717461
 - [ ] [INSAP Rabat : concours du cycle fondamental 2025-2026](https://insap.ac.ma/concours/cycle-fondamental)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat ou équivalent, 25 ans au plus. Préinscription en ligne obligatoire.
@@ -1144,6 +1531,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Institut spécialisé de technologie appliquée hôtelière et touristique de Ouarzazate
 
 - [ ] [Ministère du Tourisme : concours des instituts hôteliers 2025-2026 (PDF)](https://mtaess.gov.ma/wp-content/uploads/2025/06/ANNONCE-DU-CONCOURS-DACCES-au-EFPHT-AU-TITRE-DE-2025-2026.pdf)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Technicien spécialisé : baccalauréat de toutes séries. Technicien : avoir terminé la 2e année du bac. Moins de 30 ans au début de la formation.
@@ -1160,6 +1548,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - acces / mode : concours
   - formations / diplome : Technicien
 - [ ] [ISTAHT Tanger : avis de concours 2026-2027](https://istahttanger.ma/avis-de-concours-2026-2027/)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Technicien spécialisé : baccalauréat de toutes séries. Technicien : avoir terminé la 2e année du bac. Moins de 30 ans au 6 octobre 2026.
@@ -1191,6 +1580,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Institut supérieur d'art dramatique et d'animation culturelle
 
 - [ ] [ISADAC : procédure d'inscription au concours (PDF)](https://isadac.ma/assets/docs/procedure.pdf)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / conditions : Baccalauréat. Inscription en ligne avec photo, carte d'identité, copie du bac et certificat médical, puis convocation au concours.
 - [ ] [ISADAC : département Scénographie](https://isadac.ma/motDirDepScenographie.html)
@@ -1210,16 +1600,19 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/140654866)
   - coordonnees : 33.5453303, -7.6535123
 - [ ] [ISEM Casablanca : ingénieur en sciences navales](https://isem.ac.ma/formation-initiale/architecture-pedagogique/ingenieur-en-sciences-navales-isn/)
+  - acces / niveaux : après bac+2, après bac+3
   - acces / mode : concours
   - acces / bac sciences physiques : sous conditions
   - acces / conditions : Concours national commun après les classes préparatoires MP, PSI ou TSI. S'il reste des places : bac+2 ou licence, avec écrits de maths, physique et anglais. 23 ans au plus au 31 décembre. Visite médicale stricte pour naviguer.
   - formations / diplome : Cycle ingénieur
   - formations / duree annees : 3
 - [ ] [ISEM Casablanca : ingénieur en mécanique navale](https://isem.ac.ma/formation-initiale/architecture-pedagogique/ingenieur-en-mecanique-navale-imn/)
+  - acces / niveaux : après bac+2, après bac+3
   - acces / conditions : Concours national commun après les classes préparatoires MP, PSI ou TSI. S'il reste des places : bac+2 ou licence, avec écrits de maths, physique et anglais. 23 ans au plus au 31 décembre. Visite médicale stricte pour naviguer.
   - formations / diplome : Cycle ingénieur
   - formations / duree annees : 3
 - [ ] [ISEM Casablanca : avis de concours du cycle ingénieur 2025-2026 (PDF)](https://isem.ac.ma/wp-content/uploads/2025/08/AVIS-CONCOURS_Cycle_Ing-25-26.pdf)
+  - acces / niveaux : après bac+2, après bac+3
   - acces / conditions : Concours national commun après les classes préparatoires MP, PSI ou TSI. S'il reste des places : bac+2 ou licence, avec écrits de maths, physique et anglais. 23 ans au plus au 31 décembre. Visite médicale stricte pour naviguer.
   - acces / seuil : Pour les candidats avec un bac+2 : trois mentions au moins. Avec une licence : cinq mentions au moins.
 - [ ] [ISEM Casablanca : ingénieur en architecture navale](https://isem.ac.ma/formation-initiale/architecture-pedagogique/ingenieur-en-architecture-navale-ian/)
@@ -1231,6 +1624,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Institut supérieur de commerce et d'administration des entreprises de Casablanca
 
 - [ ] [Groupe ISCAE : licence fondamentale en gestion](https://www.groupeiscae.ma/formations-academiqueslicence-fondamentale-en-gestion/)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat scientifique ou économique, marocain ou équivalent. Ne pas dépasser 21 ans au 31 décembre de l'année du concours.
@@ -1245,6 +1639,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / diplome : Licence en information et communication
   - formations / duree annees : 3
 - [ ] [ISIC : avis des concours d'accès 2026-2027 (PDF)](https://isic.ac.ma/wp-content/uploads/2026/05/Avis-concours-dacces-les-3-cycles-de-formation_2026-2027.pdf)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat 2025 ou 2026, toutes séries. Avoir entre 17 et 25 ans au 31 décembre 2026.
@@ -1264,10 +1659,12 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Institut supérieur des pêches maritimes
 
 - [ ] [ISPM Agadir : modalités d'admission](https://www.ispm.ac.ma/acces-a-lispm/)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat scientifique ou technique, 21 ans au plus au 31 décembre de l'année du concours, aptitude physique à travailler en mer. Présélection sur la moyenne du bac, puis écrit.
 - [ ] [ISPM Agadir : avis de concours 2025-2026 (PDF)](https://www.ispm.ac.ma/wp-content/uploads/2025/07/Avis-de-concours-2025-2026.pdf)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat scientifique ou technique, 21 ans au plus au 31 décembre de l'année du concours, aptitude physique à travailler en mer. Présélection sur la moyenne du bac, puis écrit.
@@ -1288,15 +1685,18 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / diplome : Licence professionnelle
   - formations / duree annees : 3
 - [ ] [Tawjihnet : concours ISPM Agadir 2026-2027](https://www.tawjihnet.net/concours-ispm-agadir-licence-s1-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
   - acces / conditions : Baccalauréat scientifique ou technique, 21 ans au plus au 31 décembre de l'année du concours, aptitude physique à travailler en mer. Présélection sur la moyenne du bac, puis écrit.
   - acces / seuil : 12/20 en 2026, pour être présélectionné. Calcul : 75 % examen national, 25 % examen régional.
 - [ ] [Dreamjob : concours ISPM Agadir 2026-2027](https://www.dreamjob.ma/orientation/inscription-concours-ispm-agadir-2026-2027/) **(source secondaire)**
+  - acces / niveaux : après le bac
   - acces / conditions : Baccalauréat scientifique ou technique, 21 ans au plus au 31 décembre de l'année du concours, aptitude physique à travailler en mer. Présélection sur la moyenne du bac, puis écrit.
   - acces / seuil : 12/20 en 2026, pour être présélectionné. Calcul : 75 % examen national, 25 % examen régional.
 
 ### Institut supérieur des professions infirmières et techniques de santé de Rabat
 
 - [ ] [Maroc.ma : communiqué du ministère de la Santé sur le concours des ISPITS (2025)](https://www.maroc.ma/fr/actualites/concours-dacces-aux-ispits-le-ministere-de-la-sante-affirme-son-engagement-pour-lequite-et)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / conditions : Présélection sur les notes du bac : 75 % pour l'examen national, 25 % pour l'examen régional. L'institut est attribué selon la filière choisie et la direction provinciale où le bac a été obtenu.
 - [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
@@ -1320,6 +1720,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ISITT Tanger : concours du cycle normal, juillet 2026](https://www.isitt.ma/index.php/actualites/news/281-concours-d-acces-au-cycle-normal-de-l-isitt-session-juillet-2026)
   - acces / mode : concours
 - [ ] [Ministère du Tourisme : avis du concours de l'ISITT 2024-2025 (PDF)](https://mtaess.gov.ma/wp-content/uploads/2024/08/Avis-de-concours-dacces-au-CN-de-lISITT-2024-2025.pdf)
+  - acces / niveaux : après le bac
   - acces / mode : concours
   - acces / bac sciences physiques : oui
   - acces / conditions : Baccalauréat de l'année ou des deux années précédentes, toutes séries. 25 ans au plus à la date du concours.

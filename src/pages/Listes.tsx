@@ -1,5 +1,5 @@
 import { useSearchParams } from 'react-router';
-import { Haut, LigneEcole, LigneMetier, Pile, Titre } from '../composants/base.tsx';
+import { Haut, LigneEcole, LigneMetier, LigneReseau, Pile, Section, Titre } from '../composants/base.tsx';
 import { t } from '../langue/langue.ts';
 import { catalogue } from '../modele/catalogue.ts';
 
@@ -21,7 +21,8 @@ export function ListeEcoles() {
     <>
       <Haut />
       <Titre sous={t("D'autres fiches s'ajoutent au fur et à mesure.")}>{t('Toutes les écoles')}</Titre>
-      <div className="px-5"><Pile>{catalogue.ecoles.map((e) => <LigneEcole key={e.id} ecole={e} />)}</Pile></div>
+      <Section titre={t("Réseaux d'écoles")}><Pile>{catalogue.reseaux.map((r) => <LigneReseau key={r.id} reseau={r} />)}</Pile></Section>
+      <div className="px-5 py-4"><Pile>{catalogue.ecoles.map((e) => <LigneEcole key={e.id} ecole={e} />)}</Pile></div>
     </>
   );
 }

@@ -1,8 +1,8 @@
 {
   "id": "ern-casablanca",
   "nom": "École Royale Navale de Casablanca",
-  "en_gros": "C'est l'école où l'on devient officier de la Marine Royale. On y apprend à naviguer, à utiliser les radars et à diriger une équipe. Il y a deux parcours : 4 ans pour une licence, 5 ans pour devenir ingénieur.",
   "sigle": "ERN",
+  "en_gros": "C'est l'école où l'on devient officier de la Marine Royale. On y apprend à naviguer, à utiliser les radars et à diriger une équipe. Il y a deux parcours : 4 ans pour une licence, 5 ans pour devenir ingénieur.",
   "type": "ecole-militaire",
   "secteur": "public",
   "ville": "casablanca",
@@ -23,6 +23,15 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "map-ern"
+      ]
+    },
     "mode": {
       "valeur": null,
       "annee": null,
@@ -104,6 +113,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "map-ern",
@@ -141,7 +151,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

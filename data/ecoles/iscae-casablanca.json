@@ -1,8 +1,8 @@
 {
   "id": "iscae-casablanca",
   "nom": "Institut supérieur de commerce et d'administration des entreprises de Casablanca",
-  "en_gros": "C'est un institut public connu pour la gestion et le commerce. Après le bac, on y prépare une licence en trois ans, avec des stages et plusieurs langues. On y entre par un concours, avec un écrit et un oral.",
   "sigle": "ISCAE Casablanca",
+  "en_gros": "C'est un institut public connu pour la gestion et le commerce. Après le bac, on y prépare une licence en trois ans, avec des stages et plusieurs langues. On y entre par un concours, avec un écrit et un oral.",
   "type": "institut-specialise",
   "secteur": "public",
   "ville": "casablanca",
@@ -23,6 +23,15 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "licence"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": null,
@@ -85,6 +94,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "licence",
@@ -101,7 +111,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }
