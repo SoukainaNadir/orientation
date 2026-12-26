@@ -20,6 +20,11 @@
     "region": "Casablanca-Settat"
   },
   {
+    "id": "ait-melloul",
+    "nom": "Aït Melloul",
+    "region": "Souss-Massa"
+  },
+  {
     "id": "casablanca",
     "nom": "Casablanca",
     "region": "Casablanca-Settat"

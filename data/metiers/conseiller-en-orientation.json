@@ -1,12 +1,43 @@
 {
   "id": "conseiller-en-orientation",
   "nom": "Conseiller en orientation",
+  "en_gros": "C'est la personne qui aide les élèves à choisir leurs études. Elle écoute ce qu'ils aiment et leur explique les chemins possibles. Exemple : un élève aime la biologie mais pas l'hôpital ; elle lui parle du laboratoire et de l'agronomie.",
   "domaines": [
     "enseignement",
     "sciences-humaines"
   ],
   "moins_connu": true,
   "resume": "Aider les élèves à construire leur projet et à choisir leurs études.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Il faut d'abord travailler au moins six ans dans l'éducation, puis suivre une formation. Le total est à vérifier."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu reçois une élève qui hésite entre deux filières."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu présentes les écoles après le bac à une classe entière."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu rencontres des parents inquiets et tu réponds à leurs questions."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu mets à jour tes informations sur les concours."
+    }
+  ],
+  "a_aimer": [
+    "Écouter et poser de bonnes questions",
+    "Connaître beaucoup de métiers",
+    "Aider sans décider à la place des autres",
+    "Parler avec les élèves et les familles"
+  ],
   "quotidien": {
     "valeur": [
       "Suivre le parcours et le projet personnel des élèves",

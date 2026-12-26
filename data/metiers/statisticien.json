@@ -1,0 +1,124 @@
+{
+  "id": "statisticien",
+  "nom": "Statisticien",
+  "en_gros": "C'est la personne qui récolte des chiffres et les rend faciles à comprendre. Exemple : combien de jeunes cherchent un travail au Maroc ? Elle prépare l'enquête, vérifie les réponses et présente le résultat.",
+  "domaines": [
+    "statistique-economie"
+  ],
+  "moins_connu": false,
+  "resume": "Récolter des chiffres et leur donner du sens.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "rec"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu écris les questions d'une enquête, simples et claires."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu vérifies les réponses reçues et tu cherches les erreurs."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu fais des tableaux et des graphiques sur l'ordinateur."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu résumes le résultat en trois phrases."
+    }
+  ],
+  "a_aimer": [
+    "Les maths utiles",
+    "Trouver ce que cachent les chiffres",
+    "Faire des graphiques clairs",
+    "Vérifier deux fois"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Organiser la collecte des données",
+      "Traiter et analyser les données",
+      "Présenter les résultats de façon claire",
+      "Aider à mener des enquêtes"
+    ],
+    "annee": null,
+    "sources": [
+      "rec"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Haut-Commissariat au Plan, administrations, instituts de sondage, grandes entreprises et conseil.",
+    "annee": null,
+    "sources": [
+      "insea",
+      "hcp-statistique"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le recensement de la population, les prix ou l'emploi : beaucoup de chiffres cités aux informations viennent de statisticiens.",
+    "annee": null,
+    "sources": [
+      "hcp-statistique",
+      "hcp"
+    ]
+  },
+  "etudes": {
+    "valeur": "Bac+5 en statistiques, par exemple le cycle d'ingénieur de l'INSEA.",
+    "annee": null,
+    "sources": [
+      "rec",
+      "insea"
+    ]
+  },
+  "image": {
+    "fichier": "metier-statisticien.webp",
+    "alt": "Une main pointe un graphique en barres avec un stylo bleu",
+    "auteur": "Lukas Blazek",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/close-up-photo-of-survey-spreadsheet-590022/"
+  },
+  "sources": [
+    {
+      "id": "rec",
+      "titre": "Ministère de la Fonction publique : référentiel des emplois-types (PDF)",
+      "url": "https://www.mmsp.gov.ma/sites/default/files/2022-05/Presentation_REC.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "insea",
+      "titre": "INSEA Rabat : les formations",
+      "url": "https://insea.ac.ma/index.php/programme/formation/com-jumi-menu/53-formation",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "hcp-statistique",
+      "titre": "Haut-Commissariat au Plan : direction de la statistique",
+      "url": "https://www.hcp.ma/Direction-de-la-statistique_a716.html",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "hcp",
+      "titre": "Haut-Commissariat au Plan : nos missions",
+      "url": "https://www.hcp.ma/Nos-missions_a3080.html",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,105 @@
+{
+  "id": "directeur-d-ecole",
+  "nom": "Directeur d'établissement scolaire",
+  "en_gros": "C'est la personne qui fait fonctionner une école, un collège ou un lycée. Elle organise, décide et écoute les élèves, les familles et les professeurs. On commence d'abord par enseigner pendant plusieurs années.",
+  "domaines": [
+    "enseignement"
+  ],
+  "moins_connu": false,
+  "resume": "Diriger une école, un collège ou un lycée.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Il faut d'abord travailler dans l'éducation pendant 10 ans, puis suivre deux ans de formation."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu accueilles les élèves à l'entrée et tu règles l'absence d'un professeur."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu reçois une famille inquiète pour son enfant."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu prépares l'emploi du temps des examens avec ton équipe."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu fais le tour de l'établissement et tu notes ce qu'il faut réparer."
+    }
+  ],
+  "a_aimer": [
+    "Organiser et décider",
+    "La vie d'une école",
+    "Écouter tout le monde",
+    "Garder son calme quand il y a un problème"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Gérer l'établissement au quotidien",
+      "Conseiller et accompagner les équipes",
+      "Suivre la vie pédagogique et administrative"
+    ],
+    "annee": null,
+    "sources": [
+      "statut-education"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Écoles primaires, collèges et lycées publics.",
+    "annee": null,
+    "sources": [
+      "statut-education"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Ce n'est pas un premier métier : le concours demande au moins 10 ans de service dans l'Éducation nationale.",
+    "annee": null,
+    "sources": [
+      "decret-crmef"
+    ],
+    "note": "Texte modifié en 2024 : à confirmer."
+  },
+  "etudes": {
+    "valeur": "Enseigner d'abord, puis réussir un concours et suivre deux ans de formation en administration éducative dans un centre régional (CRMEF).",
+    "annee": null,
+    "sources": [
+      "decret-crmef",
+      "statut-education"
+    ],
+    "note": "Texte modifié en 2024 : à confirmer."
+  },
+  "image": {
+    "fichier": "metier-directeur-d-ecole.webp",
+    "alt": "Une personne parle avec un élève devant les salles de classe",
+    "auteur": "RDNE Stock project",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-teacher-talking-to-his-student-8419636/"
+  },
+  "sources": [
+    {
+      "id": "statut-education",
+      "titre": "Décret 2.24.140, statut du personnel de l'Éducation nationale, en arabe (PDF)",
+      "url": "https://mmsp.gov.ma/sites/default/files/publications/Decret_N_2-24-140_29022024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "decret-crmef",
+      "titre": "Décret 2-11-672 sur les CRMEF, version 2024, en arabe (PDF)",
+      "url": "https://crmef-ms.ac.ma/uploads/textes-reglementaires/decret-2-11-672-crmef-consolide-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

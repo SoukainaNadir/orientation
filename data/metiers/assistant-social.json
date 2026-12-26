@@ -1,0 +1,124 @@
+{
+  "id": "assistant-social",
+  "nom": "Assistant social",
+  "en_gros": "C'est la personne qui aide ceux qui traversent un moment difficile : manque d'argent, maladie, famille séparée. Elle connaît les aides et les démarches. Exemple : elle aide une mère seule à inscrire son enfant et à trouver un logement.",
+  "domaines": [
+    "sciences-humaines"
+  ],
+  "moins_connu": false,
+  "resume": "Aider les personnes en difficulté à trouver des solutions.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "uiz-social"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu reçois une famille et tu l'aides à remplir des papiers."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu appelles une association pour trouver une place d'accueil."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu rends visite à une personne âgée chez elle."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu notes les démarches à faire demain pour chaque dossier."
+    }
+  ],
+  "a_aimer": [
+    "Aider concrètement",
+    "Écouter sans juger",
+    "Chercher des solutions, même petites",
+    "Ne pas se décourager devant les démarches"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Aider des personnes ou des groupes en difficulté à retrouver leur place",
+      "Protéger leur dignité et leur vie privée",
+      "Analyser un problème social et proposer des solutions"
+    ],
+    "annee": null,
+    "sources": [
+      "cese-social",
+      "uiz-social"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Écoute et dialogue",
+      "Respect du secret professionnel",
+      "Respect des personnes, sans discrimination"
+    ],
+    "annee": null,
+    "sources": [
+      "uiz-social",
+      "cese-social"
+    ]
+  },
+  "debouches": {
+    "valeur": "Associations, collectivités, écoles et hôpitaux. Plus de 60 % des travailleurs sociaux sont dans des associations.",
+    "annee": "2020",
+    "sources": [
+      "uiz-social",
+      "cese-social"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le projet de loi 45-18 prévoit un diplôme reconnu et une autorisation pour exercer ce métier.",
+    "annee": null,
+    "sources": [
+      "cese-social"
+    ],
+    "note": "D'après un avis de 2020 : le texte final est à vérifier."
+  },
+  "etudes": {
+    "valeur": "Licence professionnelle, par exemple à l'Institut national de l'action sociale (INAS) de Tanger ou à la faculté d'Aït Melloul.",
+    "annee": null,
+    "sources": [
+      "inas-map",
+      "uiz-social"
+    ]
+  },
+  "image": {
+    "fichier": "metier-assistant-social.webp",
+    "alt": "Deux personnes assises côte à côte se tiennent la main",
+    "auteur": "RDNE Stock project",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-person-wearing-volunteer-shirt-holding-a-persons-hand-6646815/"
+  },
+  "sources": [
+    {
+      "id": "uiz-social",
+      "titre": "Université Ibn Zohr, Agadir : métiers de la culture et travail social",
+      "url": "https://www.uiz.ac.ma/node/936",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cese-social",
+      "titre": "CESE : avis sur le projet de loi 45-18 sur les travailleurs sociaux (PDF)",
+      "url": "https://www.cese.ma/media/2020/12/Avis-projet-de-loi-45-18-VF.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "inas-map",
+      "titre": "MAP : première promotion de la licence en action sociale de l'INAS (2022)",
+      "url": "https://www.mapnews.ma/fr/actualites/r%C3%A9gional/tanger-sortie-de-la-1%C3%A8re-promotion-de-la-licence-professionnelle-en-action",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

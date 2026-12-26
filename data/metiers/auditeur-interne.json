@@ -1,0 +1,117 @@
+{
+  "id": "auditeur-interne",
+  "nom": "Auditeur interne",
+  "en_gros": "C'est la personne qui vérifie, de l'intérieur, que l'entreprise travaille comme il faut. Elle regarde les documents, pose des questions et repère les risques. Exemple : elle contrôle que chaque achat a bien été autorisé, puis elle conseille comment éviter les erreurs.",
+  "domaines": [
+    "commerce-gestion"
+  ],
+  "moins_connu": true,
+  "resume": "Vérifier que tout fonctionne bien dans une entreprise et proposer des améliorations.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "credit-agricole"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu lis des dossiers et tu compares ce qui est écrit avec ce qui a vraiment été fait."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu rencontres une équipe et tu poses des questions pour comprendre sa façon de travailler."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu notes ce qui va bien, ce qui pose problème, et tu cherches des solutions."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu avances le rapport qui sera lu par la direction."
+    }
+  ],
+  "a_aimer": [
+    "Chercher ce qui cloche, comme dans une enquête",
+    "Poser des questions",
+    "Être précis et bien organiser ses notes",
+    "Rester juste, même quand il faut dire que ça ne va pas"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Préparer le plan de contrôle de l'année, selon les risques",
+      "Contrôler l'organisation, les comptes et le respect des règles",
+      "Vérifier que les conseils donnés sont suivis",
+      "Écrire des rapports pour la direction"
+    ],
+    "annee": null,
+    "sources": [
+      "credit-agricole"
+    ],
+    "note": "D'après un poste au Crédit Agricole du Maroc."
+  },
+  "qualites": {
+    "valeur": [
+      "Esprit critique",
+      "Rigueur",
+      "Objectivité",
+      "Capacité d'analyse",
+      "Discrétion"
+    ],
+    "annee": null,
+    "sources": [
+      "credit-agricole"
+    ]
+  },
+  "debouches": {
+    "valeur": "Banques, grandes entreprises et administrations.",
+    "annee": null,
+    "sources": [
+      "credit-agricole",
+      "rec"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Ce n'est souvent pas un premier emploi : le Crédit Agricole du Maroc demandait 2 à 5 ans d'expérience en audit.",
+    "annee": "2025",
+    "sources": [
+      "credit-agricole"
+    ]
+  },
+  "etudes": {
+    "valeur": "Bac+5 en école de commerce ou à l'université, en audit, finance, contrôle ou gestion des risques.",
+    "annee": "2025",
+    "sources": [
+      "credit-agricole"
+    ]
+  },
+  "image": {
+    "fichier": "metier-auditeur-interne.webp",
+    "alt": "Une personne examine des documents avec une calculatrice, des classeurs autour d'elle",
+    "auteur": "Mikhail Nilov",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-person-examining-documents-8296970/"
+  },
+  "sources": [
+    {
+      "id": "credit-agricole",
+      "titre": "Crédit Agricole du Maroc : poste en audit interne",
+      "url": "https://www.creditagricole.ma/fr/capital-humain/offres-emploi/auditeur-interne",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "rec",
+      "titre": "Ministère de la Fonction publique : référentiel des emplois-types (PDF)",
+      "url": "https://www.mmsp.gov.ma/sites/default/files/2022-05/Presentation_REC.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

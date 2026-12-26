@@ -1,0 +1,125 @@
+{
+  "id": "demographe",
+  "nom": "Démographe",
+  "en_gros": "C'est la personne qui étudie la population d'un pays : combien on est, quel âge on a, où on vit. Exemple : si beaucoup d'enfants naissent dans une ville, il faudra des écoles. Elle aide à le prévoir.",
+  "domaines": [
+    "statistique-economie",
+    "sciences-humaines"
+  ],
+  "moins_connu": true,
+  "resume": "Étudier la population : naissances, âges, déplacements.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "insea",
+      "insea-actuariat"
+    ],
+    "note": "Diplôme d'ingénieur de l'INSEA. La durée est celle d'une autre filière de la même école."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu ouvres les données du recensement d'une région."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu calcules comment les âges ont changé en dix ans."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu fais une carte qui montre où la population augmente."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu écris une page pour aider à choisir où construire une école."
+    }
+  ],
+  "a_aimer": [
+    "Les chiffres et la société",
+    "Comprendre comment un pays change",
+    "Les cartes et les graphiques",
+    "Se poser de grandes questions"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Étudier la population et ses changements",
+      "Croiser les données de santé et de population",
+      "Utiliser de nouvelles données, comme les images satellites"
+    ],
+    "annee": null,
+    "sources": [
+      "insea"
+    ],
+    "note": "D'après la filière biostatistique et démographie de l'INSEA."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Haut-Commissariat au Plan, administrations, instituts de sondage et conseil.",
+    "annee": null,
+    "sources": [
+      "insea",
+      "hcp-statistique"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Au Maroc, le recensement de la population et de l'habitat est mené par le Haut-Commissariat au Plan.",
+    "annee": null,
+    "sources": [
+      "hcp"
+    ]
+  },
+  "etudes": {
+    "valeur": "Cycle d'ingénieur de l'INSEA, filière biostatistique, démographie et big data.",
+    "annee": null,
+    "sources": [
+      "insea"
+    ]
+  },
+  "image": {
+    "fichier": "metier-demographe.webp",
+    "alt": "Des petits groupes de personnes marchent sur une grande place, vus de haut",
+    "auteur": "Jan van der Wolf",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/people-walking-on-square-20105456/"
+  },
+  "sources": [
+    {
+      "id": "insea",
+      "titre": "INSEA Rabat : les formations",
+      "url": "https://insea.ac.ma/index.php/programme/formation/com-jumi-menu/53-formation",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "insea-actuariat",
+      "titre": "INSEA : filière actuariat-finance 2019-2024 (PDF)",
+      "url": "https://insea.ac.ma/files/Filire_AF_19_24.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "hcp",
+      "titre": "Haut-Commissariat au Plan : nos missions",
+      "url": "https://www.hcp.ma/Nos-missions_a3080.html",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "hcp-statistique",
+      "titre": "Haut-Commissariat au Plan : direction de la statistique",
+      "url": "https://www.hcp.ma/Direction-de-la-statistique_a716.html",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

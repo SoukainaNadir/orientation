@@ -1,11 +1,49 @@
 {
   "id": "notaire",
   "nom": "Notaire",
+  "en_gros": "C'est la personne qui écrit et garde les actes importants, comme la vente d'une maison. Sa signature donne une valeur officielle au document. Exemple : avant d'acheter un appartement, elle vérifie que le vendeur en est bien le propriétaire.",
   "domaines": [
     "droit"
   ],
   "moins_connu": false,
   "resume": "Rédiger des actes officiels et veiller à ce que chacun comprenne ce qu'il signe.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 7,
+      "max": 7
+    },
+    "annee": null,
+    "sources": [
+      "loi-notaire",
+      "ministere",
+      "fsjes-lmd"
+    ],
+    "note": "Trois ans de licence, un an à l'institut du notariat, puis trois ans de stage."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu vérifies les papiers d'un appartement qui va être vendu."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu lis l'acte à voix haute devant l'acheteur et le vendeur, et tu réponds à leurs questions."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu rédiges un nouvel acte, mot par mot."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu ranges les originaux, qui doivent être conservés."
+    }
+  ],
+  "a_aimer": [
+    "La précision : un mot change tout",
+    "Expliquer des choses compliquées",
+    "Garder un secret",
+    "Le calme du travail de bureau"
+  ],
   "quotidien": {
     "valeur": [
       "Recevoir et rédiger des actes officiels",
@@ -75,6 +113,13 @@
       "url": "https://justice.gov.ma/%D8%A7%D9%84%D9%85%D9%88%D8%AB%D9%82%D9%88%D9%86/",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
     }
   ],
   "statut_verification": "à vérifier",

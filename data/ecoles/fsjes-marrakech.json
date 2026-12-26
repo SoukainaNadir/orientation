@@ -1,6 +1,7 @@
 {
   "id": "fsjes-marrakech",
   "nom": "Faculté des sciences juridiques, économiques et sociales de Marrakech",
+  "en_gros": "C'est une faculté publique où l'on étudie le droit, en français ou en arabe. La licence dure trois ans. On peut ensuite continuer en master pour se spécialiser.",
   "sigle": "FSJES Marrakech",
   "type": "fsjes",
   "secteur": "public",
@@ -66,7 +67,11 @@
         "avocat",
         "notaire",
         "magistrat",
-        "huissier-de-justice"
+        "huissier-de-justice",
+        "greffier",
+        "juriste-d-entreprise",
+        "inspecteur-des-impots",
+        "diplomate"
       ],
       "debouches": "Justice, finances et entreprises, ou poursuite en master de droit privé ou public."
     }

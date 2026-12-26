@@ -1,0 +1,104 @@
+{
+  "id": "educateur-prescolaire",
+  "nom": "Éducateur du préscolaire",
+  "en_gros": "C'est la personne qui s'occupe des enfants avant l'école primaire. Elle leur apprend à parler, à partager et à découvrir, surtout en jouant. Exemple : elle fait trier des cubes par couleur ; c'est un jeu, et c'est déjà des maths.",
+  "domaines": [
+    "enseignement"
+  ],
+  "moins_connu": false,
+  "resume": "Accompagner les tout-petits avant l'école primaire, par le jeu.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "La fondation FMPS ouvre sa formation à partir du bac. Sa durée et le diplôme demandé pour l'emploi sont à vérifier."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu accueilles chaque enfant et tu rassures ceux qui pleurent."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu lances un atelier : peinture, comptine ou jeu de construction."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu lis une histoire et tu fais parler les enfants."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu racontes la journée aux parents et tu prépares le matériel du lendemain."
+    }
+  ],
+  "a_aimer": [
+    "Les petits enfants",
+    "Jouer, chanter, bricoler",
+    "Avoir beaucoup de patience",
+    "Bouger et parler toute la journée"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Accueillir et animer un groupe d'enfants",
+      "Préparer des activités d'éveil",
+      "Fabriquer du matériel pour apprendre",
+      "Préparer les enfants à l'école primaire"
+    ],
+    "annee": null,
+    "sources": [
+      "fmps"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Écoles et associations du préscolaire, ou la Fondation marocaine pour la promotion de l'enseignement préscolaire (FMPS).",
+    "annee": null,
+    "sources": [
+      "fmps"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On apprend beaucoup par la pratique : la formation de la FMPS se fait avec des mises en situation, puis un suivi individuel.",
+    "annee": null,
+    "sources": [
+      "fmps"
+    ]
+  },
+  "etudes": {
+    "valeur": "Formation au métier après le bac au minimum, par exemple celle de la FMPS.",
+    "annee": null,
+    "sources": [
+      "fmps"
+    ],
+    "note": "Page sans date : conditions à confirmer."
+  },
+  "image": {
+    "fichier": "metier-educateur-prescolaire.webp",
+    "alt": "Une adulte joue aux cubes avec des enfants sur un tapis",
+    "auteur": "Ksenia Chernaya",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-teacher-playing-with-the-kids-in-the-school-8535190/"
+  },
+  "sources": [
+    {
+      "id": "fmps",
+      "titre": "Fondation marocaine du préscolaire : formation (FMPS Takwin)",
+      "url": "https://www.fmps.ma/index.php/fr/nos-pilies/fmps-takwin",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fmps-emploi",
+      "titre": "Fondation marocaine du préscolaire : recrutement",
+      "url": "https://emploi.fmps.ma/",
+      "officielle": true,
+      "consulte_le": null
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

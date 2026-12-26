@@ -1,0 +1,108 @@
+{
+  "id": "juriste-d-entreprise",
+  "nom": "Juriste d'entreprise",
+  "en_gros": "C'est la personne qui connaît la loi à l'intérieur d'une entreprise. Elle relit les contrats et évite les problèmes. Exemple : avant de signer avec un nouveau partenaire, on lui demande si le contrat est sûr.",
+  "domaines": [
+    "droit"
+  ],
+  "moins_connu": true,
+  "resume": "Protéger une entreprise grâce au droit : contrats, conseils, conflits.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 4,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "al-omrane-juriste"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu relis un contrat et tu surlignes ce qui peut poser problème."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Une équipe te demande si elle a le droit de faire quelque chose : tu cherches la réponse."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu prépares un dossier pour l'avocat de l'entreprise."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu lis les nouvelles lois qui viennent de sortir."
+    }
+  ],
+  "a_aimer": [
+    "Lire et comprendre des textes difficiles",
+    "Écrire clairement, en arabe et en français",
+    "Trouver un accord plutôt qu'une dispute",
+    "Garder des informations secrètes"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Relire les contrats et conseiller les équipes",
+      "Préparer les dossiers en cas de conflit",
+      "Chercher un accord à l'amiable",
+      "Suivre les avocats, les huissiers et les jugements"
+    ],
+    "annee": null,
+    "sources": [
+      "al-omrane-juriste"
+    ],
+    "note": "D'après un poste chez Al Omrane Souss-Massa."
+  },
+  "qualites": {
+    "valeur": [
+      "Aisance en arabe et en français",
+      "Rigueur et organisation",
+      "Capacité d'analyse",
+      "Discrétion"
+    ],
+    "annee": null,
+    "sources": [
+      "al-omrane-juriste"
+    ]
+  },
+  "debouches": {
+    "valeur": "Entreprises publiques ou privées et cabinets de conseil juridique.",
+    "annee": null,
+    "sources": [
+      "al-omrane-juriste"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Contrairement à l'avocat, qui a ses propres clients, le juriste travaille pour son entreprise et suit le travail des avocats.",
+    "annee": "2026",
+    "sources": [
+      "al-omrane-juriste"
+    ]
+  },
+  "etudes": {
+    "valeur": "Bac+4 ou Bac+5 en droit, par exemple en droit des affaires ou en droit public.",
+    "annee": "2026",
+    "sources": [
+      "al-omrane-juriste"
+    ]
+  },
+  "image": {
+    "fichier": "metier-juriste-d-entreprise.webp",
+    "alt": "Une personne en costume lit un document, une statuette de la justice sur le bureau",
+    "auteur": "Pavel Danilyuk",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-man-in-black-suit-reading-a-contract-8112134/"
+  },
+  "sources": [
+    {
+      "id": "al-omrane-juriste",
+      "titre": "Al Omrane Souss-Massa : poste de cadre juriste (2026)",
+      "url": "https://alomrane.gov.ma/Carrieres/Avis-de-recrutement-01-cadre-juriste-h-f-al-omrane-souss-massa",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

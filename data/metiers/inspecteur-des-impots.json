@@ -1,0 +1,98 @@
+{
+  "id": "inspecteur-des-impots",
+  "nom": "Inspecteur des impôts",
+  "en_gros": "C'est la personne qui vérifie que les impôts sont bien calculés et payés. Cet argent sert à tout le pays. Exemple : elle compare ce qu'une entreprise a déclaré avec ses factures.",
+  "domaines": [
+    "droit",
+    "commerce-gestion"
+  ],
+  "moins_connu": true,
+  "resume": "Vérifier que chacun paie l'impôt prévu par la loi, et aider à comprendre les règles.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Le niveau exigé dépend du concours. À la Direction générale des impôts, 66 % des agents ont au moins Bac+4."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu étudies la déclaration d'une entreprise, ligne par ligne."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu réponds à une personne qui ne comprend pas son impôt."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu vas dans une entreprise pour regarder ses comptes sur place."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu écris ce que tu as trouvé et tu cites la loi."
+    }
+  ],
+  "a_aimer": [
+    "Les chiffres et les règles",
+    "Enquêter calmement",
+    "Expliquer sans juger",
+    "Servir l'intérêt de tous"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Gérer les dossiers d'impôt des particuliers et des entreprises",
+      "Contrôler les déclarations, au bureau ou sur place",
+      "Faire rentrer l'impôt dû",
+      "Accueillir et renseigner le public"
+    ],
+    "annee": null,
+    "sources": [
+      "dgi-2025"
+    ],
+    "note": "Métiers de la Direction générale des impôts : on en exerce un ou plusieurs."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Direction générale des impôts, dans toutes les régions : 90 % des agents travaillent hors du siège.",
+    "annee": "2025",
+    "sources": [
+      "dgi-2025"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La Direction recrute : 412 postes pourvus en 2025. Les nouvelles recrues suivent une formation de base, avec des stages.",
+    "annee": "2025",
+    "sources": [
+      "dgi-2025"
+    ]
+  },
+  "etudes": {
+    "valeur": "Concours de la fonction publique, puis formation de base. Les diplômes demandés sont à vérifier dans chaque avis.",
+    "annee": "2025",
+    "sources": [
+      "dgi-2025"
+    ]
+  },
+  "image": {
+    "fichier": "metier-inspecteur-des-impots.webp",
+    "alt": "Une calculatrice et une loupe posées sur des formulaires",
+    "auteur": "RDNE Stock project",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-calculator-and-a-magnifying-glass-beside-documents-7821688/"
+  },
+  "sources": [
+    {
+      "id": "dgi-2025",
+      "titre": "Direction générale des impôts : rapport d'activité 2025 (PDF)",
+      "url": "https://www.finances.gov.ma/Publication/dgi/2026/rapport-activit%C3%A9-2025-DGI.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

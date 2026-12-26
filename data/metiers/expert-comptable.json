@@ -1,11 +1,42 @@
 {
   "id": "expert-comptable",
   "nom": "Expert-comptable",
+  "en_gros": "C'est la personne qui vérifie les comptes des entreprises et les conseille. Elle dit si les chiffres sont vrais. Exemple : avant de prêter de l'argent, une banque veut des comptes contrôlés par quelqu'un de sérieux.",
   "domaines": [
     "commerce-gestion"
   ],
   "moins_connu": false,
   "resume": "Contrôler les comptes des entreprises et les conseiller.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "C'est long : un diplôme de gestion, puis un cycle de 3 à 6 ans avec un stage. Le total exact est à vérifier."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu vas dans une entreprise et tu contrôles ses factures."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu poses des questions sur un chiffre qui te semble étrange."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu conseilles une personne qui veut créer sa société."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu écris ton avis sur les comptes et tu le signes."
+    }
+  ],
+  "a_aimer": [
+    "Les chiffres exacts",
+    "Les longues études ne te font pas peur",
+    "Conseiller des entreprises",
+    "Être indépendant dans son travail"
+  ],
   "quotidien": {
     "valeur": [
       "Vérifier que les comptes d'une entreprise sont réguliers et sincères",

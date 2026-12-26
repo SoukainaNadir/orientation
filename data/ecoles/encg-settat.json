@@ -1,6 +1,7 @@
 {
   "id": "encg-settat",
   "nom": "École nationale de commerce et de gestion de Settat",
+  "en_gros": "C'est une école publique de commerce et de gestion, en cinq ans après le bac. On découvre d'abord tout, puis on choisit : finance, marketing, ressources humaines... On y entre par un concours, le TAFEM.",
   "sigle": "ENCG Settat",
   "type": "encg",
   "secteur": "public",
@@ -76,7 +77,12 @@
       "metiers": [
         "controleur-de-gestion",
         "responsable-marketing",
-        "conseiller-commercial"
+        "conseiller-commercial",
+        "auditeur-interne",
+        "responsable-ressources-humaines",
+        "charge-de-clientele-bancaire",
+        "analyste-financier",
+        "acheteur"
       ],
       "debouches": "Postes de cadre en marketing, commerce, finance ou audit."
     }

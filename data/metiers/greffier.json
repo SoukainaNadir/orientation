@@ -1,0 +1,108 @@
+{
+  "id": "greffier",
+  "nom": "Greffier",
+  "en_gros": "C'est la personne qui fait tourner le tribunal avec les juges. Elle suit les dossiers et les papiers de la justice. Exemple : sans elle, on ne saurait pas où en est une affaire ni quel document manque.",
+  "domaines": [
+    "droit"
+  ],
+  "moins_connu": true,
+  "resume": "Faire fonctionner le tribunal au quotidien, aux côtés des juges.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "statut-greffe",
+      "fsjes-lmd"
+    ],
+    "note": "Avec une licence ou un master. Un concours existe aussi juste après le bac, pour les postes de commis de greffe."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu prépares les dossiers des affaires du jour."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu es dans la salle d'audience et tu notes ce qui se passe."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu classes les documents et tu réponds aux personnes qui demandent où en est leur affaire."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu vérifies que chaque dossier est complet et rangé."
+    }
+  ],
+  "a_aimer": [
+    "L'ordre et les dossiers bien tenus",
+    "Le monde de la justice",
+    "Écrire vite et sans erreur",
+    "Rendre service au public"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Assister la justice, dans un tribunal ou une administration de la justice",
+      "Accomplir les missions prévues pour son grade"
+    ],
+    "annee": null,
+    "sources": [
+      "statut-greffe"
+    ],
+    "note": "Le texte ne détaille pas les tâches de chaque grade."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Ministère de la Justice : c'est un emploi de fonctionnaire, sur concours.",
+    "annee": null,
+    "sources": [
+      "statut-greffe"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Il y a trois niveaux : commis de greffe avec le bac, rédacteur judiciaire avec un diplôme de deux ans, mandataire judiciaire avec une licence ou un master.",
+    "annee": "2024",
+    "sources": [
+      "statut-greffe"
+    ]
+  },
+  "etudes": {
+    "valeur": "Concours du ministère de la Justice selon le diplôme, puis un an de stage, avec au moins six mois de formation.",
+    "annee": "2024",
+    "sources": [
+      "statut-greffe"
+    ]
+  },
+  "image": {
+    "fichier": "metier-greffier.webp",
+    "alt": "Une personne range un dossier dans des rayonnages remplis de documents",
+    "auteur": "MART PRODUCTION",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-man-putting-a-stack-of-documents-on-a-shelf-8872667/"
+  },
+  "sources": [
+    {
+      "id": "statut-greffe",
+      "titre": "Statut des greffiers, version d'octobre 2024, en arabe (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/11/01/%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%20%D8%A8%D9%87%D9%8A%D8%A6%D8%A9%20%D9%83%D8%AA%D8%A7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%B6%D8%A8%D8%B7%20(1)-1730453926743.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

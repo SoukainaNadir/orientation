@@ -1,11 +1,48 @@
 {
   "id": "responsable-marketing",
   "nom": "Responsable marketing",
+  "en_gros": "C'est la personne qui cherche ce qui plaît aux clients et fait connaître un produit. Exemple : une marque veut vendre un yaourt aux jeunes ; elle choisit le goût, l'emballage, le prix et la publicité avec son équipe.",
   "domaines": [
     "commerce-gestion"
   ],
   "moins_connu": false,
   "resume": "Comprendre ce que veulent les clients et faire connaître un produit.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 4,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "al-omrane-marketing",
+      "formation"
+    ],
+    "note": "Le diplôme de l'ENCG se prépare en cinq ans. Il faut ensuite de l'expérience pour diriger."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu regardes ce que les clients disent du produit en ligne."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Ton équipe propose des idées pour une nouvelle publicité."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu compares les ventes avant et après la dernière campagne."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu choisis la photo et le slogan qui partiront demain."
+    }
+  ],
+  "a_aimer": [
+    "Trouver des idées",
+    "Comprendre les goûts des gens",
+    "Les réseaux sociaux et la publicité",
+    "Travailler en équipe"
+  ],
   "quotidien": {
     "valeur": [
       "Suivre le marché et les concurrents",

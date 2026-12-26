@@ -1,0 +1,124 @@
+{
+  "id": "professeur-agrege",
+  "nom": "Professeur agrégé",
+  "en_gros": "C'est un professeur qui a réussi l'agrégation, un concours difficile dans sa matière. Il a donc un très haut niveau en maths, en physique ou en langues, par exemple. C'est une étape possible pour qui adore une matière et veut l'enseigner.",
+  "domaines": [
+    "enseignement"
+  ],
+  "moins_connu": true,
+  "resume": "Enseigner une matière à un très bon niveau, après un concours difficile.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 7,
+      "max": 7
+    },
+    "annee": null,
+    "sources": [
+      "decret-crmef",
+      "fsjes-lmd"
+    ],
+    "note": "Cinq ans jusqu'au master, puis deux ans de préparation."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu fais un cours exigeant et tu résous un problème avec la classe."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu interroges quelques élèves au tableau, un par un."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu corriges des devoirs longs et tu notes les erreurs qui reviennent."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu cherches un exercice nouveau pour demain."
+    }
+  ],
+  "a_aimer": [
+    "Aller très loin dans une matière",
+    "Chercher longtemps la solution d'un problème",
+    "Expliquer avec clarté",
+    "Préparer un concours difficile"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Enseigner sa matière",
+      "Évaluer les élèves",
+      "Participer à l'organisation des examens"
+    ],
+    "annee": null,
+    "sources": [
+      "statut-education"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Enseignement public, au ministère de l'Éducation nationale.",
+    "annee": null,
+    "sources": [
+      "statut-education"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Pendant la préparation, une bourse est prévue : 2 454 DH par mois, dix mois par an, si l'on n'est pas déjà fonctionnaire.",
+    "annee": null,
+    "sources": [
+      "decret-crmef"
+    ],
+    "note": "Montant du décret : à confirmer."
+  },
+  "etudes": {
+    "valeur": "Master ou diplôme d'ingénieur, concours d'entrée avant 35 ans, deux ans de préparation, puis concours de l'agrégation.",
+    "annee": null,
+    "sources": [
+      "decret-crmef"
+    ],
+    "note": "Texte modifié en 2024 : à confirmer dans l'avis de l'année."
+  },
+  "image": {
+    "fichier": "metier-professeur-agrege.webp",
+    "alt": "Une personne écrit des formules sur un tableau blanc",
+    "auteur": "Jean-Rene Chazottes",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/educator-solving-math-equations-on-whiteboard-28608161/"
+  },
+  "sources": [
+    {
+      "id": "decret-crmef",
+      "titre": "Décret 2-11-672 sur les CRMEF, version 2024, en arabe (PDF)",
+      "url": "https://crmef-ms.ac.ma/uploads/textes-reglementaires/decret-2-11-672-crmef-consolide-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "statut-education",
+      "titre": "Décret 2.24.140, statut du personnel de l'Éducation nationale, en arabe (PDF)",
+      "url": "https://mmsp.gov.ma/sites/default/files/publications/Decret_N_2-24-140_29022024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "agregation-2025",
+      "titre": "Ministère de l'Éducation nationale : concours d'agrégation 2025",
+      "url": "https://www.men.gov.ma/fr/concours/concours-dagr%C3%A9gation-d%C3%A9ducation-et-de-formation-2025",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

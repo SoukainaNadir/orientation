@@ -1,0 +1,110 @@
+{
+  "id": "linguiste",
+  "nom": "Linguiste",
+  "en_gros": "C'est la personne qui étudie les langues comme un scientifique : leurs sons, leurs mots, leurs règles. Elle ne cherche pas seulement à les parler. Exemple : aider un téléphone à comprendre ce qu'on lui dit.",
+  "domaines": [
+    "langues-traduction"
+  ],
+  "moins_connu": true,
+  "resume": "Étudier comment fonctionnent les langues.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 8
+    },
+    "annee": null,
+    "sources": [
+      "fldm-langage",
+      "fsjes-lmd"
+    ],
+    "note": "Cinq ans avec un master, huit ans avec un doctorat pour la recherche."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu écoutes des enregistrements et tu notes comment les gens parlent vraiment."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu cherches une règle qui explique ce que tu as entendu."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu utilises un logiciel pour comparer des milliers de phrases."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu écris un article ou une fiche de dictionnaire."
+    }
+  ],
+  "a_aimer": [
+    "La grammaire, pour de vrai",
+    "Observer comment les gens parlent",
+    "Les langues du Maroc",
+    "L'informatique appliquée aux mots"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Étudier les sons, les mots et la construction des phrases",
+      "Analyser des données et vérifier des hypothèses",
+      "Travailler avec l'informatique sur les langues"
+    ],
+    "annee": null,
+    "sources": [
+      "fldm-langage"
+    ],
+    "note": "D'après le master de sciences du langage de Fès."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Recherche et enseignement supérieur, technologies des langues, vocabulaire spécialisé, édition numérique et communication.",
+    "annee": null,
+    "sources": [
+      "fldm-langage"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Langues et informatique vont ensemble : le master de Fès commence par une initiation au traitement automatique des langues.",
+    "annee": null,
+    "sources": [
+      "fldm-langage"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence d'études françaises, puis master en sciences du langage, sur dossier et tests, et parfois doctorat.",
+    "annee": null,
+    "sources": [
+      "fldm-langage"
+    ],
+    "note": "Dépliant de 2020 : à confirmer."
+  },
+  "image": {
+    "fichier": "metier-linguiste.webp",
+    "alt": "Des lettres colorées en bois éparpillées sur une table",
+    "auteur": "MART PRODUCTION",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-close-up-shot-of-alphabet-letter-blocks-7333506/"
+  },
+  "sources": [
+    {
+      "id": "fldm-langage",
+      "titre": "Faculté des lettres Dhar El Mahraz, Fès : master sciences du langage (PDF)",
+      "url": "https://www.fldm.usmba.ac.ma/wp-content/uploads/2020/10/Master-SDL-S.ELAYACHI-Depliant.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

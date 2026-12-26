@@ -1,0 +1,110 @@
+{
+  "id": "biostatisticien",
+  "nom": "Biostatisticien",
+  "en_gros": "C'est la personne qui fait des maths pour la santé. Exemple : un nouveau médicament est testé sur 1 000 personnes ; elle calcule s'il marche vraiment ou si c'est le hasard. Un métier pour qui aime les maths et la biologie.",
+  "domaines": [
+    "statistique-economie",
+    "sante"
+  ],
+  "moins_connu": true,
+  "resume": "Utiliser les maths pour faire avancer la santé.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "insea",
+      "insea-actuariat"
+    ],
+    "note": "Diplôme d'ingénieur de l'INSEA. La durée est celle d'une autre filière de la même école."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu reçois les résultats d'une étude et tu vérifies s'il manque des données."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu discutes avec un médecin de la question à laquelle il veut répondre."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu fais les calculs et tu compares deux groupes de patients."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu écris la conclusion, avec prudence."
+    }
+  ],
+  "a_aimer": [
+    "Les maths et la biologie",
+    "Être utile à la santé sans soigner directement",
+    "La patience et la précision",
+    "Travailler avec des scientifiques"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Organiser la collecte de données de santé",
+      "Repérer les erreurs dans les données",
+      "Croiser les données de santé et de population"
+    ],
+    "annee": null,
+    "sources": [
+      "insea"
+    ],
+    "note": "D'après la filière biostatistique et démographie de l'INSEA."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Administrations, instituts d'enquête, grandes entreprises et conseil, sur des sujets de santé et de population.",
+    "annee": null,
+    "sources": [
+      "insea"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On peut travailler pour la santé sans faire médecine : la formation est celle d'un ingénieur en statistique.",
+    "annee": null,
+    "sources": [
+      "insea"
+    ]
+  },
+  "etudes": {
+    "valeur": "Cycle d'ingénieur de l'INSEA, filière biostatistique, démographie et big data.",
+    "annee": null,
+    "sources": [
+      "insea"
+    ]
+  },
+  "image": {
+    "fichier": "metier-biostatisticien.webp",
+    "alt": "Une personne en tenue de laboratoire lit des résultats sur un écran",
+    "auteur": "Tima Miroshnichenko",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/man-woman-technology-computer-9574343/"
+  },
+  "sources": [
+    {
+      "id": "insea",
+      "titre": "INSEA Rabat : les formations",
+      "url": "https://insea.ac.ma/index.php/programme/formation/com-jumi-menu/53-formation",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "insea-actuariat",
+      "titre": "INSEA : filière actuariat-finance 2019-2024 (PDF)",
+      "url": "https://insea.ac.ma/files/Filire_AF_19_24.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

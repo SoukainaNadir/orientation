@@ -1,0 +1,150 @@
+{
+  "id": "fldm-fes",
+  "nom": "Faculté des lettres et des sciences humaines Dhar El Mahraz de Fès",
+  "en_gros": "C'est une faculté publique de Fès où l'on étudie les langues et la société. On peut par exemple y préparer une licence d'anglais ou de psychologie, en trois ans après le bac.",
+  "sigle": "FLDM Fès",
+  "type": "flsh",
+  "secteur": "public",
+  "ville": "fes",
+  "domaines": [
+    "langues-traduction",
+    "sciences-humaines"
+  ],
+  "presentation": "Une faculté publique de l'Université Sidi Mohamed Ben Abdellah. En anglais, on étudie la langue, la littérature et la traduction. En psychologie, on choisit entre deux options en troisième année.",
+  "pour_qui": "Pour toi si une langue ou la psychologie te passionne et que tu veux rester à l'université publique.",
+  "lien_officiel": "https://www.fldm.usmba.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Les pages des licences demandent seulement le bac. Le mode d'inscription est à confirmer."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "anglais",
+        "psychologie"
+      ],
+      "note": "Déduit de « baccalauréat », sans série précisée."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat. En psychologie, l'université peut limiter l'âge du bac.",
+      "annee": null,
+      "sources": [
+        "anglais",
+        "psychologie"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licence d'études anglaises",
+      "diplome": {
+        "valeur": "Licence d'études fondamentales",
+        "annee": null,
+        "sources": [
+          "anglais"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "anglais"
+        ]
+      },
+      "metiers": [
+        "traducteur",
+        "interprete",
+        "professeur-du-secondaire"
+      ],
+      "debouches": "Enseignement, traduction, culture, communication, tourisme, médias, ou poursuite en master."
+    },
+    {
+      "nom": "Licence de psychologie",
+      "diplome": {
+        "valeur": "Licence d'études fondamentales",
+        "annee": null,
+        "sources": [
+          "psychologie"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "psychologie"
+        ]
+      },
+      "metiers": [
+        "psychologue"
+      ],
+      "debouches": "Éducation, santé, action sociale, ou poursuite en master."
+    },
+    {
+      "nom": "Master sciences du langage",
+      "diplome": {
+        "valeur": "Master",
+        "annee": "2020",
+        "sources": [
+          "langage"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "langage"
+        ],
+        "note": "Après une licence d'études françaises."
+      },
+      "metiers": [
+        "linguiste"
+      ],
+      "debouches": "Recherche, enseignement supérieur, technologies des langues."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "anglais",
+      "titre": "Faculté des lettres Dhar El Mahraz, Fès : études anglaises",
+      "url": "https://www.fldm.usmba.ac.ma/formation/cycle-licence-fondamentale/l-l-anglaises/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "psychologie",
+      "titre": "Faculté des lettres Dhar El Mahraz, Fès : licence de psychologie (en arabe)",
+      "url": "https://www.fldm.usmba.ac.ma/formation/cycle-licence-fondamentale/psychologie/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "langage",
+      "titre": "Faculté des lettres Dhar El Mahraz, Fès : master sciences du langage (PDF)",
+      "url": "https://www.fldm.usmba.ac.ma/wp-content/uploads/2020/10/Master-SDL-S.ELAYACHI-Depliant.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

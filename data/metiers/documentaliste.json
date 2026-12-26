@@ -1,0 +1,102 @@
+{
+  "id": "documentaliste",
+  "nom": "Documentaliste",
+  "en_gros": "C'est la personne qui range et retrouve l'information, dans une bibliothèque ou un centre de documentation. Exemple : une étudiante prépare un exposé ; en quelques minutes, elle a les bons livres devant elle.",
+  "domaines": [
+    "langues-traduction"
+  ],
+  "moins_connu": true,
+  "resume": "Classer des livres et des documents et aider à trouver la bonne information.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 4,
+      "max": 4
+    },
+    "annee": null,
+    "sources": [
+      "rec"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu enregistres les nouveaux livres et tu leur donnes une place."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu aides une personne à chercher dans la base de données."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu prépares une sélection de documents sur un sujet demandé."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu vérifies les retours et tu remets de l'ordre."
+    }
+  ],
+  "a_aimer": [
+    "Les livres et l'information",
+    "Ranger et classer",
+    "Aider quelqu'un à trouver",
+    "Le calme"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Classer et référencer les documents",
+      "Tenir une base de données",
+      "Aider le public dans ses recherches",
+      "Conserver les documents en bon état"
+    ],
+    "annee": null,
+    "sources": [
+      "rec"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Bibliothèques et centres de documentation des administrations.",
+    "annee": null,
+    "sources": [
+      "rec"
+    ],
+    "note": "D'après le référentiel des emplois de l'administration."
+  },
+  "bon_a_savoir": {
+    "valeur": "Une grande partie du travail se fait sur ordinateur : il faut créer et tenir à jour une base de données.",
+    "annee": null,
+    "sources": [
+      "rec"
+    ]
+  },
+  "etudes": {
+    "valeur": "Bac+4 en sciences de l'information et de la documentation.",
+    "annee": null,
+    "sources": [
+      "rec"
+    ],
+    "note": "Référentiel ancien : à confirmer."
+  },
+  "image": {
+    "fichier": "metier-documentaliste.webp",
+    "alt": "Des rayonnages remplis de livres anciens, avec un bureau devant",
+    "auteur": "Stanislav Kondratiev",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/books-on-wooden-shelves-inside-library-2908984/"
+  },
+  "sources": [
+    {
+      "id": "rec",
+      "titre": "Ministère de la Fonction publique : référentiel des emplois-types (PDF)",
+      "url": "https://www.mmsp.gov.ma/sites/default/files/2022-05/Presentation_REC.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

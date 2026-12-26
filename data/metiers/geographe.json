@@ -1,0 +1,119 @@
+{
+  "id": "geographe",
+  "nom": "Géographe",
+  "en_gros": "C'est la personne qui étudie un territoire : ses villes, ses routes, ses risques. Elle fabrique des cartes sur ordinateur. Exemple : montrer quels quartiers risquent d'être inondés, pour ne pas y construire une école.",
+  "domaines": [
+    "sciences-humaines"
+  ],
+  "moins_connu": true,
+  "resume": "Étudier un territoire avec des cartes pour mieux l'aménager.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "uca-geomatique",
+      "fsjes-lmd"
+    ],
+    "note": "Avec une licence professionnelle."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu compares des photos satellites prises à dix ans d'écart."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu vas sur le terrain vérifier ce que montre la carte."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu dessines une carte claire sur ordinateur."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu la présentes à la commune qui l'a demandée."
+    }
+  ],
+  "a_aimer": [
+    "Les cartes et les paysages",
+    "L'ordinateur et le terrain",
+    "Protéger les gens et la nature",
+    "Comprendre comment une ville grandit"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Lire et créer des cartes",
+      "Analyser des images satellites",
+      "Étudier les risques naturels",
+      "Aider à préparer des projets pour un territoire"
+    ],
+    "annee": null,
+    "sources": [
+      "flsh-geomatique",
+      "uca-geomatique"
+    ],
+    "note": "D'après le programme de la licence de Marrakech."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Bureaux d'études, collectivités territoriales et services publics.",
+    "annee": null,
+    "sources": [
+      "uca-geomatique"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Ce n'est pas seulement apprendre des capitales : on utilise des logiciels de cartes et des images satellites.",
+    "annee": null,
+    "sources": [
+      "flsh-geomatique"
+    ]
+  },
+  "etudes": {
+    "valeur": "Deux ans de géographie à l'université, puis licence professionnelle en géomatique, sur dossier, écrit et oral.",
+    "annee": null,
+    "sources": [
+      "flsh-geomatique",
+      "uca-geomatique"
+    ]
+  },
+  "image": {
+    "fichier": "metier-geographe.webp",
+    "alt": "Des mains montrent un point sur une carte dépliée",
+    "auteur": "Tima Miroshnichenko",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/people-pointing-finger-on-map-7009485/"
+  },
+  "sources": [
+    {
+      "id": "uca-geomatique",
+      "titre": "Université Cadi Ayyad, Marrakech : géomatique et gestion territoriale",
+      "url": "https://www.uca.ma/en/formations/initial-training/geomatique-et-gestion-territoriale",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "flsh-geomatique",
+      "titre": "Faculté des lettres de Marrakech : programme géomatique et gestion territoriale",
+      "url": "https://flsh.uca.ma/geomatique-et-gestion-territoriale-2/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

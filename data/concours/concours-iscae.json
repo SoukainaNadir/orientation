@@ -1,6 +1,7 @@
 {
   "id": "concours-iscae",
   "nom": "Concours de la licence en gestion de l'ISCAE",
+  "en_gros": "C'est l'examen pour entrer en licence à l'ISCAE, une école publique de gestion. L'école regarde d'abord les notes du bac. Les personnes retenues passent ensuite un écrit, puis un oral.",
   "ecoles": [
     "iscae-casablanca"
   ],

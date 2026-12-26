@@ -1,0 +1,127 @@
+{
+  "id": "professeur-d-amazighe",
+  "nom": "Professeur d'amazighe",
+  "en_gros": "C'est la personne qui apprend aux enfants à parler, lire et écrire l'amazighe, une langue officielle du Maroc. Elle utilise l'alphabet tifinaghe. Exemple : les élèves apprennent une chanson, puis écrivent ses mots au tableau.",
+  "domaines": [
+    "enseignement",
+    "langues-traduction"
+  ],
+  "moins_connu": true,
+  "resume": "Apprendre la langue amazighe aux enfants de l'école primaire.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 4,
+      "max": 4
+    },
+    "annee": null,
+    "sources": [
+      "esef-amazighe",
+      "decret-crmef",
+      "fsjes-lmd"
+    ],
+    "note": "Trois ans de licence, puis un an de formation après le concours."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu fais répéter une petite histoire en amazighe à une première classe."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu apprends aux élèves à tracer de nouvelles lettres."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu changes de classe et tu lances un jeu de mots."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu corriges les cahiers et tu prépares la prochaine leçon."
+    }
+  ],
+  "a_aimer": [
+    "La langue et la culture amazighes",
+    "Travailler avec des enfants",
+    "Raconter, chanter, faire parler",
+    "Répéter avec patience"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Enseigner la langue amazighe",
+      "Évaluer les progrès des élèves",
+      "Participer à l'organisation des examens"
+    ],
+    "annee": null,
+    "sources": [
+      "esef-amazighe",
+      "statut-education"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Écoles publiques ou privées, autres concours de l'éducation, ou poursuite en master.",
+    "annee": null,
+    "sources": [
+      "esef-amazighe"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La licence n'est pas réservée à la langue : on y étudie aussi les maths, les sciences et le français, pour enseigner au primaire.",
+    "annee": null,
+    "sources": [
+      "esef-amazighe"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence d'éducation, spécialité amazighe, sur dossier et concours, puis concours de recrutement et un an de formation.",
+    "annee": null,
+    "sources": [
+      "esef-amazighe",
+      "decret-crmef"
+    ],
+    "note": "L'ESEF d'Agadir demande 21 ans au maximum."
+  },
+  "image": {
+    "fichier": "metier-professeur-d-amazighe.webp",
+    "alt": "Un village ancien et sa palmeraie, avec les montagnes de l'Atlas au fond",
+    "auteur": "Othmane Ettalbi",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/ancient-desert-village-in-atlas-mountains-30405044/"
+  },
+  "sources": [
+    {
+      "id": "esef-amazighe",
+      "titre": "ESEF Agadir : licence d'éducation, enseignement primaire amazighe",
+      "url": "https://esef.uiz.ac.ma/en/education-license-primary-teaching-amazigh/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "statut-education",
+      "titre": "Décret 2.24.140, statut du personnel de l'Éducation nationale, en arabe (PDF)",
+      "url": "https://mmsp.gov.ma/sites/default/files/publications/Decret_N_2-24-140_29022024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "decret-crmef",
+      "titre": "Décret 2-11-672 sur les CRMEF, version 2024, en arabe (PDF)",
+      "url": "https://crmef-ms.ac.ma/uploads/textes-reglementaires/decret-2-11-672-crmef-consolide-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

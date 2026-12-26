@@ -1,6 +1,7 @@
 {
   "id": "esef-agadir",
   "nom": "École supérieure de l'éducation et de la formation d'Agadir",
+  "en_gros": "C'est une école publique pour apprendre à enseigner. En trois ans, on étudie une matière et la façon de l'expliquer à des élèves. L'école regarde d'abord le dossier, puis fait passer un concours.",
   "sigle": "ESEF Agadir",
   "type": "esef",
   "secteur": "public",
@@ -69,7 +70,8 @@
         "note": "La page présente 6 semestres."
       },
       "metiers": [
-        "professeur-du-secondaire"
+        "professeur-du-secondaire",
+        "professeur-agrege"
       ],
       "debouches": "Enseignement public ou privé, autres concours de l'éducation, master ou agrégation."
     },
@@ -94,6 +96,29 @@
         "professeur-du-primaire"
       ],
       "debouches": "Enseignement primaire public ou privé, autres concours de l'éducation, ou master."
+    },
+    {
+      "nom": "Licence d'éducation, enseignement primaire, amazighe",
+      "diplome": {
+        "valeur": "Licence d'éducation",
+        "annee": null,
+        "sources": [
+          "amazighe"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "amazighe",
+          "fsjes-lmd"
+        ],
+        "note": "Durée d'une licence : à confirmer."
+      },
+      "metiers": [
+        "professeur-d-amazighe"
+      ],
+      "debouches": "Enseignement public ou privé, autres concours de l'éducation, master ou agrégation."
     }
   ],
   "frais": {
@@ -129,6 +154,20 @@
       "url": "https://www.openstreetmap.org/way/1019708904",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "amazighe",
+      "titre": "ESEF Agadir : licence d'éducation, enseignement primaire amazighe",
+      "url": "https://esef.uiz.ac.ma/en/education-license-primary-teaching-amazigh/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
     }
   ],
   "image": null,

@@ -1,0 +1,125 @@
+{
+  "id": "educateur-specialise",
+  "nom": "Éducateur spécialisé",
+  "en_gros": "C'est la personne qui aide des enfants, des jeunes ou des adultes à devenir plus autonomes. Certains ont un handicap, d'autres une vie difficile. Exemple : apprendre à un enfant autiste à prendre le bus, étape par étape.",
+  "domaines": [
+    "sciences-humaines",
+    "enseignement"
+  ],
+  "moins_connu": true,
+  "resume": "Accompagner des enfants ou des jeunes en difficulté ou en situation de handicap.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "uiz-social",
+      "uiz-accompagnement"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu accueilles le groupe et tu rappelles le programme avec des images."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu aides un enfant à s'habiller seul : il a presque réussi."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu animes un atelier de cuisine ou de sport."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu parles avec les parents des progrès de la semaine."
+    }
+  ],
+  "a_aimer": [
+    "Les petits progrès qui comptent beaucoup",
+    "La patience",
+    "Les activités : jeu, sport, cuisine, dessin",
+    "Travailler en équipe"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Accompagner des enfants ou des adultes vers plus d'autonomie",
+      "Préparer des projets d'intégration",
+      "Tenir compte du handicap et de la santé"
+    ],
+    "annee": null,
+    "sources": [
+      "uiz-accompagnement",
+      "uiz-social"
+    ],
+    "note": "D'après les programmes des deux licences d'Agadir."
+  },
+  "qualites": {
+    "valeur": [
+      "Écoute et dialogue",
+      "Respect des personnes"
+    ],
+    "annee": null,
+    "sources": [
+      "uiz-social",
+      "cese-social"
+    ]
+  },
+  "debouches": {
+    "valeur": "Associations et établissements d'action sociale ou de protection sociale.",
+    "annee": null,
+    "sources": [
+      "uiz-social",
+      "cese-social"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "À la faculté d'Agadir, on ne commence pas par là : on entre dans la spécialité sur concours, après deux ans de sociologie.",
+    "annee": null,
+    "sources": [
+      "uiz-accompagnement"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence professionnelle en travail social ou en accompagnement social, par exemple à l'Université Ibn Zohr.",
+    "annee": null,
+    "sources": [
+      "uiz-social",
+      "uiz-accompagnement"
+    ]
+  },
+  "image": {
+    "fichier": "metier-educateur-specialise.webp",
+    "alt": "Une adulte joue avec des enfants au milieu de balles colorées",
+    "auteur": "Pavel Danilyuk",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/woman-in-gray-shirt-sitting-on-floor-beside-a-child-8422191/"
+  },
+  "sources": [
+    {
+      "id": "uiz-social",
+      "titre": "Université Ibn Zohr, Agadir : métiers de la culture et travail social",
+      "url": "https://www.uiz.ac.ma/node/936",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uiz-accompagnement",
+      "titre": "Université Ibn Zohr, Agadir : licence accompagnement social",
+      "url": "https://www.uiz.ac.ma/node/174",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cese-social",
+      "titre": "CESE : avis sur le projet de loi 45-18 sur les travailleurs sociaux (PDF)",
+      "url": "https://www.cese.ma/media/2020/12/Avis-projet-de-loi-45-18-VF.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

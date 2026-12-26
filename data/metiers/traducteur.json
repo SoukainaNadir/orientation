@@ -1,0 +1,118 @@
+{
+  "id": "traducteur",
+  "nom": "Traducteur",
+  "en_gros": "C'est la personne qui réécrit un texte dans une autre langue. Elle ne traduit pas mot à mot : elle garde le sens et le ton. Exemple : traduire en arabe la notice d'un appareil pour que tout le monde la comprenne.",
+  "domaines": [
+    "langues-traduction"
+  ],
+  "moins_connu": false,
+  "resume": "Passer un texte d'une langue à une autre sans perdre le sens.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "esrft-anglais",
+      "fsjes-lmd"
+    ],
+    "note": "Une licence, puis quatre semestres d'école de traduction."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu lis le texte en entier avant de traduire la première phrase."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu cherches le mot juste pour un terme technique."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu relis à voix haute pour voir si le texte semble naturel."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu envoies la traduction et tu prépares la suivante."
+    }
+  ],
+  "a_aimer": [
+    "Deux langues ou plus, à un bon niveau",
+    "Lire de tout",
+    "Chercher longtemps un mot juste",
+    "Travailler au calme"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Traduire des textes généraux, puis spécialisés : droit, économie, relations internationales",
+      "Utiliser des logiciels de traduction et l'intelligence artificielle",
+      "Relire et corriger une traduction"
+    ],
+    "annee": null,
+    "sources": [
+      "esrft-anglais"
+    ],
+    "note": "D'après le programme de l'École Roi Fahd."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Agences de traduction, organisations internationales, ministères, Parlement, médias, ambassades.",
+    "annee": null,
+    "sources": [
+      "esrft-anglais"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "L'intelligence artificielle fait maintenant partie du métier : l'École Roi Fahd l'enseigne, avec la correction des traductions automatiques.",
+    "annee": null,
+    "sources": [
+      "esrft-anglais"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence, puis école de traduction, par exemple l'École supérieure Roi Fahd à Tanger, après une présélection et un concours.",
+    "annee": null,
+    "sources": [
+      "esrft-anglais",
+      "esrft"
+    ],
+    "note": "Les langues proposées changent selon la filière : anglais, français, chinois."
+  },
+  "image": {
+    "fichier": "metier-traducteur.webp",
+    "alt": "Une personne tape sur un ordinateur, un carnet ouvert à côté",
+    "auteur": "William Fortunato",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/faceless-freelancer-typing-on-laptop-and-writing-in-journal-indoors-6393017/"
+  },
+  "sources": [
+    {
+      "id": "esrft-anglais",
+      "titre": "École Roi Fahd de traduction, Tanger : traduction arabe, anglais, français",
+      "url": "https://www.uae.ac.ma/formations/esrft/arabic-english-french-translation-0",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "esrft",
+      "titre": "Université Abdelmalek Essaâdi : École supérieure Roi Fahd de traduction",
+      "url": "https://www.uae.ac.ma/etablissements/esrft",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

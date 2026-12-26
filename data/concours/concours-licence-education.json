@@ -1,6 +1,7 @@
 {
   "id": "concours-licence-education",
   "nom": "Concours des licences d'éducation (ESEF)",
+  "en_gros": "C'est la sélection pour entrer dans une école qui forme les futurs professeurs. L'école regarde d'abord le dossier, puis fait passer un entretien. On y explique par exemple pourquoi on veut enseigner.",
   "ecoles": [
     "esef-agadir",
     "esef-berrechid"

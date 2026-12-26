@@ -1,12 +1,49 @@
 {
   "id": "professeur-du-secondaire",
   "nom": "Professeur au collège ou au lycée",
+  "en_gros": "C'est la personne qui enseigne une matière au collège ou au lycée : la physique, les maths, l'anglais... Exemple : elle fait une expérience devant la classe, puis elle aide à comprendre la formule.",
   "domaines": [
     "enseignement",
     "langues-traduction"
   ],
   "moins_connu": false,
   "resume": "Transmettre une matière à des adolescents, au collège ou au lycée.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 4,
+      "max": 4
+    },
+    "annee": null,
+    "sources": [
+      "decret-crmef",
+      "fsjes-lmd"
+    ],
+    "note": "Trois ans de licence, puis un an de formation après le concours."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu fais cours à deux classes, avec des exemples de la vie de tous les jours."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu aides un élève qui n'a pas compris un exercice."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu prépares un contrôle et le cours de demain."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu corriges des copies et tu notes ce qu'il faut revoir."
+    }
+  ],
+  "a_aimer": [
+    "Une matière que tu adores",
+    "Parler devant un groupe",
+    "Travailler avec des adolescents",
+    "Voir quelqu'un comprendre grâce à toi"
+  ],
   "quotidien": {
     "valeur": [
       "Enseigner une matière, comme la physique-chimie",
@@ -90,6 +127,13 @@
       "url": "https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D8%B1%D8%B4%D9%8A%D8%AD-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D9%88%D9%84%D9%88%D8%AC-%D8%B3%D9%84%D9%83-%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A3%D8%B7%D8%B1-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%B3-%D8%A8%D8%B1%D8%B3%D9%85-%D8%AF%D9%88%D8%B1%D8%A9-%D9%86%D9%88%D9%86%D8%A8%D8%B1-2025",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
     }
   ],
   "statut_verification": "à vérifier",

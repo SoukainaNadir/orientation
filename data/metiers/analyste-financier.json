@@ -1,0 +1,119 @@
+{
+  "id": "analyste-financier",
+  "nom": "Analyste financier",
+  "en_gros": "C'est la personne qui lit les comptes d'une entreprise comme un médecin lit des analyses. Elle dit si tout va bien, et où sont les dangers. Exemple : avant un gros emprunt, elle calcule si l'entreprise pourra le rembourser.",
+  "domaines": [
+    "commerce-gestion",
+    "statistique-economie"
+  ],
+  "moins_connu": true,
+  "resume": "Étudier les chiffres d'une entreprise pour savoir si elle va bien.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "al-omrane-analyste"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu ouvres tes tableaux et tu regardes ce qui a changé depuis hier."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu compares les résultats d'une entreprise sur trois ans."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu fais un graphique clair et tu écris ton avis en quelques lignes."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu présentes tes conclusions à la direction."
+    }
+  ],
+  "a_aimer": [
+    "Les chiffres et les tableaux",
+    "Chercher la cause d'un résultat",
+    "Suivre l'économie dans l'actualité",
+    "Travailler avec précision"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Analyser les risques liés à l'argent",
+      "Suivre les crédits et leurs remboursements",
+      "Négocier avec les banques",
+      "Donner l'alerte et proposer des solutions"
+    ],
+    "annee": null,
+    "sources": [
+      "al-omrane-analyste"
+    ],
+    "note": "D'après un poste chez Al Omrane."
+  },
+  "qualites": {
+    "valeur": [
+      "Aimer les chiffres",
+      "Rigueur et précision",
+      "Capacité d'analyse",
+      "Esprit d'équipe",
+      "Pédagogie"
+    ],
+    "annee": null,
+    "sources": [
+      "al-omrane-analyste"
+    ]
+  },
+  "debouches": {
+    "valeur": "Banques, assurances, salles des marchés, cabinets de conseil et grandes entreprises.",
+    "annee": null,
+    "sources": [
+      "insea-actuariat",
+      "al-omrane-analyste"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Il faut aussi savoir expliquer : l'annonce d'Al Omrane cite la pédagogie parmi les qualités attendues.",
+    "annee": "2022",
+    "sources": [
+      "al-omrane-analyste"
+    ]
+  },
+  "etudes": {
+    "valeur": "Bac+5 en finance ou en contrôle de gestion.",
+    "annee": "2022",
+    "sources": [
+      "al-omrane-analyste"
+    ],
+    "note": "Pour ce poste, 2 ans d'expérience étaient demandés."
+  },
+  "image": {
+    "fichier": "metier-analyste-financier.webp",
+    "alt": "Une personne regarde des courbes financières sur plusieurs écrans",
+    "auteur": "AlphaTradeZone",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/trader-looking-at-charts-in-the-monitors-5831253/"
+  },
+  "sources": [
+    {
+      "id": "al-omrane-analyste",
+      "titre": "Holding Al Omrane : poste d'analyste financier (2022)",
+      "url": "https://www.alomrane.gov.ma/Le-groupe/Offre-d-emplois/01-analyste-financier-au-sein-de-holding-al-omrane",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "insea-actuariat",
+      "titre": "INSEA : filière actuariat-finance 2019-2024 (PDF)",
+      "url": "https://insea.ac.ma/files/Filire_AF_19_24.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,11 +1,48 @@
 {
   "id": "huissier-de-justice",
   "nom": "Huissier de justice",
+  "en_gros": "C'est la personne qui apporte les papiers de la justice et fait appliquer les décisions du tribunal. Elle peut aussi constater un fait. Exemple : un voisin abîme un mur ; elle vient voir et écrit exactement ce qu'elle constate.",
   "domaines": [
     "droit"
   ],
   "moins_connu": true,
   "resume": "Remettre les actes de justice et faire appliquer les décisions des tribunaux.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 4
+    },
+    "annee": null,
+    "sources": [
+      "loi-81-03",
+      "fsjes-lmd"
+    ],
+    "note": "Une licence, puis environ six mois de stage selon la loi 81.03. Une nouvelle loi (46.21) existe : durée à confirmer."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu prépares ta tournée : des documents à remettre en main propre."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu remets une convocation et tu expliques de quoi il s'agit."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu fais un constat : tu regardes, tu prends des photos, tu notes les faits."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Au bureau, tu rédiges tes actes et tu les inscris dans ton registre."
+    }
+  ],
+  "a_aimer": [
+    "Se déplacer et rencontrer des gens",
+    "Rester calme quand les autres s'énervent",
+    "Décrire les faits avec précision",
+    "Respecter des règles strictes"
+  ],
   "quotidien": {
     "valeur": [
       "Remettre des convocations et des actes de justice",
@@ -19,9 +56,16 @@
     ]
   },
   "qualites": {
-    "valeur": null,
+    "valeur": [
+      "Loyauté",
+      "Rigueur",
+      "Respect du secret professionnel"
+    ],
     "annee": null,
-    "sources": []
+    "sources": [
+      "loi-81-03"
+    ],
+    "note": "D'après les obligations fixées par la loi 81.03."
   },
   "debouches": {
     "valeur": "Profession judiciaire, exercée sous le contrôle du président du tribunal de première instance.",
@@ -58,6 +102,27 @@
       "url": "https://justice.gov.ma/%D8%A7%D9%84%D9%85%D9%81%D9%88%D8%B6%D9%88%D9%86-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A6%D9%8A%D9%88%D9%86/",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "loi-81-03",
+      "titre": "Loi 81.03 sur la profession d'huissier de justice, en arabe (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/12/11/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.06.23%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2081.03%20%D8%A8%D8%AA%D9%86%D8%B8%D9%8A%D9%85%20%D9%85%D9%87%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%81%D9%88%D8%B6%D9%8A%D9%86%20%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A6%D9%8A%D9%8A%D9%86-1733906892345.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-46-21",
+      "titre": "Loi 46.21 sur la profession d'huissier de justice, nouveau texte en arabe (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2026/06/26/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%201.25.49%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2046.21%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82-1782468659592.pdf",
+      "officielle": true,
+      "consulte_le": null
     }
   ],
   "statut_verification": "à vérifier",

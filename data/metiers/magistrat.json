@@ -1,11 +1,42 @@
 {
   "id": "magistrat",
   "nom": "Magistrat",
+  "en_gros": "C'est la personne qui rend la justice. Le juge écoute chacun, puis décide selon la loi. Le procureur, lui, défend l'intérêt de toute la société. Exemple : après un accident, le juge décide qui doit réparer les dégâts.",
   "domaines": [
     "droit"
   ],
   "moins_connu": false,
   "resume": "Rendre la justice comme juge, ou défendre l'intérêt de la société au parquet.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Un diplôme universitaire est demandé, puis une formation à l'Institut supérieur de la magistrature. Leur durée est à vérifier."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu présides une audience et tu écoutes chaque personne."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu poses des questions pour comprendre ce qui s'est vraiment passé."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu relis la loi et les documents avant de décider."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu écris ta décision et tu expliques pourquoi."
+    }
+  ],
+  "a_aimer": [
+    "La justice et l'équité",
+    "Écouter les deux côtés",
+    "Prendre une décision et l'assumer",
+    "Lire des dossiers longs"
+  ],
   "quotidien": {
     "valeur": [
       "Au siège : appliquer la loi de façon impartiale et rendre des décisions",

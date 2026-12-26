@@ -1,0 +1,112 @@
+{
+  "id": "adoul",
+  "nom": "Adoul",
+  "en_gros": "C'est la personne qui écrit les actes officiels liés à la famille et aux biens. Elle travaille avec un autre adoul et sous le contrôle d'un juge. Exemple : lors d'un mariage, les adouls écoutent les époux et rédigent l'acte.",
+  "domaines": [
+    "droit"
+  ],
+  "moins_connu": true,
+  "resume": "Écrire les actes officiels de la vie des familles, comme le mariage.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Le diplôme exigé est à vérifier. Après le concours, il y a environ un an de stage."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu reçois une famille et tu vérifies les papiers."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Avec un autre adoul, tu écoutes les personnes et tu notes leurs déclarations."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu rédiges l'acte, mot par mot, puis tu l'inscris dans le registre."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu déposes les actes prêts chez le juge chargé de les contrôler."
+    }
+  ],
+  "a_aimer": [
+    "La langue arabe et la belle écriture",
+    "Le droit de la famille",
+    "Le contact avec les familles",
+    "Le calme et la précision"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Recevoir les déclarations avec un autre adoul",
+      "Les inscrire dans un registre et rédiger l'acte",
+      "Présenter l'acte au juge chargé du contrôle",
+      "Faire les démarches d'enregistrement"
+    ],
+    "annee": null,
+    "sources": [
+      "decret-adoul"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Bureaux d'adouls, en lien avec la section de la famille du tribunal.",
+    "annee": null,
+    "sources": [
+      "decret-adoul"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Un adoul ne travaille pas seul : les déclarations sont reçues à deux.",
+    "annee": null,
+    "sources": [
+      "decret-adoul"
+    ],
+    "note": "Une nouvelle loi (16.22) sur la profession est annoncée : les règles peuvent changer."
+  },
+  "etudes": {
+    "valeur": "Concours écrit et oral (droit de la famille, droit musulman, successions), environ un an de stage, puis examen professionnel.",
+    "annee": null,
+    "sources": [
+      "decret-adoul"
+    ],
+    "note": "Règles issues de la loi 16.03, qui peuvent changer."
+  },
+  "image": {
+    "fichier": "metier-adoul.webp",
+    "alt": "Une main signe un document officiel avec un stylo blanc",
+    "auteur": "Tima Miroshnichenko",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/person-signing-on-a-paper-7567600/"
+  },
+  "sources": [
+    {
+      "id": "decret-adoul",
+      "titre": "Décret 2.08.378 sur la profession d'adoul, en arabe (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2025/11/10/%D9%85%D8%B1%D8%B3%D9%88%D9%85%202.08.378%20%D8%A8%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%A3%D8%AD%D9%83%D8%A7%D9%85%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2016.03%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%AE%D8%B7%D8%A9%20%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%84%D8%A9-1762772579511.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ministere",
+      "titre": "Ministère de la Justice : les adouls (en arabe)",
+      "url": "https://justice.gov.ma/%D8%A7%D9%84%D8%B9%D8%AF%D9%88%D9%84/",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "loi-16-22",
+      "titre": "Ministère de la Justice : projet de loi 16.22 sur les adouls (février 2026, en arabe)",
+      "url": "https://justice.gov.ma/2026/02/05/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D9%8A%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82/",
+      "officielle": true,
+      "consulte_le": null
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

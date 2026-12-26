@@ -1,0 +1,105 @@
+{
+  "id": "createur-d-entreprise",
+  "nom": "Créateur d'entreprise",
+  "en_gros": "C'est la personne qui lance sa propre activité au lieu de travailler pour quelqu'un. Elle trouve une idée, des clients, et gère tout. Exemple : ouvrir une boutique en ligne de produits du Maroc.",
+  "domaines": [
+    "commerce-gestion"
+  ],
+  "moins_connu": false,
+  "resume": "Partir d'une idée et en faire une activité qui fait vivre.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Les conditions du statut d'auto-entrepreneur ne citent pas de diplôme. Des études de gestion peuvent aider."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu réponds aux messages des clients et tu prépares les commandes."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu cherches un fournisseur moins cher et tu négocies."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu fais des photos de tes produits et tu les publies en ligne."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu notes ce que tu as vendu et ce que tu as dépensé."
+    }
+  ],
+  "a_aimer": [
+    "Avoir des idées et les essayer",
+    "Décider sans attendre qu'on te le demande",
+    "Accepter de se tromper et de recommencer",
+    "Vendre et convaincre"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Exercer une activité de commerce, d'artisanat, d'industrie ou de service",
+      "Faire des factures aux clients",
+      "Déclarer ses ventes tous les trois mois, même s'il n'y en a pas",
+      "Payer l'impôt lié à ses ventes"
+    ],
+    "annee": null,
+    "sources": [
+      "auto-entrepreneur"
+    ],
+    "note": "Pour le statut d'auto-entrepreneur."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "À son compte, dans le commerce, l'artisanat, l'industrie ou les services.",
+    "annee": null,
+    "sources": [
+      "auto-entrepreneur"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le statut d'auto-entrepreneur permet de commencer avec peu de démarches et de travailler chez soi. Il est limité à 500 000 DH de ventes par an, ou 200 000 DH pour les services.",
+    "annee": null,
+    "sources": [
+      "auto-entrepreneur"
+    ],
+    "note": "Dépliant sans date : montants à confirmer."
+  },
+  "etudes": {
+    "valeur": "Pas de parcours unique. Les ENCG citent la création d'entreprise parmi leurs débouchés.",
+    "annee": null,
+    "sources": [
+      "encg-diplome"
+    ]
+  },
+  "image": {
+    "fichier": "metier-createur-d-entreprise.webp",
+    "alt": "Une personne prépare des commandes entre des cartons, un ordinateur et des vêtements",
+    "auteur": "Kampus Production",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/woman-standing-next-to-a-desk-with-a-laptop-and-cardboard-boxes-and-writing-on-paper-7857553/"
+  },
+  "sources": [
+    {
+      "id": "auto-entrepreneur",
+      "titre": "Maroc PME : le statut d'auto-entrepreneur (PDF)",
+      "url": "https://marocpme.gov.ma/wp-content/uploads/2020/05/AE-D%C3%A9pliant-FINAL-1.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "encg-diplome",
+      "titre": "ENCG Casablanca : diplôme de l'ENCG",
+      "url": "https://www.encgcasa.ma/formation/dipl%C3%B4me-de-lencg/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

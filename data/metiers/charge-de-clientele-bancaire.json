@@ -1,0 +1,110 @@
+{
+  "id": "charge-de-clientele-bancaire",
+  "nom": "Chargé de clientèle en banque",
+  "en_gros": "C'est la personne que l'on rencontre à la banque quand on a un projet. Elle écoute, explique et propose une solution. Exemple : une famille veut acheter un appartement ; elle calcule avec elle le crédit possible.",
+  "domaines": [
+    "commerce-gestion"
+  ],
+  "moins_connu": false,
+  "resume": "Conseiller les clients d'une banque sur leur argent et leurs projets.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "credit-agricole"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu ouvres ton agenda et tu prépares les rendez-vous de la journée."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu expliques à un jeune couple comment fonctionne un crédit."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu appelles des clients pour savoir si tout va bien et tu proposes une épargne."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu complètes les dossiers et tu regardes où tu en es dans tes objectifs."
+    }
+  ],
+  "a_aimer": [
+    "Le contact avec le public",
+    "Expliquer simplement des choses compliquées",
+    "Les chiffres de tous les jours",
+    "Relever des défis de vente"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Suivre un groupe de clients particuliers",
+      "Conseiller sur l'épargne, le crédit et l'assurance",
+      "Repérer les besoins et proposer un service",
+      "Garder un bon contact dans la durée"
+    ],
+    "annee": null,
+    "sources": [
+      "credit-agricole"
+    ],
+    "note": "D'après un poste au Crédit Agricole du Maroc."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Agences bancaires, dans toutes les régions du Maroc.",
+    "annee": null,
+    "sources": [
+      "credit-agricole",
+      "credit-agricole-regions"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "C'est un métier de conseil, mais aussi de vente : il faut proposer des produits et développer sa clientèle.",
+    "annee": null,
+    "sources": [
+      "credit-agricole"
+    ]
+  },
+  "etudes": {
+    "valeur": "Bac+3 à Bac+5 en commerce, gestion ou finance.",
+    "annee": "2025",
+    "sources": [
+      "credit-agricole"
+    ],
+    "note": "Pour ce poste, 3 ans d'expérience étaient demandés."
+  },
+  "image": {
+    "fichier": "metier-charge-de-clientele-bancaire.webp",
+    "alt": "Une personne en costume conseille un client à son bureau",
+    "auteur": "RDNE Stock project",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-mortgage-broker-talking-to-a-client-8292830/"
+  },
+  "sources": [
+    {
+      "id": "credit-agricole",
+      "titre": "Crédit Agricole du Maroc : postes de chargés de clientèle (2025)",
+      "url": "https://www.creditagricole.ma/fr/capital-humain/offres-emploi/charges-de-clientele-directions-regionales-marrakech-safi-beni-mellal",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "credit-agricole-regions",
+      "titre": "Crédit Agricole du Maroc : postes de chargés de clientèle (2019)",
+      "url": "https://www.creditagricole.ma/fr/capital-humain/offres-emploi/charge-de-clientele",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
