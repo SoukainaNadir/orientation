@@ -1,6 +1,7 @@
 {
   "id": "fmp-marrakech",
   "nom": "Faculté de médecine et de pharmacie de Marrakech",
+  "en_gros": "C'est une faculté publique pour devenir médecin ou pharmacien. On fait des stages à l'hôpital dès l'été après la première année. Après le doctorat, on peut continuer pour devenir spécialiste, par exemple du cœur ou des enfants.",
   "sigle": "FMP Marrakech",
   "type": "fmp",
   "secteur": "public",
@@ -99,6 +100,46 @@
         "pharmacien"
       ],
       "debouches": "Officine ou établissement pharmaceutique."
+    },
+    {
+      "nom": "Spécialités médicales (après le doctorat)",
+      "diplome": {
+        "valeur": "Diplôme de spécialité médicale",
+        "annee": null,
+        "sources": [
+          "fmpm-guide"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 4,
+        "annee": "2024",
+        "sources": [
+          "fmpm-guide"
+        ],
+        "note": "En plus des années de médecine. Accès par le concours de résidanat ou après l'internat."
+      },
+      "metiers": [],
+      "debouches": "Médecin spécialiste, à l'hôpital, en clinique ou en cabinet. La liste des spécialités ouvertes est à vérifier."
+    },
+    {
+      "nom": "Spécialités chirurgicales (après le doctorat)",
+      "diplome": {
+        "valeur": "Diplôme de spécialité médicale",
+        "annee": null,
+        "sources": [
+          "fmpm-guide"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": "2024",
+        "sources": [
+          "fmpm-guide"
+        ],
+        "note": "En plus des années de médecine. Accès par le concours de résidanat ou après l'internat."
+      },
+      "metiers": [],
+      "debouches": "Chirurgien dans la spécialité choisie, à l'hôpital, en clinique ou en cabinet. La liste des spécialités ouvertes est à vérifier."
     }
   ],
   "frais": {

@@ -1,0 +1,113 @@
+{
+  "id": "astronome",
+  "nom": "Astronome",
+  "en_gros": "Il ou elle étudie les étoiles, les planètes et l'univers. Au Maroc, il existe un observatoire à l'Oukaïmeden, près de Marrakech, qui a aidé à découvrir des planètes lointaines.",
+  "domaines": [
+    "sciences-recherche"
+  ],
+  "moins_connu": true,
+  "resume": "Étudier les étoiles, les planètes et l'univers.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 8,
+      "max": 8
+    },
+    "annee": null,
+    "sources": [
+      "lmd",
+      "uca-astro"
+    ],
+    "note": "Au moins 8 ans, jusqu'au doctorat."
+  },
+  "journee_type": [
+    {
+      "moment": "L'après-midi",
+      "texte": "Sur l'ordinateur, tu analyses les mesures de la nuit d'avant."
+    },
+    {
+      "moment": "Le soir",
+      "texte": "Tu prépares le télescope et tu vérifies la météo."
+    },
+    {
+      "moment": "La nuit",
+      "texte": "Tu observes une étoile pendant des heures : sa lumière baisse un peu, peut-être une planète qui passe."
+    }
+  ],
+  "a_aimer": [
+    "La physique et les maths",
+    "Programmer",
+    "La nuit et la montagne",
+    "La curiosité et la patience"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Observer le ciel et publier ses découvertes",
+      "Faire vivre un observatoire",
+      "Choisir les meilleurs lieux d'observation",
+      "Expliquer l'univers au public et aux élèves"
+    ],
+    "annee": null,
+    "sources": [
+      "uca-oukaimeden"
+    ],
+    "note": "D'après le parcours du directeur de l'observatoire."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Recherche en astrophysique et sciences spatiales, enseignement supérieur, traitement de données.",
+    "annee": null,
+    "sources": [
+      "uca-astro"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "etudes": {
+    "valeur": "Licence de physique, puis un master d'astrophysique comme celui de Marrakech, puis un doctorat.",
+    "annee": null,
+    "sources": [
+      "uca-astro",
+      "lmd"
+    ],
+    "note": "Le master se fait sur dossier, avec un écrit et un oral."
+  },
+  "image": {
+    "fichier": "metier-astronome.webp",
+    "alt": "Deux personnes à côté d'un télescope, sous la Voie lactée",
+    "auteur": "Akbar Nemati",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/backview-of-couple-standing-beside-a-telescope-13213753/"
+  },
+  "sources": [
+    {
+      "id": "lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "uca-astro",
+      "titre": "Université Cadi Ayyad : master physique des hautes énergies, astrophysique et sciences spatiales",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/physique-des-hautes-energies-astrophysique-et-sciences-spatiales",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uca-oukaimeden",
+      "titre": "Université Cadi Ayyad : le directeur de l'observatoire de l'Oukaïmeden",
+      "url": "https://www.uca.ma/fssm/fr/page/pr-zouhair-benkhaldoun-astronome-et-directeur-de-lobservatoire-de-loukaimeden",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,94 @@
+{
+  "id": "ingenieur-maintenance-aeronautique",
+  "nom": "Ingénieur en maintenance des avions militaires",
+  "en_gros": "Avant chaque vol, l'avion doit être en parfait état. Cet ingénieur ou cette ingénieure organise les contrôles et les réparations, et dirige l'équipe technique. La vie du pilote en dépend.",
+  "domaines": [
+    "militaire"
+  ],
+  "moins_connu": true,
+  "resume": "Garder les avions militaires en parfait état de vol.",
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu regardes le programme : quels avions volent, lesquels passent au contrôle."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Dans le hangar, tu vérifies une réparation avec l'équipe."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Un pilote signale un bruit étrange. Vous cherchez la panne ensemble."
+    }
+  ],
+  "a_aimer": [
+    "La mécanique et la physique",
+    "Les avions",
+    "La rigueur, sans exception",
+    "Diriger une équipe"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Programmer les entretiens des avions",
+      "Vérifier que les travaux respectent les normes",
+      "Faire les contrôles et les essais avant les missions",
+      "Former l'équipe technique"
+    ],
+    "annee": null,
+    "sources": [
+      "map-maintenance"
+    ],
+    "note": "Source : MAP."
+  },
+  "qualites": {
+    "valeur": [
+      "Rigueur",
+      "Minutie",
+      "Organisation"
+    ],
+    "annee": null,
+    "sources": [
+      "map-maintenance"
+    ],
+    "note": "Source : MAP."
+  },
+  "debouches": {
+    "valeur": "Bases aériennes des Forces Royales Air, par exemple à Kénitra.",
+    "annee": null,
+    "sources": [
+      "map-maintenance"
+    ],
+    "note": "Source : MAP."
+  },
+  "bon_a_savoir": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur d'État en mécanique avion, à l'École Royale de l'Air.",
+    "annee": null,
+    "sources": [
+      "map-maintenance"
+    ],
+    "note": "La durée et les conditions d'accès sont à vérifier. Source : MAP."
+  },
+  "image": {
+    "fichier": "metier-ingenieur-maintenance-aeronautique.webp",
+    "alt": "Un avion dans un hangar d'entretien, avec deux personnes au sol",
+    "auteur": "Peter Xie",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/aircraft-maintenance-crew-near-airplane-in-hangar-37616798/"
+  },
+  "sources": [
+    {
+      "id": "map-maintenance",
+      "titre": "Agence MAP : la maintenance des avions des Forces Royales Air",
+      "url": "https://www.mapnews.ma/fr/dossier/le-commandant-hayat-ababsa-la-maintenance-des-avions-entre-de-bonnes-mains",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

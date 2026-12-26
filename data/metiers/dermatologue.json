@@ -1,0 +1,135 @@
+{
+  "id": "dermatologue",
+  "nom": "Dermatologue",
+  "en_gros": "C'est le médecin de la peau, des cheveux et des ongles. Il soigne l'acné, l'eczéma ou les allergies, et surveille les grains de beauté. Beaucoup de choses se voient à l'œil nu, encore faut-il savoir regarder.",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": false,
+  "resume": "Soigner la peau, les cheveux et les ongles.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 10,
+      "max": 11
+    },
+    "annee": null,
+    "sources": [
+      "fmpm-guide",
+      "formation"
+    ],
+    "note": "Total calculé : 6 ou 7 ans de médecine selon la faculté, puis 4 ans de spécialité."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Consultations : acné, eczéma, taches sur la peau."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Avec une loupe spéciale, tu examines un grain de beauté."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu retires une petite lésion ou tu fais une séance de laser."
+    }
+  ],
+  "a_aimer": [
+    "Observer les détails",
+    "Voir beaucoup de patients différents",
+    "Les petits gestes précis",
+    "Aider les gens à se sentir mieux dans leur peau"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Soigner l'acné, l'eczéma et le psoriasis",
+      "Repérer et traiter les cancers de la peau",
+      "Faire de petites opérations et des séances de laser",
+      "Soigner aussi les enfants, les cheveux et les ongles"
+    ],
+    "annee": null,
+    "sources": [
+      "hck-medical"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Hôpital public, clinique ou cabinet privé.",
+    "annee": null,
+    "sources": [
+      "loi-medecine"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On choisit sa spécialité après le doctorat de médecine, pas après le bac. Le nouveau décret prévoit ensuite au moins 3 ans de travail dans le public.",
+    "annee": "2026",
+    "sources": [
+      "decret-2026"
+    ],
+    "note": "Pour les premières promotions, la durée prévue est plus longue : de 4 à 6 ans."
+  },
+  "etudes": {
+    "valeur": "Doctorat en médecine, puis une spécialité de 4 ans. On y entre par le concours de résidanat, ou après deux ans d'internat à l'hôpital.",
+    "annee": "2024",
+    "sources": [
+      "fmpm-guide"
+    ],
+    "note": "Un nouveau décret est sorti en 2026 : la durée est à confirmer auprès de la faculté."
+  },
+  "image": {
+    "fichier": "metier-dermatologue.webp",
+    "alt": "Une médecin regarde la peau d'une personne, agrandie sur une tablette",
+    "auteur": "Gustavo Fring",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/doctor-examining-patient-using-a-gadget-7446672/"
+  },
+  "sources": [
+    {
+      "id": "fmpm-guide",
+      "titre": "FMP Marrakech : guide de l'étudiant 2024 (PDF)",
+      "url": "https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "formation",
+      "titre": "FMP Rabat : formation au diplôme de docteur en médecine (PDF)",
+      "url": "https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "hck-medical",
+      "titre": "Hôpital universitaire Cheikh Khalifa, Casablanca : spécialités médicales",
+      "url": "https://www.hck.ma/fr/pole/pole-specialites-medicales/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-medecine",
+      "titre": "Loi 131-13 sur l'exercice de la médecine (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/22/la%20loi%20relative%20%C3%A0%20l'exercice%20de%20la%20m%C3%A9decine-1711117195702.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "decret-2026",
+      "titre": "Décret 2-26-342 sur les études de médecine, internat et résidanat (ministère de la Fonction publique, en arabe)",
+      "url": "https://mmsp.gov.ma/sites/default/files/publications/D%C3%A9cret%20n%C2%B0%202.26.342.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fmpc-residanat",
+      "titre": "FMP Casablanca : concours de résidanat 2026, spécialités ouvertes (PDF)",
+      "url": "https://www.fmpc.ac.ma/wp-content/uploads/2026/06/Concours-R%C3%A9sidanat-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

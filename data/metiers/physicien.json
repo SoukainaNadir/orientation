@@ -1,0 +1,107 @@
+{
+  "id": "physicien",
+  "nom": "Physicien",
+  "en_gros": "Il ou elle cherche les règles du monde : lumière, énergie, mouvement, atomes. Exemple : inventer un meilleur panneau solaire. On fait des expériences, des calculs et des programmes.",
+  "domaines": [
+    "sciences-recherche"
+  ],
+  "moins_connu": false,
+  "resume": "Comprendre la matière, la lumière et l'énergie.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 8
+    },
+    "annee": null,
+    "sources": [
+      "fs-tetouan",
+      "lmd"
+    ],
+    "note": "3 ans pour une licence, 5 pour un master, au moins 8 pour un doctorat."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu règles une expérience avec un laser. Un millimètre d'écart change tout."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu écris un petit programme pour traiter les mesures."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Discussion au tableau avec un collègue : pourquoi le résultat est différent du calcul ?"
+    }
+  ],
+  "a_aimer": [
+    "La physique et les maths",
+    "Comprendre le « pourquoi »",
+    "L'informatique",
+    "Chercher longtemps sans se décourager"
+  ],
+  "quotidien": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Recherche, enseignement, industrie, ingénierie, finance et conseil.",
+    "annee": null,
+    "sources": [
+      "fs-tetouan"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Après une licence de physique, on peut aussi entrer dans certaines écoles d'ingénieurs, sur concours ou sur dossier.",
+    "annee": null,
+    "sources": [
+      "uca-physique"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence de physique dans une faculté des sciences, puis master. Pour faire de la recherche, un doctorat.",
+    "annee": null,
+    "sources": [
+      "uca-physique",
+      "fs-tetouan",
+      "lmd"
+    ]
+  },
+  "image": {
+    "fichier": "metier-physicien.webp",
+    "alt": "Des rayons laser de toutes les couleurs se croisent dans le noir",
+    "auteur": "Pixabay",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/assorted-color-laser-lights-417458/"
+  },
+  "sources": [
+    {
+      "id": "fs-tetouan",
+      "titre": "Faculté des sciences de Tétouan : offre de formation 2023-2024 (PDF)",
+      "url": "https://www.fst.ac.ma/site/sites/default/files/Brochure%20Facult%C3%A9%20des%20Sciences%20de%20T%C3%A9touan%20%202023-2024-act.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "uca-physique",
+      "titre": "Faculté des sciences Semlalia, Marrakech : licence de physique",
+      "url": "https://www.uca.ma/fssm/fr/departement/physique/licence-detudes-fondamentales-sciences-de-la-matiere-physique",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

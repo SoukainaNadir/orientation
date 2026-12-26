@@ -1,0 +1,102 @@
+{
+  "id": "technicien-de-laboratoire",
+  "nom": "Technicien de laboratoire médical",
+  "en_gros": "C'est la personne qui fait les analyses : sang, urine et autres prélèvements. Le médecin a besoin de ses résultats pour savoir ce qu'a le patient.",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": false,
+  "resume": "Réaliser les analyses qui aident à trouver une maladie.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Tôt le matin",
+      "texte": "Tu fais les prises de sang et tu colles une étiquette sur chaque tube."
+    },
+    {
+      "moment": "Le matin",
+      "texte": "Tu passes les tubes dans les machines et tu surveilles les résultats."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu regardes une goutte de sang au microscope, puis tu nettoies et ranges le matériel."
+    }
+  ],
+  "a_aimer": [
+    "La biologie et la chimie",
+    "Les machines et le microscope",
+    "La rigueur : pas d'erreur de tube",
+    "Un travail plutôt calme"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Faire des prélèvements",
+      "Réaliser les analyses et contrôler leur qualité",
+      "Repérer ce qui est anormal",
+      "Entretenir et stériliser le matériel"
+    ],
+    "annee": null,
+    "sources": [
+      "upf-labo"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Fonction publique et secteur privé.",
+    "annee": null,
+    "sources": [
+      "upf-labo"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "etudes": {
+    "valeur": "Licence professionnelle dans un ISPITS, filière laboratoire, en 3 ans.",
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ],
+    "note": "Les villes où cette filière est ouverte sont à vérifier auprès des ISPITS."
+  },
+  "image": {
+    "fichier": "metier-technicien-de-laboratoire.webp",
+    "alt": "Une main gantée range des tubes dans un laboratoire",
+    "auteur": "Andy Coffie",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/laboratory-technician-organizing-test-tubes-33658644/"
+  },
+  "sources": [
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "upf-labo",
+      "titre": "Université privée de Fès : technologie de laboratoire biomédical",
+      "url": "https://upf.ac.ma/etab_sante_form_ltl.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

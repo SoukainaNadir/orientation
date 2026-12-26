@@ -1,0 +1,96 @@
+{
+  "id": "controleur-aerien-militaire",
+  "nom": "Contrôleur aérien militaire",
+  "en_gros": "Depuis la tour de contrôle d'une base, il ou elle guide les avions militaires par radio. Le pilote est dans le ciel, le contrôleur lui dit quand il peut atterrir sans danger.",
+  "domaines": [
+    "militaire"
+  ],
+  "moins_connu": true,
+  "resume": "Guider les avions militaires jusqu'à l'atterrissage.",
+  "journee_type": [
+    {
+      "moment": "À la prise de poste",
+      "texte": "Tu lis la météo et le programme des vols."
+    },
+    {
+      "moment": "Pendant le service",
+      "texte": "Tu parles aux pilotes par radio et tu surveilles plusieurs avions à la fois."
+    },
+    {
+      "moment": "En cas d'imprévu",
+      "texte": "Un avion signale une panne : tu libères la piste et tu restes calme."
+    },
+    {
+      "moment": "À la fin",
+      "texte": "Tu passes le relais : la tour ne reste jamais vide."
+    }
+  ],
+  "a_aimer": [
+    "L'aviation",
+    "Rester concentré",
+    "Parler clairement",
+    "Faire plusieurs choses à la fois"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Organiser le trafic aérien en sécurité",
+      "Rester en contact permanent avec le pilote",
+      "Repérer vite un problème et le régler",
+      "Assurer une présence à la tour 24 h sur 24"
+    ],
+    "annee": null,
+    "sources": [
+      "map-controle"
+    ],
+    "note": "Source : MAP."
+  },
+  "qualites": {
+    "valeur": [
+      "Sens de l'analyse et réflexes",
+      "Résistance au stress",
+      "Fermeté et diplomatie"
+    ],
+    "annee": null,
+    "sources": [
+      "map-controle"
+    ],
+    "note": "Source : MAP."
+  },
+  "debouches": {
+    "valeur": "Bases aériennes des Forces Royales Air, par exemple à Kénitra.",
+    "annee": null,
+    "sources": [
+      "map-controle"
+    ],
+    "note": "Source : MAP."
+  },
+  "bon_a_savoir": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "L'école, la durée et les conditions d'accès sont à vérifier auprès des Forces Armées Royales."
+  },
+  "image": {
+    "fichier": "metier-controleur-aerien-militaire.webp",
+    "alt": "Des tours de contrôle dans un aéroport",
+    "auteur": "Magda Ehlers",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/air-traffic-control-at-amsterdam-airport-14999417/"
+  },
+  "sources": [
+    {
+      "id": "map-controle",
+      "titre": "Agence MAP : les contrôleuses aériennes des Forces Royales Air",
+      "url": "https://www.mapexpress.ma/actualite/societe-et-regions/forces-royales-air-gente-feminine-prend-controle-frequences-aeronautiques-2/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

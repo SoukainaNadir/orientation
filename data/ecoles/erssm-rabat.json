@@ -1,6 +1,7 @@
 {
   "id": "erssm-rabat",
   "nom": "École Royale du Service de Santé Militaire",
+  "en_gros": "C'est l'école des soignants de l'armée : médecins, pharmaciens, dentistes et vétérinaires. On fait des études de santé et on est militaire en même temps.",
   "sigle": "ERSSM",
   "type": "ecole-militaire",
   "secteur": "public",

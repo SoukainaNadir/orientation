@@ -1,0 +1,102 @@
+{
+  "id": "dieteticien",
+  "nom": "Diététicien",
+  "en_gros": "Il ou elle aide à mieux manger pour rester en bonne santé ou aller mieux. Exemple : un plan de repas pour une personne diabétique, qui tient compte de ses goûts et de son budget.",
+  "domaines": [
+    "sante"
+  ],
+  "moins_connu": false,
+  "resume": "Aider à bien manger, selon la santé et la vie de chacun.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu parles avec un patient de ce qu'il mange vraiment, sans le juger."
+    },
+    {
+      "moment": "À midi",
+      "texte": "À la cantine de l'hôpital, tu vérifies les repas du jour."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu écris un plan de repas simple et tu animes un atelier dans une école."
+    }
+  ],
+  "a_aimer": [
+    "L'alimentation et la cuisine",
+    "La biologie et la chimie",
+    "Convaincre avec douceur",
+    "Donner des conseils concrets"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Établir et suivre des régimes adaptés à chaque patient",
+      "Organiser les repas dans un lieu de soin",
+      "Contrôler la qualité et l'hygiène des aliments",
+      "Participer à des actions de santé publique"
+    ],
+    "annee": null,
+    "sources": [
+      "upf-dietetique"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Hôpitaux, cabinets de conseil, cantines, centres de sport, industrie agroalimentaire, contrôle des aliments.",
+    "annee": null,
+    "sources": [
+      "upf-dietetique"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "etudes": {
+    "valeur": "Licence professionnelle dans un ISPITS, filière diététique et nutrition, en 3 ans.",
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ],
+    "note": "Les villes où cette filière est ouverte sont à vérifier auprès des ISPITS."
+  },
+  "image": {
+    "fichier": "metier-dieteticien.webp",
+    "alt": "Une diététicienne à son bureau, un brocoli à la main et des fruits devant elle",
+    "auteur": "beyzahzah",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/nutritionist-holding-broccoli-in-office-15319047/"
+  },
+  "sources": [
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "upf-dietetique",
+      "titre": "Université privée de Fès : diététique et nutrition",
+      "url": "https://upf.ac.ma/etab_sante_form_dn.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

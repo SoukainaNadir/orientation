@@ -1,12 +1,33 @@
 {
   "id": "medecin-militaire",
   "nom": "Médecin militaire",
+  "en_gros": "C'est un médecin qui est aussi militaire. Il soigne les soldats et leurs familles, à l'hôpital ou sur le terrain. Il peut partir en mission, par exemple dans un hôpital de campagne.",
   "domaines": [
     "militaire",
     "sante"
   ],
   "moins_connu": true,
   "resume": "Soigner les militaires et leurs familles, au Maroc et en mission.",
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Consultations à l'infirmerie de la base."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu organises la vaccination d'une unité qui va partir."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Exercice : avec ton équipe, tu montes un petit hôpital sous une tente."
+    }
+  ],
+  "a_aimer": [
+    "Soigner",
+    "La discipline et la vie militaire",
+    "Partir en mission, parfois loin de sa famille",
+    "S'adapter avec peu de moyens"
+  ],
   "quotidien": {
     "valeur": [
       "Assurer la prévention, le traitement et le suivi des patients",

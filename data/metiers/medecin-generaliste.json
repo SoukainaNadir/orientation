@@ -1,11 +1,48 @@
 {
   "id": "medecin-generaliste",
   "nom": "Médecin généraliste",
+  "en_gros": "C'est le médecin qu'on va voir en premier. Il soigne un peu de tout : fièvre, mal de ventre, fatigue. Si le problème est plus compliqué, il envoie chez un spécialiste, comme le cardiologue pour le cœur.",
   "domaines": [
     "sante"
   ],
   "moins_connu": false,
   "resume": "Écouter, examiner et soigner des patients de tous les âges.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 6,
+      "max": 7
+    },
+    "annee": null,
+    "sources": [
+      "fmpm-guide",
+      "formation"
+    ],
+    "note": "6 ans et une thèse selon la faculté de Marrakech, 7 ans selon celle de Rabat."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu reçois des patients un par un : un enfant enrhumé, une dame qui a trop de tension."
+    },
+    {
+      "moment": "À midi",
+      "texte": "Tu lis des résultats d'analyses et tu appelles un patient."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu vas voir chez elle une personne âgée qui ne peut pas se déplacer."
+    },
+    {
+      "moment": "Avant de fermer",
+      "texte": "Tu complètes les dossiers."
+    }
+  ],
+  "a_aimer": [
+    "Le contact avec des gens de tous les âges",
+    "Écouter et expliquer simplement",
+    "Apprendre toute sa vie",
+    "Des études longues, avec beaucoup de choses à retenir"
+  ],
   "quotidien": {
     "valeur": [
       "Poser un diagnostic et prescrire des examens ou un traitement",
@@ -31,11 +68,11 @@
     ]
   },
   "bon_a_savoir": {
-    "valeur": "Il faut être inscrit à l'Ordre national des médecins pour exercer. Le secret médical est obligatoire et la formation continue aussi.",
+    "valeur": "Il faut être inscrit à l'Ordre national des médecins pour exercer. Après le doctorat, on peut continuer 4 ou 5 ans de plus pour devenir spécialiste : cardiologue, pédiatre, chirurgien…",
     "annee": null,
     "sources": [
       "loi-medecine",
-      "code-deontologie"
+      "fmpm-guide"
     ]
   },
   "etudes": {
@@ -73,6 +110,13 @@
       "url": "https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "fmpm-guide",
+      "titre": "FMP Marrakech : guide de l'étudiant 2024 (PDF)",
+      "url": "https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

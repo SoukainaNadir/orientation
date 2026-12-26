@@ -1,11 +1,43 @@
 {
   "id": "chirurgien-dentiste",
   "nom": "Chirurgien-dentiste",
+  "en_gros": "C'est le médecin des dents et de la bouche. Il soigne une carie, enlève une dent abîmée, pose une couronne et explique comment bien se brosser les dents.",
   "domaines": [
     "sante"
   ],
   "moins_connu": false,
   "resume": "Soigner les dents et la bouche, et prévenir les problèmes.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 6,
+      "max": 6
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "amci",
+      "fmd-guide"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Une personne arrive avec une rage de dents. Tu trouves la cause et tu la soulages."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu soignes une carie, avec des gestes de quelques millimètres."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu rassures un enfant qui a peur, puis tu prépares un devis."
+    }
+  ],
+  "a_aimer": [
+    "Le travail précis avec les mains",
+    "Rassurer les gens qui ont peur",
+    "La biologie",
+    "Gérer un cabinet, comme une petite entreprise"
+  ],
   "quotidien": {
     "valeur": [
       "Examiner le patient et choisir les soins nécessaires",

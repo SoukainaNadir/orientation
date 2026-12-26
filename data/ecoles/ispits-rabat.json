@@ -72,6 +72,74 @@
         "infirmier"
       ],
       "debouches": "Soins généraux ou spécialisés, selon l'option. Les options ouvertes à Rabat sont à vérifier."
+    },
+    {
+      "nom": "Sage-femme",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "sage-femme"
+      ],
+      "debouches": "Suivre les grossesses et les naissances. Les filières ouvertes à Rabat sont à vérifier."
+    },
+    {
+      "nom": "Rééducation : kinésithérapie, orthophonie, psychomotricité, orthoprothèse",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "kinesitherapeute",
+        "orthophoniste",
+        "psychomotricien",
+        "orthoprothesiste"
+      ],
+      "debouches": "Hôpital, centre de rééducation ou cabinet. Les filières ouvertes à Rabat sont à vérifier."
+    },
+    {
+      "nom": "Techniques de santé : laboratoire, radiologie, diététique",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "technicien-de-laboratoire",
+        "manipulateur-radiologie",
+        "dieteticien"
+      ],
+      "debouches": "Laboratoires, services de radiologie, hôpitaux. Les filières ouvertes à Rabat sont à vérifier."
     }
   ],
   "frais": {

@@ -1,0 +1,98 @@
+{
+  "id": "parachutiste-militaire",
+  "nom": "Parachutiste militaire",
+  "en_gros": "C'est un ou une militaire qui saute d'un avion en parachute pour rejoindre sa mission. L'infanterie parachutiste est une unité d'élite : la sélection est exigeante.",
+  "domaines": [
+    "militaire"
+  ],
+  "moins_connu": true,
+  "resume": "Sauter en parachute au sein d'une unité d'élite.",
+  "journee_type": [
+    {
+      "moment": "Tôt le matin",
+      "texte": "Course et entraînement physique avec le groupe."
+    },
+    {
+      "moment": "Le matin",
+      "texte": "Tu contrôles ton parachute, pli après pli."
+    },
+    {
+      "moment": "En milieu de journée",
+      "texte": "L'avion décolle. Au signal, tu sautes."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Retour sur l'exercice : ce qui a marché, ce qu'il faut améliorer."
+    }
+  ],
+  "a_aimer": [
+    "Le sport et l'effort",
+    "Les sensations fortes, avec des règles strictes",
+    "La vie de groupe",
+    "Dépasser sa peur"
+  ],
+  "quotidien": {
+    "valeur": [
+      "S'entraîner au saut et à la chute libre",
+      "Contrôler, réparer et plier les parachutes",
+      "Former les autres sur simulateur",
+      "Participer à des compétitions"
+    ],
+    "annee": null,
+    "sources": [
+      "map-para"
+    ],
+    "note": "Source : MAP."
+  },
+  "qualites": {
+    "valeur": [
+      "Courage",
+      "Persévérance",
+      "Sens des responsabilités"
+    ],
+    "annee": null,
+    "sources": [
+      "map-para"
+    ],
+    "note": "Source : MAP."
+  },
+  "debouches": {
+    "valeur": "Infanterie parachutiste des Forces Armées Royales, instruction, entretien des parachutes.",
+    "annee": null,
+    "sources": [
+      "map-para"
+    ],
+    "note": "Source : MAP."
+  },
+  "bon_a_savoir": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "etudes": {
+    "valeur": "Une formation militaire de base, puis une formation spéciale en parachutisme.",
+    "annee": null,
+    "sources": [
+      "map-para"
+    ],
+    "note": "La durée et les conditions d'accès sont à vérifier. Source : MAP."
+  },
+  "image": {
+    "fichier": "metier-parachutiste-militaire.webp",
+    "alt": "Des soldats avec leur parachute marchent vers un hélicoptère",
+    "auteur": "Art Guzman",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/soldiers-walking-towards-a-helicopter-in-a-field-10843101/"
+  },
+  "sources": [
+    {
+      "id": "map-para",
+      "titre": "Agence MAP : les parachutistes des Forces Armées Royales",
+      "url": "https://www.mapnews.ma/fr/actualites/r%C3%A9gional/t%C3%A9m%C3%A9raires-les-femmes-parachutistes-des-far-form%C3%A9es-pour-dompter-le-ciel",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

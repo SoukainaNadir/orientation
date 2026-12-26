@@ -1,6 +1,7 @@
 {
   "id": "arm-meknes",
   "nom": "Académie Royale Militaire de Meknès",
+  "en_gros": "C'est l'école où l'on devient officier de l'armée de terre, en 4 ans. On y étudie, on fait beaucoup de sport et on apprend à commander. On y entre par un concours.",
   "sigle": "ARM",
   "type": "ecole-militaire",
   "secteur": "public",

@@ -1,0 +1,125 @@
+{
+  "id": "gendarme",
+  "nom": "Gendarme",
+  "en_gros": "C'est un ou une militaire qui protège la population, surtout à la campagne et sur les routes. Le gendarme reçoit les plaintes, fait des patrouilles et aide les victimes.",
+  "domaines": [
+    "militaire"
+  ],
+  "moins_connu": false,
+  "resume": "Protéger la population, à la campagne et sur les routes.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 2,
+      "max": 2
+    },
+    "annee": null,
+    "sources": [
+      "map-gendarme",
+      "map-gendarme-2"
+    ],
+    "note": "Durée relevée dans deux portraits. Source : MAP."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "À la brigade, tu reçois une personne qui vient porter plainte."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Patrouille dans les douars : tu parles avec les habitants."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Contrôle sur la route, puis tu écris ton rapport."
+    }
+  ],
+  "a_aimer": [
+    "Aider et protéger",
+    "Le terrain plutôt que le bureau",
+    "La discipline",
+    "Écouter des personnes en difficulté"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Recevoir les plaintes",
+      "Accueillir et accompagner les femmes victimes de violences",
+      "Faire des patrouilles dans les douars",
+      "Organiser la circulation"
+    ],
+    "annee": null,
+    "sources": [
+      "map-gendarme"
+    ],
+    "note": "Source : MAP."
+  },
+  "qualites": {
+    "valeur": [
+      "Discipline",
+      "Persévérance",
+      "Calme en toute circonstance"
+    ],
+    "annee": null,
+    "sources": [
+      "map-gendarme",
+      "map-gendarme-2"
+    ],
+    "note": "Source : MAP."
+  },
+  "debouches": {
+    "valeur": "Gendarmerie Royale : brigades locales, ou formation des élèves gendarmes.",
+    "annee": null,
+    "sources": [
+      "map-gendarme"
+    ],
+    "note": "Source : MAP."
+  },
+  "bon_a_savoir": {
+    "valeur": "La Gendarmerie a d'autres métiers : maître-chien, médecin…",
+    "annee": null,
+    "sources": [
+      "map-maitre-chien"
+    ],
+    "note": "Source : MAP."
+  },
+  "etudes": {
+    "valeur": "École Royale de Gendarmerie de Marrakech, en 2 ans, avec une partie militaire et une partie civile.",
+    "annee": null,
+    "sources": [
+      "map-gendarme-2",
+      "map-gendarme"
+    ],
+    "note": "Les conditions d'accès sont à vérifier. Source : MAP."
+  },
+  "image": {
+    "fichier": "metier-gendarme.webp",
+    "alt": "Une personne en uniforme écrit à côté d'une voiture arrêtée",
+    "auteur": "Kindel Media",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/police-officer-standing-next-to-the-gray-car-7715104/"
+  },
+  "sources": [
+    {
+      "id": "map-gendarme",
+      "titre": "Agence MAP : portrait de la gendarme Fatima Zahra Khallouki",
+      "url": "http://www.mapexpress.ma/actualite/societe-et-regions/gendarme-fatima-zahra-khallouki-feminite-rime-discipline/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "map-gendarme-2",
+      "titre": "Agence MAP : portrait de l'officier Maha Bouguern",
+      "url": "https://www.mapnews.ma/fr/dossier/lofficier-maha-bouguern-un-engagement-quotidien-contre-la-violence-faite-aux-femmes",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "map-maitre-chien",
+      "titre": "Agence MAP : une maître-chien de la Gendarmerie royale (2021)",
+      "url": "https://www.mapexpress.ma/actualite/societe-et-regions/boutaina-mezrane-jeune-maitre-chien-gendarmerie-royale-exemple-bravoure-dabnegation/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
