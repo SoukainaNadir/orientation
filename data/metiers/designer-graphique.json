@@ -7,29 +7,14 @@
   "moins_connu": false,
   "resume": "Créer des images et des mises en page qui font passer une idée.",
   "quotidien": {
-    "valeur": [
-      "Concevoir des supports de communication",
-      "Réaliser la maquette et la mise en page",
-      "Traiter les textes et les images",
-      "Produire aussi pour l'écran : vidéo, site web, diaporama"
-    ],
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "ofppt-graphisme"
-    ]
+    "sources": []
   },
   "qualites": {
-    "valeur": [
-      "Créativité",
-      "Rigueur",
-      "Esprit d'équipe",
-      "Observation et écoute"
-    ],
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "ofppt-arts-graphiques"
-    ],
-    "note": "Qualités citées pour l'ensemble des arts graphiques."
+    "sources": []
   },
   "debouches": {
     "valeur": "Publicité, illustration, web design, animation, cinéma et télévision.",
@@ -46,12 +31,11 @@
     ]
   },
   "etudes": {
-    "valeur": "Filière design de l'INBA de Tétouan, sur concours, ou formation de technicien spécialisé en infographie.",
+    "valeur": "Filière design de l'INBA de Tétouan, sur concours.",
     "annee": null,
     "sources": [
       "inba",
-      "inba-admission",
-      "ofppt-graphisme"
+      "inba-admission"
     ]
   },
   "image": {
@@ -62,20 +46,6 @@
     "url_source": "https://www.pexels.com/photo/graphic-designer-drawing-on-tablet-16313504/"
   },
   "sources": [
-    {
-      "id": "ofppt-graphisme",
-      "titre": "OFPPT : dépliant arts graphiques (PDF)",
-      "url": "https://www.ofppt.ma/sites/default/files/publications/Depliant_OFPPT_Arts_Graphiques.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "ofppt-arts-graphiques",
-      "titre": "OFPPT : brochure du secteur arts graphiques (PDF)",
-      "url": "https://www.ofppt.ma/sites/default/files/2021-09/Brochure-secteur-arts-graphiques.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
     {
       "id": "inba",
       "titre": "INBA Tétouan : présentation",

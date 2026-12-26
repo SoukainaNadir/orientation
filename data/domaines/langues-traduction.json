@@ -1,0 +1,61 @@
+{
+  "id": "langues-traduction",
+  "nom": "Langues, lettres et traduction",
+  "icone": "languages",
+  "couleur": "#a2473d",
+  "en_gros": "Vivre avec les mots : lire, écrire, parler plusieurs langues et passer de l'une à l'autre. On étudie aussi l'histoire et la culture des pays où on parle ces langues.",
+  "resume": "Lire, écrire, traduire et comprendre d'autres cultures.",
+  "etudes": {
+    "valeur": "Une licence à la faculté des lettres. En études anglaises, à Fès et à Marrakech : grammaire, rédaction, expression orale, littérature, linguistique et traduction.",
+    "annee": null,
+    "sources": [
+      "fes",
+      "uca"
+    ]
+  },
+  "matieres_utiles": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Enseignement, traduction, interprétariat, culture, communication, médias, fonction publique et tourisme.",
+    "annee": null,
+    "sources": [
+      "fes",
+      "uca"
+    ]
+  },
+  "idee_recue": {
+    "valeur": "Étudier une langue, ce n'est pas seulement lire des romans : à Marrakech, le programme contient aussi une introduction à l'intelligence artificielle et la prise de parole en public.",
+    "annee": null,
+    "sources": [
+      "uca"
+    ]
+  },
+  "image": {
+    "fichier": "domaine-langues-traduction.webp",
+    "alt": "Deux gros livres et des craies devant un tableau où est écrit ABC",
+    "auteur": "Pixabay",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/two-books-beside-two-chalks-265076/"
+  },
+  "sources": [
+    {
+      "id": "fes",
+      "titre": "Faculté des lettres Dhar El Mahraz, Fès : études anglaises",
+      "url": "https://www.fldm.usmba.ac.ma/formation/cycle-licence-fondamentale/l-l-anglaises/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uca",
+      "titre": "Université Cadi Ayyad, Marrakech : études littéraires avancées (anglais)",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/advanced-literary-studies",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

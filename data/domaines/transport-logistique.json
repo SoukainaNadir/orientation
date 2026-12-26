@@ -1,0 +1,67 @@
+{
+  "id": "transport-logistique",
+  "nom": "Transport, logistique et mer",
+  "icone": "ship",
+  "couleur": "#35608a",
+  "en_gros": "Faire voyager les marchandises et les gens, au bon endroit et au bon moment. On peut organiser depuis un bureau ou un entrepôt, ou naviguer à bord d'un navire.",
+  "resume": "Organiser le voyage des marchandises, ou naviguer.",
+  "etudes": {
+    "valeur": "Une licence de logistique à l'université de Marrakech : gestion, économie, maths, puis logistique. Pour la mer, l'ISEM forme des ingénieurs en trois ans, surtout après les classes préparatoires.",
+    "annee": null,
+    "sources": [
+      "uca",
+      "isem-imn"
+    ]
+  },
+  "matieres_utiles": {
+    "valeur": [
+      "Mathématiques",
+      "Économie"
+    ],
+    "annee": null,
+    "sources": [
+      "uca"
+    ],
+    "note": "Elles sont au programme des deux premières années de la licence de Marrakech."
+  },
+  "debouches": {
+    "valeur": "Responsable d'entrepôt, approvisionnement, chef de projet logistique. En mer : officier mécanicien, puis des postes à terre dans les ports, les chantiers maritimes ou les assurances.",
+    "annee": null,
+    "sources": [
+      "uca",
+      "isem-imn"
+    ]
+  },
+  "idee_recue": {
+    "valeur": "Travailler dans le maritime ne veut pas dire rester en mer toute sa vie : il existe aussi des postes à terre, dans les ports ou les bureaux d'études.",
+    "annee": null,
+    "sources": [
+      "isem-imn"
+    ]
+  },
+  "image": {
+    "fichier": "domaine-transport-logistique.webp",
+    "alt": "Un porte-conteneurs à quai sous les grues d'un port",
+    "auteur": "Robert Schwarz",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/vivid-shipping-container-port-with-cranes-34060583/"
+  },
+  "sources": [
+    {
+      "id": "uca",
+      "titre": "Université Cadi Ayyad, Marrakech : logistique et supply chain management",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/logistique-et-supply-chain-management",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "isem-imn",
+      "titre": "ISEM Casablanca : ingénieur en mécanique navale",
+      "url": "https://isem.ac.ma/formation-initiale/architecture-pedagogique/ingenieur-en-mecanique-navale-imn/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

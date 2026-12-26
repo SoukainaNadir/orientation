@@ -2,7 +2,8 @@
   "id": "guide-de-tourisme",
   "nom": "Guide de tourisme",
   "domaines": [
-    "tourisme-hotellerie"
+    "tourisme-hotellerie",
+    "histoire-patrimoine"
   ],
   "moins_connu": false,
   "resume": "Accompagner des voyageurs et leur faire découvrir le Maroc.",

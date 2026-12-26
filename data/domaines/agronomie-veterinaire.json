@@ -33,7 +33,13 @@
       "brochure-agro"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-ingenieur-forestier.webp",
+    "alt": "Des cèdres dans une forêt de montagne",
+    "auteur": "Yucef HB",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/scenic-cedar-forest-mountain-view-in-summer-33787277/"
+  },
   "sources": [
     {
       "id": "brochure-agro",

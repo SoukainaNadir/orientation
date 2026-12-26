@@ -7,30 +7,14 @@
   "moins_connu": false,
   "resume": "Assembler les images et les sons pour raconter une histoire.",
   "quotidien": {
-    "valeur": [
-      "Monter les images",
-      "Ajouter les trucages et l'habillage",
-      "Étalonner les couleurs",
-      "Suivre parfois le montage et le mixage du son"
-    ],
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "ofppt-audiovisuel"
-    ]
+    "sources": []
   },
   "qualites": {
-    "valeur": [
-      "Organisation",
-      "Esprit d'équipe",
-      "Autonomie",
-      "Écoute",
-      "Résistance au stress"
-    ],
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "ofppt-audiovisuel"
-    ],
-    "note": "Qualités citées pour l'ensemble de l'audiovisuel."
+    "sources": []
   },
   "debouches": {
     "valeur": null,
@@ -38,17 +22,15 @@
     "sources": []
   },
   "bon_a_savoir": {
-    "valeur": "On travaille en postproduction, seul ou avec un réalisateur, un producteur ou un directeur artistique.",
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "ofppt-audiovisuel"
-    ]
+    "sources": []
   },
   "etudes": {
-    "valeur": "Technicien spécialisé en audiovisuel, option montage, en 2 ans.",
+    "valeur": "L'ISMAC, l'institut public du cinéma et de l'audiovisuel, forme au montage.",
     "annee": null,
     "sources": [
-      "amci"
+      "ismac-dakhla"
     ]
   },
   "image": {
@@ -60,18 +42,11 @@
   },
   "sources": [
     {
-      "id": "ofppt-audiovisuel",
-      "titre": "OFPPT : brochure audiovisuel et cinéma (PDF)",
-      "url": "https://www.ofppt.ma/sites/default/files/2020-12/Brochure-Audio-Visuel-et-Cinema-def.pdf",
+      "id": "ismac-dakhla",
+      "titre": "Ministère de la Communication : annexe de l'ISMAC à Dakhla",
+      "url": "https://mjcs.gov.ma/fr/m-bensaid-et-mme-rachida-dati-inaugurent-a-dakhla-une-annexe-regionale-de-lismac/",
       "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "amci",
-      "titre": "AMCI : répertoire des établissements 2025-2026",
-      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

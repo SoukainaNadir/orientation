@@ -2,7 +2,8 @@
   "id": "artisan-d-art",
   "nom": "Artisan d'art",
   "domaines": [
-    "arts-design"
+    "arts-design",
+    "histoire-patrimoine"
   ],
   "moins_connu": true,
   "resume": "Fabriquer à la main des pièces du patrimoine marocain et les renouveler.",

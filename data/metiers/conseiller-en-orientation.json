@@ -2,7 +2,8 @@
   "id": "conseiller-en-orientation",
   "nom": "Conseiller en orientation",
   "domaines": [
-    "enseignement"
+    "enseignement",
+    "sciences-humaines"
   ],
   "moins_connu": true,
   "resume": "Aider les élèves à construire leur projet et à choisir leurs études.",

@@ -38,7 +38,13 @@
       "i2s"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-entraineur-sportif.webp",
+    "alt": "Un entraîneur siffle au bord d'un terrain de football",
+    "auteur": "Bryan Vasquez",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/football-coach-blowing-whistle-on-field-32101179/"
+  },
   "sources": [
     {
       "id": "i2s",

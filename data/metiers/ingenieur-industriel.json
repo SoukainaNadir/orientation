@@ -2,7 +2,8 @@
   "id": "ingenieur-industriel",
   "nom": "Ingénieur en génie industriel",
   "domaines": [
-    "ingenierie"
+    "ingenierie",
+    "transport-logistique"
   ],
   "moins_connu": true,
   "resume": "Organiser une usine pour produire mieux, sans gaspillage et en sécurité.",

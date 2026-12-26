@@ -36,7 +36,13 @@
       "ena-agadir"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-urbaniste.webp",
+    "alt": "La maquette d'un quartier moderne",
+    "auteur": "blackcurrant great",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/modern-urban-architecture-model-display-35630646/"
+  },
   "sources": [
     {
       "id": "ena-agadir",

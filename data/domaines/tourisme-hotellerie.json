@@ -36,7 +36,13 @@
       "isitt"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-guide-de-tourisme.webp",
+    "alt": "Une guide montre une image à un groupe de visiteurs au milieu des dunes",
+    "auteur": "Raphael Loquellano",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/tourists-with-a-tour-guide-17087507/"
+  },
   "sources": [
     {
       "id": "isitt",

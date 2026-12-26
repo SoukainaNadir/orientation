@@ -3,7 +3,8 @@
   "nom": "Data scientist",
   "domaines": [
     "informatique",
-    "ingenierie"
+    "ingenierie",
+    "statistique-economie"
   ],
   "moins_connu": true,
   "resume": "Faire parler de grandes quantités de données pour aider à décider.",

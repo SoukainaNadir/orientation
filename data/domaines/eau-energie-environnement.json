@@ -1,0 +1,75 @@
+{
+  "id": "eau-energie-environnement",
+  "nom": "Eau, énergie et environnement",
+  "icone": "droplets",
+  "couleur": "#23786a",
+  "en_gros": "Donner de l'eau propre, produire de l'énergie avec le soleil ou le vent, limiter la pollution. C'est un domaine très concret, entre la science et le terrain.",
+  "resume": "Gérer l'eau, produire de l'énergie propre et limiter la pollution.",
+  "etudes": {
+    "valeur": "Un cycle ingénieur de trois ans à l'ENSC de Kénitra : chimie, maths, hydrologie, énergies renouvelables. À l'université d'Agadir, une licence sur les énergies solaire, éolienne et la biomasse.",
+    "annee": null,
+    "sources": [
+      "ensc",
+      "uiz"
+    ]
+  },
+  "matieres_utiles": {
+    "valeur": [
+      "Chimie",
+      "Mathématiques"
+    ],
+    "annee": null,
+    "sources": [
+      "ensc"
+    ],
+    "note": "Ces matières sont au programme de la première année du cycle ingénieur de l'ENSC."
+  },
+  "debouches": {
+    "valeur": "Traitement de l'eau, stations d'épuration, études d'impact, efficacité énergétique, agences de bassin, bureaux d'études, installation et maintenance d'équipements solaires ou éoliens.",
+    "annee": null,
+    "sources": [
+      "ensc",
+      "ensah",
+      "uiz"
+    ]
+  },
+  "idee_recue": {
+    "valeur": "Protéger l'environnement, c'est aussi de la technique : dimensionner un barrage, un réseau d'irrigation ou une station de pompage.",
+    "annee": null,
+    "sources": [
+      "ensc"
+    ]
+  },
+  "image": {
+    "fichier": "domaine-eau-energie-environnement.webp",
+    "alt": "Vue du ciel d'éoliennes et de panneaux solaires au pied des montagnes",
+    "auteur": "Quang Nguyen Vinh",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/aerial-view-of-wind-turbines-and-solar-panels-35105428/"
+  },
+  "sources": [
+    {
+      "id": "ensc",
+      "titre": "ENSC Kénitra : technologie de l'eau et de l'énergie",
+      "url": "https://ensc.uit.ac.ma/technologie-de-leau-et-de-lenergie/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ensah",
+      "titre": "ENSA Al Hoceïma : génie de l'eau et de l'environnement",
+      "url": "https://www.uae.ac.ma/formations/ensah/genie-de-leau-et-de-lenvironnement-0",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uiz",
+      "titre": "Université Ibn Zohr, Agadir : exploitation des énergies renouvelables",
+      "url": "https://www.uiz.ac.ma/node/229",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -59,7 +59,13 @@
     ],
     "note": "La durée et les conditions d'accès sont à vérifier. Source : MAP."
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-medecin-militaire.webp",
+    "alt": "Une trousse de premiers secours verte, posée sur du matériel militaire",
+    "auteur": "dbgalvanis",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/close-up-of-a-firs-aid-bag-6562586/"
+  },
   "sources": [
     {
       "id": "map-medecin-gendarme",

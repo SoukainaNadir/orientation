@@ -43,7 +43,13 @@
     ],
     "note": "Source : MAP."
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-officier-armee-de-terre.webp",
+    "alt": "Des soldats casqués marchent en file dans une prairie, sac au dos",
+    "auteur": "Mick Latter",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/soldiers-wearing-camouflage-while-walking-on-a-grass-field-14065742/"
+  },
   "sources": [
     {
       "id": "map-arm-2022",

@@ -130,60 +130,9 @@
       ]
     },
     {
-      "id": "bts",
-      "titre": "Le BTS",
-      "en_gros": "Brevet de technicien supérieur : un diplôme court et concret, pour apprendre un métier. Les détails restent à vérifier sur le site du ministère.",
-      "acces": {
-        "valeur": null,
-        "annee": null,
-        "sources": [],
-        "note": "Le site officiel du BTS n'a pas pu être lu."
-      },
-      "duree": {
-        "valeur": null,
-        "annee": null,
-        "sources": []
-      },
-      "ensuite": {
-        "valeur": null,
-        "annee": null,
-        "sources": []
-      },
-      "types": []
-    },
-    {
-      "id": "formation-professionnelle",
-      "titre": "La formation professionnelle",
-      "en_gros": "Pour apprendre un métier précis, surtout par la pratique. L'OFPPT et des instituts spécialisés, par exemple en tourisme, préparent au diplôme de technicien spécialisé.",
-      "acces": {
-        "valeur": "Bac ou équivalent, et 30 ans au maximum au 1er septembre, pour le niveau technicien spécialisé à l'OFPPT.",
-        "annee": "2023",
-        "sources": [
-          "ofppt-guide"
-        ],
-        "note": "Les règles peuvent changer d'une année à l'autre."
-      },
-      "duree": {
-        "valeur": "2 ans, par exemple à l'ISTAHT de Tanger.",
-        "annee": null,
-        "sources": [
-          "istaht"
-        ],
-        "note": "Pour l'OFPPT, la durée est à vérifier."
-      },
-      "ensuite": {
-        "valeur": null,
-        "annee": null,
-        "sources": []
-      },
-      "types": [
-        "institut-tourisme"
-      ]
-    },
-    {
       "id": "instituts",
       "titre": "Les écoles et instituts spécialisés",
-      "en_gros": "Des écoles publiques tournées vers un seul domaine : architecture, soins infirmiers, commerce, journalisme, arts, agronomie…",
+      "en_gros": "Des écoles publiques tournées vers un seul domaine : architecture, soins infirmiers, commerce, journalisme, arts, agronomie, tourisme…",
       "acces": {
         "valeur": "Souvent un concours, propre à l'école ou commun à plusieurs. Par exemple pour l'architecture, les ISPITS et l'ISCAE.",
         "annee": null,
@@ -194,9 +143,10 @@
         ]
       },
       "duree": {
-        "valeur": "3 ans pour une licence en soins infirmiers, 6 ans pour l'architecture.",
+        "valeur": "2 ans à l'institut de tourisme ISTAHT de Tanger, 3 ans pour une licence en soins infirmiers, 6 ans pour l'architecture.",
         "annee": "2025-2026",
         "sources": [
+          "istaht",
           "amci"
         ],
         "note": "La durée change selon l'école : regarde sa fiche."
@@ -213,7 +163,8 @@
         "institut-specialise",
         "ecole-art",
         "esef",
-        "institut-sport"
+        "institut-sport",
+        "institut-tourisme"
       ]
     },
     {
@@ -300,15 +251,6 @@
           "istaht"
         ],
         "note": "Durée relevée à l'ISTAHT de Tanger."
-      }
-    },
-    {
-      "id": "bts",
-      "nom": "BTS",
-      "annees": {
-        "valeur": null,
-        "annee": null,
-        "sources": []
       }
     },
     {
@@ -541,13 +483,6 @@
       "consulte_le": "2026-12-25"
     },
     {
-      "id": "ofppt-guide",
-      "titre": "OFPPT : guide 2023, conditions d'accès (PDF)",
-      "url": "https://www.ofppt.ma/sites/default/files/publications/EXE-Guides%20CS-A4%202023.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-25"
-    },
-    {
       "id": "istaht",
       "titre": "ISTAHT Tanger : tourisme d'affaires et événementiel, technicien spécialisé",
       "url": "https://istahttanger.ma/tourisme-daffaires-et-evenementiel/",
@@ -595,20 +530,6 @@
       "url": "https://ensa-marrakech.uca.ma/wp-content/uploads/2026/07/Consignes_2026_2027.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "bts-presentation",
-      "titre": "Ministère de l'Éducation nationale : présentation du BTS",
-      "url": "https://e-bts.men.gov.ma/Fr/BTS/Pages/presentation.aspx",
-      "officielle": true,
-      "consulte_le": null
-    },
-    {
-      "id": "bts-acces",
-      "titre": "Ministère de l'Éducation nationale : conditions d'accès au BTS",
-      "url": "https://e-bts.men.gov.ma/Fr/Candidature/Pages/Conditions-dacces.aspx",
-      "officielle": true,
-      "consulte_le": null
     }
   ],
   "statut_verification": "à vérifier",
