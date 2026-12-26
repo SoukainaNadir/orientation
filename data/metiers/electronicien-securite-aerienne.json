@@ -80,7 +80,13 @@
       "aiac-2026"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-electronicien-securite-aerienne.webp",
+    "alt": "Un radar d'aéroport, avec un avion dans le ciel",
+    "auteur": "Peter Xie",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/airport-radar-tower-with-airplane-in-sky-35986954/"
+  },
   "sources": [
     {
       "id": "onda-formation",

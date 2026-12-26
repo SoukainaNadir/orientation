@@ -79,7 +79,13 @@
       "aiac-2026"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-controleur-aerien.webp",
+    "alt": "La tour de contrôle d'un aéroport",
+    "auteur": "Magda Ehlers",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/air-traffic-control-at-amsterdam-airport-14999417/"
+  },
   "sources": [
     {
       "id": "onda-formation",

@@ -81,7 +81,13 @@
       "ispm-acces"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-officier-de-peche.webp",
+    "alt": "Des barques de pêche bleues dans le port d'Essaouira",
+    "auteur": "Cornelis Johannes (Kees) van Leeuwen",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/blue-fishing-boats-at-essaouira-harbor-37442059/"
+  },
   "sources": [
     {
       "id": "ispm-depliant",

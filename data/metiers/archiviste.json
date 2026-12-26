@@ -88,7 +88,13 @@
       "esi-master"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-archiviste.webp",
+    "alt": "Deux personnes rangent des dossiers dans une réserve d'archives",
+    "auteur": "MART PRODUCTION",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/man-person-people-desk-8872714/"
+  },
   "sources": [
     {
       "id": "esi-master",

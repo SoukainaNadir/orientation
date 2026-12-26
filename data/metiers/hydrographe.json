@@ -81,7 +81,13 @@
       "isem-hydro"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-hydrographe.webp",
+    "alt": "Une équipe manœuvre du matériel sur le pont d'un navire",
+    "auteur": "Gustavo F. de Carvalho-Souza",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/workers-on-vessel-15190641/"
+  },
   "sources": [
     {
       "id": "isem-hydro",

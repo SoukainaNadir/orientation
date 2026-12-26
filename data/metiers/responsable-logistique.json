@@ -83,7 +83,13 @@
       "uca"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-responsable-logistique.webp",
+    "alt": "Une personne scanne des produits dans un entrepôt",
+    "auteur": "Tiger Lily",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/photo-of-man-using-scanner-4484151/"
+  },
   "sources": [
     {
       "id": "uca",
