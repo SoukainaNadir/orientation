@@ -1,12 +1,48 @@
 {
   "id": "enseignant-eps",
   "nom": "Enseignant d'éducation physique et sportive",
+  "en_gros": "C'est la personne qui fait cours de sport au collège ou au lycée. Elle apprend des gestes et des règles, mais aussi à jouer ensemble. Il faut une licence, puis réussir un concours.",
   "domaines": [
     "sport",
     "enseignement"
   ],
   "moins_connu": false,
   "resume": "Faire bouger et progresser des élèves, au collège ou au lycée.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "eps"
+    ],
+    "note": "Six semestres de licence. Il faut ensuite réussir un concours et suivre une formation, dont la durée est à vérifier."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu installes le terrain et tu accueilles la première classe pour du handball."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu notes une course et tu encourages un élève qui n'aime pas courir."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu entraînes l'équipe du lycée pour un tournoi."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu prépares tes séances de la semaine."
+    }
+  ],
+  "a_aimer": [
+    "Plusieurs sports, pas un seul",
+    "Être avec des jeunes",
+    "Parler fort et tenir un groupe",
+    "Être dehors, par tous les temps"
+  ],
   "quotidien": {
     "valeur": [
       "Enseigner les techniques et les règles des sports",

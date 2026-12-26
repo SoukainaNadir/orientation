@@ -1,6 +1,7 @@
 {
   "id": "esba-casablanca",
   "nom": "École supérieure des beaux-arts de Casablanca",
+  "en_gros": "C'est l'école d'art de la ville de Casablanca. On y apprend les arts plastiques, l'aménagement d'intérieur ou la création publicitaire. On y entre après le bac, sur concours.",
   "sigle": "ESBA",
   "type": "ecole-art",
   "secteur": "public",
@@ -60,7 +61,8 @@
         "sources": []
       },
       "metiers": [
-        "designer-graphique"
+        "designer-graphique",
+        "artiste-plasticien"
       ],
       "debouches": "À vérifier : aucune source officielle trouvée."
     }

@@ -1,0 +1,108 @@
+{
+  "id": "charge-developpement-touristique",
+  "nom": "Chargé de développement touristique",
+  "en_gros": "C'est la personne qui aide un village ou une région à attirer des visiteurs sans perdre son âme. Exemple : créer un circuit de randonnée avec les habitants, ouvrir des gîtes et le faire connaître.",
+  "domaines": [
+    "tourisme-hotellerie"
+  ],
+  "moins_connu": true,
+  "resume": "Aider une région à accueillir des visiteurs.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 2,
+      "max": 2
+    },
+    "annee": null,
+    "sources": [
+      "istaht-destinations"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu rencontres une coopérative et des guides d'un village."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu parcours un sentier et tu notes ce qu'il faut réparer."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu écris un projet pour demander un financement."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu prépares une page web et des photos pour présenter le circuit."
+    }
+  ],
+  "a_aimer": [
+    "Découvrir des régions",
+    "Écouter et mettre d'accord des gens différents",
+    "Écrire des projets",
+    "La nature et le patrimoine"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Créer un projet touristique sur un territoire",
+      "Réunir les acteurs : institutions, entreprises, associations, habitants",
+      "Faire évoluer le projet",
+      "Organiser la promotion"
+    ],
+    "annee": null,
+    "sources": [
+      "istaht-destinations"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Chef de projet, agent de promotion touristique, chargé de mission en développement local.",
+    "annee": null,
+    "sources": [
+      "istaht-destinations"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La formation de Tanger se termine par un long stage de 480 heures en deuxième année.",
+    "annee": null,
+    "sources": [
+      "istaht-destinations"
+    ]
+  },
+  "etudes": {
+    "valeur": "Gestion des destinations touristiques à l'ISTAHT de Tanger, en 2 ans après le bac.",
+    "annee": null,
+    "sources": [
+      "istaht-destinations",
+      "istaht-ministere"
+    ]
+  },
+  "image": {
+    "fichier": "metier-charge-developpement-touristique.webp",
+    "alt": "Le ksar d'Aït Ben Haddou, au milieu des palmiers",
+    "auteur": "Ed Duvico",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/ksar-ait-ben-haddou-under-clear-blue-sky-29107896/"
+  },
+  "sources": [
+    {
+      "id": "istaht-destinations",
+      "titre": "ISTAHT Tanger : gestion des destinations touristiques",
+      "url": "https://istahttanger.ma/index.php/gestion-des-destinations-touristiques/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "istaht-ministere",
+      "titre": "Ministère du Tourisme : formation professionnelle (PDF, 2023)",
+      "url": "https://mtaess.gov.ma/wp-content/uploads/2023/05/Formation-Professionnelle.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

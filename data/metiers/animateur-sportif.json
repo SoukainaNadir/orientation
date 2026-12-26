@@ -1,0 +1,116 @@
+{
+  "id": "animateur-sportif",
+  "nom": "Animateur sportif",
+  "en_gros": "C'est la personne qui fait bouger un groupe pour le plaisir : enfants d'un club, vacanciers, habitants d'un quartier. Ici, on ne cherche pas forcément à gagner, mais à s'amuser et à rester en forme.",
+  "domaines": [
+    "sport",
+    "tourisme-hotellerie"
+  ],
+  "moins_connu": false,
+  "resume": "Faire découvrir le sport et donner envie de bouger.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "ims-encadrement",
+      "fsjes-lmd"
+    ],
+    "note": "Durée d'une licence."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu prépares le matériel et tu accueilles un groupe d'enfants."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu lances un jeu de ballon où personne n'est éliminé."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu animes une séance de gym douce pour des vacanciers."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu ranges et tu prépares un tournoi pour samedi."
+    }
+  ],
+  "a_aimer": [
+    "Plusieurs sports",
+    "Les enfants et les groupes",
+    "Mettre une bonne ambiance",
+    "Être dehors"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Encadrer des activités sportives",
+      "Organiser et animer des événements sportifs"
+    ],
+    "annee": null,
+    "sources": [
+      "ims-encadrement"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Clubs, fédérations, structures touristiques et de loisirs, sport adapté.",
+    "annee": null,
+    "sources": [
+      "ims-encadrement"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "L'entrée à Kénitra demande un bac scientifique, un écrit en sciences, une épreuve sportive et un entretien.",
+    "annee": null,
+    "sources": [
+      "ims-encadrement"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence professionnelle encadrement sportif et santé à Kénitra, ou licence entraînement sportif à Settat.",
+    "annee": null,
+    "sources": [
+      "ims-encadrement",
+      "i2s-entrainement"
+    ]
+  },
+  "image": {
+    "fichier": "metier-animateur-sportif.webp",
+    "alt": "Un animateur parle à des enfants assis en cercle sur un terrain",
+    "auteur": "Kampus Production",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-coach-teaching-children-at-a-soccer-field-8941567/"
+  },
+  "sources": [
+    {
+      "id": "ims-encadrement",
+      "titre": "Institut des métiers de sport de Kénitra : encadrement sportif et santé",
+      "url": "https://ims.uit.ac.ma/licence-professionnelle-encadrement-sportif-et-sante/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "i2s-entrainement",
+      "titre": "Institut des sciences du sport de Settat : licence entraînement sportif",
+      "url": "https://www.i2s.uh1.ac.ma/LES",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

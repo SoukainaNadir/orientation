@@ -1,6 +1,7 @@
 {
   "id": "concours-isitt",
   "nom": "Concours d'accès au cycle normal de l'ISITT",
+  "en_gros": "C'est l'examen pour entrer à l'école de tourisme de Tanger. On regarde d'abord ta moyenne. Ensuite, tu passes un écrit d'une heure, puis un oral.",
   "ecoles": [
     "isitt-tanger"
   ],

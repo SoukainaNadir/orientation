@@ -1,6 +1,7 @@
 {
   "id": "ims-kenitra",
   "nom": "Institut des métiers de sport de Kénitra",
+  "en_gros": "C'est un institut public pour faire du sport son métier : encadrer, aider des personnes en situation de handicap ou gérer un club. On y entre après le bac, avec un dossier et des épreuves.",
   "sigle": "IMS",
   "type": "institut-sport",
   "secteur": "public",
@@ -72,7 +73,9 @@
         "note": "Déduit des six semestres."
       },
       "metiers": [
-        "entraineur-sportif"
+        "entraineur-sportif",
+        "preparateur-physique",
+        "animateur-sportif"
       ],
       "debouches": "Animateur sportif, préparateur physique, conseiller technique, chargé de projets sportifs."
     },
@@ -96,6 +99,28 @@
         "encadrant-parasport"
       ],
       "debouches": "Éducateur en activité physique adaptée, référent parasport, consultant sur l'inclusion."
+    },
+    {
+      "nom": "Management du sport et des loisirs",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "ims-management"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "ims-management"
+        ],
+        "note": "Déduit des six semestres."
+      },
+      "metiers": [
+        "manager-sportif"
+      ],
+      "debouches": "Projets et événements sportifs, conseil technique, vente d'équipements, collectivités."
     }
   ],
   "frais": {
@@ -138,6 +163,13 @@
       "url": "https://www.openstreetmap.org/way/1117448007",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ims-management",
+      "titre": "Institut des métiers de sport de Kénitra : management du sport et des loisirs (PDF)",
+      "url": "https://ims.uit.ac.ma/wp-content/uploads/2024/05/MSL.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "image": null,

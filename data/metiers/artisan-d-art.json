@@ -1,12 +1,49 @@
 {
   "id": "artisan-d-art",
   "nom": "Artisan d'art",
+  "en_gros": "C'est la personne qui fabrique à la main de beaux objets ou des décors : zellige, plâtre sculpté, bois, cuir, bijoux. Elle garde vivants des savoir-faire anciens, et invente aussi des modèles nouveaux.",
   "domaines": [
     "arts-design",
     "histoire-patrimoine"
   ],
   "moins_connu": true,
   "resume": "Fabriquer à la main des pièces du patrimoine marocain et les renouveler.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "aat-acces",
+      "aat-formation"
+    ],
+    "note": "Un bac+2, puis trois ans à l'académie."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu dessines le motif et tu calcules les mesures."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu prépares la matière : tu tailles, tu découpes, tu ponces."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu assembles la pièce, geste après geste, sans te presser."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu calcules le prix d'une commande et tu réponds à un client."
+    }
+  ],
+  "a_aimer": [
+    "Travailler de tes mains",
+    "La patience et la précision",
+    "La géométrie et le dessin",
+    "Le patrimoine marocain"
+  ],
   "quotidien": {
     "valeur": [
       "Dessiner une pièce avant de la réaliser",

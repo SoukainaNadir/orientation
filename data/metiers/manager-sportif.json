@@ -1,0 +1,121 @@
+{
+  "id": "manager-sportif",
+  "nom": "Manager d'organisation sportive",
+  "en_gros": "C'est la personne qui fait marcher un club ou un centre sportif, mais au bureau : budget, équipes, matches à organiser, partenaires. Le sport n'est pas que sur le terrain.",
+  "domaines": [
+    "sport",
+    "commerce-gestion"
+  ],
+  "moins_connu": true,
+  "resume": "Gérer un club, une salle ou un événement sportif.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "i2s-management"
+    ],
+    "note": "Déduit des six semestres."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu fais le point sur le budget et les inscriptions du club."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu rencontres une entreprise qui pourrait payer les maillots."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu organises un tournoi : terrains, arbitres, sécurité."
+    },
+    {
+      "moment": "Le week-end",
+      "texte": "Tu es au stade pour vérifier que tout se passe bien."
+    }
+  ],
+  "a_aimer": [
+    "Le sport, sans forcément le pratiquer à haut niveau",
+    "Organiser et gérer",
+    "Négocier et convaincre",
+    "Les événements"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Gérer des projets et des événements sportifs",
+      "Chercher des partenaires",
+      "S'occuper de la communication et du marketing",
+      "Gérer des équipements sportifs"
+    ],
+    "annee": null,
+    "sources": [
+      "i2s-management"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Clubs, ligues, fédérations, centres de remise en forme, magasins de sport et collectivités.",
+    "annee": null,
+    "sources": [
+      "i2s-master",
+      "ims-management",
+      "i2s-management"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Les bacs sciences physiques sont acceptés à Settat et à Kénitra. Il y a un écrit et un entretien.",
+    "annee": null,
+    "sources": [
+      "i2s-management",
+      "ims-management"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence en management du sport à Settat ou à Kénitra. Un master existe aussi à Settat.",
+    "annee": null,
+    "sources": [
+      "i2s-management",
+      "ims-management",
+      "i2s-master"
+    ]
+  },
+  "image": {
+    "fichier": "metier-manager-sportif.webp",
+    "alt": "Un stade de football vu depuis les tribunes",
+    "auteur": "Earth Photart",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/panoramic-view-of-a-modern-soccer-stadium-34170115/"
+  },
+  "sources": [
+    {
+      "id": "i2s-management",
+      "titre": "Institut des sciences du sport de Settat : licence management du sport",
+      "url": "https://www.i2s.uh1.ac.ma/LMS",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "i2s-master",
+      "titre": "Institut des sciences du sport de Settat : master gestion des organisations sportives",
+      "url": "https://www.i2s.uh1.ac.ma/MSGOS",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ims-management",
+      "titre": "Institut des métiers de sport de Kénitra : management du sport et des loisirs (PDF)",
+      "url": "https://ims.uit.ac.ma/wp-content/uploads/2024/05/MSL.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

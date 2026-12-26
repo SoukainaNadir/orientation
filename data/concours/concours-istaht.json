@@ -1,6 +1,7 @@
 {
   "id": "concours-istaht",
   "nom": "Concours d'accès aux ISTAHT",
+  "en_gros": "C'est l'examen pour entrer dans les instituts d'hôtellerie de Tanger et de Ouarzazate. Tu t'inscris en ligne, on étudie ton dossier, puis tu passes le concours pendant l'été.",
   "ecoles": [
     "istaht-tanger",
     "istaht-ouarzazate"

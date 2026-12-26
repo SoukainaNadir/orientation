@@ -1,0 +1,123 @@
+{
+  "id": "officier-de-peche",
+  "nom": "Officier de pêche",
+  "en_gros": "C'est la personne qui conduit un navire de pêche au large et dirige les opérations. Elle doit trouver le poisson, protéger l'équipage et respecter les règles, pour qu'il reste du poisson demain.",
+  "domaines": [
+    "transport-logistique"
+  ],
+  "moins_connu": true,
+  "resume": "Conduire un navire de pêche et protéger la ressource.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "ispm-depliant"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Avant l'aube",
+      "texte": "Tu regardes la météo et tu choisis la zone de pêche."
+    },
+    {
+      "moment": "Le matin",
+      "texte": "Tu diriges la mise à l'eau du filet."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu surveilles le tri et la conservation du poisson."
+    },
+    {
+      "moment": "Le soir",
+      "texte": "Tu remplis le journal de bord et tu fais le point sur la route."
+    }
+  ],
+  "a_aimer": [
+    "La mer, même agitée",
+    "Le travail physique et en équipe",
+    "Commander avec calme",
+    "La nature et sa protection"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Conduire un navire de pêche",
+      "Diriger les opérations de pêche",
+      "Appliquer les règles de sécurité en mer",
+      "Exploiter la ressource sans l'épuiser"
+    ],
+    "annee": null,
+    "sources": [
+      "ispm-peche"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Navires de pêche au large, administration et inspection maritimes, expertise, secteur privé.",
+    "annee": null,
+    "sources": [
+      "ispm-peche"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Il faut une bonne vue, une vision normale des couleurs et une bonne audition. L'âge maximal est de 21 ans au 31 décembre de l'année du concours.",
+    "annee": null,
+    "sources": [
+      "ispm-avis",
+      "ispm-acces"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence professionnelle, filière pêche, à l'ISPM d'Agadir, en 3 ans après un bac scientifique ou technique, sur concours.",
+    "annee": null,
+    "sources": [
+      "ispm-depliant",
+      "ispm-acces"
+    ]
+  },
+  "image": {
+    "fichier": "metier-officier-de-peche.webp",
+    "alt": "Des barques de pêche bleues dans le port d'Essaouira",
+    "auteur": "Cornelis Johannes (Kees) van Leeuwen",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/blue-fishing-boats-at-essaouira-harbor-37442059/"
+  },
+  "sources": [
+    {
+      "id": "ispm-depliant",
+      "titre": "ISPM Agadir : dépliant (PDF)",
+      "url": "https://www.ispm.ac.ma/wp-content/uploads/2023/05/de%CC%81pliant-ISPM-_-FR.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ispm-peche",
+      "titre": "ISPM Agadir : filière pêche",
+      "url": "https://www.ispm.ac.ma/peche/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ispm-avis",
+      "titre": "ISPM Agadir : avis de concours 2025-2026 (PDF)",
+      "url": "https://www.ispm.ac.ma/wp-content/uploads/2025/07/Avis-de-concours-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ispm-acces",
+      "titre": "ISPM Agadir : modalités d'admission",
+      "url": "https://www.ispm.ac.ma/acces-a-lispm/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

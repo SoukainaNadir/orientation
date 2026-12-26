@@ -1,0 +1,118 @@
+{
+  "id": "responsable-logistique",
+  "nom": "Responsable logistique",
+  "en_gros": "C'est la personne qui organise le voyage des produits, de l'usine au magasin. Il faut les stocker, les compter et les livrer à temps. Exemple : quand tu trouves ton yaourt au magasin chaque matin, quelqu'un a tout prévu.",
+  "domaines": [
+    "transport-logistique",
+    "commerce-gestion"
+  ],
+  "moins_connu": false,
+  "resume": "Faire arriver les bons produits au bon endroit, au bon moment.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "uca",
+      "fsjes-lmd"
+    ],
+    "note": "Durée d'une licence, sur six semestres."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu regardes les commandes et ce qui reste en stock."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Un camion est en retard : tu préviens le client et tu changes le trajet."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu réorganises l'entrepôt pour gagner du temps."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu compares les coûts de deux transporteurs."
+    }
+  ],
+  "a_aimer": [
+    "Organiser et prévoir",
+    "Les chiffres et les tableaux",
+    "Trouver vite une solution",
+    "Travailler avec des équipes de terrain"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Gérer les flux de produits et d'informations",
+      "Suivre les prestataires",
+      "Améliorer les coûts, les délais et la qualité",
+      "Encadrer une équipe"
+    ],
+    "annee": null,
+    "sources": [
+      "uca",
+      "ensat-logistique"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Responsable d'entrepôt, approvisionneur, chef de projet logistique, responsable de centre de distribution, consultant.",
+    "annee": null,
+    "sources": [
+      "uca"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On peut continuer en master, en école de commerce ou en école d'ingénieurs.",
+    "annee": null,
+    "sources": [
+      "uca"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence en logistique à la FSJES de Marrakech : gestion, économie et maths, puis logistique. L'accès se fait sur dossier.",
+    "annee": null,
+    "sources": [
+      "uca"
+    ]
+  },
+  "image": {
+    "fichier": "metier-responsable-logistique.webp",
+    "alt": "Une personne scanne des produits dans un entrepôt",
+    "auteur": "Tiger Lily",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/photo-of-man-using-scanner-4484151/"
+  },
+  "sources": [
+    {
+      "id": "uca",
+      "titre": "Université Cadi Ayyad, Marrakech : logistique et supply chain management",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/logistique-et-supply-chain-management",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ensat-logistique",
+      "titre": "ENSA Tanger : formation continue en logistique",
+      "url": "https://ensat.ac.ma/Portail/logistique/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

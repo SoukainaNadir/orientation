@@ -1,0 +1,124 @@
+{
+  "id": "conservateur-monuments",
+  "nom": "Conservateur du patrimoine et des monuments",
+  "en_gros": "C'est la personne qui veille sur les monuments d'une région : remparts, kasbahs, médinas, sites anciens. Elle en fait la liste, suit les travaux et s'assure qu'on ne les abîme pas.",
+  "domaines": [
+    "histoire-patrimoine",
+    "architecture"
+  ],
+  "moins_connu": true,
+  "resume": "Protéger les monuments, les sites et les traditions d'une région.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "insap-concours"
+    ],
+    "note": "Cycle fondamental de l'INSAP. Un diplôme plus élevé peut être demandé : à vérifier."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu visites une kasbah fissurée et tu prends des photos et des mesures."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu discutes avec l'architecte du choix de la terre et du bois."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu complètes la carte des monuments de la région."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu réponds à une commune qui veut construire près d'un site protégé."
+    }
+  ],
+  "a_aimer": [
+    "L'histoire et les vieilles pierres",
+    "Le terrain et les déplacements",
+    "Les règles et les dossiers",
+    "Travailler avec des métiers très différents"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Inventorier et classer le patrimoine",
+      "Contrôler les chantiers de restauration",
+      "Contrôler les fouilles archéologiques",
+      "Tenir à jour les cartes et les données"
+    ],
+    "annee": null,
+    "sources": [
+      "conservateur-regional"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Connaissance de l'histoire du Maroc et de l'art",
+      "Notions d'archéologie et de restauration",
+      "Management culturel",
+      "Communication"
+    ],
+    "annee": null,
+    "sources": [
+      "conservateur-regional"
+    ],
+    "note": "Compétences demandées pour un poste de conservateur régional."
+  },
+  "debouches": {
+    "valeur": "Surtout l'État, puis des agences, des collectivités locales ou le privé.",
+    "annee": null,
+    "sources": [
+      "insap"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le patrimoine n'est pas que de la pierre : le poste couvre aussi les traditions, les fêtes et les savoir-faire.",
+    "annee": null,
+    "sources": [
+      "conservateur-regional"
+    ]
+  },
+  "etudes": {
+    "valeur": "Cycle fondamental de l'INSAP, à Rabat, en 3 ans après le bac, sur concours.",
+    "annee": null,
+    "sources": [
+      "insap-concours"
+    ]
+  },
+  "image": {
+    "fichier": "metier-conservateur-monuments.webp",
+    "alt": "Le mausolée Mohammed V à Rabat, au crépuscule",
+    "auteur": "Mohamed Aouni",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/majestic-mausoleum-of-mohammed-v-in-rabat-31027327/"
+  },
+  "sources": [
+    {
+      "id": "insap-concours",
+      "titre": "INSAP Rabat : concours du cycle fondamental 2025-2026",
+      "url": "https://insap.ac.ma/concours/cycle-fondamental",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "conservateur-regional",
+      "titre": "Ministère de la Culture : fiche de poste, conservateur régional (PDF)",
+      "url": "https://mjcs.gov.ma/wp-content/uploads/2022/03/Fiche-de-poste-conservateur-regional.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "insap",
+      "titre": "INSAP Rabat : à propos et débouchés",
+      "url": "https://insap.ac.ma/a-propos",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

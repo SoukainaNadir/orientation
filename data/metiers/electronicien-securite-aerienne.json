@@ -1,0 +1,115 @@
+{
+  "id": "electronicien-securite-aerienne",
+  "nom": "Électronicien de la sécurité aérienne",
+  "en_gros": "C'est la personne qui entretient les radars, les radios et les balises qui guident les avions. Si un appareil tombe en panne, elle le répare vite. Les passagers ne la voient jamais, mais les avions ont besoin d'elle.",
+  "domaines": [
+    "transport-logistique",
+    "ingenierie"
+  ],
+  "moins_connu": true,
+  "resume": "Garder en marche les radars et les radios des aéroports.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "onda-formation"
+    ],
+    "note": "Classes préparatoires puis trois ans d'école d'ingénieurs, ou licence puis deux ans de master."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu contrôles le radar et les radios, et tu notes les mesures."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Une alarme s'allume : tu cherches la carte électronique en panne."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu testes un nouvel appareil avec les contrôleurs aériens."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu écris ton rapport pour l'équipe de nuit."
+    }
+  ],
+  "a_aimer": [
+    "L'électronique et la physique",
+    "Chercher la cause d'une panne",
+    "Les avions et les aéroports",
+    "La rigueur"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Faire fonctionner les systèmes de communication, de navigation et de surveillance",
+      "Les entretenir et les réparer"
+    ],
+    "annee": null,
+    "sources": [
+      "aiac-brochure"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Office national des aéroports, aviation civile, Royal Air Maroc, et secteurs voisins comme les télécoms.",
+    "annee": null,
+    "sources": [
+      "onda-formation"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "L'entrée passe par des tests psychotechniques, des oraux en français et en anglais, et une visite médicale.",
+    "annee": "2026-2027",
+    "sources": [
+      "aiac-2026"
+    ]
+  },
+  "etudes": {
+    "valeur": "AIAC de Casablanca : cycle ingénieur en électronique de la sécurité aérienne après les classes préparatoires, ou master ouvert avec une licence scientifique ou technique.",
+    "annee": null,
+    "sources": [
+      "onda-formation",
+      "aiac-2026"
+    ]
+  },
+  "image": {
+    "fichier": "metier-electronicien-securite-aerienne.webp",
+    "alt": "Un radar d'aéroport, avec un avion dans le ciel",
+    "auteur": "Peter Xie",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/airport-radar-tower-with-airplane-in-sky-35986954/"
+  },
+  "sources": [
+    {
+      "id": "onda-formation",
+      "titre": "ONDA : formation initiale de l'AIAC",
+      "url": "https://www.onda.ma/Je-d%C3%A9couvre-ONDA/AIAC/Cursus/Initiale",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "aiac-brochure",
+      "titre": "ONDA : brochure de l'AIAC (PDF, non datée)",
+      "url": "https://www.onda.ma/content/download/6456/50560/version/12/fichier/BROCHURE+AIAC.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "aiac-2026",
+      "titre": "AIAC : note aux candidats du CNC 2026 (PDF)",
+      "url": "https://aiac.ma/assets/files/Note-pourlescandidatsquichoisissentlAIAC.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

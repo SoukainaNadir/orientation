@@ -1,0 +1,108 @@
+{
+  "id": "officier-marine-marchande",
+  "nom": "Officier de la marine marchande",
+  "en_gros": "C'est la personne qui dirige la route d'un grand navire de commerce ou de passagers. Elle surveille la mer, la météo et la cargaison. Ce n'est pas un métier militaire. On part longtemps, puis on revient à terre.",
+  "domaines": [
+    "transport-logistique"
+  ],
+  "moins_connu": true,
+  "resume": "Conduire un navire et veiller sur l'équipage.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "isem-isn"
+    ],
+    "note": "Deux ans de classes préparatoires ou un autre bac+2, puis trois ans."
+  },
+  "journee_type": [
+    {
+      "moment": "Pendant ton quart",
+      "texte": "Sur la passerelle, tu surveilles le radar, les autres navires et la météo."
+    },
+    {
+      "moment": "Ensuite",
+      "texte": "Tu contrôles la cargaison et son équilibre."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu fais un exercice de sécurité avec l'équipage."
+    },
+    {
+      "moment": "À l'arrivée",
+      "texte": "Tu prépares l'entrée au port et les manœuvres."
+    }
+  ],
+  "a_aimer": [
+    "La mer et le voyage",
+    "La physique et les maths",
+    "La discipline et les responsabilités",
+    "Vivre loin de chez toi pendant des semaines"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Préparer et conduire la traversée",
+      "Manœuvrer le navire",
+      "Veiller à l'équilibre du navire et de la cargaison",
+      "Organiser la sécurité à bord"
+    ],
+    "annee": null,
+    "sources": [
+      "isem-isn"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Rigueur",
+      "Discipline",
+      "Leadership",
+      "Communication"
+    ],
+    "annee": null,
+    "sources": [
+      "isem-isn"
+    ]
+  },
+  "debouches": {
+    "valeur": "À bord, puis à terre : compagnies maritimes, ports, pilotage, expertise ou formation.",
+    "annee": null,
+    "sources": [
+      "isem-isn"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Il y a une visite médicale stricte : vue, vision des couleurs, audition. L'asthme, le diabète, l'épilepsie et le bégaiement sont éliminatoires. Il faut avoir 23 ans au plus.",
+    "annee": null,
+    "sources": [
+      "isem-isn"
+    ]
+  },
+  "etudes": {
+    "valeur": "Ingénieur en sciences navales à l'ISEM de Casablanca, en 3 ans, par le concours national commun après les classes préparatoires. Une autre voie existe avec un bac+2, s'il reste des places.",
+    "annee": null,
+    "sources": [
+      "isem-isn"
+    ]
+  },
+  "image": {
+    "fichier": "metier-officier-marine-marchande.webp",
+    "alt": "Un navigateur observe la mer aux jumelles depuis la passerelle d'un cargo",
+    "auteur": "Simon R. Minshall",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/navigator-on-cargo-ship-bridge-using-binoculars-28498830/"
+  },
+  "sources": [
+    {
+      "id": "isem-isn",
+      "titre": "ISEM Casablanca : ingénieur en sciences navales",
+      "url": "https://isem.ac.ma/formation-initiale/architecture-pedagogique/ingenieur-en-sciences-navales-isn/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

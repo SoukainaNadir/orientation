@@ -1,0 +1,178 @@
+{
+  "id": "ispm-agadir",
+  "nom": "Institut supérieur des pêches maritimes",
+  "en_gros": "C'est l'école publique des métiers de la pêche. On y entre juste après un bac scientifique ou technique, par un concours, pour une licence en trois ans. On peut y dormir : il y a un internat.",
+  "sigle": "ISPM",
+  "type": "institut-specialise",
+  "secteur": "public",
+  "ville": "agadir",
+  "domaines": [
+    "transport-logistique"
+  ],
+  "presentation": "Un institut public rattaché au ministère de la Pêche maritime. Quatre filières : pêche, mécanique marine, transformation des produits de la pêche et élevage marin (aquaculture).",
+  "pour_qui": "Pour toi si tu aimes la mer et les sciences, et que tu veux un métier concret en trois ans.",
+  "lien_officiel": "https://www.ispm.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "ispm-acces",
+        "ispm-avis"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "ispm-acces",
+        "ispm-avis"
+      ],
+      "note": "Tous les bacs scientifiques et techniques sont acceptés."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat scientifique ou technique, 21 ans au plus au 31 décembre de l'année du concours, aptitude physique à travailler en mer. Présélection sur la moyenne du bac, puis écrit.",
+      "annee": "2025-2026",
+      "sources": [
+        "ispm-acces",
+        "ispm-avis"
+      ]
+    },
+    "seuil": {
+      "valeur": "13/20 de moyenne générale au bac, au moins.",
+      "annee": "2025-2026",
+      "sources": [
+        "ispm-avis"
+      ]
+    }
+  },
+  "formations": [
+    {
+      "nom": "Pêche",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": null,
+        "sources": [
+          "ispm-depliant",
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "ispm-depliant",
+          "amci"
+        ]
+      },
+      "metiers": [
+        "officier-de-peche"
+      ],
+      "debouches": "Officier à bord de navires de pêche, inspection et administration maritimes, expertise."
+    },
+    {
+      "nom": "Mécanique marine",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": null,
+        "sources": [
+          "ispm-depliant",
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "ispm-depliant",
+          "amci"
+        ]
+      },
+      "metiers": [],
+      "debouches": "À vérifier : la page consultée ne les détaille pas."
+    },
+    {
+      "nom": "Transformation des produits de la pêche",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": null,
+        "sources": [
+          "ispm-depliant",
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "ispm-depliant",
+          "amci"
+        ]
+      },
+      "metiers": [],
+      "debouches": "À vérifier : la page consultée ne les détaille pas."
+    },
+    {
+      "nom": "Aquaculture marine",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": null,
+        "sources": [
+          "ispm-depliant"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "ispm-depliant"
+        ]
+      },
+      "metiers": [],
+      "debouches": "Fermes d'élevage de poissons et de coquillages, conseil, qualité, recherche, administration."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "ispm-acces",
+      "titre": "ISPM Agadir : modalités d'admission",
+      "url": "https://www.ispm.ac.ma/acces-a-lispm/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ispm-avis",
+      "titre": "ISPM Agadir : avis de concours 2025-2026 (PDF)",
+      "url": "https://www.ispm.ac.ma/wp-content/uploads/2025/07/Avis-de-concours-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ispm-depliant",
+      "titre": "ISPM Agadir : dépliant (PDF)",
+      "url": "https://www.ispm.ac.ma/wp-content/uploads/2023/05/de%CC%81pliant-ISPM-_-FR.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

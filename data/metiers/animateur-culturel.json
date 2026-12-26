@@ -1,0 +1,103 @@
+{
+  "id": "animateur-culturel",
+  "nom": "Animateur culturel",
+  "en_gros": "C'est la personne qui propose des activités dans une maison de culture, un théâtre ou un festival : ateliers, concerts, rencontres. Exemple : monter un ciné-club pour les jeunes d'un quartier.",
+  "domaines": [
+    "arts-design"
+  ],
+  "moins_connu": true,
+  "resume": "Faire vivre un lieu de culture et y attirer le public.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Quatre ans selon l'AMCI, mais les sources sur l'ISADAC ne concordent pas."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu prépares le programme du mois et tu appelles des artistes."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu écris l'annonce et l'affiche d'un spectacle."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu animes un atelier de théâtre avec des enfants."
+    },
+    {
+      "moment": "Le soir",
+      "texte": "Tu accueilles le public et tu présentes la soirée."
+    }
+  ],
+  "a_aimer": [
+    "Le théâtre, la musique, les livres, le cinéma",
+    "Être avec du public",
+    "Organiser",
+    "Travailler quand les autres sortent : soirs et week-ends"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Gérer des produits culturels et des festivals",
+      "Communiquer",
+      "Administrer un centre culturel",
+      "Faire le lien entre les œuvres et le public"
+    ],
+    "annee": null,
+    "sources": [
+      "isadac-animation"
+    ],
+    "note": "D'après les matières du département Animation culturelle de l'ISADAC."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "bon_a_savoir": {
+    "valeur": "À l'ISADAC, ce département touche aussi au cinéma, à l'audiovisuel, au marketing et à l'organisation d'expositions.",
+    "annee": null,
+    "sources": [
+      "isadac-animation"
+    ]
+  },
+  "etudes": {
+    "valeur": "Département Animation culturelle de l'ISADAC, à Rabat, sur concours après le bac.",
+    "annee": null,
+    "sources": [
+      "isadac-animation",
+      "amci"
+    ]
+  },
+  "image": {
+    "fichier": "metier-animateur-culturel.webp",
+    "alt": "Des enfants et des adultes participent à un atelier créatif dans une grande salle",
+    "auteur": "MRTHINH",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/group-craft-activity-with-children-indoors-39722525/"
+  },
+  "sources": [
+    {
+      "id": "isadac-animation",
+      "titre": "ISADAC : département Animation culturelle",
+      "url": "https://isadac.ma/motDirDepAnimationCulturelle.html",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

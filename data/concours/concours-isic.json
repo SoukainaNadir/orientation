@@ -1,6 +1,7 @@
 {
   "id": "concours-isic",
   "nom": "Concours d'accès à la licence de l'ISIC",
+  "en_gros": "C'est l'examen pour entrer à l'école de journalisme de Rabat. On regarde d'abord tes notes au bac. Ensuite, tu passes un écrit de culture générale, puis un entretien.",
   "ecoles": [
     "isic-rabat"
   ],

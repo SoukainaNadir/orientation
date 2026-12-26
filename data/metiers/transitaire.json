@@ -1,0 +1,93 @@
+{
+  "id": "transitaire",
+  "nom": "Transitaire en douane",
+  "en_gros": "C'est la personne qui prépare les documents pour qu'une marchandise passe la douane. Exemple : une entreprise achète des machines à l'étranger. Le transitaire s'occupe des déclarations pour qu'elles ne restent pas bloquées au port.",
+  "domaines": [
+    "transport-logistique",
+    "commerce-gestion"
+  ],
+  "moins_connu": true,
+  "resume": "S'occuper des papiers des marchandises aux frontières.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Le diplôme demandé est à vérifier auprès de l'administration des douanes."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu regardes quels conteneurs arrivent au port aujourd'hui."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu vérifies les factures et tu remplis la déclaration en ligne."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "La douane demande un document manquant : tu appelles le client."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "La marchandise est libérée, le camion peut partir."
+    }
+  ],
+  "a_aimer": [
+    "Les règles et les documents",
+    "La précision : une erreur coûte cher",
+    "Le commerce avec d'autres pays",
+    "Travailler contre la montre"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Préparer les déclarations de douane",
+      "Faire les démarches pour le compte des clients"
+    ],
+    "annee": null,
+    "sources": [
+      "commissionnaire"
+    ],
+    "note": "D'après un avant-projet de loi de 2015."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "bon_a_savoir": {
+    "valeur": "C'est un métier réglementé : un agrément et un examen professionnel sont prévus. Les conditions exactes sont à vérifier.",
+    "annee": null,
+    "sources": [
+      "commissionnaire"
+    ],
+    "note": "D'après un avant-projet de loi de 2015 : le texte en vigueur n'a pas pu être lu."
+  },
+  "etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": {
+    "fichier": "metier-transitaire.webp",
+    "alt": "Une personne vérifie des conteneurs sur un quai",
+    "auteur": "Simon R. Minshall",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/securing-the-containers-in-wet-conditions-28438355/"
+  },
+  "sources": [
+    {
+      "id": "commissionnaire",
+      "titre": "Secrétariat général du gouvernement : commentaires sur l'avant-projet de loi des commissionnaires en douane (PDF, 2015)",
+      "url": "https://www.sgg.gov.ma/portals/0/AvantProjet/127/Tableau_%20loi%20sur%20les%20commissionnaires%20en%20douane_22Oct15_SGG.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

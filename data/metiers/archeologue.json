@@ -1,0 +1,125 @@
+{
+  "id": "archeologue",
+  "nom": "Archéologue",
+  "en_gros": "C'est la personne qui cherche dans le sol des objets et des murs anciens pour comprendre comment on vivait avant. Exemple : à Kouass, dans le nord du Maroc, des chercheurs étudient des fours où l'on fabriquait des jarres.",
+  "domaines": [
+    "histoire-patrimoine",
+    "sciences-humaines"
+  ],
+  "moins_connu": true,
+  "resume": "Retrouver les traces du passé et les faire parler.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "insap-concours"
+    ],
+    "note": "Cycle fondamental de l'INSAP. La recherche demande souvent d'aller plus loin."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu grattes la terre avec une truelle, couche après couche, très doucement."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu trouves un morceau de poterie : tu le photographies et tu notes sa place exacte."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu nettoies et tu classes les objets sous la tente."
+    },
+    {
+      "moment": "L'hiver",
+      "texte": "Tu travailles au laboratoire ou au bureau pour dater les objets et écrire."
+    }
+  ],
+  "a_aimer": [
+    "L'histoire et les énigmes",
+    "Être dehors, même par grande chaleur",
+    "La patience et la précision",
+    "Les sciences aussi : on date et on analyse"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Explorer un terrain pour repérer un site",
+      "Fouiller en suivant les couches du sol",
+      "Dater et étudier les céramiques",
+      "Analyser l'environnement ancien"
+    ],
+    "annee": null,
+    "sources": [
+      "insap-kouass"
+    ],
+    "note": "Exemple de la mission archéologique de Kouass."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Surtout l'État, mais aussi des agences, des collectivités locales ou le privé.",
+    "annee": null,
+    "sources": [
+      "insap"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Les sciences servent beaucoup : l'INSAP a des laboratoires de datation, de microscopie, d'ADN ancien et d'imagerie 3D.",
+    "annee": null,
+    "sources": [
+      "insap"
+    ]
+  },
+  "etudes": {
+    "valeur": "Cycle fondamental de l'INSAP, à Rabat, en 3 ans après le bac, sur concours. L'archéologie est l'une des spécialités.",
+    "annee": null,
+    "sources": [
+      "insap-concours",
+      "amci"
+    ]
+  },
+  "image": {
+    "fichier": "metier-archeologue.webp",
+    "alt": "Deux chercheurs examinent un objet trouvé dans des ruines",
+    "auteur": "Tahir Xəlfəquliyev",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/archaeologists-examining-artifacts-in-ancient-ruins-39474331/"
+  },
+  "sources": [
+    {
+      "id": "insap-concours",
+      "titre": "INSAP Rabat : concours du cycle fondamental 2025-2026",
+      "url": "https://insap.ac.ma/concours/cycle-fondamental",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "insap-kouass",
+      "titre": "INSAP Rabat : mission archéologique de Kouass",
+      "url": "https://insap.ac.ma/mission-archeologique-maroco-francaise-de-kouass/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "insap",
+      "titre": "INSAP Rabat : à propos et débouchés",
+      "url": "https://insap.ac.ma/a-propos",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

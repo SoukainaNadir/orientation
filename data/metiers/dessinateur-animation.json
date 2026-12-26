@@ -1,0 +1,104 @@
+{
+  "id": "dessinateur-animation",
+  "nom": "Dessinateur de bande dessinée et d'animation",
+  "en_gros": "C'est la personne qui invente des personnages et les fait vivre, dans une bande dessinée, un dessin animé ou un jeu vidéo. Il faut savoir dessiner, mais aussi raconter : que se passe-t-il à l'image suivante ?",
+  "domaines": [
+    "arts-design"
+  ],
+  "moins_connu": true,
+  "resume": "Raconter des histoires en dessins, sur papier ou en mouvement.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Les sources de l'INBA ne donnent pas toutes la même durée."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu dessines ton personnage de face, de profil, en colère, en train de courir."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu découpes l'histoire en petites cases, comme un plan du film."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu passes sur tablette pour les traits propres et les couleurs."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu fais bouger la scène et tu corriges un geste qui sonne faux."
+    }
+  ],
+  "a_aimer": [
+    "Dessiner tous les jours",
+    "Inventer des histoires et des personnages",
+    "La patience : quelques secondes d'animation demandent beaucoup de dessins",
+    "Les BD, les dessins animés, les jeux vidéo"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Dessiner",
+      "Écrire un scénario",
+      "Créer des images animées"
+    ],
+    "annee": null,
+    "sources": [
+      "inba"
+    ],
+    "note": "D'après la filière arts narratifs visuels de l'INBA."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Illustration, animation, publicité, cinéma, télévision et web design.",
+    "annee": null,
+    "sources": [
+      "inba"
+    ],
+    "note": "Débouchés cités pour l'ensemble des diplômés de l'INBA."
+  },
+  "bon_a_savoir": {
+    "valeur": "L'université de Kénitra propose aussi une licence sur l'audiovisuel, le jeu vidéo et le design. Elle dure un an et mène au niveau bac+3.",
+    "annee": null,
+    "sources": [
+      "cedaa"
+    ]
+  },
+  "etudes": {
+    "valeur": "Filière arts narratifs visuels de l'INBA de Tétouan : dessin, scénario, photographie, animation et cinéma. L'entrée se fait sur concours après le bac.",
+    "annee": null,
+    "sources": [
+      "inba"
+    ]
+  },
+  "image": {
+    "fichier": "metier-dessinateur-animation.webp",
+    "alt": "Une main dessine un personnage au stylet sur un écran",
+    "auteur": "Michael Burrows",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/unrecognizable-artist-drawing-creative-sketch-7147722/"
+  },
+  "sources": [
+    {
+      "id": "inba",
+      "titre": "INBA Tétouan : présentation",
+      "url": "https://inba.ma/index.php/presentation/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cedaa",
+      "titre": "Université Ibn Tofail, Kénitra : formations en arts numériques, son et jeu vidéo",
+      "url": "https://cedaa-flla.uit.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

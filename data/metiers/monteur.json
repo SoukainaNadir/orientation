@@ -1,30 +1,85 @@
 {
   "id": "monteur",
   "nom": "Monteur",
+  "en_gros": "Après un tournage, il y a des heures d'images en vrac. C'est la personne qui choisit les bons moments, les met dans l'ordre et ajoute le son. Exemple : transformer trois heures de vidéo en un reportage de cinq minutes.",
   "domaines": [
     "communication-medias"
   ],
   "moins_connu": false,
   "resume": "Assembler les images et les sons pour raconter une histoire.",
-  "quotidien": {
-    "valeur": null,
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
     "annee": null,
-    "sources": []
+    "sources": [
+      "uiz-tca"
+    ],
+    "note": "Durée d'une licence professionnelle à l'université de Ouarzazate."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu regardes toutes les images tournées et tu notes les meilleurs passages."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu assembles une première version, encore trop longue."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu montres ton travail à l'équipe, puis tu coupes et tu changes l'ordre."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu ajoutes la musique et les titres, et tu enregistres le fichier final."
+    }
+  ],
+  "a_aimer": [
+    "Raconter des histoires",
+    "Travailler sur ordinateur, longtemps et au calme",
+    "Le détail : une image de trop, ça se voit",
+    "Le cinéma, la vidéo ou les séries"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Assembler les images avec un logiciel de montage",
+      "Travailler le son après le tournage",
+      "Ajouter des animations et des effets spéciaux"
+    ],
+    "annee": null,
+    "sources": [
+      "uiz-tca"
+    ],
+    "note": "D'après les matières de la licence professionnelle de Ouarzazate."
   },
   "qualites": {
-    "valeur": null,
+    "valeur": [
+      "Sens artistique",
+      "Travail en équipe",
+      "Gestion de l'imprévu"
+    ],
     "annee": null,
-    "sources": []
+    "sources": [
+      "uiz-tca"
+    ],
+    "note": "Qualités citées pour l'ensemble des métiers de l'image et du son."
   },
   "debouches": {
-    "valeur": null,
+    "valeur": "Sociétés de production, studios de postproduction, chaînes de télévision, télévisions en ligne, agences de publicité.",
     "annee": null,
-    "sources": []
+    "sources": [
+      "uiz-production"
+    ],
+    "note": "Secteurs cités pour toute la production audiovisuelle."
   },
   "bon_a_savoir": {
-    "valeur": null,
+    "valeur": "Dans l'audiovisuel, les horaires sont souvent décalés, avec du travail certaines fins de semaine.",
     "annee": null,
-    "sources": []
+    "sources": [
+      "uiz-tca"
+    ]
   },
   "etudes": {
     "valeur": "L'ISMAC, l'institut public du cinéma et de l'audiovisuel, forme au montage.",
@@ -45,6 +100,20 @@
       "id": "ismac-dakhla",
       "titre": "Ministère de la Communication : annexe de l'ISMAC à Dakhla",
       "url": "https://mjcs.gov.ma/fr/m-bensaid-et-mme-rachida-dati-inaugurent-a-dakhla-une-annexe-regionale-de-lismac/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uiz-tca",
+      "titre": "Université Ibn Zohr : techniques cinématographiques et audiovisuelles (Ouarzazate)",
+      "url": "https://www.uiz.ac.ma/node/228",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uiz-production",
+      "titre": "Université Ibn Zohr : gestion de la production cinématographique et audiovisuelle (PDF)",
+      "url": "https://fpo.uiz.ac.ma/FPO/includes/pdf/GPCA.pdf",
       "officielle": true,
       "consulte_le": "2026-12-26"
     }

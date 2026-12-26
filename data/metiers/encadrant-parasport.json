@@ -1,12 +1,47 @@
 {
   "id": "encadrant-parasport",
   "nom": "Encadrant en activité physique adaptée",
+  "en_gros": "C'est la personne qui aide chacun à bouger selon ses possibilités : une personne malade, âgée ou en situation de handicap. Elle prépare des exercices adaptés, sans danger. Exemple : une séance de basket en fauteuil.",
   "domaines": [
     "sport",
     "sante"
   ],
   "moins_connu": true,
   "resume": "Rendre le sport accessible aux personnes malades, âgées ou en situation de handicap.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "ims-parasport"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu rencontres une nouvelle personne et tu regardes ce qu'elle peut faire."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu prépares ses exercices avec l'équipe de soins."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu animes une séance en groupe et tu encourages chacun."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu notes les progrès et tu ajustes le programme."
+    }
+  ],
+  "a_aimer": [
+    "Aider les autres",
+    "Le sport",
+    "La patience : les progrès sont parfois lents",
+    "Comprendre comment marche le corps"
+  ],
   "quotidien": {
     "valeur": [
       "Évaluer les capacités physiques de chaque personne",

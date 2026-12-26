@@ -1,0 +1,117 @@
+{
+  "id": "restaurateur-patrimoine",
+  "nom": "Restaurateur d'œuvres et de patrimoine",
+  "en_gros": "C'est la personne qui soigne les objets anciens : un tableau, un manuscrit, une poterie, un décor. Elle nettoie, répare et protège, sans effacer le passé. Il faut des mains sûres et de bonnes bases en chimie.",
+  "domaines": [
+    "histoire-patrimoine",
+    "arts-design"
+  ],
+  "moins_connu": true,
+  "resume": "Réparer et protéger des objets anciens.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "insap-concours"
+    ],
+    "note": "Cycle fondamental de l'INSAP."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu observes l'objet à la loupe et tu notes chaque fissure."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu testes un produit sur un coin minuscule."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu nettoies quelques centimètres carrés, au coton."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu écris ce que tu as fait, pour la personne qui reprendra l'objet dans cinquante ans."
+    }
+  ],
+  "a_aimer": [
+    "Le travail manuel très précis",
+    "La chimie et les matériaux",
+    "L'histoire de l'art",
+    "Le calme et la patience"
+  ],
+  "quotidien": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "L'INSAP cite l'inventaire, le classement, la conservation et la restauration parmi ses missions. Ses diplômés travaillent surtout pour l'État.",
+    "annee": null,
+    "sources": [
+      "insap"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "L'Académie des arts traditionnels de Casablanca a organisé en 2025 une journée d'étude sur les formations à ce métier au Maroc.",
+    "annee": null,
+    "sources": [
+      "aat-journee"
+    ]
+  },
+  "etudes": {
+    "valeur": "INSAP, à Rabat, spécialité conservation et restauration, sur concours après le bac.",
+    "annee": null,
+    "sources": [
+      "amci",
+      "insap-concours"
+    ]
+  },
+  "image": {
+    "fichier": "metier-restaurateur-patrimoine.webp",
+    "alt": "Des mains gantées nettoient un objet ancien avec un coton",
+    "auteur": "Tahir Xəlfəquliyev",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/conservation-artwork-restoration-process-33656463/"
+  },
+  "sources": [
+    {
+      "id": "insap-concours",
+      "titre": "INSAP Rabat : concours du cycle fondamental 2025-2026",
+      "url": "https://insap.ac.ma/concours/cycle-fondamental",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "insap",
+      "titre": "INSAP Rabat : à propos et débouchés",
+      "url": "https://insap.ac.ma/a-propos",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "aat-journee",
+      "titre": "Académie des arts traditionnels : journée d'étude sur la conservation-restauration (2025)",
+      "url": "https://www.aat.ac.ma/fr/actualites/premi%C3%A8re-journ%C3%A9e-%C3%A9tude-professionnelle-de-la-conservation-et-restauration-du-patrimoine",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

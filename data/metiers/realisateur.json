@@ -1,0 +1,110 @@
+{
+  "id": "realisateur",
+  "nom": "Réalisateur",
+  "en_gros": "C'est la personne qui imagine le film dans sa tête, puis guide toute l'équipe pour le fabriquer. Elle décide du jeu des comédiens, de la place de la caméra et du rythme. Exemple : choisir de filmer une dispute de très près ou de très loin.",
+  "domaines": [
+    "arts-design",
+    "communication-medias"
+  ],
+  "moins_connu": false,
+  "resume": "Diriger la création d'un film ou d'une émission.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "La durée des études à l'ISMAC est à vérifier."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu expliques les scènes du jour à l'équipe."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu répètes avec les comédiens et tu choisis où placer la caméra."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu tournes la même scène six fois, jusqu'à la bonne."
+    },
+    {
+      "moment": "Le soir",
+      "texte": "Tu regardes les images et tu prépares le lendemain."
+    }
+  ],
+  "a_aimer": [
+    "Raconter des histoires",
+    "Diriger une équipe et décider",
+    "Le cinéma, tous les cinémas",
+    "Tenir longtemps : un film peut prendre des années"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Réaliser et monter",
+      "Construire une histoire",
+      "Écrire des contenus audiovisuels",
+      "Gérer un projet"
+    ],
+    "annee": null,
+    "sources": [
+      "cedaa-cinema"
+    ],
+    "note": "D'après le programme d'une licence de l'université de Kénitra."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "bon_a_savoir": {
+    "valeur": "La loi marocaine reconnaît le réalisateur comme un auteur. Son contrat doit être écrit.",
+    "annee": null,
+    "sources": [
+      "loi-artiste"
+    ]
+  },
+  "etudes": {
+    "valeur": "L'ISMAC, l'institut public du cinéma et de l'audiovisuel, forme à la réalisation.",
+    "annee": null,
+    "sources": [
+      "ministere-ismac"
+    ]
+  },
+  "image": {
+    "fichier": "metier-realisateur.webp",
+    "alt": "Un clap de cinéma devant une caméra, au début d'une prise",
+    "auteur": "Martin Lopez",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/man-holding-clapper-board-1117132/"
+  },
+  "sources": [
+    {
+      "id": "cedaa-cinema",
+      "titre": "Université Ibn Tofail, Kénitra : cinéma de création et arts numériques",
+      "url": "https://cedaa-flla.uit.ac.ma/programmes/cinema-de-creation-et-arts-numeriques/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-artiste",
+      "titre": "Loi 68-16 sur l'artiste et les métiers artistiques (ministère de la Justice)",
+      "url": "https://adala.justice.gov.ma/api/uploads/2024/03/27/Artiste%20et%20m%C3%A9tiers%20artistiques-1711542119027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ministere-ismac",
+      "titre": "Ministère de la Communication : nouveau directeur de l'ISMAC (2019)",
+      "url": "https://mjcs.gov.ma/fr/installation-du-nouveau-directeur-de-linstitut-superieur-des-metiers-de-laudiovisuel-et-du-cinema/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

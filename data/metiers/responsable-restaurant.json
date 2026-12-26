@@ -1,0 +1,110 @@
+{
+  "id": "responsable-restaurant",
+  "nom": "Responsable de restaurant",
+  "en_gros": "C'est la personne qui dirige un restaurant sans être forcément en cuisine. Elle organise l'équipe, surveille la qualité et les comptes, et s'assure que les clients sont contents.",
+  "domaines": [
+    "tourisme-hotellerie"
+  ],
+  "moins_connu": false,
+  "resume": "Diriger une équipe et faire tourner un restaurant.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 2,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "istaht-restauration",
+      "isitt"
+    ],
+    "note": "Deux ans à l'ISTAHT de Tanger, trois ans à l'ISITT."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu vérifies les livraisons et les réservations du jour."
+    },
+    {
+      "moment": "Avant le service",
+      "texte": "Tu réunis l'équipe : plats du jour, tables réservées, qui fait quoi."
+    },
+    {
+      "moment": "Pendant le service",
+      "texte": "Tu gardes un œil sur tout et tu aides là où ça bloque."
+    },
+    {
+      "moment": "Après",
+      "texte": "Tu regardes les recettes et les dépenses de la journée."
+    }
+  ],
+  "a_aimer": [
+    "La cuisine et le service",
+    "Diriger une équipe",
+    "Les chiffres",
+    "Travailler quand les autres mangent : midis, soirs, week-ends"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Encadrer et évaluer le personnel",
+      "Contrôler la qualité du service",
+      "Rendre l'activité rentable",
+      "Assurer le suivi administratif"
+    ],
+    "annee": null,
+    "sources": [
+      "istaht-restauration"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Restaurants traditionnels, gastronomiques, à thème ou collectifs, et restauration d'hôtel.",
+    "annee": null,
+    "sources": [
+      "istaht-restauration"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La formation comprend un stage de 60 heures la première année, puis de 320 heures la deuxième.",
+    "annee": null,
+    "sources": [
+      "istaht-restauration"
+    ]
+  },
+  "etudes": {
+    "valeur": "Gestion et ingénierie de la restauration à l'ISTAHT de Tanger, ou cycle normal de l'ISITT.",
+    "annee": null,
+    "sources": [
+      "istaht-restauration",
+      "isitt"
+    ]
+  },
+  "image": {
+    "fichier": "metier-responsable-restaurant.webp",
+    "alt": "Une grande salle de restaurant avec des tables dressées",
+    "auteur": "Andrew Milas",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/restaurant-prepared-for-elegant-party-14636315/"
+  },
+  "sources": [
+    {
+      "id": "istaht-restauration",
+      "titre": "ISTAHT Tanger : gestion et ingénierie de la restauration",
+      "url": "https://istahttanger.ma/index.php/gestion-et-ingenierie-de-la-restauration/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "isitt",
+      "titre": "ISITT Tanger : cycle normal",
+      "url": "https://www.isitt.ma/index.php/formations/cycle-normal",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

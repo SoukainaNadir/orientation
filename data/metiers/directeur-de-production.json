@@ -1,0 +1,117 @@
+{
+  "id": "directeur-de-production",
+  "nom": "Directeur de production",
+  "en_gros": "C'est la personne qui rend un film ou une émission possible. Elle calcule combien ça coûte, trouve les équipes et le matériel, et fait respecter le planning. Sans elle, la caméra reste dans sa boîte.",
+  "domaines": [
+    "communication-medias"
+  ],
+  "moins_connu": true,
+  "resume": "Organiser un tournage et tenir son budget.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "uiz-production",
+      "fsjes-lmd"
+    ],
+    "note": "Durée d'une licence, sur six semestres."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu vérifies les dépenses de la veille et le planning du jour."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu négocies la location d'une caméra et les chambres de l'équipe."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Il pleut : tu changes l'ordre des scènes pour ne pas perdre la journée."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu prépares les contrats et la feuille de route du lendemain."
+    }
+  ],
+  "a_aimer": [
+    "Organiser et prévoir",
+    "Les chiffres",
+    "Négocier",
+    "Le cinéma, vu des coulisses"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Calculer le budget d'un projet et le répartir",
+      "Réunir les moyens matériels, humains et financiers",
+      "Négocier les contrats",
+      "Suivre les dépenses et faire le bilan"
+    ],
+    "annee": null,
+    "sources": [
+      "uiz-production"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Cinéma, télévision, spectacles, agences de publicité et d'événementiel, comme régisseur, administrateur ou producteur.",
+    "annee": null,
+    "sources": [
+      "uiz-production"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Sur un projet, cette personne peut aussi être à l'origine de l'idée ou s'occuper du financement.",
+    "annee": null,
+    "sources": [
+      "uiz-production"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence en gestion de la production cinématographique et audiovisuelle à Ouarzazate, ou formation à la production à l'ISMAC.",
+    "annee": null,
+    "sources": [
+      "uiz-production",
+      "ministere-ismac"
+    ]
+  },
+  "image": {
+    "fichier": "metier-directeur-de-production.webp",
+    "alt": "Une équipe installe une scène sur un plateau de tournage",
+    "auteur": "ron-lach",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-person-in-black-shirt-holding-a-clapperboard-during-the-filming-8088386/"
+  },
+  "sources": [
+    {
+      "id": "uiz-production",
+      "titre": "Université Ibn Zohr : gestion de la production cinématographique et audiovisuelle (PDF)",
+      "url": "https://fpo.uiz.ac.ma/FPO/includes/pdf/GPCA.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ministere-ismac",
+      "titre": "Ministère de la Communication : nouveau directeur de l'ISMAC (2019)",
+      "url": "https://mjcs.gov.ma/fr/installation-du-nouveau-directeur-de-linstitut-superieur-des-metiers-de-laudiovisuel-et-du-cinema/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

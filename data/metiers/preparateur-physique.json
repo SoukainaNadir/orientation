@@ -1,0 +1,125 @@
+{
+  "id": "preparateur-physique",
+  "nom": "Préparateur physique",
+  "en_gros": "C'est la personne qui s'occupe du corps des sportifs : force, vitesse, endurance, récupération. Elle travaille à côté de l'entraîneur, qui s'occupe du jeu. Exemple : aider une joueuse à reprendre la course après un long arrêt.",
+  "domaines": [
+    "sport"
+  ],
+  "moins_connu": false,
+  "resume": "Rendre un sportif plus fort, plus rapide et moins blessé.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": null,
+    "sources": [
+      "i2s-entrainement",
+      "fsjes-lmd"
+    ],
+    "note": "Durée d'une licence. La page de Settat ne la précise pas."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu fais passer des tests de vitesse et tu notes les résultats."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu prépares un programme différent pour chaque sportif."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu diriges l'échauffement et les exercices de force."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu parles avec l'entraîneur : qui a besoin de repos ?"
+    }
+  ],
+  "a_aimer": [
+    "Le sport et l'effort",
+    "Comprendre le corps humain",
+    "Mesurer et suivre des progrès",
+    "Encourager"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Établir des plannings d'entraînement",
+      "Améliorer les capacités physiques et techniques",
+      "Aider à retrouver la forme",
+      "Adapter les séances à chaque niveau"
+    ],
+    "annee": null,
+    "sources": [
+      "i2s-entrainement"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Clubs sportifs, clubs de loisirs et fédérations.",
+    "annee": null,
+    "sources": [
+      "i2s-entrainement",
+      "ims-encadrement"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La loi range les préparateurs physiques parmi les cadres sportifs. Pour être payé, il faut un diplôme reconnu ou un certificat de la fédération.",
+    "annee": null,
+    "sources": [
+      "loi-sport"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence en entraînement sportif à Settat, ou en encadrement sportif et santé à Kénitra, avec un bac scientifique.",
+    "annee": null,
+    "sources": [
+      "i2s-entrainement",
+      "ims-encadrement"
+    ]
+  },
+  "image": {
+    "fichier": "metier-preparateur-physique.webp",
+    "alt": "Un athlète se met en position de départ sur une piste",
+    "auteur": "Franklin Santillan A.",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/athlete-preparing-for-a-sprint-on-outdoor-track-31381385/"
+  },
+  "sources": [
+    {
+      "id": "i2s-entrainement",
+      "titre": "Institut des sciences du sport de Settat : licence entraînement sportif",
+      "url": "https://www.i2s.uh1.ac.ma/LES",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ims-encadrement",
+      "titre": "Institut des métiers de sport de Kénitra : encadrement sportif et santé",
+      "url": "https://ims.uit.ac.ma/licence-professionnelle-encadrement-sportif-et-sante/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "loi-sport",
+      "titre": "Loi 30-09 relative à l'éducation physique et aux sports",
+      "url": "https://bdj.mmsp.gov.ma/Fr/Document/9011-Dahir.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

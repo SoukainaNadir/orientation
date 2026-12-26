@@ -1,0 +1,121 @@
+{
+  "id": "controleur-aerien",
+  "nom": "Contrôleur aérien",
+  "en_gros": "C'est la personne qui parle aux pilotes par radio et leur dit quand décoller, tourner ou atterrir. Depuis la tour de contrôle ou devant un radar, elle garde les avions à bonne distance. Il faut rester calme et parler anglais.",
+  "domaines": [
+    "transport-logistique"
+  ],
+  "moins_connu": true,
+  "resume": "Guider les avions pour qu'ils ne se croisent jamais de trop près.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "onda-formation"
+    ],
+    "note": "Classes préparatoires puis trois ans d'école d'ingénieurs, ou licence puis deux ans de master."
+  },
+  "journee_type": [
+    {
+      "moment": "En arrivant",
+      "texte": "Tu écoutes l'équipe précédente : météo, retards, piste utilisée."
+    },
+    {
+      "moment": "Pendant ton tour",
+      "texte": "Tu parles avec plusieurs avions à la fois et tu leur donnes un ordre de passage."
+    },
+    {
+      "moment": "Ensuite",
+      "texte": "Tu fais une pause, car il faut rester très concentré."
+    },
+    {
+      "moment": "Plus tard",
+      "texte": "Un avion a un passager malade : tu lui ouvres la route pour qu'il se pose vite."
+    }
+  ],
+  "a_aimer": [
+    "Te concentrer longtemps",
+    "Voir les choses en trois dimensions",
+    "L'anglais",
+    "Garder ton calme et décider vite"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Communiquer avec les pilotes par radio",
+      "Leur dire quand et où atterrir"
+    ],
+    "annee": null,
+    "sources": [
+      "onda-tour"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Contrôle d'aérodrome, contrôle d'approche et contrôle en route.",
+    "annee": null,
+    "sources": [
+      "aiac-brochure"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le concours de l'AIAC comprend des tests psychotechniques, des oraux en français et en anglais, et une visite médicale.",
+    "annee": "2026-2027",
+    "sources": [
+      "aiac-2026"
+    ]
+  },
+  "etudes": {
+    "valeur": "AIAC de Casablanca : cycle ingénieur en contrôle de la navigation aérienne après les classes préparatoires, ou master ouvert avec une licence scientifique ou technique.",
+    "annee": null,
+    "sources": [
+      "onda-formation",
+      "aiac-2026"
+    ]
+  },
+  "image": {
+    "fichier": "metier-controleur-aerien.webp",
+    "alt": "La tour de contrôle d'un aéroport",
+    "auteur": "Magda Ehlers",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/air-traffic-control-at-amsterdam-airport-14999417/"
+  },
+  "sources": [
+    {
+      "id": "onda-formation",
+      "titre": "ONDA : formation initiale de l'AIAC",
+      "url": "https://www.onda.ma/Je-d%C3%A9couvre-ONDA/AIAC/Cursus/Initiale",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "onda-tour",
+      "titre": "ONDA : le contrôleur aérien",
+      "url": "http://www.onda.ma/en/I-am-passenger/Kids-area/aeronautical-terms/Air-traffic-controller",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "aiac-brochure",
+      "titre": "ONDA : brochure de l'AIAC (PDF, non datée)",
+      "url": "https://www.onda.ma/content/download/6456/50560/version/12/fichier/BROCHURE+AIAC.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "aiac-2026",
+      "titre": "AIAC : note aux candidats du CNC 2026 (PDF)",
+      "url": "https://aiac.ma/assets/files/Note-pourlescandidatsquichoisissentlAIAC.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

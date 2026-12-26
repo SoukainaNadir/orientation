@@ -1,0 +1,93 @@
+{
+  "id": "agent-sportif",
+  "nom": "Agent sportif",
+  "en_gros": "C'est la personne qui aide un sportif à trouver un club et à signer un bon contrat. Elle négocie à sa place, avec des règles strictes à respecter. Il faut aimer le sport, mais surtout le droit et la négociation.",
+  "domaines": [
+    "sport",
+    "droit"
+  ],
+  "moins_connu": true,
+  "resume": "Défendre les intérêts d'un sportif et négocier ses contrats.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Aucune durée d'études officielle n'a été trouvée."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu appelles un club qui cherche une gardienne de but."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu relis un contrat, ligne par ligne."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu vas voir jouer un jeune talent."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu expliques à un joueur ce qu'il signe, et ce qu'il peut refuser."
+    }
+  ],
+  "a_aimer": [
+    "Négocier",
+    "Le droit et les contrats",
+    "Le monde du sport",
+    "Gagner la confiance des gens"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Mettre en relation un sportif et un club",
+      "Négocier un contrat sportif ou d'encadrement"
+    ],
+    "annee": null,
+    "sources": [
+      "loi-sport"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "bon_a_savoir": {
+    "valeur": "Il faut un agrément de la fédération et un casier judiciaire sans condamnation. L'agent touche au maximum 10 % de la rémunération fixe de la personne qu'il représente.",
+    "annee": null,
+    "sources": [
+      "loi-sport"
+    ]
+  },
+  "etudes": {
+    "valeur": "La loi demande un agrément de la fédération du sport concerné. Les études de droit peuvent aider, mais aucun diplôme précis n'a été trouvé.",
+    "annee": null,
+    "sources": [
+      "loi-sport"
+    ]
+  },
+  "image": {
+    "fichier": "metier-agent-sportif.webp",
+    "alt": "Deux personnes se serrent la main au-dessus d'un contrat",
+    "auteur": "Vadim Mazko",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/people-shaking-their-hands-in-close-deal-business-contract-8112180/"
+  },
+  "sources": [
+    {
+      "id": "loi-sport",
+      "titre": "Loi 30-09 relative à l'éducation physique et aux sports",
+      "url": "https://bdj.mmsp.gov.ma/Fr/Document/9011-Dahir.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,102 @@
+{
+  "id": "officier-mecanicien-navire",
+  "nom": "Officier mécanicien de navire",
+  "en_gros": "C'est la personne qui s'occupe du cœur du navire : moteurs, électricité, pompes. En pleine mer, pas de garage : il faut savoir réparer sur place. On peut ensuite travailler à terre, dans un port ou un chantier.",
+  "domaines": [
+    "transport-logistique",
+    "ingenierie"
+  ],
+  "moins_connu": true,
+  "resume": "Faire tourner les machines d'un navire.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "isem-imn"
+    ],
+    "note": "Deux ans de classes préparatoires ou un autre bac+2, puis trois ans."
+  },
+  "journee_type": [
+    {
+      "moment": "Pendant ton quart",
+      "texte": "Tu surveilles les moteurs, les températures et les pressions."
+    },
+    {
+      "moment": "Ensuite",
+      "texte": "Une pompe fait un bruit bizarre : tu la démontes avec l'équipe."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu fais l'entretien prévu et tu notes tout."
+    },
+    {
+      "moment": "Avant l'arrivée",
+      "texte": "Tu prépares les machines pour les manœuvres du port."
+    }
+  ],
+  "a_aimer": [
+    "Comprendre comment marche une machine",
+    "La physique et l'électricité",
+    "Réparer",
+    "La vie à bord, loin de la terre"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Faire fonctionner les moteurs et les machines du navire",
+      "Les entretenir et les réparer",
+      "S'occuper de l'électricité et des automatismes",
+      "Respecter la sécurité et la mer"
+    ],
+    "annee": null,
+    "sources": [
+      "isem-imn"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "À bord, puis dans les compagnies maritimes, les ports, les chantiers, les bureaux d'études ou les assurances maritimes.",
+    "annee": null,
+    "sources": [
+      "isem-imn"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Il y a une visite médicale stricte : vue, vision des couleurs, audition. L'asthme, le diabète, l'épilepsie et le bégaiement sont éliminatoires. Il faut avoir 23 ans au plus.",
+    "annee": null,
+    "sources": [
+      "isem-imn"
+    ]
+  },
+  "etudes": {
+    "valeur": "Ingénieur en mécanique navale à l'ISEM de Casablanca, en 3 ans, par le concours national commun après les classes préparatoires. Une autre voie existe avec un bac+2, s'il reste des places.",
+    "annee": null,
+    "sources": [
+      "isem-imn"
+    ]
+  },
+  "image": {
+    "fichier": "metier-officier-mecanicien-navire.webp",
+    "alt": "Des machines et des tuyaux le long d'un couloir technique",
+    "auteur": "Jonathan Cooper",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/blue-industrial-machine-under-building-pipes-10290629/"
+  },
+  "sources": [
+    {
+      "id": "isem-imn",
+      "titre": "ISEM Casablanca : ingénieur en mécanique navale",
+      "url": "https://isem.ac.ma/formation-initiale/architecture-pedagogique/ingenieur-en-mecanique-navale-imn/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

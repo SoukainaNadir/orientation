@@ -1,0 +1,57 @@
+{
+  "id": "concours-insap",
+  "nom": "Concours d'accès au cycle fondamental de l'INSAP",
+  "en_gros": "C'est l'examen pour entrer à l'école du patrimoine de Rabat après le bac. On s'inscrit en ligne au début de l'été. Les épreuves ne sont pas décrites sur le site : à demander à l'institut.",
+  "ecoles": [
+    "insap-rabat"
+  ],
+  "lien_officiel": "https://insap.ac.ma/concours/cycle-fondamental",
+  "epreuves": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "modalites": {
+    "valeur": "Préinscription en ligne obligatoire. Les résultats sont publiés sur les sites de l'INSAP et du ministère de la Culture.",
+    "annee": "2025-2026",
+    "sources": [
+      "insap-concours"
+    ]
+  },
+  "sessions": [
+    {
+      "annee": "2025",
+      "etapes": [
+        {
+          "type": "inscription",
+          "debut": {
+            "valeur": "2025-06-10",
+            "annee": "2025-2026",
+            "sources": [
+              "insap-concours"
+            ]
+          },
+          "fin": {
+            "valeur": "2025-07-15",
+            "annee": "2025-2026",
+            "sources": [
+              "insap-concours"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "insap-concours",
+      "titre": "INSAP Rabat : concours du cycle fondamental 2025-2026",
+      "url": "https://insap.ac.ma/concours/cycle-fondamental",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

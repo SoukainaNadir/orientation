@@ -1,0 +1,89 @@
+{
+  "id": "pilote-de-ligne",
+  "nom": "Pilote de ligne",
+  "en_gros": "C'est la personne qui conduit l'avion et transporte des passagers en sécurité. On est toujours deux dans le cockpit. Une grande partie du travail se fait avant le vol : météo, carburant, route, vérifications.",
+  "domaines": [
+    "transport-logistique"
+  ],
+  "moins_connu": false,
+  "resume": "Piloter un avion de passagers.",
+  "annees_etudes": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Il faut d'abord des classes préparatoires, un diplôme d'ingénieur ou un master. La durée de la formation de pilote n'est pas indiquée."
+  },
+  "journee_type": [
+    {
+      "moment": "Deux heures avant le départ",
+      "texte": "Tu étudies la météo, la route et le carburant avec l'autre pilote."
+    },
+    {
+      "moment": "Avant le décollage",
+      "texte": "Tu vérifies l'avion, point par point, sur une liste."
+    },
+    {
+      "moment": "En vol",
+      "texte": "Tu surveilles les instruments et tu parles avec les contrôleurs."
+    },
+    {
+      "moment": "Après l'atterrissage",
+      "texte": "Tu écris le compte rendu, puis tu dors parfois dans une autre ville."
+    }
+  ],
+  "a_aimer": [
+    "Voler et voyager",
+    "Les maths et la physique",
+    "Suivre des règles très précises",
+    "Des horaires qui changent tout le temps"
+  ],
+  "quotidien": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Royal Air Maroc recrute des élèves pilotes pour ses propres avions.",
+    "annee": "2025",
+    "sources": [
+      "ram-pilotes"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La sélection de 2025 comprenait des écrits, des tests psychotechniques, un entretien et des examens médicaux. Il fallait la nationalité marocaine et 27 ans au plus.",
+    "annee": "2025",
+    "sources": [
+      "ram-pilotes"
+    ]
+  },
+  "etudes": {
+    "valeur": "En 2025 : bac scientifique ou technique, puis classes préparatoires avec le concours national commun, diplôme d'ingénieur ou master scientifique. La formation se fait à l'École royale de l'air, à Marrakech.",
+    "annee": "2025",
+    "sources": [
+      "ram-pilotes"
+    ]
+  },
+  "image": {
+    "fichier": "metier-pilote-de-ligne.webp",
+    "alt": "Deux pilotes de dos dans le poste de pilotage",
+    "auteur": "Amar Preciado",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/back-view-of-pilots-on-cockpit-14186727/"
+  },
+  "sources": [
+    {
+      "id": "ram-pilotes",
+      "titre": "Royal Air Maroc : recrutement d'élèves pilotes de ligne 2025 (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/Annonce_Concours_Eleves_PilotesLigne_RAM_2025.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

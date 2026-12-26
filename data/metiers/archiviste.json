@@ -1,0 +1,130 @@
+{
+  "id": "archiviste",
+  "nom": "Archiviste",
+  "en_gros": "C'est la personne qui garde la mémoire écrite : lettres, plans, registres, fichiers numériques. Elle choisit ce qu'il faut garder, le range et aide les gens à le retrouver. Exemple : retrouver le plan d'un quartier dessiné il y a cent ans.",
+  "domaines": [
+    "histoire-patrimoine"
+  ],
+  "moins_connu": true,
+  "resume": "Trier, protéger et retrouver les documents importants.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "esi-master"
+    ],
+    "note": "Une licence, puis deux ans de master à l'ESI."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu reçois vingt cartons d'une administration et tu regardes ce qu'ils contiennent."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu tries : ce qu'on garde, ce qu'on peut éliminer selon les règles."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu décris les documents dans une base de données et tu en numérises certains."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu aides une étudiante à trouver une vieille carte."
+    }
+  ],
+  "a_aimer": [
+    "Ranger et classer",
+    "L'histoire et les vieux papiers",
+    "L'informatique",
+    "Le calme, la discrétion"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Collecter, trier et classer les archives",
+      "Les conserver et les restaurer",
+      "Créer des outils pour s'y retrouver",
+      "Les communiquer au public"
+    ],
+    "annee": null,
+    "sources": [
+      "archives",
+      "archives-revue"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Intégrité",
+      "Impartialité",
+      "Respect des documents et de la vie privée"
+    ],
+    "annee": null,
+    "sources": [
+      "archives-revue"
+    ]
+  },
+  "debouches": {
+    "valeur": "Archives du Maroc, administrations, collectivités, établissements publics, bibliothèques.",
+    "annee": null,
+    "sources": [
+      "archives-revue",
+      "esi-master"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le métier devient numérique : l'ESI forme aussi à l'information numérique et à la sécurité des systèmes d'information.",
+    "annee": null,
+    "sources": [
+      "esi-ingenieur"
+    ]
+  },
+  "etudes": {
+    "valeur": "Master en management de l'information à l'ESI, à Rabat, en 2 ans, sur concours après une licence.",
+    "annee": null,
+    "sources": [
+      "esi-master"
+    ]
+  },
+  "image": {
+    "fichier": "metier-archiviste.webp",
+    "alt": "Deux personnes rangent des dossiers dans une réserve d'archives",
+    "auteur": "MART PRODUCTION",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/man-person-people-desk-8872714/"
+  },
+  "sources": [
+    {
+      "id": "esi-master",
+      "titre": "École des sciences de l'information : master en management de l'information",
+      "url": "http://www.esi.ac.ma/en/formation-initiale/cycle-master/ms-mi/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "archives",
+      "titre": "Archives du Maroc : présentation",
+      "url": "https://www.archivesdumaroc.ma/fr/blog/ova_dep/presentation/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "archives-revue",
+      "titre": "Revue Archives du Maroc n° 1 (PDF)",
+      "url": "https://www.archivesdumaroc.ma/fr/wp-content/uploads/2024/02/REVUE-ARCHIVES-DU-MAROC-N%C2%B0-1-2016.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "esi-ingenieur",
+      "titre": "École des sciences de l'information : cycle ingénieur",
+      "url": "https://esi.ac.ma/en/formation-initiale/cycle-ingenieur/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,6 +1,7 @@
 {
   "id": "ismac-rabat",
   "nom": "Institut supérieur des métiers de l'audiovisuel et du cinéma",
+  "en_gros": "C'est l'école publique du cinéma et de la télévision. On y apprend à filmer, à enregistrer le son, à réaliser ou à produire. Les conditions d'entrée sont à vérifier auprès de l'institut.",
   "sigle": "ISMAC",
   "type": "institut-specialise",
   "secteur": "public",
@@ -61,7 +62,10 @@
       },
       "metiers": [
         "technicien-du-son",
-        "monteur"
+        "monteur",
+        "realisateur",
+        "cadreur",
+        "directeur-de-production"
       ],
       "debouches": "Métiers de l'image, du son, de la réalisation et de la production."
     }

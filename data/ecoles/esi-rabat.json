@@ -1,0 +1,142 @@
+{
+  "id": "esi-rabat",
+  "nom": "École des sciences de l'information",
+  "en_gros": "C'est une école publique où l'on apprend à organiser l'information : données, documents, archives. On n'y entre pas juste après le bac. Il faut passer par les classes préparatoires, ou avoir déjà une licence pour le master.",
+  "sigle": "ESI",
+  "type": "ecole-ingenieurs",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "histoire-patrimoine",
+    "informatique"
+  ],
+  "presentation": "Une école publique créée en 1975, rattachée au Haut-Commissariat au Plan. Elle forme des ingénieurs en données et en systèmes d'information, et des spécialistes des archives et des bibliothèques.",
+  "pour_qui": "Pour toi si tu aimes classer, chercher et comprendre l'information, avec un bon niveau en maths pour le cycle ingénieur.",
+  "lien_officiel": "https://esi.ac.ma/en/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.9823338,
+      "lon": -6.8655667
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "hcp-esi",
+        "esi-master"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "sous conditions",
+      "annee": null,
+      "sources": [
+        "hcp-esi"
+      ],
+      "note": "Pas d'entrée juste après le bac : il faut d'abord des classes préparatoires ou une licence."
+    },
+    "conditions": {
+      "valeur": "Cycle ingénieur : réussir le concours national commun, après les classes préparatoires. Master en management de l'information : licence et concours.",
+      "annee": null,
+      "sources": [
+        "hcp-esi",
+        "esi-master"
+      ]
+    },
+    "seuil": {
+      "valeur": "Pour le master en management de l'information : 12/20 de moyenne au moins.",
+      "annee": null,
+      "sources": [
+        "esi-master"
+      ],
+      "note": "Page non datée : à confirmer."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle ingénieur",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "hcp-esi"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "hcp-esi-plaquette"
+        ],
+        "note": "Trois ans après les classes préparatoires."
+      },
+      "metiers": [],
+      "debouches": "Science des données, systèmes d'information, information numérique, sécurité informatique."
+    },
+    {
+      "nom": "Master en management de l'information",
+      "diplome": {
+        "valeur": "Master",
+        "annee": null,
+        "sources": [
+          "esi-master"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": null,
+        "sources": [
+          "esi-master"
+        ],
+        "note": "Deux ans après une licence."
+      },
+      "metiers": [
+        "archiviste"
+      ],
+      "debouches": "Archiviste, documentaliste, bibliothécaire, consultant, veilleur."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "sources": [
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/808448053",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "hcp-esi",
+      "titre": "Haut-Commissariat au Plan : École des sciences de l'information",
+      "url": "https://www.hcp.ma/Ecole-des-Sciences-de-l-Information_a739.html",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "esi-master",
+      "titre": "École des sciences de l'information : master en management de l'information",
+      "url": "http://www.esi.ac.ma/en/formation-initiale/cycle-master/ms-mi/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "hcp-esi-plaquette",
+      "titre": "Haut-Commissariat au Plan : plaquette de l'ESI",
+      "url": "https://hcp.ma/attachment/2234997",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

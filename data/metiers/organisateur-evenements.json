@@ -1,12 +1,47 @@
 {
   "id": "organisateur-evenements",
   "nom": "Organisateur d'événements",
+  "en_gros": "C'est la personne qui prépare un congrès, un festival ou une grande fête pour que tout se passe bien le jour venu. Elle trouve le lieu, réserve le matériel et suit le budget. Le public ne voit que le résultat.",
   "domaines": [
     "tourisme-hotellerie",
     "communication-medias"
   ],
   "moins_connu": true,
   "resume": "Monter un congrès, un festival ou un mariage, de l'idée au jour J.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 2,
+      "max": 2
+    },
+    "annee": null,
+    "sources": [
+      "istaht-evenementiel"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu visites une salle : assez de places ? assez de prises ? un accès pour tous ?"
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu appelles le traiteur, le son et les fleurs pour comparer les prix."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu mets à jour le planning et le budget avec ton équipe."
+    },
+    {
+      "moment": "Le jour J",
+      "texte": "Tu arrives avant tout le monde, et tu règles les imprévus sans que les invités le voient."
+    }
+  ],
+  "a_aimer": [
+    "Organiser et faire des listes",
+    "Parler avec beaucoup de gens",
+    "Trouver vite des solutions",
+    "Accepter des soirées et des week-ends de travail"
+  ],
   "quotidien": {
     "valeur": [
       "Concevoir l'événement",
@@ -18,9 +53,16 @@
     ]
   },
   "qualites": {
-    "valeur": null,
+    "valeur": [
+      "Créativité",
+      "Autonomie",
+      "Travail en groupe"
+    ],
     "annee": null,
-    "sources": []
+    "sources": [
+      "uca-communication"
+    ],
+    "note": "Qualités visées par un master de Safi qui prépare, entre autres, aux projets événementiels."
   },
   "debouches": {
     "valeur": "Chef de projet événementiel, promotion et vente d'événements, responsable des banquets.",
@@ -65,6 +107,13 @@
       "url": "https://mtaess.gov.ma/wp-content/uploads/2025/06/ANNONCE-DU-CONCOURS-DACCES-au-EFPHT-AU-TITRE-DE-2025-2026.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "uca-communication",
+      "titre": "Université Cadi Ayyad : master communication, médias et industries créatives",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/communication-medias-et-industries-creatives",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

@@ -1,20 +1,70 @@
 {
   "id": "technicien-du-son",
   "nom": "Technicien du son",
+  "en_gros": "C'est la personne qui s'occupe de tout ce qu'on entend : les voix, la musique, les bruits. Elle place les micros, règle les volumes et mélange les sons. Exemple : pendant un concert, c'est elle qui fait en sorte que la voix ne soit pas couverte par la batterie.",
   "domaines": [
     "communication-medias"
   ],
   "moins_connu": false,
   "resume": "Capter, régler et mélanger les sons d'un film, d'une émission ou d'un spectacle.",
-  "quotidien": {
-    "valeur": null,
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
     "annee": null,
-    "sources": []
+    "sources": [
+      "uiz-tca"
+    ],
+    "note": "Durée d'une licence professionnelle à l'université de Ouarzazate."
+  },
+  "journee_type": [
+    {
+      "moment": "En arrivant",
+      "texte": "Tu installes les micros, les câbles et la table de mixage."
+    },
+    {
+      "moment": "Avant de commencer",
+      "texte": "Tu fais des essais avec les artistes ou les journalistes et tu règles chaque voix."
+    },
+    {
+      "moment": "Pendant l'enregistrement",
+      "texte": "Tu écoutes au casque et tu corriges tout de suite ce qui ne va pas."
+    },
+    {
+      "moment": "Après",
+      "texte": "Tu ranges le matériel et tu nettoies les sons enregistrés."
+    }
+  ],
+  "a_aimer": [
+    "La musique et les sons",
+    "La technique et les appareils",
+    "Garder son calme quand il y a un problème",
+    "Travailler parfois le soir ou en déplacement"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Préparer le matériel de prise de son",
+      "Placer les micros et régler la table de mixage",
+      "Vérifier la qualité du son",
+      "Entretenir le matériel"
+    ],
+    "annee": null,
+    "sources": [
+      "uiz-tca"
+    ]
   },
   "qualites": {
-    "valeur": null,
+    "valeur": [
+      "Écoute fine",
+      "Sens de l'organisation",
+      "Travail en équipe",
+      "Connaissances en musique et en acoustique"
+    ],
     "annee": null,
-    "sources": []
+    "sources": [
+      "uiz-tca"
+    ]
   },
   "debouches": {
     "valeur": "Audiovisuel et cinéma.",
@@ -65,6 +115,13 @@
       "url": "https://mjcs.gov.ma/fr/installation-du-nouveau-directeur-de-linstitut-superieur-des-metiers-de-laudiovisuel-et-du-cinema/",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "uiz-tca",
+      "titre": "Université Ibn Zohr : techniques cinématographiques et audiovisuelles (Ouarzazate)",
+      "url": "https://www.uiz.ac.ma/node/228",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

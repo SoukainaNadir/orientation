@@ -1,20 +1,68 @@
 {
   "id": "agent-de-voyages",
   "nom": "Agent de voyages",
+  "en_gros": "C'est la personne qui aide les voyageurs à préparer leur séjour. Elle écoute leurs envies, propose un programme et réserve le transport et l'hôtel. Exemple : organiser une semaine entre Fès, le désert et Marrakech pour une famille.",
   "domaines": [
     "tourisme-hotellerie"
   ],
   "moins_connu": false,
   "resume": "Conseiller des voyageurs et construire leur séjour.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 3
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu réponds aux messages arrivés pendant la nuit, parfois en anglais."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu reçois un couple qui veut découvrir le Sud et tu cherches les bonnes étapes."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu compares les prix, tu réserves les hôtels et tu prépares le programme."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Un vol est annulé : tu trouves vite une autre solution pour le client."
+    }
+  ],
+  "a_aimer": [
+    "Le contact avec les gens",
+    "Les langues",
+    "La géographie et les voyages",
+    "Organiser sans rien oublier"
+  ],
   "quotidien": {
-    "valeur": null,
-    "annee": null,
-    "sources": []
+    "valeur": [
+      "Concevoir et organiser des prestations touristiques",
+      "Les vendre",
+      "Gérer les réservations"
+    ],
+    "annee": "2010-2011",
+    "sources": [
+      "isitt"
+    ],
+    "note": "Page ancienne : à confirmer."
   },
   "qualites": {
-    "valeur": null,
-    "annee": null,
-    "sources": []
+    "valeur": [
+      "Communiquer en plusieurs langues",
+      "Connaître le patrimoine et la culture du Maroc"
+    ],
+    "annee": "2010-2011",
+    "sources": [
+      "isitt"
+    ],
+    "note": "D'après les matières de l'ISITT, sur une page ancienne."
   },
   "debouches": {
     "valeur": "Agences de voyages et voyagistes : réservations, création de produits, puis responsable d'agence.",
