@@ -1,0 +1,126 @@
+{
+  "id": "hydrogeologue",
+  "nom": "Hydrogéologue",
+  "en_gros": "Une grande partie de l'eau est sous nos pieds, dans des nappes. Ce métier consiste à les trouver, à mesurer leur niveau et à dire combien d'eau on peut prendre. Exemple : choisir où creuser un puits pour un village.",
+  "domaines": [
+    "eau-energie-environnement",
+    "sciences-recherche"
+  ],
+  "moins_connu": true,
+  "resume": "Trouver l'eau cachée sous la terre et veiller à ce qu'elle ne s'épuise pas.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "uiz-geosciences"
+    ],
+    "note": "Niveau master (bac+5)."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu pars mesurer le niveau de l'eau dans plusieurs puits."
+    },
+    {
+      "moment": "À midi",
+      "texte": "Tu remarques qu'une nappe a baissé depuis l'an dernier."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Sur ordinateur, tu ajoutes tes mesures à une carte."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu conseilles une commune sur l'endroit où creuser."
+    }
+  ],
+  "a_aimer": [
+    "La géologie et la physique",
+    "Partir sur le terrain",
+    "Les cartes et les données",
+    "Travailler sur un sujet important : l'eau"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Mesurer le niveau des nappes et le débit des sources",
+      "Repérer les tendances d'une année à l'autre",
+      "Faire des études techniques sur la gestion de l'eau"
+    ],
+    "annee": null,
+    "sources": [
+      "abhs",
+      "ump-eau"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Agences de bassin hydraulique, bureaux d'études, ministères, recherche et enseignement supérieur.",
+    "annee": null,
+    "sources": [
+      "uiz-geosciences",
+      "ensc",
+      "ump-eau"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "L'agence du bassin du Sebou suit 88 points de mesure des nappes et 110 sources. Une partie envoie ses mesures à distance.",
+    "annee": null,
+    "sources": [
+      "abhs"
+    ]
+  },
+  "etudes": {
+    "valeur": "Une licence en géologie, puis un master, par exemple géosciences et géo-ressources à Agadir. L'ENSC de Kénitra cite aussi ce métier pour ses ingénieurs.",
+    "annee": null,
+    "sources": [
+      "uiz-geosciences",
+      "ensc"
+    ]
+  },
+  "image": {
+    "fichier": "metier-hydrogeologue.webp",
+    "alt": "Une machine de forage en plein air",
+    "auteur": "Ulrick Trappschuh",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/photo-of-a-man-working-with-a-drilling-rig-15391048/"
+  },
+  "sources": [
+    {
+      "id": "uiz-geosciences",
+      "titre": "Université Ibn Zohr : master géosciences et géo-ressources",
+      "url": "https://www.uiz.ac.ma/node/869",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "abhs",
+      "titre": "Agence du bassin hydraulique du Sebou : suivi des ressources en eau",
+      "url": "https://www.abhsebou.ma/domaines-dactivites/suivi-ressources-eau/evolution-quantitative/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ump-eau",
+      "titre": "Université Mohammed Premier : ressources hydriques, minières et énergétiques",
+      "url": "https://www.ump.ma/fr/fso-8/management-des-ressources-hydriques-minieres-et-energitiques",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ensc",
+      "titre": "ENSC Kénitra : technologie de l'eau et de l'énergie",
+      "url": "https://ensc.uit.ac.ma/technologie-de-leau-et-de-lenergie/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,118 @@
+{
+  "id": "economiste-agricole",
+  "nom": "Économiste agricole",
+  "en_gros": "Ce métier relie l'agriculture et l'argent. On étudie combien coûte une culture, à quel prix elle se vend et si un projet est rentable. Exemple : aider une coopérative d'huile d'olive à fixer son prix.",
+  "domaines": [
+    "agronomie-veterinaire",
+    "statistique-economie"
+  ],
+  "moins_connu": true,
+  "resume": "Comprendre les prix, les marchés et les aides pour que l'agriculture fasse vivre.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "iav-organisation"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu regardes les prix du blé et des légumes de la semaine."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu rencontres une coopérative qui veut acheter un pressoir."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Dans un tableau, tu calcules combien il coûte et en combien de temps il est remboursé."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu écris un résumé simple avec ton avis."
+    }
+  ],
+  "a_aimer": [
+    "Les maths et l'économie",
+    "Comprendre le monde rural",
+    "Expliquer des chiffres simplement",
+    "Alterner bureau et terrain"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Analyser l'économie d'un secteur ou d'une ferme",
+      "Évaluer des politiques agricoles",
+      "Préparer la vente et limiter les risques liés aux prix",
+      "Conduire des projets d'investissement"
+    ],
+    "annee": null,
+    "sources": [
+      "ena-economie"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Administrations, collectivités locales, organisations internationales, entreprises, bureaux d'études, ONG, enseignement et recherche.",
+    "annee": null,
+    "sources": [
+      "iav-ides"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On étudie d'abord l'agronomie comme les autres ingénieurs, puis on se spécialise en économie.",
+    "annee": null,
+    "sources": [
+      "ena-economie",
+      "iav-ides"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur agronome : filière ingénierie agro-économique à l'ENA de Meknès, ou développement économique et social à l'IAV Hassan II.",
+    "annee": null,
+    "sources": [
+      "ena-economie",
+      "iav-ides",
+      "iav-organisation"
+    ]
+  },
+  "image": {
+    "fichier": "metier-economiste-agricole.webp",
+    "alt": "Des étals de fruits sur une place de Marrakech",
+    "auteur": "Yahya HBE",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/vibrant-moroccan-souk-stalls-in-marrakech-35513343/"
+  },
+  "sources": [
+    {
+      "id": "iav-organisation",
+      "titre": "IAV Hassan II : organisation de la formation",
+      "url": "https://iav.ac.ma/fr/presentation-du-systeme-academique-a-l-iav",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ena-economie",
+      "titre": "ENA Meknès : ingénierie agro-économique",
+      "url": "https://www.enameknes.ac.ma/filiere-ingenierie-agro-economique/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-ides",
+      "titre": "IAV Hassan II : ingénierie de développement économique et social (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/2020-06/D%C3%A9veloppement-%C3%A9conomique-et-social01.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

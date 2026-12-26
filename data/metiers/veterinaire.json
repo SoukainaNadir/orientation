@@ -1,11 +1,46 @@
 {
   "id": "veterinaire",
   "nom": "Vétérinaire",
+  "en_gros": "C'est le médecin des animaux : chats et chiens, mais aussi vaches, moutons ou chevaux. Ce métier protège aussi les humains, en luttant contre les maladies des animaux et en contrôlant les abattoirs.",
   "domaines": [
     "agronomie-veterinaire"
   ],
   "moins_connu": false,
   "resume": "Soigner les animaux et veiller à la santé des élevages.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 6,
+      "max": 6
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "amci"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Au cabinet, tu vaccines un chiot et tu examines un chat qui ne mange plus."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu fais une petite opération, avec une personne qui t'assiste."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Un éleveur t'appelle : une vache a du mal à mettre bas. Tu y vas tout de suite."
+    },
+    {
+      "moment": "Le soir",
+      "texte": "Tu notes les soins du jour et tu rappelles une famille inquiète."
+    }
+  ],
+  "a_aimer": [
+    "Les animaux, petits et grands",
+    "La biologie",
+    "Garder ton calme face au sang ou à l'urgence",
+    "Rassurer les propriétaires"
+  ],
   "quotidien": {
     "valeur": [
       "Examiner l'animal et poser un diagnostic",

@@ -1,0 +1,113 @@
+{
+  "id": "geologue",
+  "nom": "Géologue",
+  "en_gros": "C'est la personne qui étudie les roches et le sous-sol. Elle cherche des minerais, dessine des cartes ou vérifie qu'un terrain est solide. Exemple : analyser des pierres pour savoir s'il y a du cuivre dans une montagne.",
+  "domaines": [
+    "eau-energie-environnement",
+    "sciences-recherche",
+    "ingenierie"
+  ],
+  "moins_connu": true,
+  "resume": "Lire l'histoire de la Terre dans les roches et trouver ses ressources.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 3,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "uca-geologie",
+      "uiz-geosciences"
+    ],
+    "note": "De la licence (six semestres) au master (bac+5)."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu marches en montagne avec une carte, une boussole et un marteau."
+    },
+    {
+      "moment": "À midi",
+      "texte": "Tu ramasses des échantillons et tu notes où tu les as trouvés."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu observes les roches de près et tu complètes la carte."
+    },
+    {
+      "moment": "Un autre jour",
+      "texte": "Au laboratoire, tu analyses les échantillons et tu écris ton rapport."
+    }
+  ],
+  "a_aimer": [
+    "Marcher et être dehors",
+    "Observer et te poser des questions",
+    "La physique, la chimie et les SVT",
+    "Les cartes"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Dessiner des cartes géologiques",
+      "Prélever des roches et les faire analyser",
+      "Préparer et suivre des recherches de minerais"
+    ],
+    "annee": null,
+    "sources": [
+      "uca-geologie",
+      "uiz-geosciences"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Entreprises minières, OCP, ONHYM, Managem, bureaux d'études, travaux publics, carrières, recherche.",
+    "annee": null,
+    "sources": [
+      "uca-geologie",
+      "uiz-geosciences"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le master d'Agadir comprend beaucoup de sorties de terrain et un projet de fin d'études sur le terrain.",
+    "annee": null,
+    "sources": [
+      "uiz-geosciences"
+    ]
+  },
+  "etudes": {
+    "valeur": "Licence en géologie dans une faculté des sciences, par exemple à Marrakech, puis master si on veut continuer.",
+    "annee": null,
+    "sources": [
+      "uca-geologie",
+      "uiz-geosciences"
+    ]
+  },
+  "image": {
+    "fichier": "metier-geologue.webp",
+    "alt": "Des mains examinent un morceau de roche claire",
+    "auteur": "Mark Stebnicki",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/man-holding-rock-17146230/"
+  },
+  "sources": [
+    {
+      "id": "uca-geologie",
+      "titre": "Université Cadi Ayyad : licence géologie appliquée aux ressources minérales",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/geologie-appliquee-aux-ressources-minerales",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uiz-geosciences",
+      "titre": "Université Ibn Zohr : master géosciences et géo-ressources",
+      "url": "https://www.uiz.ac.ma/node/869",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

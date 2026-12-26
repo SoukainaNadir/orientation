@@ -1,0 +1,132 @@
+{
+  "id": "ingenieur-protection-des-plantes",
+  "nom": "Ingénieur en protection des plantes",
+  "en_gros": "C'est un peu le médecin des plantes. On cherche quel insecte ou quelle maladie attaque une culture, puis on choisit comment la protéger. Exemple : utiliser des coccinelles contre les pucerons plutôt qu'un produit chimique.",
+  "domaines": [
+    "agronomie-veterinaire",
+    "eau-energie-environnement"
+  ],
+  "moins_connu": true,
+  "resume": "Protéger les cultures des insectes et des maladies, sans abîmer la nature.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "iav-organisation"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Un agriculteur t'appelle : ses oliviers ont des taches. Tu vas voir et tu prends des feuilles."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Au laboratoire, tu regardes les feuilles au microscope."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu trouves la maladie et tu cherches la solution la moins polluante."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu expliques à l'agriculteur quoi faire, et quand."
+    }
+  ],
+  "a_aimer": [
+    "Observer de petits détails",
+    "Mener l'enquête",
+    "La biologie, les insectes et les plantes",
+    "Protéger l'environnement"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Reconnaître les ennemis des cultures et mesurer leurs dégâts",
+      "Proposer des solutions biologiques, génétiques ou chimiques",
+      "Veiller au bon usage des pesticides",
+      "Appliquer les règles de contrôle des végétaux, dans le pays et aux frontières"
+    ],
+    "annee": null,
+    "sources": [
+      "ena-protection"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Secteurs privé, public et semi-public.",
+    "annee": null,
+    "sources": [
+      "iav-horticulture-brochure"
+    ],
+    "note": "Les écoles ne détaillent pas les postes : à compléter."
+  },
+  "bon_a_savoir": {
+    "valeur": "La formation cherche surtout à développer des solutions de rechange aux pesticides.",
+    "annee": null,
+    "sources": [
+      "ena-protection"
+    ]
+  },
+  "etudes": {
+    "valeur": "Ingénieur agronome à l'ENA de Meknès, filière protection des plantes et de l'environnement, ou à l'IAV Hassan II, sur le campus d'Agadir.",
+    "annee": null,
+    "sources": [
+      "ena-protection",
+      "iav-horticulture",
+      "iav-prepa"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-protection-des-plantes.webp",
+    "alt": "Une coccinelle rouge posée sur une feuille",
+    "auteur": "Diana ✨",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/close-up-of-ladybug-on-leaf-in-garden-35908856/"
+  },
+  "sources": [
+    {
+      "id": "iav-organisation",
+      "titre": "IAV Hassan II : organisation de la formation",
+      "url": "https://iav.ac.ma/fr/presentation-du-systeme-academique-a-l-iav",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ena-protection",
+      "titre": "ENA Meknès : protection des plantes et de l'environnement",
+      "url": "https://www.enameknes.ac.ma/filiere-protection-des-plantes-et-de-lenvironnement/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-horticulture-brochure",
+      "titre": "IAV Hassan II : brochure horticulture (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/2020-06/Brochure%20Horticulture.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-horticulture",
+      "titre": "IAV Hassan II : horticulture, protection des plantes et paysage",
+      "url": "https://iav.ac.ma/fr/horticulture",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-prepa",
+      "titre": "IAV Hassan II : cycle préparatoire",
+      "url": "https://iav.ac.ma/fr/cycle-preparatoire",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

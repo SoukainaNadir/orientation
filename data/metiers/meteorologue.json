@@ -1,0 +1,117 @@
+{
+  "id": "meteorologue",
+  "nom": "Météorologue",
+  "en_gros": "C'est la personne qui prépare la météo. Elle utilise des satellites, des radars et de gros ordinateurs pour prévoir la pluie, le vent ou la chaleur. Son travail protège les gens : elle donne l'alerte avant une tempête.",
+  "domaines": [
+    "eau-energie-environnement",
+    "sciences-recherche"
+  ],
+  "moins_connu": true,
+  "resume": "Observer le ciel, prévoir le temps et prévenir en cas de danger.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "ehtp"
+    ],
+    "note": "Calcul : deux années après le bac, puis six semestres de cycle ingénieur."
+  },
+  "journee_type": [
+    {
+      "moment": "Au début",
+      "texte": "L'équipe d'avant te raconte le temps des dernières heures."
+    },
+    {
+      "moment": "Ensuite",
+      "texte": "Tu regardes les images satellite et plusieurs prévisions faites par ordinateur."
+    },
+    {
+      "moment": "Puis",
+      "texte": "Tu choisis le scénario le plus probable et tu prépares les cartes."
+    },
+    {
+      "moment": "Si besoin",
+      "texte": "De fortes pluies arrivent : avec l'équipe, tu décides d'envoyer une alerte."
+    }
+  ],
+  "a_aimer": [
+    "La physique et les maths",
+    "Les ordinateurs et les cartes",
+    "Décider même sans certitude totale",
+    "Le ciel, le climat, la nature"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Suivre les mesures des satellites, radars, ballons et stations",
+      "Comparer les prévisions des modèles numériques",
+      "Préparer des cartes et des bulletins",
+      "Évaluer les risques et décider des vigilances"
+    ],
+    "annee": null,
+    "sources": [
+      "meteo"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Direction de la météorologie, agences de bassins hydrauliques, secteur privé.",
+    "annee": null,
+    "sources": [
+      "ehtp-meteo"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On peut travailler pour la mer, les avions, le climat ou la prévision de tous les jours.",
+    "annee": null,
+    "sources": [
+      "ehtp-meteo"
+    ]
+  },
+  "etudes": {
+    "valeur": "Filière météorologie de l'EHTP. On y entre après les classes préparatoires par le concours national commun, ou avec un DEUG, un DEUST ou une licence.",
+    "annee": null,
+    "sources": [
+      "ehtp",
+      "ehtp-meteo"
+    ]
+  },
+  "image": {
+    "fichier": "metier-meteorologue.webp",
+    "alt": "Des instruments de mesure du vent devant un ciel orangé",
+    "auteur": "Ehaan Dewa",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/modern-weather-station-against-clear-sky-32358153/"
+  },
+  "sources": [
+    {
+      "id": "ehtp",
+      "titre": "EHTP : cycle ingénieur",
+      "url": "https://www.ehtp.ac.ma/en/ingenieur-ehtp/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "meteo",
+      "titre": "Direction générale de la météorologie : prévision",
+      "url": "https://www.marocmeteo.ma/fr/prevision-0",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ehtp-meteo",
+      "titre": "EHTP : filière météorologie",
+      "url": "https://www.ehtp.ac.ma/en/sections/meteorology/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

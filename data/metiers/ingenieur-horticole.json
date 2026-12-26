@@ -1,0 +1,123 @@
+{
+  "id": "ingenieur-horticole",
+  "nom": "Ingénieur horticole",
+  "en_gros": "L'horticulture, c'est la culture des fruits, des légumes et des fleurs. Ce métier consiste à faire pousser de belles récoltes, souvent sous serre, avec le moins d'eau possible. Exemple : suivre des tomates destinées à l'exportation.",
+  "domaines": [
+    "agronomie-veterinaire"
+  ],
+  "moins_connu": true,
+  "resume": "Cultiver des fruits, des légumes et des fleurs, en plein champ ou sous serre.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "iav-organisation"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Tôt le matin",
+      "texte": "Tu passes dans les serres : couleur des feuilles, humidité, premiers fruits."
+    },
+    {
+      "moment": "En matinée",
+      "texte": "Tu ajustes l'arrosage goutte à goutte, car il va faire chaud."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu vois l'équipe de récolte et tu vérifies la taille des tomates."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu notes les résultats de la semaine et tu prévois la suivante."
+    }
+  ],
+  "a_aimer": [
+    "Voir pousser les plantes",
+    "La biologie et la chimie",
+    "Travailler dehors ou sous serre",
+    "Organiser et prévoir"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Suivre des cultures de fruits, de légumes ou de fleurs",
+      "Travailler avec la filière d'exportation des fruits et légumes",
+      "Conseiller les producteurs"
+    ],
+    "annee": null,
+    "sources": [
+      "iav-horticulture-brochure"
+    ],
+    "note": "Déduit de la présentation de la filière et du campus par l'IAV."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Entreprises privées, secteur public et semi-public.",
+    "annee": null,
+    "sources": [
+      "iav-horticulture-brochure"
+    ],
+    "note": "L'IAV ne détaille pas les postes : à compléter."
+  },
+  "bon_a_savoir": {
+    "valeur": "Les études commencent à Rabat, puis la spécialité se fait au Complexe horticole d'Agadir.",
+    "annee": null,
+    "sources": [
+      "iav-horticulture",
+      "iav-prepa"
+    ]
+  },
+  "etudes": {
+    "valeur": "IAV Hassan II : deux ans de cycle préparatoire à Rabat, puis trois ans de cycle ingénieur, filière Horticulture.",
+    "annee": null,
+    "sources": [
+      "iav-horticulture"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-horticole.webp",
+    "alt": "Des rangées de tomates dans une grande serre",
+    "auteur": "Lyn Ong",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/fresh-cherry-tomatoes-growing-on-a-greenhouse-5005518/"
+  },
+  "sources": [
+    {
+      "id": "iav-organisation",
+      "titre": "IAV Hassan II : organisation de la formation",
+      "url": "https://iav.ac.ma/fr/presentation-du-systeme-academique-a-l-iav",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-horticulture-brochure",
+      "titre": "IAV Hassan II : brochure horticulture (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/2020-06/Brochure%20Horticulture.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-horticulture",
+      "titre": "IAV Hassan II : horticulture, protection des plantes et paysage",
+      "url": "https://iav.ac.ma/fr/horticulture",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-prepa",
+      "titre": "IAV Hassan II : cycle préparatoire",
+      "url": "https://iav.ac.ma/fr/cycle-preparatoire",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

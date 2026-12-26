@@ -1,11 +1,47 @@
 {
   "id": "ingenieur-agronome",
   "nom": "Ingénieur agronome",
+  "en_gros": "C'est la personne qui aide l'agriculture à mieux produire, sans abîmer la terre ni gaspiller l'eau. Elle travaille avec les plantes, les sols et les agriculteurs. Exemple : trouver quel blé pousse bien avec peu de pluie.",
   "domaines": [
     "agronomie-veterinaire"
   ],
   "moins_connu": false,
   "resume": "Aider l'agriculture à produire mieux, en respectant l'eau et les sols.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": "2025-2026",
+    "sources": [
+      "amci",
+      "ena-missions"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu visites une ferme. Tu regardes la terre, les feuilles et l'arrosage."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "L'agriculteur t'explique son problème : la récolte baisse depuis deux ans."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Au bureau, tu compares les analyses du sol et tu cherches une solution."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu prépares un plan simple : quoi planter, quand et avec combien d'eau."
+    }
+  ],
+  "a_aimer": [
+    "Les plantes, la nature et les SVT",
+    "Alterner entre le terrain et le bureau",
+    "Chercher des solutions pratiques",
+    "Parler avec les agriculteurs"
+  ],
   "quotidien": {
     "valeur": [
       "Étudier le fonctionnement et les résultats d'une exploitation",

@@ -1,0 +1,118 @@
+{
+  "id": "gestionnaire-espaces-naturels",
+  "nom": "Gestionnaire d'espaces naturels",
+  "en_gros": "Le Maroc a plusieurs parcs nationaux, comme Toubkal, Ifrane ou Souss-Massa. Ce métier consiste à protéger leurs animaux et leurs plantes, à accueillir les visiteurs et à travailler avec les villages voisins.",
+  "domaines": [
+    "eau-energie-environnement",
+    "agronomie-veterinaire"
+  ],
+  "moins_connu": true,
+  "resume": "Protéger un parc naturel, ses animaux et ses plantes, avec les habitants.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "iav-organisation"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Tôt le matin",
+      "texte": "Tu comptes des oiseaux au bord d'une lagune, avec des jumelles."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu rencontres des bergers pour parler des zones à protéger."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu mets à jour la carte des espèces du parc."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu prépares la visite d'une classe."
+    }
+  ],
+  "a_aimer": [
+    "La nature et les animaux sauvages",
+    "Marcher et observer en silence",
+    "Discuter avec des gens très différents",
+    "Transmettre ce que tu sais"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Protéger et restaurer la nature et le patrimoine d'un parc",
+      "Chercher un équilibre avec les besoins des habitants",
+      "Sensibiliser les visiteurs",
+      "Étudier l'état des sols, de l'eau et des espèces"
+    ],
+    "annee": null,
+    "sources": [
+      "parcs",
+      "iav-ressources"
+    ],
+    "note": "Déduit des missions des parcs et du programme de l'IAV."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Gestion des ressources naturelles et de la biodiversité, études d'impact, enseignement et recherche.",
+    "annee": null,
+    "sources": [
+      "iav-ressources"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La page officielle des Eaux et Forêts cite dix parcs nationaux.",
+    "annee": null,
+    "sources": [
+      "parcs"
+    ]
+  },
+  "etudes": {
+    "valeur": "Ingénieur agronome à l'IAV Hassan II, option écologie et management des écosystèmes naturels. L'École nationale forestière d'ingénieurs mène aussi vers la gestion des parcs.",
+    "annee": null,
+    "sources": [
+      "iav-ressources",
+      "iav-organisation"
+    ]
+  },
+  "image": {
+    "fichier": "metier-gestionnaire-espaces-naturels.webp",
+    "alt": "Un singe magot et son petit à Azrou, au Maroc",
+    "auteur": "Mourad Barkassi",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/barbary-macaque-mother-and-baby-in-morocco-30320568/"
+  },
+  "sources": [
+    {
+      "id": "iav-organisation",
+      "titre": "IAV Hassan II : organisation de la formation",
+      "url": "https://iav.ac.ma/fr/presentation-du-systeme-academique-a-l-iav",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "parcs",
+      "titre": "Eaux et Forêts : parcs nationaux",
+      "url": "http://www.eauxetforets.gov.ma/Biodiversite/GestionBiodiversite/Pages/Parcs_Nationaux.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-ressources",
+      "titre": "IAV Hassan II : ressources naturelles et environnement (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/2020-06/Ressources-Naturelles-et-environnement-Modifi%C3%A9.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

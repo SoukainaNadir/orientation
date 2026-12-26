@@ -1,0 +1,124 @@
+{
+  "id": "conseiller-agricole",
+  "nom": "Conseiller agricole",
+  "en_gros": "C'est la personne que les agriculteurs appellent quand ils ont une question ou un projet. Elle explique une technique, aide à demander une subvention et réunit les gens. Exemple : montrer à des familles comment passer au goutte à goutte.",
+  "domaines": [
+    "agronomie-veterinaire"
+  ],
+  "moins_connu": true,
+  "resume": "Accompagner les agriculteurs et les villages dans leurs projets.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "iav-organisation"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu retrouves un groupe d'agriculteurs dans un champ. Tu montres une nouvelle façon de tailler les arbres."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Une agricultrice te montre son dossier de subvention. Vous le remplissez ensemble."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu passes voir une coopérative de femmes et tu notes ses besoins."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu écris ton compte rendu et tu prépares la prochaine visite."
+    }
+  ],
+  "a_aimer": [
+    "Parler avec les gens et les écouter",
+    "Expliquer avec des mots simples",
+    "La campagne et les déplacements",
+    "Te sentir utile"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Donner des conseils techniques sur les cultures et les animaux",
+      "Aider à monter les dossiers d'aides et de subventions",
+      "Suivre des projets agricoles sur le terrain",
+      "Animer des formations et des écoles de terrain"
+    ],
+    "annee": null,
+    "sources": [
+      "onca"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Office national du conseil agricole, administrations, collectivités locales, ONG, organisations professionnelles, bureaux d'études.",
+    "annee": null,
+    "sources": [
+      "onca",
+      "iav-ides"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le conseil passe aussi par la radio, la télévision, les SMS et un village itinérant.",
+    "annee": null,
+    "sources": [
+      "onca"
+    ]
+  },
+  "etudes": {
+    "valeur": "Un des chemins : ingénieur agronome, filière ingénierie de développement à l'ENA de Meknès, ou développement économique et social à l'IAV Hassan II.",
+    "annee": null,
+    "sources": [
+      "ena-developpement",
+      "iav-ides"
+    ],
+    "note": "D'autres niveaux d'études peuvent exister : à vérifier."
+  },
+  "image": {
+    "fichier": "metier-conseiller-agricole.webp",
+    "alt": "Deux personnes discutent devant un champ de blé",
+    "auteur": "Hyukman Kwon",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/man-and-woman-talking-and-looking-on-a-field-13212978/"
+  },
+  "sources": [
+    {
+      "id": "iav-organisation",
+      "titre": "IAV Hassan II : organisation de la formation",
+      "url": "https://iav.ac.ma/fr/presentation-du-systeme-academique-a-l-iav",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "onca",
+      "titre": "Office national du conseil agricole : missions",
+      "url": "https://www.onca.gov.ma/fr/missions-de-lonca",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-ides",
+      "titre": "IAV Hassan II : ingénierie de développement économique et social (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/2020-06/D%C3%A9veloppement-%C3%A9conomique-et-social01.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ena-developpement",
+      "titre": "ENA Meknès : ingénierie de développement",
+      "url": "https://www.enameknes.ac.ma/filere-ingenierie-de-developpement/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

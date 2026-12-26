@@ -1,0 +1,111 @@
+{
+  "id": "ingenieur-traitement-de-l-eau",
+  "nom": "Ingénieur en traitement de l'eau",
+  "en_gros": "Avant d'arriver au robinet, l'eau est nettoyée et contrôlée. Après usage, elle passe dans une station d'épuration. Ce métier consiste à faire marcher ces installations et à vérifier que l'eau est propre.",
+  "domaines": [
+    "eau-energie-environnement",
+    "ingenierie"
+  ],
+  "moins_connu": true,
+  "resume": "Rendre l'eau potable et nettoyer les eaux usées.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "ensah"
+    ],
+    "note": "Calcul : deux années après le bac, puis six semestres de cycle ingénieur."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu arrives à la station d'épuration et tu regardes les mesures de la nuit."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Une pompe fait un bruit bizarre. Tu appelles l'équipe de maintenance."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu lis les analyses du laboratoire et tu règles le traitement."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu écris le rapport du jour."
+    }
+  ],
+  "a_aimer": [
+    "La chimie et la biologie",
+    "Comprendre comment marche une installation",
+    "La précision",
+    "Travailler pour la santé de tous"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Prélever et analyser l'eau",
+      "Concevoir et exploiter des stations d'épuration",
+      "Traiter l'eau potable, les eaux usées et celles des usines",
+      "Contrôler la qualité et la sécurité"
+    ],
+    "annee": null,
+    "sources": [
+      "ensah"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "ONEE, régies de distribution, stations d'épuration, agences de bassin, industries alimentaires, laboratoires, communes, bureaux d'études.",
+    "annee": null,
+    "sources": [
+      "ensc",
+      "ensah"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Au programme : chimie et microbiologie de l'eau, mais aussi réglementation et intelligence artificielle.",
+    "annee": null,
+    "sources": [
+      "ensc"
+    ]
+  },
+  "etudes": {
+    "valeur": "Cycle ingénieur après deux ou trois ans d'études : par exemple génie de l'eau et de l'environnement à l'ENSA d'Al Hoceïma, ou eau et énergie à l'ENSC de Kénitra.",
+    "annee": null,
+    "sources": [
+      "ensah",
+      "ensc"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-traitement-de-l-eau.webp",
+    "alt": "Vue du ciel des bassins d'une station de traitement de l'eau",
+    "auteur": "Giant Asparagus",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/aerial-view-of-a-wastewater-treatment-plant-35425762/"
+  },
+  "sources": [
+    {
+      "id": "ensah",
+      "titre": "ENSA Al Hoceïma : génie de l'eau et de l'environnement",
+      "url": "https://www.uae.ac.ma/formations/ensah/genie-de-leau-et-de-lenvironnement-0",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ensc",
+      "titre": "ENSC Kénitra : technologie de l'eau et de l'énergie",
+      "url": "https://ensc.uit.ac.ma/technologie-de-leau-et-de-lenergie/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

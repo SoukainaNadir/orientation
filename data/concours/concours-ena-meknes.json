@@ -1,6 +1,7 @@
 {
   "id": "concours-ena-meknes",
   "nom": "Concours d'accès à l'ENA Meknès",
+  "en_gros": "C'est le concours pour entrer à l'école d'agriculture de Meknès. On regarde d'abord ta note à l'examen national du bac. Si elle suffit, tu passes un test de maths, de physique-chimie et de SVT.",
   "ecoles": [
     "ena-meknes"
   ],

@@ -1,0 +1,110 @@
+{
+  "id": "oceanographe",
+  "nom": "Océanographe",
+  "en_gros": "C'est un métier de science tourné vers la mer. On part parfois en bateau prélever de l'eau et du plancton, puis on les étudie au laboratoire. Exemple : repérer où les sardines pondent pour mieux les protéger.",
+  "domaines": [
+    "eau-energie-environnement",
+    "sciences-recherche"
+  ],
+  "moins_connu": true,
+  "resume": "Étudier la mer, ce qui y vit et ce qui la menace.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "fsac-marin"
+    ],
+    "note": "Calcul : une licence, puis un master de quatre semestres."
+  },
+  "journee_type": [
+    {
+      "moment": "Un jour en mer",
+      "texte": "Sur le bateau, tu prélèves de l'eau à plusieurs profondeurs."
+    },
+    {
+      "moment": "Au retour",
+      "texte": "Au laboratoire, tu regardes le plancton au microscope et tu comptes les espèces."
+    },
+    {
+      "moment": "Le lendemain",
+      "texte": "Sur ordinateur, tu compares tes résultats avec ceux de l'an dernier."
+    },
+    {
+      "moment": "En fin de semaine",
+      "texte": "Tu écris un rapport pour aider à protéger une zone."
+    }
+  ],
+  "a_aimer": [
+    "La mer et la biologie",
+    "La patience : la recherche prend du temps",
+    "Partir en mission, puis travailler au laboratoire",
+    "Les données et l'informatique"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Participer à des campagnes en mer",
+      "Mesurer la richesse de l'eau et étudier le plancton",
+      "Repérer les zones où les poissons pondent",
+      "Étudier les lagunes, les baies et les estuaires"
+    ],
+    "annee": null,
+    "sources": [
+      "inrh"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Recherche publique, comme à l'Institut national de recherche halieutique (INRH).",
+    "annee": null,
+    "sources": [
+      "inrh"
+    ],
+    "note": "Les autres employeurs sont à vérifier."
+  },
+  "bon_a_savoir": {
+    "valeur": "Le master étudie aussi l'effet des activités humaines sur la mer et l'aquaculture.",
+    "annee": null,
+    "sources": [
+      "fsac-marin"
+    ]
+  },
+  "etudes": {
+    "valeur": "Une licence en biologie et environnement, puis un master comme « environnement marin et gestion des bio-ressources » à Casablanca. Sélection sur dossier, test écrit et entretien.",
+    "annee": null,
+    "sources": [
+      "fsac-marin"
+    ]
+  },
+  "image": {
+    "fichier": "metier-oceanographe.webp",
+    "alt": "Une personne en plongée explore le fond de la mer",
+    "auteur": "Tirachard Kumtanom",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/diver-under-the-sea-887826/"
+  },
+  "sources": [
+    {
+      "id": "fsac-marin",
+      "titre": "Faculté des Sciences Aïn Chock : master environnement marin (PDF)",
+      "url": "https://fsac.univh2c.ma/front/docs/formations/MR/EMGBR.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "inrh",
+      "titre": "INRH : laboratoire d'océanographie biologique",
+      "url": "https://www.inrh.ma/fr/departement-oceanographie-et-aquacultures/laboratoire-oceanographie-biologique",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

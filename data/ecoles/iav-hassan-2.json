@@ -1,14 +1,17 @@
 {
   "id": "iav-hassan-2",
   "nom": "Institut agronomique et vétérinaire Hassan II",
+  "en_gros": "C'est la grande école publique de l'agriculture et des animaux, à Rabat. On y devient vétérinaire ou ingénieur. Tout le monde commence par la même année, l'APESA, puis on choisit sa voie selon son classement.",
   "sigle": "IAV Hassan II",
   "type": "institut-specialise",
   "secteur": "public",
   "ville": "rabat",
   "domaines": [
-    "agronomie-veterinaire"
+    "agronomie-veterinaire",
+    "eau-energie-environnement",
+    "ingenierie"
   ],
-  "presentation": "Un institut public installé à Rabat, avec un second campus près d'Agadir. Tout commence par une année préparatoire, l'APESA, avant de se diriger vers l'agronomie ou la médecine vétérinaire.",
+  "presentation": "Un institut public installé à Rabat, avec un second campus à Agadir. La première année, l'APESA, est la même pour tous : maths, physique, chimie, biologie, géologie et français. Elle se termine par un concours. Ensuite, on choisit entre l'agronomie, l'agroalimentaire, la topographie et la médecine vétérinaire.",
   "pour_qui": "Pour toi si tu aimes la biologie, les animaux ou la nature, et que le travail de terrain te plaît.",
   "lien_officiel": "https://iav.ac.ma/",
   "coordonnees": {
@@ -89,25 +92,116 @@
         ]
       },
       "metiers": [
-        "ingenieur-agronome"
+        "ingenieur-agronome",
+        "zootechnicien",
+        "economiste-agricole",
+        "conseiller-agricole",
+        "gestionnaire-espaces-naturels"
       ],
       "debouches": "Conseil agricole, agro-industrie, gestion des ressources naturelles, recherche et enseignement."
     },
     {
-      "nom": "Topographie et géomatique",
+      "nom": "Horticulture, protection des plantes et paysage (Agadir)",
       "diplome": {
-        "valeur": null,
+        "valeur": "Ingénieur agronome",
         "annee": null,
-        "sources": [],
-        "note": "Une formation d'ingénieur ; l'intitulé exact du diplôme est à vérifier."
+        "sources": [
+          "iav-organisation"
+        ]
       },
       "duree_annees": {
         "valeur": 5,
         "annee": null,
         "sources": [
+          "iav-organisation"
+        ]
+      },
+      "metiers": [
+        "ingenieur-horticole",
+        "ingenieur-protection-des-plantes",
+        "architecte-paysagiste"
+      ],
+      "debouches": "Cultures de fruits et légumes, santé des plantes, jardins et espaces verts."
+    },
+    {
+      "nom": "Halieutique et aquaculture",
+      "diplome": {
+        "valeur": "Ingénieur agronome",
+        "annee": null,
+        "sources": [
+          "iav-organisation"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "iav-organisation"
+        ]
+      },
+      "metiers": [
+        "ingenieur-halieute"
+      ],
+      "debouches": "Pêche, élevage de poissons et de coquillages, qualité des produits de la mer."
+    },
+    {
+      "nom": "Industries agricoles et alimentaires",
+      "diplome": {
+        "valeur": "Ingénieur en industries agricoles et alimentaires",
+        "annee": null,
+        "sources": [
+          "iav-organisation"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "iav-organisation"
+        ]
+      },
+      "metiers": [
+        "ingenieur-agroalimentaire"
+      ],
+      "debouches": "Usines alimentaires, laboratoires de contrôle qualité, distribution, import-export."
+    },
+    {
+      "nom": "Génie rural",
+      "diplome": {
+        "valeur": "Ingénieur en génie rural",
+        "annee": null,
+        "sources": [
+          "iav-organisation"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "iav-organisation"
+        ]
+      },
+      "metiers": [
+        "ingenieur-genie-rural"
+      ],
+      "debouches": "Irrigation, eau potable, barrages, pistes rurales, bureaux d'études et administrations."
+    },
+    {
+      "nom": "Topographie et géomatique",
+      "diplome": {
+        "valeur": "Ingénieur en topographie",
+        "annee": null,
+        "sources": [
+          "iav-organisation"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "iav-organisation",
           "brochure-topo"
-        ],
-        "note": "Document mis en ligne en 2020, qui cite aussi d'autres durées : à confirmer."
+        ]
       },
       "metiers": [
         "ingenieur-topographe"
@@ -162,6 +256,48 @@
       "url": "https://iav.ac.ma/sites/default/files/2020-06/SGIT.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "iav-organisation",
+      "titre": "IAV Hassan II : organisation de la formation",
+      "url": "https://iav.ac.ma/fr/presentation-du-systeme-academique-a-l-iav",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-prepa",
+      "titre": "IAV Hassan II : cycle préparatoire",
+      "url": "https://iav.ac.ma/fr/cycle-preparatoire",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-horticulture-brochure",
+      "titre": "IAV Hassan II : brochure horticulture (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/2020-06/Brochure%20Horticulture.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-halieutique-depliant",
+      "titre": "IAV Hassan II : dépliant halieutique et aquaculture (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/inline-files/De%CC%81pliantDHA.pdf%20%283%29_0.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-iaa-brochure",
+      "titre": "IAV Hassan II : brochure industries agro-alimentaires (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/2020-06/Industries-Agro-Alimentaires.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "iav-genie-rural-brochure",
+      "titre": "IAV Hassan II : brochure génie rural (PDF)",
+      "url": "https://iav.ac.ma/sites/default/files/2020-06/Brochure%20G%C3%A9nie%20rural.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     },
     {
       "id": "osm",

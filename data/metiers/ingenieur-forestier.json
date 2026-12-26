@@ -1,12 +1,48 @@
 {
   "id": "ingenieur-forestier",
   "nom": "Ingénieur des Eaux et Forêts",
+  "en_gros": "C'est la personne qui prend soin des forêts : les cèdres de l'Atlas, les arganiers, les chênes. Elle décide où replanter, comment éviter les incendies et comment protéger les animaux sauvages.",
   "domaines": [
     "agronomie-veterinaire",
     "eau-energie-environnement"
   ],
   "moins_connu": true,
   "resume": "Protéger les forêts, les sols et la faune, et organiser leur gestion.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 6,
+      "max": 6
+    },
+    "annee": null,
+    "sources": [
+      "enfi-formation"
+    ],
+    "note": "Durée à confirmer."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu pars en forêt en 4x4. Tu vérifies l'état des arbres et des jeunes plants."
+    },
+    {
+      "moment": "À midi",
+      "texte": "Tu parles avec des bergers et des habitants du village voisin."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Sur une carte, tu choisis les zones à replanter."
+    },
+    {
+      "moment": "En fin de journée",
+      "texte": "Tu fais le point avec ton équipe sur le risque d'incendie."
+    }
+  ],
+  "a_aimer": [
+    "Être dehors, loin de la ville",
+    "Les arbres et les animaux sauvages",
+    "Les cartes",
+    "Prendre des responsabilités et diriger une équipe"
+  ],
   "quotidien": {
     "valeur": [
       "Préparer l'aménagement et la conservation des forêts",
