@@ -3,13 +3,13 @@
     "nom": "أكادير",
     "region": "سوس-ماسة"
   },
-  "ait-melloul": {
-    "nom": "أيت ملول",
-    "region": "سوس-ماسة"
-  },
   "berrechid": {
     "nom": "برشيد",
     "region": "الدار البيضاء-سطات"
+  },
+  "ait-melloul": {
+    "nom": "أيت ملول",
+    "region": "سوس-ماسة"
   },
   "casablanca": {
     "nom": "الدار البيضاء",
