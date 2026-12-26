@@ -1,0 +1,224 @@
+{
+  "id": "fst-tanger",
+  "nom": "Faculté des sciences et techniques de Tanger",
+  "sigle": "FST Tanger",
+  "en_gros": "C'est une faculté publique de sciences. Elle a les huit parcours possibles en première année : c'est l'un des choix les plus larges. Après deux ans, tu continues en licence ou tu passes un concours pour le cycle d'ingénieur.",
+  "type": "fst",
+  "secteur": "public",
+  "ville": "tanger",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "sciences-recherche"
+  ],
+  "presentation": "Une faculté publique de l'Université Abdelmalek Essaâdi, créée en 1995. Elle propose huit parcours de départ, quinze licences et sept filières d'ingénieur, dont l'eau, l'aquaculture et la géoinformation.",
+  "pour_qui": "Pour toi si tu veux beaucoup de choix, ou si une filière rare t'attire : cartes numériques, eau, élevage de poissons.",
+  "lien_officiel": "https://fstt.uae.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 35.73693,
+      "lon": -5.89389
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "sélection sur dossier",
+      "annee": "2026-2027",
+      "sources": [
+        "note-fst",
+        "fstt-info"
+      ],
+      "note": "Le ministère parle de concours, mais il n'y a pas d'épreuve : le classement se fait avec les notes du bac."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "note-fst"
+      ],
+      "note": "Coefficient des sciences physiques : 1,4 pour génie chimique et génie biologique, 1,3 pour les autres parcours."
+    },
+    "conditions": {
+      "valeur": "Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 1 600.",
+      "annee": "2026-2027",
+      "sources": [
+        "note-fst",
+        "fstt-info",
+        "fstt-concours"
+      ],
+      "note": "Pour le cycle d'ingénieur, le concours 2026-2027 était ouvert aux diplômes de niveau bac + 2 ou bac + 3."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "La note du ministère ne donne pas de seuil : le classement change chaque année."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Deux premières années : le tronc commun",
+      "diplome": {
+        "valeur": "DEUST (bac + 2)",
+        "annee": "2026-2027",
+        "sources": [
+          "note-fst",
+          "fstt",
+          "fstt-tc"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": "2026-2027",
+        "sources": [
+          "note-fst",
+          "fstt",
+          "fstt-info"
+        ],
+        "note": "Quatre semestres."
+      },
+      "metiers": [],
+      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours ouverts en 2026-2027 : génie biologique (200 places), environnement et géosciences (150 places), génie mécanique et systèmes industriels (200 places), génie physique (200 places), mathématiques et sciences des données (150 places), génie informatique (300 places), génie électrique et systèmes embarqués (200 places), génie chimique (200 places)."
+    },
+    {
+      "nom": "Licence en sciences et techniques",
+      "diplome": {
+        "valeur": "Licence en sciences et techniques (LST)",
+        "annee": "2026-2027",
+        "sources": [
+          "note-fst",
+          "fstt",
+          "fstt-lst"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2026-2027",
+        "sources": [
+          "note-fst",
+          "fstt"
+        ],
+        "note": "Six semestres, tronc commun compris."
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Par exemple : génie civil, génie industriel, design industriel et productique, applications informatiques, ingénierie des données, systèmes embarqués, biotechnologie et santé."
+    },
+    {
+      "nom": "Cycle d'ingénieur",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": "2026-2027",
+        "sources": [
+          "note-fst",
+          "fstt",
+          "fstt-ci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2026-2027",
+        "sources": [
+          "note-fst",
+          "fstt-geo",
+          "fstt-lsi"
+        ],
+        "note": "Six semestres, après un bac + 2."
+      },
+      "metiers": [
+        "geomaticien",
+        "ingenieur-intelligence-artificielle",
+        "developpeur",
+        "chef-de-projet-informatique",
+        "ingenieur-industriel",
+        "ingenieur-genie-electrique"
+      ],
+      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : concours en maths, physique, informatique ou biologie selon la filière, puis oral. Places en 2026 : électrique et management 24, industriel 35, logiciels et systèmes intelligents 30, géoinformation 35, agroalimentaire 24, eau 30, aquaculture 35. Au total, 220 places en première année en 2026-2027."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/448927979",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "note-fst",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)",
+      "url": "https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-info",
+      "titre": "FST Tanger : tronc commun génie informatique",
+      "url": "https://fstt.uae.ac.ma/genie-informatique/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-concours",
+      "titre": "FST Tanger : concours du cycle d'ingénieur 2026-2027",
+      "url": "https://fstt.uae.ac.ma/appel-a-candidature-concours-dacces-a-la-1ere-annee-du-cycle-ingenieur-2026-2027/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt",
+      "titre": "FST Tanger : présentation",
+      "url": "https://fstt.uae.ac.ma/presentation/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-tc",
+      "titre": "FST Tanger : les parcours DEUST",
+      "url": "https://fstt.uae.ac.ma/deust/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-lst",
+      "titre": "FST Tanger : les licences",
+      "url": "https://fstt.uae.ac.ma/cycle-licence/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-ci",
+      "titre": "FST Tanger : les cycles d'ingénieur",
+      "url": "https://fstt.uae.ac.ma/cycle-ingenieur/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-geo",
+      "titre": "FST Tanger : cycle d'ingénieur géoinformation",
+      "url": "https://fstt.uae.ac.ma/di-geoinformation-2024/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-lsi",
+      "titre": "FST Tanger : cycle d'ingénieur logiciels et systèmes intelligents",
+      "url": "https://fstt.uae.ac.ma/di-logiciels-et-systemes-intelligents-2024",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,6 +1,7 @@
 {
   "id": "informatique",
   "nom": "Informatique",
+  "en_gros": "L'informatique, c'est créer des applications, protéger des données, faire marcher les réseaux ou apprendre à une machine à reconnaître une image. On peut commencer à travailler après deux ans d'études, ou continuer jusqu'à cinq ans.",
   "icone": "laptop",
   "couleur": "#2f5fb3",
   "resume": "Concevoir des logiciels, des réseaux et des systèmes qui exploitent les données.",

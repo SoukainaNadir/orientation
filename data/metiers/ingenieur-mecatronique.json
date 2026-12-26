@@ -1,0 +1,125 @@
+{
+  "id": "ingenieur-mecatronique",
+  "nom": "Ingénieur en mécatronique",
+  "en_gros": "La mécatronique mélange trois choses : la mécanique, l'électronique et l'informatique. On crée des machines capables de bouger, de sentir et de décider. Exemple : un bras robot qui assemble des pièces de voiture.",
+  "domaines": [
+    "ingenierie"
+  ],
+  "moins_connu": true,
+  "resume": "Créer des machines intelligentes et des robots.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "ensam-meca"
+    ],
+    "note": "Deux années préparatoires, puis trois ans de cycle d'ingénieur."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu testes un bras robot : il attrape bien la pièce, mais il la pose trop à gauche."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu changes quelques lignes de programme et tu recommences l'essai."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu rencontres l'équipe de production pour savoir ce que le robot doit faire ensuite."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu notes les réglages qui marchent."
+    }
+  ],
+  "a_aimer": [
+    "Les robots et les machines",
+    "Toucher à tout : mécanique, électronique et code",
+    "Faire des essais, même quand ça rate",
+    "Travailler en équipe"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Concevoir et assembler des systèmes mécatroniques",
+      "Fabriquer des prototypes",
+      "Améliorer une chaîne de production",
+      "Surveiller et entretenir des machines"
+    ],
+    "annee": null,
+    "sources": [
+      "ensam-meca",
+      "uca-meca"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Travail d'équipe",
+      "Communication",
+      "Gestion de projet"
+    ],
+    "annee": null,
+    "sources": [
+      "ensam-meca"
+    ],
+    "note": "D'après les compétences visées par la formation de l'ENSAM Casablanca."
+  },
+  "debouches": {
+    "valeur": "Automobile, aéronautique, énergies renouvelables et robotique industrielle : conception, production, maintenance ou bureau d'études.",
+    "annee": null,
+    "sources": [
+      "uca-meca",
+      "ensam-meca"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On ne choisit pas entre mécanique et informatique : la formation demande de travailler les deux, avec l'électronique et l'automatique.",
+    "annee": null,
+    "sources": [
+      "ensam-meca"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur d'État, bac + 5. Par exemple à l'ENSAM Casablanca, ou à la FST Al Hoceima pour l'automobile.",
+    "annee": null,
+    "sources": [
+      "ensam-meca",
+      "fsth-ci"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-mecatronique.webp",
+    "alt": "Des bras robots jaunes dans un atelier",
+    "auteur": "Ludovic Delot",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/robots-are-working-in-a-factory-with-a-machine-18471441/"
+  },
+  "sources": [
+    {
+      "id": "ensam-meca",
+      "titre": "ENSAM Casablanca : génie mécatronique pour l'automobile et l'aéronautique",
+      "url": "https://ensam-casa.ma/filieres/details?id=21",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uca-meca",
+      "titre": "Université Cadi Ayyad : génie mécatronique et systèmes intelligents",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/genie-mecatronique-et-systemes-intelligents",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsth-ci",
+      "titre": "FST Al Hoceima : cycles d'ingénieur",
+      "url": "https://fsth.ma/formations/cycles-ingenieur/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

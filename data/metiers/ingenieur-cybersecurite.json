@@ -1,11 +1,47 @@
 {
   "id": "ingenieur-cybersecurite",
   "nom": "Ingénieur en cybersécurité",
+  "en_gros": "C'est la personne qui protège les ordinateurs et les données contre les pirates. Elle cherche les failles avant eux. Exemple : essayer d'entrer dans le système d'une banque, avec son accord, pour lui montrer ce qu'il faut réparer.",
   "domaines": [
     "informatique"
   ],
   "moins_connu": true,
   "resume": "Protéger les données et les systèmes informatiques contre les attaques.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "ensa-jadida"
+    ],
+    "note": "Deux années préparatoires, puis trois ans de cycle d'ingénieur."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu lis les alertes de la nuit : quelqu'un a essayé dix mots de passe à la suite."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu testes un site pour voir s'il a une faille."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu expliques aux employés comment reconnaître un faux message."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu écris ce qu'il faut corriger en premier."
+    }
+  ],
+  "a_aimer": [
+    "Les énigmes et la logique",
+    "Penser comme un adversaire, pour mieux protéger",
+    "L'honnêteté et la discrétion",
+    "Se tenir au courant"
+  ],
   "quotidien": {
     "valeur": [
       "Évaluer les risques informatiques d'une organisation",

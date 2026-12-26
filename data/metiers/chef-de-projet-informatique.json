@@ -1,0 +1,124 @@
+{
+  "id": "chef-de-projet-informatique",
+  "nom": "Chef de projet informatique",
+  "en_gros": "C'est la personne qui organise la création d'un site ou d'une application, du début à la fin. Elle répartit le travail, suit le calendrier et parle avec le client. Elle code peu, mais elle comprend ce que fait l'équipe.",
+  "domaines": [
+    "informatique"
+  ],
+  "moins_connu": false,
+  "resume": "Organiser la création d'un outil informatique, avec une équipe et un client.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "inpt-mti",
+      "inpt-guide"
+    ],
+    "note": "Trois ans de cycle d'ingénieur, après deux ans d'études au moins."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Réunion rapide : chaque personne dit où elle en est et ce qui la bloque."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Le client veut ajouter une fonction. Tu calcules le temps que cela demande."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu réorganises le planning et tu testes la nouvelle version."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu écris un petit résumé pour le client."
+    }
+  ],
+  "a_aimer": [
+    "Organiser et prévoir",
+    "Parler avec des gens très différents",
+    "L'informatique, sans coder toute la journée",
+    "Prendre des décisions"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Piloter des projets informatiques",
+      "Accompagner les changements qu'ils entraînent",
+      "Proposer des solutions réalistes"
+    ],
+    "annee": null,
+    "sources": [
+      "fstt-lsi"
+    ],
+    "note": "D'après les objectifs du cycle d'ingénieur logiciels et systèmes intelligents de la FST Tanger."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Entreprises et sociétés de conseil. Métiers voisins : consultant en logiciels de gestion ou en business intelligence.",
+    "annee": null,
+    "sources": [
+      "inpt-mti"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "L'INPT le cite parmi les premiers postes de ses diplômés.",
+    "annee": null,
+    "sources": [
+      "inpt-mti"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur en informatique ou en systèmes d'information, par exemple à l'INPT ou à la FST Settat.",
+    "annee": null,
+    "sources": [
+      "inpt-mti",
+      "fsts-info"
+    ]
+  },
+  "image": {
+    "fichier": "metier-chef-de-projet-informatique.webp",
+    "alt": "Deux personnes organisent des notes collées sur un tableau",
+    "auteur": "Alena Darmel",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/a-man-and-a-woman-having-a-discussion-over-a-board-with-post-its-7710076/"
+  },
+  "sources": [
+    {
+      "id": "inpt-mti",
+      "titre": "INPT : ingénierie du management des technologies de l'information",
+      "url": "https://inpt.ac.ma/fr/ing%C3%A9nierie-du-management-des-technologies-de-l%E2%80%99information",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "inpt-guide",
+      "titre": "INPT : guide de l'école 2023 (PDF)",
+      "url": "https://www.inpt.ac.ma/sites/default/files/DocSite/com/guide_INPT_2023.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-lsi",
+      "titre": "FST Tanger : cycle d'ingénieur logiciels et systèmes intelligents",
+      "url": "https://fstt.uae.ac.ma/di-logiciels-et-systemes-intelligents-2024",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-info",
+      "titre": "FST Settat : cycle d'ingénieur génie informatique",
+      "url": "https://www.fsts.ac.ma/filieres/cycle-ingenieur-genie-informatique-fi",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

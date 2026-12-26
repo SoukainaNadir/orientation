@@ -2,6 +2,7 @@
   "id": "inau-rabat",
   "nom": "Institut national d'aménagement et d'urbanisme",
   "sigle": "INAU",
+  "en_gros": "C'est l'école publique où l'on apprend à penser les villes : où mettre les logements, les parcs, les routes, les écoles. Les études durent cinq ans après le bac. L'entrée se fait par concours.",
   "type": "institut-specialise",
   "secteur": "public",
   "ville": "rabat",
@@ -72,7 +73,8 @@
         ]
       },
       "metiers": [
-        "urbaniste"
+        "urbaniste",
+        "chef-de-projet-amenagement-urbain"
       ],
       "debouches": "Agences urbaines, bureaux d'études, inspections régionales de l'urbanisme, collectivités territoriales, ministères, organismes internationaux."
     }

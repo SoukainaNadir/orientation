@@ -1,0 +1,221 @@
+{
+  "id": "fst-settat",
+  "nom": "Faculté des sciences et techniques de Settat",
+  "sigle": "FST Settat",
+  "en_gros": "C'est une faculté publique de sciences. Tu commences par deux ans de bases dans un des six parcours. Après, tu fais une troisième année de licence, ou tu essaies d'entrer en cycle d'ingénieur, qui dure trois ans.",
+  "type": "fst",
+  "secteur": "public",
+  "ville": "settat",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "sciences-recherche"
+  ],
+  "presentation": "Une faculté publique de l'Université Hassan Ier. Elle propose six parcours de départ et cinq cycles d'ingénieur, dont un en biomédical : les machines de l'hôpital.",
+  "pour_qui": "Pour toi si tu aimes les sciences appliquées : informatique, machines, électricité, chimie ou santé côté technique.",
+  "lien_officiel": "https://www.fsts.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.03087,
+      "lon": -7.61624
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "mode": {
+      "valeur": "sélection sur dossier",
+      "annee": "2026-2027",
+      "sources": [
+        "note-fst",
+        "fsts-guide"
+      ],
+      "note": "Le ministère parle de concours, mais il n'y a pas d'épreuve : le classement se fait avec les notes du bac."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "note-fst",
+        "fsts-guide"
+      ],
+      "note": "Coefficient des sciences physiques : 1,4 pour génie chimique et génie biologique, 1,3 pour les autres parcours."
+    },
+    "conditions": {
+      "valeur": "Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 1 600.",
+      "annee": "2026-2027",
+      "sources": [
+        "note-fst",
+        "fsts-guide"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "La note du ministère ne donne pas de seuil : le classement change chaque année."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Deux premières années : le tronc commun",
+      "diplome": {
+        "valeur": "DEUST (bac + 2)",
+        "annee": "2026-2027",
+        "sources": [
+          "note-fst",
+          "fsts-guide",
+          "fsts-gmsi"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": "2026-2027",
+        "sources": [
+          "note-fst",
+          "fsts-guide",
+          "fsts-gmsi"
+        ],
+        "note": "Quatre semestres."
+      },
+      "metiers": [],
+      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours ouverts en 2026-2027 : génie biologique (300 places), génie mécanique et systèmes industriels (160 places), mathématiques et sciences des données (100 places), génie informatique (440 places), génie électrique et systèmes embarqués (300 places), génie chimique (300 places)."
+    },
+    {
+      "nom": "Licence en sciences et techniques",
+      "diplome": {
+        "valeur": "Licence en sciences et techniques (LST)",
+        "annee": "2026-2027",
+        "sources": [
+          "note-fst",
+          "fsts-guide"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2026-2027",
+        "sources": [
+          "note-fst"
+        ],
+        "note": "Six semestres, tronc commun compris."
+      },
+      "metiers": [
+        "developpeur",
+        "ingenieur-genie-civil"
+      ],
+      "debouches": "Par exemple : génie civil, génie mécanique et productique, mécatronique, génie informatique, génie digital et intelligence artificielle, sciences biomédicales, technologie agroalimentaire."
+    },
+    {
+      "nom": "Cycle d'ingénieur",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": "2026-2027",
+        "sources": [
+          "note-fst",
+          "fsts-info",
+          "fsts-biomed",
+          "fsts-chimie"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2026-2027",
+        "sources": [
+          "note-fst",
+          "fsts-info",
+          "fsts-biomed",
+          "fsts-chimie",
+          "fsts-conception",
+          "fsts-elec"
+        ],
+        "note": "Six semestres, après un bac + 2."
+      },
+      "metiers": [
+        "ingenieur-biomedical",
+        "ingenieur-genie-chimique",
+        "ingenieur-mecanique",
+        "ingenieur-genie-electrique",
+        "ingenieur-systemes-embarques",
+        "developpeur",
+        "administrateur-systemes-reseaux",
+        "chef-de-projet-informatique"
+      ],
+      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : il y a un concours. Filières : génie informatique, procédés et ingénierie chimique, biomédical, conception et productique, systèmes électriques et embarqués. Au total, 200 places en première année en 2026-2027."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/450191118",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "note-fst",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)",
+      "url": "https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-guide",
+      "titre": "FST Settat : guide des formations 2026 (PDF)",
+      "url": "https://www.fsts.ac.ma/storage/documents/2026_guide_des_formations.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-gmsi",
+      "titre": "FST Settat : tronc commun génie mécanique et systèmes industriels",
+      "url": "https://www.fsts.ac.ma/filieres/tronc-commun-genie-mecanique-systemes-industriels",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-info",
+      "titre": "FST Settat : cycle d'ingénieur génie informatique",
+      "url": "https://www.fsts.ac.ma/filieres/cycle-ingenieur-genie-informatique-fi",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-biomed",
+      "titre": "FST Settat : cycle d'ingénieur biomédical",
+      "url": "https://www.fsts.ac.ma/filieres/cycle-ingenieur-ingenierie-biomedicale-instrumentation-maintenance",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-chimie",
+      "titre": "FST Settat : cycle d'ingénieur procédés et ingénierie chimique",
+      "url": "https://www.fsts.ac.ma/filieres/cycle-ingenieur-procedes-ingenierie-chimique",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-conception",
+      "titre": "FST Settat : cycle d'ingénieur conception et productique",
+      "url": "https://www.fsts.ac.ma/filieres/cycle-ingenieur-ingenierie-conception-productique",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-elec",
+      "titre": "FST Settat : cycle d'ingénieur systèmes électriques et systèmes embarqués",
+      "url": "https://www.fsts.ac.ma/filieres/cycle-ingenieur-ingenierie-systemes-electriques-systemes-embarques",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

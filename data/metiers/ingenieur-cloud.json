@@ -1,0 +1,119 @@
+{
+  "id": "ingenieur-cloud",
+  "nom": "Ingénieur cloud",
+  "en_gros": "Le « cloud », ce sont de gros ordinateurs loués à distance. Tes photos en ligne y sont stockées, par exemple. Cette personne y installe des applications et veille à ce qu'elles restent rapides, même quand des milliers de gens se connectent.",
+  "domaines": [
+    "informatique"
+  ],
+  "moins_connu": true,
+  "resume": "Installer et faire tourner des applications sur des serveurs à distance.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "inpt-guide"
+    ],
+    "note": "Trois ans de cycle d'ingénieur, après deux ans d'études au moins."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Une application est devenue lente. Tu ajoutes de la puissance en quelques clics."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu aides l'équipe de développement à mettre en ligne sa nouvelle version."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu écris un programme qui fait les sauvegardes tout seul."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu regardes combien coûtent les serveurs et tu éteins ceux qui ne servent pas."
+    }
+  ],
+  "a_aimer": [
+    "Automatiser ce qui est répétitif",
+    "L'ordre et l'organisation",
+    "L'informatique sans vouloir faire que du code",
+    "Réagir vite quand quelque chose tombe en panne"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Mettre des applications en service dans le cloud",
+      "Développer des services en ligne",
+      "Protéger le cloud et les objets connectés",
+      "Travailler avec de grandes quantités de données"
+    ],
+    "annee": null,
+    "sources": [
+      "inpt-cloud",
+      "inpt-guide"
+    ],
+    "note": "D'après les matières et les débouchés de la filière cloud et objets connectés de l'INPT."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Ingénieur de déploiement cloud, ingénieur système et réseau, ingénieur big data ou ingénieur d'intégration.",
+    "annee": null,
+    "sources": [
+      "inpt-guide",
+      "inpt-livret"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Le cloud n'est pas « dans les nuages » : il faut comprendre les réseaux, la sécurité et la programmation.",
+    "annee": null,
+    "sources": [
+      "inpt-cloud"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur d'État, par exemple dans la filière cloud et objets connectés de l'INPT.",
+    "annee": null,
+    "sources": [
+      "inpt-guide",
+      "inpt-cloud"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-cloud.webp",
+    "alt": "Des rangées de serveurs dans un centre de données",
+    "auteur": "Brett Sayles",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/server-racks-on-data-center-5480781/"
+  },
+  "sources": [
+    {
+      "id": "inpt-guide",
+      "titre": "INPT : guide de l'école 2023 (PDF)",
+      "url": "https://www.inpt.ac.ma/sites/default/files/DocSite/com/guide_INPT_2023.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "inpt-cloud",
+      "titre": "INPT : programme de la filière cloud et objets connectés (PDF)",
+      "url": "https://www.inpt.ac.ma/sites/default/files/DocSite/scolarite/7filieres/Cursus-SUD-Cloud-IOT.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "inpt-livret",
+      "titre": "INPT : livret d'accueil 2024-2025 (PDF)",
+      "url": "https://www.inpt.ac.ma/sites/default/files/DocSite/com/livret_d_accueil_INPT_2024-2025.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

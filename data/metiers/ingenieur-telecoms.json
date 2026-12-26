@@ -1,0 +1,118 @@
+{
+  "id": "ingenieur-telecoms",
+  "nom": "Ingénieur en télécommunications",
+  "en_gros": "C'est la personne qui permet d'appeler, d'envoyer un message ou de regarder une vidéo partout. Elle prévoit où placer les antennes et comment faire passer les données. Exemple : améliorer le réseau d'un village mal couvert.",
+  "domaines": [
+    "informatique",
+    "ingenierie"
+  ],
+  "moins_connu": false,
+  "resume": "Faire fonctionner les réseaux de téléphone et d'Internet.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "jadida"
+    ],
+    "note": "Deux années préparatoires, puis trois ans de cycle d'ingénieur."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu regardes une carte : dans un quartier, les appels coupent souvent."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu fais mesurer le signal sur place par une équipe technique."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu calcules où ajouter une antenne et tu compares deux solutions."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu prépares la réunion du lendemain avec les équipes du projet."
+    }
+  ],
+  "a_aimer": [
+    "Comprendre comment circulent les messages",
+    "La physique et les maths",
+    "Les projets concrets, utiles à beaucoup de gens",
+    "Travailler avec plusieurs équipes"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Travailler sur des réseaux à haut débit, sans fil et mobiles",
+      "Développer des logiciels",
+      "Tester et mesurer la qualité d'un réseau",
+      "Conduire des projets"
+    ],
+    "annee": null,
+    "sources": [
+      "jadida",
+      "inpt-telecom"
+    ],
+    "note": "D'après les compétences et débouchés cités par l'ENSA El Jadida et l'INPT."
+  },
+  "qualites": {
+    "valeur": [
+      "Créativité",
+      "Capacité d'adaptation"
+    ],
+    "annee": null,
+    "sources": [
+      "inpt-telecom"
+    ]
+  },
+  "debouches": {
+    "valeur": "Opérateurs de téléphonie, ANRT, constructeurs et bureaux d'études : développement, exploitation, tests ou architecture de réseau.",
+    "annee": null,
+    "sources": [
+      "jadida",
+      "inpt-telecom"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Il y a beaucoup d'informatique : les diplômés deviennent aussi ingénieurs en développement de logiciels.",
+    "annee": null,
+    "sources": [
+      "inpt-telecom"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur, par exemple en ENSA ou à l'INPT.",
+    "annee": null,
+    "sources": [
+      "jadida",
+      "inpt-telecom"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-telecoms.webp",
+    "alt": "Des personnes travaillent sur des antennes de téléphone, sur un toit",
+    "auteur": "Barbara Reis",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/workers-repairing-a-cell-tower-19728112/"
+  },
+  "sources": [
+    {
+      "id": "jadida",
+      "titre": "ENSA El Jadida : formation initiale et débouchés",
+      "url": "https://www.ensaj.ucd.ac.ma/formation-initiale-2/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "inpt-telecom",
+      "titre": "INPT : ingénierie des télécommunications",
+      "url": "http://inpt.ac.ma/fr/ing%C3%A9nierie-des-t%C3%A9l%C3%A9communications",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

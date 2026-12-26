@@ -2,6 +2,7 @@
   "id": "ensa-marrakech",
   "nom": "École nationale des sciences appliquées de Marrakech",
   "sigle": "ENSA Marrakech",
+  "en_gros": "C'est une école publique d'ingénieurs où l'on peut entrer juste après le bac, avec un concours. Les deux premières années servent à apprendre les bases. Les trois suivantes, on choisit sa spécialité : robots, réseaux, usines, données…",
   "type": "ensa",
   "secteur": "public",
   "ville": "marrakech",
@@ -76,7 +77,12 @@
         "data-scientist",
         "ingenieur-industriel",
         "ingenieur-cybersecurite",
-        "developpeur"
+        "developpeur",
+        "ingenieur-mecatronique",
+        "ingenieur-telecoms",
+        "ingenieur-systemes-embarques",
+        "ingenieur-intelligence-artificielle",
+        "ingenieur-biomedical"
       ],
       "debouches": "Spécialités citées par l'école : informatique, cyberdéfense et télécoms, industrie et logistique, réseaux, électronique embarquée, data science et IA, biomédical, finance, mécatronique."
     }

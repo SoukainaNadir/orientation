@@ -1,0 +1,110 @@
+{
+  "id": "chef-de-projet-amenagement-urbain",
+  "nom": "Chef de projet en aménagement urbain",
+  "en_gros": "C'est la personne qui mène un projet pour la ville, de l'idée à l'ouverture : une place, un parc, un nouveau quartier. L'urbaniste réfléchit au plan de la ville. Ici, on fait avancer un projet précis, avec la commune et les habitants.",
+  "domaines": [
+    "architecture"
+  ],
+  "moins_connu": true,
+  "resume": "Mener à bien un projet de quartier, de place ou de parc.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "uir-urbain"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu marches dans le quartier : trottoirs, arbres, circulation, tu notes tout."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Réunion à la commune pour parler du budget."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu présentes le projet aux habitants. Ils demandent plus de bancs et d'ombre."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu demandes à l'architecte de changer le plan."
+    }
+  ],
+  "a_aimer": [
+    "La ville et la vie des quartiers",
+    "Écouter des avis différents",
+    "Organiser et convaincre",
+    "Travailler pour l'intérêt de tous"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Étudier un quartier et ce qu'il est possible d'y faire",
+      "Concevoir et planifier des projets urbains",
+      "Réunir des partenaires publics et privés",
+      "Suivre le budget et les règles",
+      "Consulter les habitants"
+    ],
+    "annee": null,
+    "sources": [
+      "uir-urbain"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Sens de l'intérêt général",
+      "Organisation",
+      "Diplomatie",
+      "Écoute",
+      "Travail d'équipe"
+    ],
+    "annee": null,
+    "sources": [
+      "uir-urbain"
+    ]
+  },
+  "debouches": {
+    "valeur": "Avec les collectivités, les urbanistes, les architectes et les bureaux d'études.",
+    "annee": null,
+    "sources": [
+      "uir-urbain"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Une grande partie du travail consiste à mettre des gens d'accord : commune, entreprises et habitants.",
+    "annee": null,
+    "sources": [
+      "uir-urbain"
+    ]
+  },
+  "etudes": {
+    "valeur": "Bac + 5, en architecture, en urbanisme ou en ingénierie.",
+    "annee": null,
+    "sources": [
+      "uir-urbain"
+    ],
+    "note": "La page consultée renvoie vers l'école d'architecture de l'UIR. Les autres chemins sont à confirmer."
+  },
+  "image": {
+    "fichier": "metier-chef-de-projet-amenagement-urbain.webp",
+    "alt": "La maquette d'un quartier vue de dessus, avec des arbres et des maisons",
+    "auteur": "Ron Lach",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/spatial-planning-architectural-model-9618124/"
+  },
+  "sources": [
+    {
+      "id": "uir-urbain",
+      "titre": "Université internationale de Rabat : chef de projet en aménagement urbain",
+      "url": "https://tawjihi.uir.ac.ma/metiers/ingenieur/chef-de-projet-en-amenagement-urbain",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

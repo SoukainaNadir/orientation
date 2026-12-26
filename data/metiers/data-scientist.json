@@ -1,6 +1,7 @@
 {
   "id": "data-scientist",
   "nom": "Data scientist",
+  "en_gros": "C'est la personne qui cherche des réponses dans des montagnes de données. Exemple : à partir des ventes de l'an dernier, prévoir combien de bouteilles d'eau un magasin vendra cet été.",
   "domaines": [
     "informatique",
     "ingenierie",
@@ -8,6 +9,40 @@
   ],
   "moins_connu": true,
   "resume": "Faire parler de grandes quantités de données pour aider à décider.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "uir-data"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu nettoies un grand tableau : il manque des dates et certains chiffres sont faux."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu testes une formule qui essaie de prévoir la suite."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu fais un graphique clair pour montrer ce que tu as trouvé."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu expliques à l'équipe ce qui est sûr et ce qui ne l'est pas."
+    }
+  ],
+  "a_aimer": [
+    "Les maths et les statistiques",
+    "Chercher, comme dans une enquête",
+    "Programmer",
+    "Expliquer simplement"
+  ],
   "quotidien": {
     "valeur": [
       "Collecter et préparer de grandes quantités de données",
@@ -90,6 +125,13 @@
       "url": "https://ensa-marrakech.uca.ma/en/training/initial-training/",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "uir-data",
+      "titre": "Université internationale de Rabat : data scientist",
+      "url": "https://tawjihi.uir.ac.ma/fr/metiers/ingenieur/data-scientist",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

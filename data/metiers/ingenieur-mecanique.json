@@ -1,0 +1,117 @@
+{
+  "id": "ingenieur-mecanique",
+  "nom": "Ingénieur en mécanique",
+  "en_gros": "C'est la personne qui imagine des pièces et des machines, puis vérifie qu'elles sont solides. Exemple : dessiner sur ordinateur une charnière de portière, en fabriquer un modèle et le tester avant de lancer la production.",
+  "domaines": [
+    "ingenierie"
+  ],
+  "moins_connu": false,
+  "resume": "Imaginer des pièces et des machines, les tester et les améliorer.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "uir-meca"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu ouvres sur ton ordinateur le dessin en 3D d'une pièce et tu changes sa forme pour la rendre plus légère."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu passes à l'atelier voir le premier modèle. Il s'use trop vite : on cherche pourquoi."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu notes les résultats des essais et tu proposes une autre matière à l'équipe."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu mets à jour le document qui dit exactement ce que la pièce doit supporter."
+    }
+  ],
+  "a_aimer": [
+    "Comprendre comment les objets fonctionnent, et parfois les démonter",
+    "Les maths et la physique",
+    "Dessiner en 3D sur ordinateur",
+    "Chercher la cause d'une panne"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Concevoir des pièces et les dessiner en 3D",
+      "Tester des prototypes",
+      "Écrire les cahiers des charges et les faire respecter",
+      "Participer au contrôle de la qualité",
+      "Suivre les nouvelles technologies"
+    ],
+    "annee": null,
+    "sources": [
+      "uir-meca"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Organisation",
+      "Aisance avec les chiffres",
+      "Aisance relationnelle",
+      "Prise de décision",
+      "Résistance au stress"
+    ],
+    "annee": null,
+    "sources": [
+      "uir-meca"
+    ]
+  },
+  "debouches": {
+    "valeur": "Aéronautique, automobile, industrie, robotique, bâtiment, construction navale ou chemins de fer : en usine, en recherche ou en bureau d'études.",
+    "annee": null,
+    "sources": [
+      "uir-meca"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "La mécanique ne se limite pas aux voitures : la même formation mène aussi au chemin de fer, aux bateaux ou à la biomécanique.",
+    "annee": null,
+    "sources": [
+      "uir-meca"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur, bac + 5. Par exemple, la filière conception et productique de la FST Settat.",
+    "annee": null,
+    "sources": [
+      "uir-meca",
+      "fsts-conception"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-mecanique.webp",
+    "alt": "Des mains gantées mesurent une pièce en métal avec un pied à coulisse",
+    "auteur": "Alex Domínguez",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/close-up-of-mechanic-hands-7018177/"
+  },
+  "sources": [
+    {
+      "id": "uir-meca",
+      "titre": "Université internationale de Rabat : ingénieur mécanique",
+      "url": "https://tawjihi.uir.ac.ma/fr/metiers/ingenieur/ingenieur-mecanique",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-conception",
+      "titre": "FST Settat : cycle d'ingénieur conception et productique",
+      "url": "https://www.fsts.ac.ma/filieres/cycle-ingenieur-ingenierie-conception-productique",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

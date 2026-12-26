@@ -1,11 +1,47 @@
 {
   "id": "urbaniste",
   "nom": "Urbaniste",
+  "en_gros": "L'architecte pense à un bâtiment, l'urbaniste pense à toute la ville. Où mettre les écoles, les parcs, les routes ? C'est son travail. Exemple : prévoir un quartier où l'on peut aller à l'école à pied.",
   "domaines": [
     "architecture"
   ],
   "moins_connu": true,
   "resume": "Organiser le développement des villes et des territoires.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "flyer"
+    ],
+    "note": "Diplôme de l'INAU."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu étudies une carte : ce quartier n'a ni parc ni arrêt de bus."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu vas sur place observer et parler avec les gens."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu compares deux plans avec la commune."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu donnes ton avis sur une demande de construction."
+    }
+  ],
+  "a_aimer": [
+    "La ville et la géographie",
+    "Comprendre comment vivent les gens",
+    "Les cartes et les plans",
+    "Discuter et trouver des compromis"
+  ],
   "quotidien": {
     "valeur": [
       "Préparer les plans qui fixent ce qu'on peut construire et où",

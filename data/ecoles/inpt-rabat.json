@@ -1,0 +1,118 @@
+{
+  "id": "inpt-rabat",
+  "nom": "Institut national des postes et télécommunications",
+  "sigle": "INPT",
+  "en_gros": "C'est une école publique d'ingénieurs pour l'informatique et les réseaux. On n'y entre pas juste après le bac : il faut d'abord deux ans d'études, puis réussir un concours. Ensuite, la formation dure trois ans.",
+  "type": "ecole-ingenieurs",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "informatique",
+    "ingenierie"
+  ],
+  "presentation": "Une école d'ingénieurs publique à Rabat, tournée vers le numérique : données, cloud, cybersécurité, objets connectés et télécommunications. Sept filières et un projet de fin d'études d'au moins quatre mois.",
+  "pour_qui": "Pour toi si le numérique t'attire et que tu acceptes de passer d'abord par une classe préparatoire ou une faculté de sciences.",
+  "lien_officiel": "https://www.inpt.ac.ma/fr",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap."
+  },
+  "acces": {
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "inpt-admission",
+        "inpt-guide"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "sous conditions",
+      "annee": null,
+      "sources": [
+        "inpt-admission",
+        "inpt-guide"
+      ],
+      "note": "Pas d'entrée directe après le bac : il faut d'abord deux ans d'études."
+    },
+    "conditions": {
+      "valeur": "Après une classe préparatoire, par le concours commun des écoles d'ingénieurs. Ou avec un DEUG, un DEUST ou un DEUP, par un concours de l'école.",
+      "annee": null,
+      "sources": [
+        "inpt-admission",
+        "inpt-guide"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "inpt-livret"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "inpt-guide",
+          "inpt-livret"
+        ],
+        "note": "Trois ans après un bac + 2."
+      },
+      "metiers": [
+        "ingenieur-telecoms",
+        "ingenieur-cloud",
+        "ingenieur-systemes-embarques",
+        "ingenieur-cybersecurite",
+        "administrateur-systemes-reseaux",
+        "developpeur",
+        "data-scientist",
+        "ingenieur-business-intelligence",
+        "chef-de-projet-informatique"
+      ],
+      "debouches": "Filières citées en 2023 : systèmes embarqués, données, logiciels, cloud et objets connectés, conseil en innovation, réseaux intelligents, cybersécurité."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "inpt-admission",
+      "titre": "INPT : conditions d'admission",
+      "url": "http://www.inpt.ac.ma/fr/conditions-d%E2%80%99admission",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "inpt-guide",
+      "titre": "INPT : guide de l'école 2023 (PDF)",
+      "url": "https://www.inpt.ac.ma/sites/default/files/DocSite/com/guide_INPT_2023.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "inpt-livret",
+      "titre": "INPT : livret d'accueil 2024-2025 (PDF)",
+      "url": "https://www.inpt.ac.ma/sites/default/files/DocSite/com/livret_d_accueil_INPT_2024-2025.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

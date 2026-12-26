@@ -1,0 +1,124 @@
+{
+  "id": "ingenieur-business-intelligence",
+  "nom": "Ingénieur en business intelligence",
+  "en_gros": "Une entreprise a des milliers de chiffres : ventes, stocks, clients. Cette personne les transforme en tableaux et en graphiques clairs. La direction peut alors décider plus facilement. Exemple : montrer quel produit se vend le mieux dans chaque ville.",
+  "domaines": [
+    "informatique",
+    "statistique-economie"
+  ],
+  "moins_connu": true,
+  "resume": "Transformer les chiffres d'une entreprise en tableaux clairs pour aider à décider.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "uir-bi"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "L'équipe des ventes veut savoir pourquoi les commandes baissent. Tu rassembles les chiffres."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu repères une erreur dans les données et tu la corriges."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu prépares un graphique simple qui répond à la question."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu l'expliques à des gens qui ne font pas d'informatique."
+    }
+  ],
+  "a_aimer": [
+    "Les chiffres et les graphiques",
+    "Expliquer simplement",
+    "L'informatique et le monde de l'entreprise",
+    "L'ordre"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Analyser des données dans un délai fixé",
+      "Préparer des rapports pour la direction",
+      "Organiser les bases de données",
+      "Tester et améliorer les tableaux de bord"
+    ],
+    "annee": null,
+    "sources": [
+      "uir-bi"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Rigueur",
+      "Esprit de synthèse",
+      "Autonomie",
+      "Savoir expliquer simplement",
+      "Goût des nouvelles technologies"
+    ],
+    "annee": null,
+    "sources": [
+      "uir-bi"
+    ]
+  },
+  "debouches": {
+    "valeur": "Consultant en business intelligence ou en systèmes d'aide à la décision, ou ingénieur en systèmes d'information.",
+    "annee": null,
+    "sources": [
+      "inpt-guide",
+      "inpt-mti"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "L'anglais est très souhaité dans ce métier.",
+    "annee": null,
+    "sources": [
+      "uir-bi"
+    ]
+  },
+  "etudes": {
+    "valeur": "École d'ingénieurs, bac + 5.",
+    "annee": null,
+    "sources": [
+      "uir-bi"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-business-intelligence.webp",
+    "alt": "Une personne regarde des graphiques sur un ordinateur portable",
+    "auteur": "RDNE Stock project",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/charts-on-a-laptop-7947996/"
+  },
+  "sources": [
+    {
+      "id": "uir-bi",
+      "titre": "Université internationale de Rabat : ingénieur business intelligence",
+      "url": "https://tawjihi.uir.ac.ma/metiers/ingenieur/ingenieur-business-intelligence",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "inpt-guide",
+      "titre": "INPT : guide de l'école 2023 (PDF)",
+      "url": "https://www.inpt.ac.ma/sites/default/files/DocSite/com/guide_INPT_2023.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "inpt-mti",
+      "titre": "INPT : ingénierie du management des technologies de l'information",
+      "url": "https://inpt.ac.ma/fr/ing%C3%A9nierie-du-management-des-technologies-de-l%E2%80%99information",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,89 @@
+{
+  "id": "esmab-fes",
+  "nom": "École supérieure des métiers de l'architecture et du bâtiment",
+  "sigle": "ESMAB",
+  "en_gros": "C'est une école privée de Fès où l'on apprend à aménager l'intérieur des maisons, des magasins et des bureaux. Elle accepte tous les bacs. Comme elle est privée, il faut se renseigner sur le prix avant tout.",
+  "type": "institut-specialise",
+  "secteur": "privé",
+  "ville": "fes",
+  "domaines": [
+    "architecture",
+    "arts-design"
+  ],
+  "presentation": "Une école de l'Université privée de Fès. La formation en design et architecture d'intérieur mêle dessin, 3D, matériaux et création de meubles.",
+  "pour_qui": "Pour toi si tu aimes dessiner, décorer et créer des ambiances, et que ton budget permet une école privée.",
+  "lien_officiel": "https://upf.ac.ma/etab_esmab_form_dai.aspx",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "acces": {
+    "mode": {
+      "valeur": "sélection sur dossier",
+      "annee": null,
+      "sources": [
+        "upf-dai"
+      ],
+      "note": "Avec un entretien devant un jury."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "upf-dai"
+      ],
+      "note": "Déduit de « tout baccalauréat »."
+    },
+    "conditions": {
+      "valeur": "Tout baccalauréat ou diplôme équivalent. Dossier avec les notes, les motivations et des travaux, puis entretien oral.",
+      "annee": null,
+      "sources": [
+        "upf-dai"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Design et architecture d'intérieur",
+      "diplome": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "L'intitulé exact du diplôme est à confirmer auprès de l'école."
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "La durée n'est pas écrite sur la page."
+      },
+      "metiers": [
+        "architecte-interieur"
+      ],
+      "debouches": "Agences d'architecture intérieure, bureaux d'études, création de stands et de meubles, ou à son compte."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "upf-dai",
+      "titre": "Université privée de Fès, ESMAB : design et architecture d'intérieur",
+      "url": "https://upf.ac.ma/etab_esmab_form_dai.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

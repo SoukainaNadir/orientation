@@ -1,11 +1,46 @@
 {
   "id": "ingenieur-genie-civil",
   "nom": "Ingénieur en génie civil",
+  "en_gros": "C'est la personne qui prévoit comment construire un pont, une route ou un immeuble pour qu'il tienne debout. Elle fait les calculs, puis suit le chantier. Exemple : décider de l'épaisseur des piliers d'une école.",
   "domaines": [
     "ingenierie"
   ],
   "moins_connu": false,
   "resume": "Étudier et faire construire des bâtiments, des routes ou des ponts.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "uir"
+    ]
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu calcules la quantité d'acier nécessaire pour un pilier."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu vas sur le chantier vérifier que le béton est bien coulé."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Réunion avec l'architecte : une fenêtre bouge, il faut refaire un calcul."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu contrôles le planning et le budget."
+    }
+  ],
+  "a_aimer": [
+    "Les maths et la physique",
+    "Voir un projet devenir réel",
+    "Travailler avec beaucoup de personnes",
+    "Faire attention à la sécurité"
+  ],
   "quotidien": {
     "valeur": [
       "Concevoir les plans et les structures des ouvrages",

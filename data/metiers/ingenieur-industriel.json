@@ -1,12 +1,48 @@
 {
   "id": "ingenieur-industriel",
   "nom": "Ingénieur en génie industriel",
+  "en_gros": "C'est la personne qui organise une usine. Elle cherche comment produire plus vite, mieux et sans gaspiller. Exemple : changer la place des machines pour que chacun marche moins et que le travail avance mieux.",
   "domaines": [
     "ingenierie",
     "transport-logistique"
   ],
   "moins_connu": true,
   "resume": "Organiser une usine pour produire mieux, sans gaspillage et en sécurité.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "ensam-gsi"
+    ],
+    "note": "Deux années préparatoires, puis trois ans de cycle d'ingénieur."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu fais le tour de l'usine avec l'équipe et tu notes ce qui bloque."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Une machine ralentit tout. Tu cherches comment mieux répartir le travail."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu testes une nouvelle organisation sur une petite partie de l'usine."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu compares les chiffres du jour avec ceux d'hier."
+    }
+  ],
+  "a_aimer": [
+    "Organiser et améliorer les choses",
+    "Les chiffres et le concret",
+    "Parler avec tout le monde, de l'atelier à la direction",
+    "La logique"
+  ],
   "quotidien": {
     "valeur": [
       "Encadrer une équipe de production",

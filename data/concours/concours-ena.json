@@ -1,6 +1,7 @@
 {
   "id": "concours-ena",
   "nom": "Concours des écoles nationales d'architecture",
+  "en_gros": "C'est l'examen pour devenir élève architecte. On regarde d'abord tes notes. Si ton dossier est retenu, tu passes une épreuve d'expression écrite et une épreuve de dessin.",
   "ecoles": [
     "ena-rabat",
     "ena-agadir",

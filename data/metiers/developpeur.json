@@ -1,11 +1,48 @@
 {
   "id": "developpeur",
   "nom": "Développeur web, mobile et logiciel",
+  "en_gros": "C'est la personne qui crée les sites et les applications que tu utilises chaque jour. Elle écrit des instructions pour l'ordinateur : c'est le code. Exemple : ajouter un bouton « Commander » dans l'application d'un restaurant.",
   "domaines": [
     "informatique"
   ],
   "moins_connu": false,
   "resume": "Créer des sites, des applications et des logiciels, et les faire évoluer.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 2,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "est-casa",
+      "uir-web"
+    ],
+    "note": "Deux ans pour un DUT, cinq ans pour un diplôme d'ingénieur."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Petite réunion : chaque personne dit ce qu'elle va faire."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu écris le code d'une nouvelle page."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Un bouton ne marche pas. Tu cherches l'erreur, et c'était une virgule !"
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Une ou un collègue relit ton code et te donne des idées."
+    }
+  ],
+  "a_aimer": [
+    "Résoudre des énigmes",
+    "Créer quelque chose d'utile",
+    "Apprendre tout le temps",
+    "Garder sa concentration devant un écran"
+  ],
   "quotidien": {
     "valeur": [
       "Définir le projet et les besoins avec le client",

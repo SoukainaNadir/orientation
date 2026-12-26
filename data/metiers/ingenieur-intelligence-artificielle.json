@@ -1,0 +1,119 @@
+{
+  "id": "ingenieur-intelligence-artificielle",
+  "nom": "Ingénieur en intelligence artificielle",
+  "en_gros": "C'est la personne qui apprend aux ordinateurs à reconnaître, à prévoir ou à répondre. Pour cela, elle leur montre beaucoup d'exemples. Exemple : un programme qui repère une maladie sur la photo d'une feuille de tomate.",
+  "domaines": [
+    "informatique"
+  ],
+  "moins_connu": true,
+  "resume": "Créer des programmes qui apprennent à partir d'exemples.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "fstm-idsi"
+    ],
+    "note": "Trois ans de cycle d'ingénieur, après deux ans d'études au moins."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Ton programme a appris toute la nuit. Tu regardes s'il se trompe moins qu'hier."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Il confond deux images : tu cherches ce qui manque dans les exemples."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu ajoutes des données, tu changes le code et tu relances l'apprentissage."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu montres les résultats à l'équipe, avec des mots simples."
+    }
+  ],
+  "a_aimer": [
+    "Les maths, surtout les probabilités",
+    "Programmer",
+    "Essayer, se tromper, recommencer",
+    "Se demander si un résultat est juste"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Comprendre le besoin et proposer une solution informatique",
+      "Construire des outils qui aident à décider",
+      "Travailler sur des problèmes informatiques complexes",
+      "Piloter des projets"
+    ],
+    "annee": null,
+    "sources": [
+      "fstt-lsi"
+    ],
+    "note": "D'après les objectifs du cycle d'ingénieur logiciels et systèmes intelligents de la FST Tanger."
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Développeur ou consultant en intelligence artificielle, ingénieur en apprentissage automatique, ingénieur big data ou data scientist.",
+    "annee": null,
+    "sources": [
+      "ensa-safi-info",
+      "fstm-idsi"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Il y a beaucoup de maths derrière : les filières demandent des bases en mathématiques, en science des données et en informatique.",
+    "annee": null,
+    "sources": [
+      "fstm-idsi"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur. Par exemple à la FST Mohammedia, à la FST Tanger ou à l'ENSA Safi.",
+    "annee": null,
+    "sources": [
+      "fstm-idsi",
+      "fstt-lsi",
+      "ensa-safi-info"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-intelligence-artificielle.webp",
+    "alt": "Un écran de code avec un menu d'intelligence artificielle",
+    "auteur": "Daniil Komov",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/close-up-of-computer-screen-with-code-and-menu-options-34804017/"
+  },
+  "sources": [
+    {
+      "id": "fstm-idsi",
+      "titre": "FST Mohammedia : cycle d'ingénieur data science et informatique (PDF)",
+      "url": "https://www.fstm.ac.ma/formation_initiale/files/ci/FICHE_IDSI.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-lsi",
+      "titre": "FST Tanger : cycle d'ingénieur logiciels et systèmes intelligents",
+      "url": "https://fstt.uae.ac.ma/di-logiciels-et-systemes-intelligents-2024",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ensa-safi-info",
+      "titre": "ENSA Safi : filières informatique et données (PDF)",
+      "url": "https://ensas.uca.ma/contenu/filieres/new/info.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,132 @@
+{
+  "id": "geomaticien",
+  "nom": "Géomaticien",
+  "en_gros": "C'est la personne qui fabrique des cartes intelligentes sur ordinateur, avec des images de satellites et des mesures de terrain. Exemple : une carte qui montre les quartiers où l'eau monte quand il pleut fort.",
+  "domaines": [
+    "informatique",
+    "architecture",
+    "ingenierie"
+  ],
+  "moins_connu": true,
+  "resume": "Créer des cartes numériques et analyser des données sur le territoire.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "fstt-geo",
+      "fstt-info"
+    ],
+    "note": "Deux ans de tronc commun, puis trois ans de cycle d'ingénieur (six semestres)."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu reçois des images prises par satellite et tu les ajoutes à ta carte."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Tu compares avec les mesures du terrain : une route a changé de place."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Tu colories les zones à risque pour qu'on les voie d'un coup d'œil."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu mets la carte en ligne pour la commune."
+    }
+  ],
+  "a_aimer": [
+    "Les cartes et la géographie",
+    "L'ordinateur et un peu de code",
+    "L'environnement et les villes",
+    "La précision"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Produire des cartes numériques",
+      "Traiter des images prises par satellite ou par avion",
+      "Gérer des données géographiques",
+      "Analyser un territoire"
+    ],
+    "annee": null,
+    "sources": [
+      "fstt-geo"
+    ]
+  },
+  "qualites": {
+    "valeur": [
+      "Gestion de projet",
+      "Contrôle de la qualité"
+    ],
+    "annee": null,
+    "sources": [
+      "uae-geo"
+    ],
+    "note": "D'après les compétences visées par la formation de la FST Tanger."
+  },
+  "debouches": {
+    "valeur": "Services de l'État et communes, sociétés de topographie, cartographie numérique, réseaux d'eau ou d'électricité, agences de l'environnement.",
+    "annee": null,
+    "sources": [
+      "uae-geo"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "On peut devenir chef de projet informatique ou diriger un service de cartographie : ce n'est pas qu'un métier de géographe.",
+    "annee": null,
+    "sources": [
+      "uae-geo"
+    ]
+  },
+  "etudes": {
+    "valeur": "Cycle d'ingénieur géoinformation à la FST Tanger, après un bac + 2 et un concours.",
+    "annee": null,
+    "sources": [
+      "fstt-geo",
+      "fstt-concours"
+    ]
+  },
+  "image": {
+    "fichier": "metier-geomaticien.webp",
+    "alt": "Une carte affichée sur l'écran d'un ordinateur portable",
+    "auteur": "Matheus Bertelli",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/laptop-with-map-on-blue-screen-on-table-at-home-4558710/"
+  },
+  "sources": [
+    {
+      "id": "fstt-geo",
+      "titre": "FST Tanger : cycle d'ingénieur géoinformation",
+      "url": "https://fstt.uae.ac.ma/di-geoinformation-2024/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-info",
+      "titre": "FST Tanger : tronc commun génie informatique",
+      "url": "https://fstt.uae.ac.ma/genie-informatique/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uae-geo",
+      "titre": "Université Abdelmalek Essaâdi : géoinformation (FST Tanger)",
+      "url": "https://www.uae.ac.ma/formations/fstt/geoinformation-0",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fstt-concours",
+      "titre": "FST Tanger : concours du cycle d'ingénieur 2026-2027",
+      "url": "https://fstt.uae.ac.ma/appel-a-candidature-concours-dacces-a-la-1ere-annee-du-cycle-ingenieur-2026-2027/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

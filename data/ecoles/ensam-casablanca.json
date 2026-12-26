@@ -2,6 +2,7 @@
   "id": "ensam-casablanca",
   "nom": "École nationale supérieure d'arts et métiers de Casablanca",
   "sigle": "ENSAM Casablanca",
+  "en_gros": "C'est une école publique d'ingénieurs, accessible après le bac par concours. On y apprend comment marchent les machines, les robots et les usines. Il y a deux ans de préparation, puis trois ans de spécialité.",
   "type": "ensam",
   "secteur": "public",
   "ville": "casablanca",
@@ -70,7 +71,12 @@
       },
       "metiers": [
         "ingenieur-industriel",
-        "ingenieur-cybersecurite"
+        "ingenieur-cybersecurite",
+        "ingenieur-mecatronique",
+        "ingenieur-aeronautique",
+        "ingenieur-mecanique",
+        "ingenieur-genie-electrique",
+        "ingenieur-intelligence-artificielle"
       ],
       "debouches": "Spécialités citées par l'école : systèmes industriels, systèmes mécaniques, électromécanique, IA et génie informatique, cybersécurité et cloud, mécatronique pour l'automobile et l'aéronautique, systèmes électriques intelligents."
     }

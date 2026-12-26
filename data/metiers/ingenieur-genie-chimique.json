@@ -1,0 +1,117 @@
+{
+  "id": "ingenieur-genie-chimique",
+  "nom": "Ingénieur en génie chimique",
+  "en_gros": "C'est la personne qui passe du petit flacon du laboratoire à la grande cuve de l'usine. Elle fait en sorte que la fabrication marche en grand, sans danger et sans gaspillage. Exemple : produire un engrais, un médicament ou de l'eau propre.",
+  "domaines": [
+    "ingenierie"
+  ],
+  "moins_connu": true,
+  "resume": "Transformer des matières en produits utiles, à l'échelle d'une usine.",
+  "annees_etudes": {
+    "valeur": {
+      "min": 5,
+      "max": 5
+    },
+    "annee": null,
+    "sources": [
+      "fsts-chimie",
+      "fsts-gmsi"
+    ],
+    "note": "Deux ans de tronc commun, puis trois ans de cycle d'ingénieur (six semestres)."
+  },
+  "journee_type": [
+    {
+      "moment": "Le matin",
+      "texte": "Tu regardes les températures et les pressions relevées pendant la nuit."
+    },
+    {
+      "moment": "En fin de matinée",
+      "texte": "Une cuve chauffe trop lentement : tu cherches la cause avec l'équipe."
+    },
+    {
+      "moment": "L'après-midi",
+      "texte": "Sur ordinateur, tu simules un nouveau réglage avant de l'essayer en vrai."
+    },
+    {
+      "moment": "Avant de partir",
+      "texte": "Tu vérifies que l'eau rejetée par l'usine est bien traitée."
+    }
+  ],
+  "a_aimer": [
+    "La chimie et la physique",
+    "Comprendre un système étape par étape",
+    "La sécurité",
+    "Les usines et les grandes installations"
+  ],
+  "quotidien": {
+    "valeur": [
+      "Calculer la taille des cuves et des équipements",
+      "Simuler une fabrication sur ordinateur",
+      "Suivre la production et la maintenance",
+      "Traiter les eaux et les rejets de l'usine"
+    ],
+    "annee": null,
+    "sources": [
+      "fsts-chimie"
+    ]
+  },
+  "qualites": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Industrie chimique, agroalimentaire, traitement des eaux : ingénieur procédés ou ingénieur production.",
+    "annee": null,
+    "sources": [
+      "fsts-chimie"
+    ]
+  },
+  "bon_a_savoir": {
+    "valeur": "Ce n'est pas un métier de laboratoire : on travaille surtout sur des installations industrielles, avec des modèles sur ordinateur.",
+    "annee": null,
+    "sources": [
+      "fsts-chimie"
+    ]
+  },
+  "etudes": {
+    "valeur": "Diplôme d'ingénieur, bac + 5. Par exemple à la FST Settat, ou à la FST Al Hoceima en génie chimique et pharmaceutique.",
+    "annee": null,
+    "sources": [
+      "fsts-chimie",
+      "fsth-ci"
+    ]
+  },
+  "image": {
+    "fichier": "metier-ingenieur-genie-chimique.webp",
+    "alt": "Une cuve en acier avec des tuyaux et des vannes",
+    "auteur": "Yuri Shkoda",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/steel-pipes-and-valves-10514729/"
+  },
+  "sources": [
+    {
+      "id": "fsts-chimie",
+      "titre": "FST Settat : cycle d'ingénieur procédés et ingénierie chimique",
+      "url": "https://www.fsts.ac.ma/filieres/cycle-ingenieur-procedes-ingenierie-chimique",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-gmsi",
+      "titre": "FST Settat : tronc commun génie mécanique et systèmes industriels",
+      "url": "https://www.fsts.ac.ma/filieres/tronc-commun-genie-mecanique-systemes-industriels",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsth-ci",
+      "titre": "FST Al Hoceima : cycles d'ingénieur",
+      "url": "https://fsth.ma/formations/cycles-ingenieur/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
