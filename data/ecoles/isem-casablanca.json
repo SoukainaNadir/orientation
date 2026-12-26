@@ -13,6 +13,20 @@
   "presentation": "L'institut public qui forme les officiers et ingénieurs de la mer, sous la tutelle du ministère du Transport. Certaines filières mènent à bord, d'autres à terre. Pour les filières qui naviguent, il y a un internat et une discipline de type militaire.",
   "pour_qui": "Pour toi si la mer t'attire, que tu aimes la physique et que tu acceptes de partir longtemps.",
   "lien_officiel": "https://isem.ac.ma/",
+  "adresse": {
+    "valeur": "Km 7, route d'El Jadida, Casablanca",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0522 99 00 69",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.5453303,
@@ -64,6 +78,15 @@
       "valeur": "Pour les candidats avec un bac+2 : trois mentions au moins. Avec une licence : cinq mentions au moins.",
       "annee": "2025-2026",
       "sources": [
+        "isem-concours"
+      ]
+    },
+    "age": {
+      "valeur": "23 ans au plus au 31 décembre, avec un bac+2 ou une licence.",
+      "annee": null,
+      "sources": [
+        "isem-isn",
+        "isem-imn",
         "isem-concours"
       ]
     }
@@ -202,6 +225,13 @@
       "id": "isem-hydro",
       "titre": "ISEM Casablanca : licence en hydrographie",
       "url": "https://isem.ac.ma/formation-initiale/architecture-pedagogique/licence-en-hydrographie/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "ISEM : site officiel, contact",
+      "url": "https://isem.ac.ma/",
       "officielle": true,
       "consulte_le": "2026-12-26"
     }

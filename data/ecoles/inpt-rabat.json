@@ -13,6 +13,20 @@
   "presentation": "Une école d'ingénieurs publique à Rabat, tournée vers le numérique : données, cloud, cybersécurité, objets connectés et télécommunications. Sept filières et un projet de fin d'études d'au moins quatre mois.",
   "pour_qui": "Pour toi si le numérique t'attire et que tu acceptes de passer d'abord par une classe préparatoire ou une faculté de sciences.",
   "lien_officiel": "https://www.inpt.ac.ma/fr",
+  "adresse": {
+    "valeur": "Avenue Allal El Fassi, Madinat Al Irfane, Rabat",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0538 00 27 00",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.98037,
@@ -131,6 +145,13 @@
       "titre": "OpenStreetMap : position de l'école",
       "url": "https://www.openstreetmap.org/way/1014619931",
       "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "INPT : site officiel, contact",
+      "url": "https://www.inpt.ac.ma/fr/contact",
+      "officielle": true,
       "consulte_le": "2026-12-26"
     }
   ],

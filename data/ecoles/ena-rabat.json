@@ -12,6 +12,20 @@
   "presentation": "L'école publique qui forme des architectes. On y apprend surtout par le projet, en atelier, avec des cours, des séminaires et trois stages d'un mois : chantier, agence et administration.",
   "pour_qui": "Pour toi si tu aimes dessiner, observer les lieux et imaginer des espaces, avec une base scientifique.",
   "lien_officiel": "https://www.enarabat.ac.ma/",
+  "adresse": {
+    "valeur": "Avenue Allal El Fassi, Madinat Al Irfane, Rabat",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 67 84 51",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.98691,
@@ -59,6 +73,13 @@
       "valeur": null,
       "annee": null,
       "sources": []
+    },
+    "age": {
+      "valeur": "Moins de 22 ans à la date du concours.",
+      "annee": null,
+      "sources": [
+        "acces"
+      ]
     }
   },
   "formations": [
@@ -134,6 +155,13 @@
       "url": "https://www.openstreetmap.org/node/13517101215",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "ENA Rabat : site officiel, contact",
+      "url": "https://www.enarabat.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

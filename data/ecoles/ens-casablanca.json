@@ -12,6 +12,13 @@
   "presentation": "Une école publique de l'Université Hassan II. Ses licences d'éducation préparent au primaire ou au secondaire, dont physique-chimie, mathématiques et sport. L'annonce 2026-2027 porte sur une entrée en deuxième année.",
   "pour_qui": "Pour toi si tu commences une licence et que l'enseignement t'attire après une première année.",
   "lien_officiel": "https://www.enscasa.ac.ma/",
+  "adresse": {
+    "valeur": "Route d'El Jadida, BP 50069, Ghandi, Casablanca",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.53925,
@@ -53,6 +60,13 @@
       "valeur": null,
       "annee": null,
       "sources": []
+    },
+    "age": {
+      "valeur": "22 ans au plus au 31 décembre 2026, pour l'entrée en deuxième année.",
+      "annee": "2026-2027",
+      "sources": [
+        "preinscription-2026"
+      ]
     }
   },
   "formations": [
@@ -107,6 +121,13 @@
       "url": "https://www.openstreetmap.org/way/140654867",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche ENS Casablanca",
+      "url": "https://www.9rayti.com/ecole/ens-casablanca",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

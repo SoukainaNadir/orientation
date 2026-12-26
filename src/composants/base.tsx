@@ -1,4 +1,4 @@
-import { ArrowLeft, ChevronRight, ExternalLink } from 'lucide-react';
+import { ArrowLeft, ChevronDown, ChevronRight, ExternalLink } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router';
 import { annees as enAnnees, compter, enDate, enArabe, t, virgule } from '../langue/langue.ts';
@@ -24,6 +24,19 @@ export function Section({ titre, children }: { titre: string; children: ReactNod
       <h2 className="mb-3 text-xl font-semibold">{titre}</h2>
       {children}
     </section>
+  );
+}
+
+/** Section qui s'ouvre au toucher. Le titre reste lisible par la recherche du navigateur et les lecteurs d'écran. */
+export function Depliable({ titre, ouvert, children }: { titre: string; ouvert?: boolean; children: ReactNode }) {
+  return (
+    <details open={ouvert} className="group border-b border-trait">
+      <summary className="flex min-h-15 list-none items-center justify-between gap-3 px-5 py-3 [&::-webkit-details-marker]:hidden">
+        <h2 className="text-xl font-semibold">{titre}</h2>
+        <ChevronDown aria-hidden className="size-6 shrink-0 text-majorelle transition-transform group-open:rotate-180 motion-reduce:transition-none" />
+      </summary>
+      <div className="grid gap-4 px-5 pt-1 pb-6">{children}</div>
+    </details>
   );
 }
 
@@ -56,8 +69,8 @@ export const Haut = () => <div className="bg-majorelle px-5 py-1 text-white"><Re
 
 type FicheImagee = { image: { fichier: string; alt: string; auteur: string; licence: string; url_source: string } | null } & Localise;
 
-export function Bandeau({ fiche, domaine, surtitre, titre, action }: {
-  fiche: FicheImagee; domaine?: Domaine; surtitre?: string; titre: string; action?: ReactNode;
+export function Bandeau({ fiche, domaine, surtitre, titre, sous, action }: {
+  fiche: FicheImagee; domaine?: Domaine; surtitre?: string; titre: string; sous?: string; action?: ReactNode;
 }) {
   const couleur = domaine?.couleur ?? '#3338a8';
   return (
@@ -69,6 +82,7 @@ export function Bandeau({ fiche, domaine, surtitre, titre, action }: {
           {!fiche.image && domaine && <IconeDomaine nom={domaine.icone} className="mt-5 size-10" />}
           {surtitre && <p className="mt-4 font-medium">{surtitre}</p>}
           <h1 className="mt-1 text-3xl leading-tight font-bold tracking-tight">{titre}</h1>
+          {sous && <p className="mt-2">{sous}</p>}
           {action && <div className="mt-5">{action}</div>}
         </div>
       </div>
@@ -154,27 +168,38 @@ export const Donnees = ({ children }: { children: ReactNode }) => (
   <dl className="rounded-2xl bg-white px-4 py-1">{children}</dl>
 );
 
+const LienSource = ({ source: s }: { source: Source }) => (
+  <li className="py-3">
+    <a href={s.url} target="_blank" rel="noreferrer" className="flex items-start gap-2 font-medium text-majorelle">
+      <span className="min-w-0 flex-1">{s.titre}</span>
+      <ExternalLink aria-label={t('(nouvel onglet)')} className="mt-1 size-4 shrink-0" />
+    </a>
+    <p className="mt-0.5 text-sm text-doux">
+      {t(natures[natureDe(s.url) ?? 'officielle'])}
+      {virgule}
+      {s.consulte_le ? t('consultée le {date}', { date: enDate(s.consulte_le) }) : t('page pas encore consultée')}
+    </p>
+  </li>
+);
+
+/** Les sources officielles d'abord, les autres à part. */
 export function Sources({ fiche }: { fiche: { sources: Source[]; statut_verification: string; verifie_le: string | null } }) {
+  const officielles = fiche.sources.filter((s) => s.officielle);
+  const autres = fiche.sources.filter((s) => !s.officielle);
   return (
     <Section titre={t('Sources')}>
       <p className="mb-3 text-sm text-doux">
         {fiche.verifie_le ? t('Fiche vérifiée le {date}.', { date: enDate(fiche.verifie_le) }) : t('Cette fiche attend encore une vérification.')}
       </p>
-      <ul className="divide-y divide-trait rounded-2xl bg-white px-4">
-        {fiche.sources.map((s) => (
-          <li key={s.id} className="py-3">
-            <a href={s.url} target="_blank" rel="noreferrer" className="flex items-start gap-2 font-medium text-majorelle">
-              <span className="min-w-0 flex-1">{s.titre}</span>
-              <ExternalLink aria-label={t('(nouvel onglet)')} className="mt-1 size-4 shrink-0" />
-            </a>
-            <p className="mt-0.5 text-sm text-doux">
-              {t(natures[natureDe(s.url) ?? 'officielle'])}
-              {virgule}
-              {s.consulte_le ? t('consultée le {date}', { date: enDate(s.consulte_le) }) : t('page pas encore consultée')}
-            </p>
-          </li>
-        ))}
-      </ul>
+      {officielles.length > 0 && (
+        <ul className="divide-y divide-trait rounded-2xl bg-white px-4">{officielles.map((s) => <LienSource key={s.id} source={s} />)}</ul>
+      )}
+      {autres.length > 0 && (
+        <>
+          <h3 className="mt-5 mb-2 font-semibold">{t('Sources non officielles, en complément')}</h3>
+          <ul className="divide-y divide-trait rounded-2xl bg-white px-4">{autres.map((s) => <LienSource key={s.id} source={s} />)}</ul>
+        </>
+      )}
     </Section>
   );
 }

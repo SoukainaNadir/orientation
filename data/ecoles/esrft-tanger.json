@@ -12,10 +12,29 @@
   "presentation": "Une école publique de l'Université Abdelmalek Essaâdi, créée en 1983. Elle forme à la traduction écrite et à la traduction simultanée, entre l'arabe et d'autres langues : anglais, français ou chinois.",
   "pour_qui": "Pour toi si tu aimes les langues et que tu es d'accord pour faire d'abord une licence.",
   "lien_officiel": "https://esrft.uae.ac.ma/",
-  "coordonnees": {
-    "valeur": null,
+  "adresse": {
+    "valeur": "Route du Charf, BP 410, Tanger",
     "annee": null,
-    "sources": []
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0539 94 28 13",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 35.7682517,
+      "lon": -5.7945059
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
   },
   "acces": {
     "niveaux": {
@@ -160,6 +179,20 @@
       "url": "https://www.uae.ac.ma/formations/esrft/arabic-chinese-english-translation",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "Etudiant.ma : fiche ESRFT",
+      "url": "https://www.etudiant.ma/etablissements/esrft",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps : fiche de l'établissement",
+      "url": "https://www.google.com/maps?q=35.7682517,-5.7945059",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

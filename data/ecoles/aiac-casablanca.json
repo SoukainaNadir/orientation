@@ -14,6 +14,13 @@
   "presentation": "L'académie de l'aviation civile, liée à l'Office national des aéroports et installée près de l'aéroport Mohammed V. Cinq filières d'ingénieur : navigation aérienne, électronique de la sécurité aérienne, électronique et télécoms, informatique, génie industriel.",
   "pour_qui": "Pour toi si les avions te passionnent, avec un bon niveau en maths, en physique et en anglais.",
   "lien_officiel": "https://aiac.ma/",
+  "adresse": {
+    "valeur": "Aéroport Mohammed V, Nouasseur, Casablanca",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.38093,
@@ -184,6 +191,13 @@
       "titre": "Wikidata : position de l'école",
       "url": "https://www.wikidata.org/wiki/Q2822420",
       "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "AIAC : document du concours (PDF)",
+      "url": "https://aiac.ma/assets/files/Avis.pdf",
+      "officielle": true,
       "consulte_le": "2026-12-26"
     }
   ],

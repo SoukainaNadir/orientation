@@ -12,10 +12,29 @@
   "presentation": "Un institut public du ministère du Tourisme, créé en 1966. On apprend dans son hôtel et ses restaurants d'application, puis en stage. Il loge une partie des stagiaires.",
   "pour_qui": "Pour toi si tu préfères apprendre en faisant, dans l'accueil, l'organisation ou la cuisine.",
   "lien_officiel": "https://istahttanger.ma/",
-  "coordonnees": {
-    "valeur": null,
+  "adresse": {
+    "valeur": "Rue du Docteur Faraj, BP 175, Tanger",
     "annee": null,
-    "sources": []
+    "sources": [
+      "istaht-2025"
+    ]
+  },
+  "telephone": {
+    "valeur": "0539 94 94 68",
+    "annee": null,
+    "sources": [
+      "istaht-2025"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 35.773405,
+      "lon": -5.8202551
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
   },
   "acces": {
     "niveaux": {
@@ -54,6 +73,13 @@
       "valeur": null,
       "annee": null,
       "sources": []
+    },
+    "age": {
+      "valeur": "Moins de 30 ans au 6 octobre 2026.",
+      "annee": "2026-2027",
+      "sources": [
+        "istaht-2026"
+      ]
     }
   },
   "formations": [
@@ -313,6 +339,13 @@
       "url": "https://istahttanger.ma/index.php/service-de-la-restauration/",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps : fiche de l'établissement",
+      "url": "https://www.google.com/maps?q=35.773405,-5.8202551",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

@@ -13,6 +13,20 @@
   "presentation": "Une école d'ingénieurs publique à Rabat, rattachée au Haut-Commissariat au Plan. Six filières sont proposées, de l'actuariat à la science des données. Les deux premières années se terminent par un stage, la troisième par un projet.",
   "pour_qui": "Pour toi si tu aimes les maths et que tu veux les utiliser sur des sujets concrets : la santé, l'économie, l'assurance ou l'informatique.",
   "lien_officiel": "https://www.insea.ac.ma/",
+  "adresse": {
+    "valeur": "Madinat Al Irfane, BP 6217, Rabat",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 77 48 59",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.98173,
@@ -65,6 +79,14 @@
       "valeur": null,
       "annee": null,
       "sources": []
+    },
+    "age": {
+      "valeur": "24 ans au plus, avec un DEUG, un DEUST ou un diplôme équivalent.",
+      "annee": "2026-2027",
+      "sources": [
+        "parcours-2026",
+        "concours-2026"
+      ]
     }
   },
   "formations": [
@@ -154,6 +176,13 @@
       "titre": "OpenStreetMap : position de l'école",
       "url": "https://www.openstreetmap.org/way/152609313",
       "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "INSEA : document du concours (PDF)",
+      "url": "https://insea.ac.ma/files/Concours_Parallele_INSEA-ESI_1A_16_juillet_2026_Dossier_Candidature.pdf",
+      "officielle": true,
       "consulte_le": "2026-12-26"
     }
   ],

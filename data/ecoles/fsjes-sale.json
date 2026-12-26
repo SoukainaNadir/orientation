@@ -13,11 +13,22 @@
   "presentation": "Une faculté publique de l'Université Mohammed V de Rabat. Sa licence de droit en français commence par une base commune, puis propose une option en droit des affaires ou en droit public, avec un projet de fin d'études.",
   "pour_qui": "Pour toi si tu veux étudier le droit en français et que tu aimes lire et rédiger.",
   "lien_officiel": "https://fsjes-sale.um5.ac.ma/",
-  "coordonnees": {
-    "valeur": null,
+  "adresse": {
+    "valeur": "Route Outa Hssain, BP 5295, Sala Al Jadida",
     "annee": null,
-    "sources": [],
-    "note": "Position non trouvée sur OpenStreetMap."
+    "sources": [
+      "contact"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.0199785,
+      "lon": -6.7369835
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
   },
   "acces": {
     "niveaux": {
@@ -123,6 +134,20 @@
       "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche FSJES Salé",
+      "url": "https://www.9rayti.com/ecole/fsjes-sale",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps : fiche de l'établissement",
+      "url": "https://www.google.com/maps?q=34.0199785,-6.7369835",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

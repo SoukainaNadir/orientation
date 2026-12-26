@@ -14,10 +14,11 @@ const ecole: Champs = {
   ...commun,
   presentation: T,
   pour_qui: T,
-  acces: { champs: { niveaux: noteSeule, mode: noteSeule, bac_sciences_physiques: noteSeule, conditions: info(T), seuil: info(T) } },
+  acces: { champs: { niveaux: noteSeule, mode: noteSeule, bac_sciences_physiques: noteSeule, conditions: info(T), seuil: info(T), age: info(T) } },
   formations: { liste: { champs: { nom: T, diplome: info(T), duree_annees: noteSeule, debouches: T } } },
   frais: info(T),
 };
+const propresAUneEcole: Champs = { adresse: info(T), telephone: noteSeule };
 const filieres: Champs = Object.fromEntries(LISTES.map((l) => [l, { liste: { champs: { nom: T, note: T } } }]));
 
 export const modeles = {
@@ -36,7 +37,7 @@ export const modeles = {
       etudes: info(T),
     },
   },
-  ecoles: { champs: { ...ecole, ...filieres } },
+  ecoles: { champs: { ...ecole, ...propresAUneEcole, ...filieres } },
   reseaux: { champs: ecole },
   concours: { champs: { ...commun, epreuves: info({ liste: T }), modalites: info(T) } },
   types: { parId: { nom: T, nom_complet: T } },

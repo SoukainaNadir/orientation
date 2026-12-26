@@ -12,6 +12,20 @@
   "presentation": "Un institut public spécialisé en gestion. Après le bac, on y prépare une licence en gestion, avec plusieurs langues, des stages en alternance et des séjours d'échange. La Grande École du groupe se prépare ensuite, après deux ans d'études.",
   "pour_qui": "Pour toi si tu aimes les chiffres et les langues, et qu'un concours sélectif avec un oral ne te fait pas peur.",
   "lien_officiel": "https://www.groupeiscae.ma/",
+  "adresse": {
+    "valeur": "Km 9,5, route de Nouasseur, BP 8114, Casablanca",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0522 33 54 82",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.52708,
@@ -59,6 +73,13 @@
       "annee": null,
       "sources": [],
       "note": "Présélection sur les résultats du bac, sans seuil publié."
+    },
+    "age": {
+      "valeur": "21 ans au plus au 31 décembre de l'année du concours.",
+      "annee": null,
+      "sources": [
+        "licence"
+      ]
     }
   },
   "formations": [
@@ -109,6 +130,13 @@
       "url": "https://www.openstreetmap.org/way/515530193",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "ISCAE Casablanca : site officiel, contact",
+      "url": "https://www.groupeiscae.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

@@ -15,6 +15,20 @@
   "presentation": "Une faculté publique de l'Université Hassan Ier. Elle propose six parcours de départ et cinq cycles d'ingénieur, dont un en biomédical : les machines de l'hôpital.",
   "pour_qui": "Pour toi si tu aimes les sciences appliquées : informatique, machines, électricité, chimie ou santé côté technique.",
   "lien_officiel": "https://www.fsts.ac.ma/",
+  "adresse": {
+    "valeur": "Avenue de l'Université, km 3, route de Casablanca, 26000 Settat",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0523 40 12 00",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.03087,
@@ -465,7 +479,13 @@
     "annee": null,
     "sources": []
   },
-  "image": null,
+  "image": {
+    "fichier": "ecole-fst-settat.jpg",
+    "alt": "Entrée de la Faculté des sciences et techniques de Settat",
+    "auteur": "Achrafst",
+    "licence": "CC BY-SA 3.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Fst_settat.jpg"
+  },
   "sources": [
     {
       "id": "osm",
@@ -541,6 +561,13 @@
       "id": "fsts-ingenieur",
       "titre": "FST Settat : les cycles d'ingénieur",
       "url": "https://www.fsts.ac.ma/filieres/niveaux/cycle-ingenieur",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "FST Settat : site officiel, contact",
+      "url": "https://www.fsts.ac.ma/",
       "officielle": true,
       "consulte_le": "2026-12-26"
     }

@@ -16,11 +16,29 @@
   "presentation": "Une faculté publique de l'Université Abdelmalek Essaâdi. Les anciens parcours MIP et BCG y sont fermés aux nouvelles inscriptions : sept nouveaux parcours les remplacent.",
   "pour_qui": "Pour toi si tu aimes les sciences et que tu cherches une faculté dans le nord. À regarder aussi si la mécatronique automobile ou la pharmacie industrielle t'attire.",
   "lien_officiel": "https://fsth.ma/",
-  "coordonnees": {
-    "valeur": null,
+  "adresse": {
+    "valeur": "Ajdir, BP 34, 32003 Al Hoceïma",
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap."
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0539 80 71 72",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 35.1741551,
+      "lon": -3.8637483
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
   },
   "acces": {
     "niveaux": {
@@ -428,6 +446,20 @@
       "url": "https://fsth.ma/formations/cycles-ingenieur/",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "FST Al Hoceïma : site officiel, contact",
+      "url": "https://fsth.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps : fiche de l'établissement",
+      "url": "https://www.google.com/maps?q=35.1741551,-3.8637483",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

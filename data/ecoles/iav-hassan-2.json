@@ -14,6 +14,21 @@
   "presentation": "Un institut public installé à Rabat, avec un second campus à Agadir. La première année, l'APESA, est la même pour tous : maths, physique, chimie, biologie, géologie et français. Elle se termine par un concours. Ensuite, on choisit entre l'agronomie, l'agroalimentaire, la topographie et la médecine vétérinaire.",
   "pour_qui": "Pour toi si tu aimes la biologie, les animaux ou la nature, et que le travail de terrain te plaît.",
   "lien_officiel": "https://iav.ac.ma/",
+  "adresse": {
+    "valeur": "Madinat Al Irfane, BP 6202, Rabat",
+    "annee": null,
+    "sources": [
+      "contact"
+    ],
+    "note": "L'IAV a aussi un campus à Aït Melloul, près d'Agadir."
+  },
+  "telephone": {
+    "valeur": "0537 77 17 45",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.97619,
@@ -64,6 +79,14 @@
       "annee": null,
       "sources": [],
       "note": "L'IAV ne publie pas de seuil. La sélection tient compte de l'académie et de la filière du bac."
+    },
+    "age": {
+      "valeur": "Moins de 23 ans au 1er septembre.",
+      "annee": "2026-2027",
+      "sources": [
+        "9rayti-apesa",
+        "tawjihnet-apesa"
+      ]
     }
   },
   "formations": [
@@ -336,6 +359,13 @@
       "url": "https://www.openstreetmap.org/way/1085659597",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "IAV Hassan II : site officiel, contact",
+      "url": "https://iav.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

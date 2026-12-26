@@ -12,6 +12,20 @@
   "presentation": "Une école d'ingénieurs publique de l'Université Mohammed V, spécialisée dans l'informatique et créée en 1992. On n'y entre pas juste après le bac, mais après environ deux ans d'études, surtout depuis les classes préparatoires.",
   "pour_qui": "Pour toi si l'informatique t'attire et que tu es d'accord pour passer d'abord par une classe préparatoire, une faculté ou un DUT.",
   "lien_officiel": "https://ensias.um5.ac.ma/",
+  "adresse": {
+    "valeur": "Avenue Mohammed Ben Abdallah Regragui, Madinat Al Irfane, Rabat",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 77 85 79",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.98418,
@@ -61,6 +75,14 @@
       "valeur": null,
       "annee": null,
       "sources": []
+    },
+    "age": {
+      "valeur": "Moins de 22 ans au 31 décembre 2026, avec un DEUG, un DEUST ou un DUT.",
+      "annee": "2026-2027",
+      "sources": [
+        "ecole",
+        "annonce"
+      ]
     }
   },
   "formations": [
@@ -119,6 +141,13 @@
       "url": "https://www.openstreetmap.org/way/989241123",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "Etudiant.ma : fiche ENSIAS",
+      "url": "https://www.etudiant.ma/etablissements/ensias",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

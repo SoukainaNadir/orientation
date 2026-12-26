@@ -16,6 +16,20 @@
   "presentation": "Une faculté publique de l'Université Abdelmalek Essaâdi, créée en 1995. Elle propose huit parcours de départ, quinze licences et sept filières d'ingénieur, dont l'eau, l'aquaculture et la géoinformation.",
   "pour_qui": "Pour toi si tu veux beaucoup de choix, ou si une filière rare t'attire : cartes numériques, eau, élevage de poissons.",
   "lien_officiel": "https://fstt.uae.ac.ma/",
+  "adresse": {
+    "valeur": "Ancienne route de l'aéroport, km 10, Ziaten, BP 416, Tanger",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0539 39 39 54",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 35.73693,
@@ -591,6 +605,13 @@
       "id": "fstt-lsi",
       "titre": "FST Tanger : cycle d'ingénieur logiciels et systèmes intelligents",
       "url": "https://fstt.uae.ac.ma/di-logiciels-et-systemes-intelligents-2024",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "FST Tanger : site officiel, contact",
+      "url": "https://fstt.uae.ac.ma/contact/",
       "officielle": true,
       "consulte_le": "2026-12-26"
     }

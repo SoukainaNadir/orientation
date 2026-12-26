@@ -12,6 +12,20 @@
   "presentation": "L'institut public qui forme aux métiers de l'urbanisme : penser les quartiers, les villes et les territoires plutôt qu'un seul bâtiment. Le diplôme en cinq ans, ouvert après le bac, existe depuis 2018-2019.",
   "pour_qui": "Pour toi si tu t'intéresses à la façon dont une ville s'organise : logements, transports, espaces publics, environnement.",
   "lien_officiel": "https://inau.ac.ma/",
+  "adresse": {
+    "valeur": "Avenue Allal El Fassi, Madinat Al Irfane, Rabat",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 77 61 89",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.98741,
@@ -131,6 +145,13 @@
       "url": "https://www.openstreetmap.org/node/13517101216",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "INAU : site officiel, contact",
+      "url": "https://inau.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

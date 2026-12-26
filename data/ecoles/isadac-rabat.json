@@ -12,6 +12,20 @@
   "presentation": "L'institut public du théâtre, fondé en 1985. Trois départements : interprétation, scénographie et animation culturelle, avec des cours, de la pratique et des spectacles.",
   "pour_qui": "Pour toi si la scène t'attire, devant le public ou en coulisses, et que tu aimes créer en groupe.",
   "lien_officiel": "https://isadac.ma/",
+  "adresse": {
+    "valeur": "Avenue Al Houria, El Akkari, BP 6834, Rabat",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 77 28 46",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 34.00513,
@@ -180,6 +194,13 @@
       "url": "https://www.openstreetmap.org/way/1559409455",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "ISADAC : site officiel, contact",
+      "url": "https://isadac.ma/contact.html",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

@@ -1,8 +1,9 @@
 import { Star, WifiOff, X } from 'lucide-react';
-import { Component, lazy, Suspense, useCallback, useState, useSyncExternalStore, type ReactNode } from 'react';
+import { lazy, Suspense, useCallback, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { Bientot, LigneEcole, Pile, Titre, TITRES } from '../composants/base.tsx';
 import { Filtres } from '../composants/Filtres.tsx';
+import { Secours, useEnLigne } from '../composants/Secours.tsx';
 import { compter, t, virgule } from '../langue/langue.ts';
 import { ecoles, filieresDeLEcole, types, villes } from '../modele/catalogue.ts';
 import { filtrer } from '../modele/filtres.ts';
@@ -10,28 +11,6 @@ import type { Ecole } from '../modele/schemas.ts';
 import { ajouterEcole, useSuivi } from '../suivi/suivi.ts';
 
 const MoteurCarte = lazy(() => import('../composants/MoteurCarte.tsx'));
-
-const useEnLigne = () =>
-  useSyncExternalStore(
-    (f) => {
-      window.addEventListener('online', f);
-      window.addEventListener('offline', f);
-      return () => {
-        window.removeEventListener('online', f);
-        window.removeEventListener('offline', f);
-      };
-    },
-    () => navigator.onLine,
-  );
-
-/** Le moteur de carte peut échouer à se charger : la liste des écoles reste alors utilisable. */
-class Secours extends Component<{ children: ReactNode; secours: ReactNode }, { panne: boolean }> {
-  override state = { panne: false };
-  static getDerivedStateFromError = () => ({ panne: true });
-  override render() {
-    return this.state.panne ? this.props.secours : this.props.children;
-  }
-}
 
 const SansCarte = () => (
   <p className="flex items-center gap-3 px-5 py-4 text-doux">
@@ -79,7 +58,7 @@ export default function Carte() {
             {choisie && <MiniFiche key={choisie.id} ecole={choisie} specialite={p.get('specialite')} fermer={() => choisir(null)} />}
           </div>
           <p className="px-5 pt-2 text-sm text-doux">
-            {t('Positions relevées dans OpenStreetMap ou Wikidata, à vérifier.')}
+            {t('Positions relevées dans OpenStreetMap, Wikidata ou Google Maps, à vérifier.')}
             {sansPosition > 0 && t(' Sans repère sur la carte, faute de position : {n}.', { n: sansPosition })}
           </p>
         </Secours>

@@ -12,6 +12,14 @@
   "presentation": "Une école publique de l'Université Ibn Zohr qui prépare aux métiers de l'enseignement. Chaque semestre mêle la matière à enseigner, la pédagogie et l'action éducative. Huit licences sont proposées, dont physique-chimie et primaire.",
   "pour_qui": "Pour toi si tu aimes expliquer, que tu as de la patience et envie de transmettre une matière.",
   "lien_officiel": "https://esef.uiz.ac.ma/",
+  "adresse": {
+    "valeur": "Pôle universitaire, Aït Melloul",
+    "annee": null,
+    "sources": [
+      "contact"
+    ],
+    "note": "Le site cite aussi le « Nouveau complexe universitaire d'Agadir »."
+  },
   "coordonnees": {
     "valeur": {
       "lat": 30.41115,
@@ -59,6 +67,14 @@
       "valeur": null,
       "annee": null,
       "sources": []
+    },
+    "age": {
+      "valeur": "21 ans au plus.",
+      "annee": null,
+      "sources": [
+        "physique-chimie",
+        "primaire"
+      ]
     }
   },
   "formations": [
@@ -179,6 +195,13 @@
       "url": "https://fsjes.uca.ma/systeme-pedagogique/",
       "officielle": true,
       "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "contact",
+      "titre": "ESEF Agadir : site officiel, contact",
+      "url": "https://esef.uiz.ac.ma/contactez-nous",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

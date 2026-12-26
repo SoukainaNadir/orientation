@@ -16,10 +16,14 @@
   "pour_qui": "Pour toi si l'informatique t'attire et que tu veux étudier dans l'Oriental, dans une petite faculté.",
   "lien_officiel": "https://www.ump.ma/fr",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 34.4072846,
+      "lon": -2.9348365
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap."
+    "sources": [
+      "google-maps"
+    ]
   },
   "troncs_communs": [
     {
@@ -43,6 +47,13 @@
       "url": "https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps : fiche de l'établissement",
+      "url": "https://www.google.com/maps?q=34.4072846,-2.9348365",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

@@ -12,11 +12,22 @@
   "presentation": "Une école publique d'architecture fondée en 2019. Le cursus mêle le projet, l'histoire, la philosophie, l'ingénierie et l'infographie, avec trois stages obligatoires d'un mois.",
   "pour_qui": "Pour toi si l'architecture t'attire et que tu veux étudier dans l'Oriental, dans une école récente.",
   "lien_officiel": "https://www.enaoujda.ac.ma/",
-  "coordonnees": {
-    "valeur": null,
+  "adresse": {
+    "valeur": "Campus du Savoir, Technopole, route nationale N2, BP 432, 60000 Oujda",
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap."
+    "sources": [
+      "contact"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.7694662,
+      "lon": -1.9454211
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
   },
   "acces": {
     "niveaux": {
@@ -54,6 +65,13 @@
       "valeur": null,
       "annee": null,
       "sources": []
+    },
+    "age": {
+      "valeur": "Moins de 22 ans à la date du concours.",
+      "annee": null,
+      "sources": [
+        "admission"
+      ]
     }
   },
   "formations": [
@@ -116,6 +134,20 @@
       "url": "https://www.enaoujda.ac.ma/formation/stages",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "ENA Oujda : site officiel, contact",
+      "url": "https://www.enaoujda.ac.ma/contact",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps : fiche de l'établissement",
+      "url": "https://www.google.com/maps?q=34.7694662,-1.9454211",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

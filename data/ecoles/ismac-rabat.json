@@ -12,6 +12,20 @@
   "presentation": "L'institut public du cinéma et de l'audiovisuel, créé en 2012. On s'y forme à l'image, au son, à la réalisation ou à la production.",
   "pour_qui": "Pour toi si tu veux fabriquer des films ou des émissions, et que la technique t'attire autant que l'histoire à raconter.",
   "lien_officiel": null,
+  "adresse": {
+    "valeur": "Avenue Allal El Fassi, BP 10000, Rabat",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 27 17 13",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.97928,
@@ -104,6 +118,13 @@
       "url": "https://www.openstreetmap.org/node/9456950560",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "Etudiant.ma : fiche ISMAC",
+      "url": "https://www.etudiant.ma/etablissements/ismac",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

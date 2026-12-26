@@ -13,6 +13,13 @@
   "presentation": "Une faculté publique de l'Université Ibn Zohr. Sa licence en métiers de la culture et travail social mêle psychologie, sociologie, patrimoine et projets. On y étudie aussi la langue et la culture amazighes.",
   "pour_qui": "Pour toi si tu hésites entre aider les autres et travailler dans la culture.",
   "lien_officiel": "https://flash.uiz.ac.ma/",
+  "adresse": {
+    "valeur": "Campus universitaire, cité Azrou, route de Taroudant, Aït Melloul",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 30.35338,
@@ -94,6 +101,13 @@
       "id": "osm",
       "titre": "OpenStreetMap : position de l'école",
       "url": "https://www.openstreetmap.org/node/14055349407",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche FLASH Aït Melloul",
+      "url": "https://www.9rayti.com/ecole/flash-ait-melloul",
       "officielle": false,
       "consulte_le": "2026-12-26"
     }

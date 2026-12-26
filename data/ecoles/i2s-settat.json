@@ -12,10 +12,29 @@
   "presentation": "Un institut public de l'Université Hassan Ier, avec cinq licences : entraînement, analyse de la performance, activité physique adaptée et santé, management et technologies du sport.",
   "pour_qui": "Pour toi si tu pratiques un sport et que tu veux comprendre le corps, les données ou l'organisation d'un club.",
   "lien_officiel": "https://www.i2s.uh1.ac.ma/I2SWebSite",
-  "coordonnees": {
-    "valeur": null,
+  "adresse": {
+    "valeur": "Complexe universitaire, BP 540, Settat",
     "annee": null,
-    "sources": []
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0523 40 07 94",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.0323193,
+      "lon": -7.6173734
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
   },
   "acces": {
     "niveaux": {
@@ -182,6 +201,20 @@
       "url": "https://www.i2s.uh1.ac.ma/LAPS",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "I2S : site officiel, contact",
+      "url": "https://www.i2s.uh1.ac.ma/I2SWebSite",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps : fiche de l'établissement",
+      "url": "https://www.google.com/maps?q=33.0323193,-7.6173734",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

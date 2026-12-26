@@ -44,6 +44,14 @@ Le réseau (`data/reseaux/fst.json` sert de modèle) porte les informations comm
 
 Les sources citées par une information commune sont ajoutées toutes seules à la fiche de l'école. Un concours commun à tout un réseau s'écrit une fois, avec `"reseaux": ["ensa"]` dans la fiche concours : chaque nouvelle école du réseau y est reliée sans modifier ce fichier.
 
+### Ce qu'affiche la fiche école
+
+Dans l'ordre : l'en-tête, l'encadré « En bref », les sections à ouvrir, la mini-carte, puis les sources (officielles d'abord). Trois informations facultatives complètent l'encadré et les conditions ; absentes, elles s'affichent « À vérifier » :
+
+- `adresse`, juste après `lien_officiel` ;
+- `telephone`, écrit `"0524 43 47 45"` ;
+- `acces.age`, la limite d'âge, qui peut aussi être écrite une fois dans le réseau.
+
 ### Les filières d'une école
 
 Des listes facultatives alimentent le filtre « Spécialité » et la mini-fiche de la carte : `troncs_communs`, `dut`, `filieres` (cas général : CPGE, ENCG, facultés de médecine…), `licences`, `bachelors`, `cycles_ingenieur`.
@@ -74,10 +82,10 @@ Les seuils, frais, dates, durées et conditions s'écrivent ainsi :
 - `sources` : les `id` des sources de la fiche qui donnent cette valeur.
 - `note` : facultatif, une précision affichée sous la valeur.
 
-Les sources sont des sites officiels marocains (`.ac.ma`, `.gov.ma`, `.ma`), avec `"officielle": true`. Les exceptions portent `"officielle": false` et sont listées dans `src/modele/sources.ts` ; toute autre adresse est refusée :
+Les sources sont des sites officiels marocains, avec `"officielle": true` : tous les sites en `.ac.ma` et `.gov.ma`, et les autres sites en `.ma` de la liste `officiels` dans `src/modele/sources.ts`. Un site en `.ma` absent de la liste est refusé, car un média peut aussi avoir une adresse en `.ma` : vérifier qui le publie, puis l'ajouter. Les exceptions portent `"officielle": false` et sont dans le même fichier :
 
 - **Sources secondaires** (9rayti, Tawjihnet, Etudiant.ma, Moutamadris, Dreamjob, Orientation-Chabab, Le Matin, Médias24) et **universités privées** (UIR, UPF, UPM) : en complément seulement. L'application affiche « Source secondaire », et la fiche reste « à vérifier » tant qu'une valeur ne repose que sur elles.
-- **OpenStreetMap et Wikidata** : pour la position des écoles seulement.
+- **OpenStreetMap, Wikidata et Google Maps** : pour la position des écoles seulement.
 
 Le répertoire de l'AMCI vise les candidats étrangers : il est refusé pour l'accès, les épreuves et le déroulement des concours. Toujours distinguer l'accès après le bac et l'accès après bac+2 (CPGE, année préparatoire…).
 

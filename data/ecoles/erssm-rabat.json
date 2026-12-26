@@ -5,19 +5,25 @@
   "en_gros": "C'est l'école des soignants de l'armée : médecins, pharmaciens, dentistes et vétérinaires. On fait des études de santé et on est militaire en même temps.",
   "type": "ecole-militaire",
   "secteur": "public",
-  "ville": "rabat",
+  "ville": "temara",
   "domaines": [
     "militaire",
     "sante"
   ],
-  "presentation": "L'école qui forme les médecins, pharmaciens, dentistes et vétérinaires des Forces Armées Royales (source : MAP). Sa ville, Rabat, est à vérifier : aucune page officielle ouverte ne donne son adresse.",
+  "presentation": "L'école qui forme les médecins, pharmaciens, dentistes et vétérinaires des Forces Armées Royales (source : MAP). L'école a déménagé à Témara ; adresse exacte à confirmer.",
   "pour_qui": "Pour toi si la santé t'attire autant que l'engagement militaire.",
   "lien_officiel": null,
+  "adresse": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "L'école a déménagé à Témara ; adresse exacte à confirmer."
+  },
   "coordonnees": {
     "valeur": null,
     "annee": null,
     "sources": [],
-    "note": "Aucune position fiable trouvée."
+    "note": "L'école a déménagé à Témara ; adresse exacte à confirmer."
   },
   "acces": {
     "niveaux": {
@@ -60,6 +66,13 @@
         "9rayti-erssm"
       ],
       "note": "À vérifier sur le portail officiel recrutement.far.ma."
+    },
+    "age": {
+      "valeur": "De 18 à 22 ans au 31 décembre.",
+      "annee": "2026",
+      "sources": [
+        "9rayti-erssm"
+      ]
     }
   },
   "formations": [

@@ -12,10 +12,29 @@
   "presentation": "Un institut public rattaché au ministère de la Pêche maritime. Quatre filières : pêche, mécanique marine, transformation des produits de la pêche et élevage marin (aquaculture).",
   "pour_qui": "Pour toi si tu aimes la mer et les sciences, et que tu veux un métier concret en trois ans.",
   "lien_officiel": "https://www.ispm.ac.ma/",
-  "coordonnees": {
-    "valeur": null,
+  "adresse": {
+    "valeur": "BP 479, Agadir",
     "annee": null,
-    "sources": []
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0528 84 41 70",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 30.4284019,
+      "lon": -9.6346527
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
   },
   "acces": {
     "niveaux": {
@@ -65,6 +84,16 @@
         "dreamjob-ispm"
       ],
       "note": "L'avis officiel de 2025 demandait 13/20."
+    },
+    "age": {
+      "valeur": "21 ans au plus au 31 décembre de l'année du concours.",
+      "annee": "2026-2027",
+      "sources": [
+        "ispm-acces",
+        "ispm-avis",
+        "tawjihnet-ispm",
+        "dreamjob-ispm"
+      ]
     }
   },
   "formations": [
@@ -201,6 +230,20 @@
       "url": "https://www.dreamjob.ma/orientation/inscription-concours-ispm-agadir-2026-2027/",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "ISPM : site officiel, contact",
+      "url": "https://www.ispm.ac.ma/contacts/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps : fiche de l'établissement",
+      "url": "https://www.google.com/maps?q=30.4284019,-9.6346527",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",
