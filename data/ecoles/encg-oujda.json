@@ -1,0 +1,69 @@
+{
+  "id": "encg-oujda",
+  "nom": "École nationale de commerce et de gestion d'Oujda",
+  "sigle": "ENCG Oujda",
+  "en_gros": "C'est une école publique de commerce et de gestion, en cinq ans après le bac. C'est l'école du réseau dans l'Oriental.",
+  "type": "encg",
+  "reseau": "encg",
+  "secteur": "public",
+  "ville": "oujda",
+  "presentation": "Une école publique de l'Université Mohammed Premier, dans le complexe universitaire. Ses filières ouvertes sont à vérifier auprès de l'école. En 2026-2027 : 360 places en première année, 130 en 3e année et 40 en 4e année.",
+  "lien_officiel": "https://encgo.ump.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.65195,
+      "lon": -1.89779
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "troncs_communs": [
+    {
+      "nom": "Années préparatoires",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": 360,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-encg"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-encg",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENCG 2026-2027 (PDF en arabe, sur le site de l'ENCG Béni Mellal)",
+      "url": "https://encgbm.usms.ac.ma/wp-content/uploads/2026/07/Note-ENCG_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "notice-cnaem",
+      "titre": "Notice du concours CNAEM 2024 : adresses des ENCG (PDF, sur le site de l'ENCG Casablanca)",
+      "url": "https://encgcasa.ma/documents/346/notice_cnaem_2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ecole-9rayti",
+      "titre": "9rayti : ENCG Oujda",
+      "url": "https://www.9rayti.com/ecole/encg-oujda",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/326451350",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "encg-fes",
+  "nom": "École nationale de commerce et de gestion de Fès",
+  "sigle": "ENCG Fès",
+  "en_gros": "C'est une école publique de commerce et de gestion, en cinq ans après le bac. Elle se trouve à Fès, sur la route d'Immouzer.",
+  "type": "encg",
+  "reseau": "encg",
+  "secteur": "public",
+  "ville": "fes",
+  "presentation": "Une école publique de l'Université Sidi Mohamed Ben Abdellah, route d'Immouzer. Ses filières ouvertes sont à vérifier auprès de l'école. En 2026-2027 : 430 places en première année, 130 en 3e année et 40 en 4e année.",
+  "lien_officiel": "https://www.encg.usmba.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.0011,
+      "lon": -4.9915
+    },
+    "annee": null,
+    "sources": [
+      "wikidata"
+    ]
+  },
+  "troncs_communs": [
+    {
+      "nom": "Années préparatoires",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": 430,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-encg"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-encg",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENCG 2026-2027 (PDF en arabe, sur le site de l'ENCG Béni Mellal)",
+      "url": "https://encgbm.usms.ac.ma/wp-content/uploads/2026/07/Note-ENCG_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "site-fes",
+      "titre": "ENCG Fès : présentation",
+      "url": "https://www.encg.usmba.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "wikidata",
+      "titre": "Wikidata : position de l'école",
+      "url": "https://www.wikidata.org/wiki/Q3578114",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

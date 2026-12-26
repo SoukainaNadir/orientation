@@ -1,0 +1,63 @@
+{
+  "id": "encg-tanger",
+  "nom": "École nationale de commerce et de gestion de Tanger",
+  "sigle": "ENCG Tanger",
+  "en_gros": "C'est une école publique de commerce et de gestion, en cinq ans après le bac. C'est l'école du réseau pour Tanger, Tétouan et leur région.",
+  "type": "encg",
+  "reseau": "encg",
+  "secteur": "public",
+  "ville": "tanger",
+  "presentation": "Une école publique de l'Université Abdelmalek Essaâdi. La liste de filières affichée sur son site date d'avant la réforme : les filières ouvertes sont à vérifier. En 2026-2027 : 500 places en première année, 130 en 3e année et 40 en 4e année.",
+  "lien_officiel": "https://encgt.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 35.75578,
+      "lon": -5.8437
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "Un second point « ENCG » existe sur OpenStreetMap, 300 mètres plus à l'ouest : à contrôler."
+  },
+  "troncs_communs": [
+    {
+      "nom": "Années préparatoires",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": 500,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-encg"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-encg",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENCG 2026-2027 (PDF en arabe, sur le site de l'ENCG Béni Mellal)",
+      "url": "https://encgbm.usms.ac.ma/wp-content/uploads/2026/07/Note-ENCG_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "site-tanger",
+      "titre": "ENCG Tanger : diplôme de l'ENCG et accès",
+      "url": "https://encgt.ma/diplome-de-lencg/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/1593718372",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -2,38 +2,77 @@
   "id": "tafem",
   "nom": "TAFEM, le concours des ENCG",
   "en_gros": "C'est le concours commun à toutes les ENCG, les écoles publiques de commerce et de gestion. Un premier tri se fait sur les notes du bac. Ensuite, il y a une épreuve avec des questions à choix multiples.",
-  "ecoles": [
-    "encg-casablanca",
-    "encg-settat"
+  "ecoles": [],
+  "reseaux": [
+    "encg"
   ],
   "lien_officiel": "https://www.cursussup.gov.ma/",
   "epreuves": {
     "valeur": [
-      "QCM d'aptitudes"
+      "Mémorisation de deux textes (20 questions)",
+      "Résolution de problèmes (20 questions)",
+      "Connaissances générales (30 questions)",
+      "Linguistique (30 questions)"
     ],
-    "annee": null,
+    "annee": "2024",
     "sources": [
-      "encg-marrakech"
-    ]
+      "consignes-2024"
+    ],
+    "note": "Déroulement de 2024, à confirmer pour la prochaine session."
   },
   "modalites": {
-    "valeur": "Pré-candidature en ligne, présélection sur les notes du bac (75 % national, 25 % régional), puis épreuve écrite.",
-    "annee": null,
+    "valeur": "Inscription en ligne sur CursusSup, en classant les écoles par ordre de préférence. Présélection sur les notes du bac : 75 % de l'examen national et 25 % de l'examen régional. Puis une épreuve écrite à choix multiples, le TAFEM. La place obtenue dépend du score, de l'ordre des choix et des places disponibles.",
+    "annee": "2026-2027",
     "sources": [
-      "encg-marrakech"
+      "note-encg",
+      "consignes-2024"
     ],
-    "note": "Document de l'ENCG Marrakech, sans date."
+    "note": "Les dates de présélection et de résultats sont des dates limites. En 2024, l'épreuve durait 2 heures pour 100 questions. Bonne réponse : +3 points. Mauvaise réponse : -1 point. Sans réponse : 0. Calculatrice interdite."
   },
   "sessions": [
     {
       "annee": "2026",
       "etapes": [
         {
+          "type": "inscription",
+          "debut": {
+            "valeur": "2026-06-19",
+            "annee": "2026-2027",
+            "sources": [
+              "note-encg"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-07-10",
+            "annee": "2026-2027",
+            "sources": [
+              "note-encg"
+            ]
+          }
+        },
+        {
+          "type": "présélection",
+          "debut": {
+            "valeur": "2026-07-14",
+            "annee": "2026-2027",
+            "sources": [
+              "note-encg"
+            ],
+            "note": "Résultats au plus tard ce jour-là."
+          },
+          "fin": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          }
+        },
+        {
           "type": "écrit",
           "debut": {
             "valeur": "2026-07-20",
             "annee": "2026-2027",
             "sources": [
+              "note-encg",
               "avis-tafem"
             ]
           },
@@ -41,8 +80,25 @@
             "valeur": "2026-07-20",
             "annee": "2026-2027",
             "sources": [
+              "note-encg",
               "avis-tafem"
             ]
+          }
+        },
+        {
+          "type": "résultats",
+          "debut": {
+            "valeur": "2026-07-23",
+            "annee": "2026-2027",
+            "sources": [
+              "note-encg"
+            ],
+            "note": "Listes principales, au plus tard ce jour-là."
+          },
+          "fin": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
           }
         }
       ]
@@ -50,18 +106,25 @@
   ],
   "sources": [
     {
+      "id": "note-encg",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENCG 2026-2027 (PDF en arabe, sur le site de l'ENCG Béni Mellal)",
+      "url": "https://encgbm.usms.ac.ma/wp-content/uploads/2026/07/Note-ENCG_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
       "id": "avis-tafem",
       "titre": "ENCG Casablanca : avis aux candidats TAFEM 2026 (PDF)",
       "url": "https://encgcasa.ma/documents/516/avis_aux_candidats_TAFEM_2026.pdf",
       "officielle": true,
-      "consulte_le": "2026-12-24"
+      "consulte_le": "2026-12-26"
     },
     {
-      "id": "encg-marrakech",
-      "titre": "ENCG Marrakech : conditions d'accès, TAFEM et TAFSEM (PDF)",
-      "url": "https://www.uca.ma/public/files/docs/site-158-4ea1895e76441128dd0a323af0766bf2-452054704.pdf",
+      "id": "consignes-2024",
+      "titre": "ENCG Tanger : déroulement du test TAFEM 2024 (PDF)",
+      "url": "https://encgt.ma/wp-content/uploads/2024/07/Instructions-relatives-au-deroulement-du-test_TAFEM-2024.pdf",
       "officielle": true,
-      "consulte_le": "2026-12-24"
+      "consulte_le": "2026-12-26"
     }
   ],
   "image": null,

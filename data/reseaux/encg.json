@@ -1,0 +1,175 @@
+{
+  "id": "encg",
+  "nom": "Écoles nationales de commerce et de gestion",
+  "sigle": "ENCG",
+  "en_gros": "Les ENCG sont des écoles publiques où l'on apprend à vendre, compter et diriger une équipe ou un projet. Les études durent cinq ans après le bac. On y entre par un concours commun, le TAFEM.",
+  "type": "encg",
+  "domaines": [
+    "commerce-gestion"
+  ],
+  "presentation": "Treize écoles publiques recrutent après le bac pour 2026-2027, avec 5 100 places en première année. On commence par deux années préparatoires, les mêmes pour tout le monde. Puis viennent trois ans de spécialité, avec neuf parcours possibles : finance, audit, achats, ressources humaines, gestion de projets, administration des affaires, commerce international, marketing, marketing digital. Chaque école n'ouvre pas forcément les neuf.",
+  "pour_qui": "Pour toi si l'entreprise t'attire et que tu aimes organiser, convaincre ou manier les chiffres. Le bac Sciences Physiques est accepté.",
+  "lien_officiel": "https://www.cursussup.gov.ma/",
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac",
+        "après bac+2",
+        "après bac+3"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "note-encg",
+        "tafsem-bac2",
+        "tafsem-bac3"
+      ],
+      "note": "La grande majorité des places est après le bac. Des places existent aussi en 3e année (bac+2) et en 4e année (bac+3)."
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "note-encg"
+      ],
+      "note": "Après le bac : le TAFEM. Après une prépa économique : un concours national. Après un autre bac+2 ou une licence : chaque école publie ses règles."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "note-encg"
+      ],
+      "note": "La note cite les sciences expérimentales, option sciences physiques."
+    },
+    "conditions": {
+      "valeur": "Après le bac : il faut un bac sciences expérimentales, sciences mathématiques, sciences économiques et gestion, ou un bac professionnel de commerce, comptabilité, logistique ou gestion-administration. Il doit être obtenu l'année même ou l'année d'avant. Un premier tri compte 75 % de l'examen national et 25 % de l'examen régional, puis il y a une épreuve écrite, le TAFEM. Les écoles proposées dépendent de la région où le bac est passé.",
+      "annee": "2026-2027",
+      "sources": [
+        "note-encg"
+      ],
+      "note": "Trois groupes d'écoles : Kénitra, Casablanca, Settat, El Jadida ; Tanger, Oujda, Fès, Meknès (El Hajeb), Al Hoceïma ; Marrakech, Béni Mellal, Agadir, Dakhla. Répartition à contrôler dans la note, écrite en arabe."
+    },
+    "seuil": {
+      "valeur": "Pour passer l'épreuve en 2026 : 14/20 en sciences physiques et SVT, 12/20 en sciences mathématiques et en sciences économiques.",
+      "annee": "2026-2027",
+      "sources": [
+        "seuil-9rayti",
+        "seuil-dreamjob",
+        "seuil-tawjihnet"
+      ],
+      "note": "Tawjihnet donne 13,80 au lieu de 14 pour les sciences physiques et la SVT. Aucun document officiel trouvé. Ce seuil change chaque année."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Années préparatoires",
+      "diplome": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "Le règlement de l'ENCG Settat parle d'un niveau équivalent à bac+2."
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": "2026-2027",
+        "sources": [
+          "note-encg"
+        ],
+        "note": "Quatre semestres."
+      },
+      "metiers": [],
+      "debouches": "Le cycle ENCG, dans la même école."
+    },
+    {
+      "nom": "Cycle ENCG",
+      "diplome": {
+        "valeur": "Diplôme des Écoles nationales de commerce et de gestion (bac+5)",
+        "annee": "2026-2027",
+        "sources": [
+          "note-encg",
+          "reglement-settat"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2026-2027",
+        "sources": [
+          "note-encg"
+        ],
+        "note": "Six semestres, après les deux années préparatoires. Le dernier se termine par un projet de fin d'études."
+      },
+      "metiers": [
+        "controleur-de-gestion",
+        "responsable-marketing",
+        "conseiller-commercial",
+        "auditeur-interne",
+        "responsable-ressources-humaines",
+        "charge-de-clientele-bancaire",
+        "analyste-financier",
+        "acheteur",
+        "responsable-logistique",
+        "createur-d-entreprise"
+      ],
+      "debouches": "Un emploi en entreprise, en banque ou dans l'administration, ou la création de son entreprise."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "note-encg",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENCG 2026-2027 (PDF en arabe, sur le site de l'ENCG Béni Mellal)",
+      "url": "https://encgbm.usms.ac.ma/wp-content/uploads/2026/07/Note-ENCG_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "reglement-settat",
+      "titre": "ENCG Settat : règlement intérieur des études (PDF, 2026)",
+      "url": "https://www.encgs.ac.ma/wp-content/uploads/2026/07/reglement-des-etudes-ENCG-Settat-2.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "tafsem-bac2",
+      "titre": "ENCG Béni Mellal : avis d'accès après bac+2, 2026-2027 (PDF)",
+      "url": "https://encgbm.usms.ac.ma/wp-content/uploads/2026/08/AVIS-TAFSEM-1A-CENCG.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "tafsem-bac3",
+      "titre": "ENCG Béni Mellal : avis d'accès après bac+3, 2026-2027 (PDF)",
+      "url": "https://encgbm.usms.ac.ma/wp-content/uploads/2026/08/AVIS-TAFSEM-S3-2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "seuil-9rayti",
+      "titre": "9rayti : seuils du concours ENCG 2026",
+      "url": "https://www.9rayti.com/concoursa/concours-encg-et-fmp-fmd-2026-seuils-publies-et-convocations-disponibles",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "seuil-dreamjob",
+      "titre": "Dreamjob : présélection du concours ENCG 2026-2027",
+      "url": "https://www.dreamjob.ma/orientation/resultats-preselection-concours-encg-tafem-2026-2027-sur-cursussup-gov-ma/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "seuil-tawjihnet",
+      "titre": "Tawjihnet : présélection et seuils du concours ENCG 2026-2027",
+      "url": "https://www.tawjihnet.net/preselection-seuil-concours-encg-tafem-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
