@@ -1,0 +1,80 @@
+{
+  "id": "cpge-moulay-ismail-meknes",
+  "nom": "CPGE de Meknès, lycée Moulay Ismail",
+  "sigle": "CPGE Moulay Ismail Meknès",
+  "type": "cpge",
+  "reseau": "cpge",
+  "secteur": "public",
+  "ville": "meknes",
+  "domaines": [
+    "commerce-gestion"
+  ],
+  "presentation": "Un centre public de classes préparatoires, à Meknès, avec deux filières. En 2025-2026 : 168 élèves en première année.",
+  "pour_qui": "Pour toi si l'économie et la gestion t'attirent et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : ECS.",
+  "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.90433,
+      "lon": -5.54554
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "Position approximative."
+  },
+  "filieres": [
+    {
+      "nom": "Économique et commerciale, voie scientifique (ECS)",
+      "specialites": [
+        "cpge-economie"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "cpge-acces",
+        "cpge-rapport"
+      ]
+    },
+    {
+      "nom": "Économique et commerciale, voie technologique (ECT)",
+      "specialites": [
+        "cpge-economie"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "cpge-acces",
+        "cpge-rapport"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "cpge-acces",
+      "titre": "Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027",
+      "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cpge-rapport",
+      "titre": "Portail des CPGE : rapport de rentrée 2025-2026 (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position du lycée",
+      "url": "https://www.openstreetmap.org/way/308236948",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

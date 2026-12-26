@@ -1,0 +1,107 @@
+{
+  "id": "cpge-excellence-benguerir",
+  "nom": "CPGE de Benguerir, lycée Mohammed VI d'excellence",
+  "sigle": "CPGE Benguerir",
+  "type": "cpge",
+  "reseau": "cpge",
+  "secteur": "public",
+  "ville": "benguerir",
+  "domaines": [
+    "ingenierie",
+    "informatique"
+  ],
+  "presentation": "Un lycée en partenariat entre le ministère et une fondation, à Benguerir. En 2025-2026 : 201 élèves en première année.",
+  "pour_qui": "Pour toi si tu vises une école d'ingénieurs et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : PCSI, MPSI.",
+  "lien_officiel": "https://www.cpge.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Position à placer : le lycée n'a pas été trouvé sur OpenStreetMap."
+  },
+  "filieres": [
+    {
+      "nom": "Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP)",
+      "specialites": [
+        "cpge-mpsi"
+      ],
+      "places": null,
+      "annee": "2026",
+      "acces": "après le bac",
+      "sources": [
+        "tawjihnet-excellence",
+        "cpge-rapport-2021"
+      ],
+      "note": "Citée par Tawjihnet en 2026 et par le rapport officiel de 2020-2021."
+    },
+    {
+      "nom": "Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI)",
+      "specialites": [
+        "cpge-pcsi"
+      ],
+      "places": null,
+      "annee": "2026",
+      "acces": "après le bac",
+      "sources": [
+        "tawjihnet-excellence",
+        "cpge-rapport-2021"
+      ],
+      "note": "Citée par Tawjihnet en 2026 et par le rapport officiel de 2020-2021."
+    },
+    {
+      "nom": "Technologie et sciences industrielles (TSI)",
+      "specialites": [
+        "cpge-tsi"
+      ],
+      "places": null,
+      "annee": "2026",
+      "acces": "après le bac",
+      "sources": [
+        "tawjihnet-excellence",
+        "cpge-rapport-2021"
+      ],
+      "note": "Citée par Tawjihnet en 2026 et par le rapport officiel de 2020-2021."
+    }
+  ],
+  "frais": {
+    "valeur": "Bourse complète (cours, logement, repas) pour les admissions par le classement national. Pour les admissions sur tests ou entretien : participation selon les revenus, avec des bourses partielles.",
+    "annee": "2026",
+    "sources": [
+      "tawjihnet-excellence"
+    ],
+    "note": "Montants à vérifier auprès du lycée."
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "cpge-accueil",
+      "titre": "Portail des CPGE : actualités et liste des centres",
+      "url": "https://www.cpge.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cpge-rapport",
+      "titre": "Portail des CPGE : rapport de rentrée 2025-2026 (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cpge-rapport-2021",
+      "titre": "Portail des CPGE : rapport de rentrée 2020-2021 (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2021.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "tawjihnet-excellence",
+      "titre": "Tawjihnet : informations sur les lycées d'excellence (2026)",
+      "url": "https://www.tawjihnet.net/vb/threads/35562",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

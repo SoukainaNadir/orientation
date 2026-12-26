@@ -1,0 +1,98 @@
+{
+  "id": "candidature-cpge",
+  "nom": "Candidature aux classes préparatoires (CPGE)",
+  "en_gros": "Il n'y a pas d'examen pour entrer en classe préparatoire. Tu déposes ta candidature en ligne en juin, avant les résultats du bac, puis une commission classe les dossiers. Il faut classer tes choix avec soin.",
+  "ecoles": [],
+  "reseaux": [
+    "cpge"
+  ],
+  "lien_officiel": "https://www.cpge.ac.ma/",
+  "epreuves": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Pas d'épreuve : la sélection se fait sur dossier."
+  },
+  "modalites": {
+    "valeur": "Candidature en ligne avec le code Massar, jusqu'à trois filières classées par ordre de préférence. Une fois le formulaire validé, l'ordre des choix engage. Des listes complémentaires, puis des listes d'attente, suivent la liste principale.",
+    "annee": "2026-2027",
+    "sources": [
+      "cpge-acces",
+      "cpge-rapport",
+      "tawjihnet-2026"
+    ]
+  },
+  "sessions": [
+    {
+      "annee": "2026",
+      "etapes": [
+        {
+          "type": "inscription",
+          "debut": {
+            "valeur": "2026-06-06",
+            "annee": "2026-2027",
+            "sources": [
+              "lematin-2026"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-06-22",
+            "annee": "2026-2027",
+            "sources": [
+              "lematin-2026"
+            ]
+          }
+        },
+        {
+          "type": "résultats",
+          "debut": {
+            "valeur": "2026-06-25",
+            "annee": "2026-2027",
+            "sources": [
+              "tawjihnet-2026"
+            ],
+            "note": "Liste principale. L'inscription au lycée allait du 26 juin au 4 juillet. Les listes d'attente commençaient le 16 juillet."
+          },
+          "fin": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cpge-acces",
+      "titre": "Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027",
+      "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cpge-rapport",
+      "titre": "Portail des CPGE : rapport de rentrée 2025-2026 (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lematin-2026",
+      "titre": "Le Matin : classes préparatoires 2026, les inscriptions sont ouvertes",
+      "url": "https://lematin.ma/enseignement/classes-preparatoires-2026-les-inscriptions-sont-ouvertes/349374",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "tawjihnet-2026",
+      "titre": "Tawjihnet : résultats des CPGE 2026-2027, listes principales et calendrier",
+      "url": "https://www.tawjihnet.net/resultats-cpge-listes-principales-lp-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "image": null,
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

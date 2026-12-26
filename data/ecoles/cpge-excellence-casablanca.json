@@ -1,0 +1,85 @@
+{
+  "id": "cpge-excellence-casablanca",
+  "nom": "CPGE de Casablanca, lycée d'excellence Mohammed VI",
+  "sigle": "CPGE Excellence Casablanca",
+  "type": "cpge",
+  "reseau": "cpge",
+  "secteur": "public",
+  "ville": "casablanca",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "commerce-gestion"
+  ],
+  "presentation": "Un lycée en partenariat entre le ministère et une fondation, à Casablanca. En 2025-2026 : 82 élèves en première année.",
+  "pour_qui": "Pour toi si tu vises une école d'ingénieurs ou une école de commerce et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : MPSI.",
+  "lien_officiel": "https://www.cpge.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Position à placer : le lycée n'a pas été trouvé sur OpenStreetMap."
+  },
+  "filieres": [
+    {
+      "nom": "Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP)",
+      "specialites": [
+        "cpge-mpsi"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "cpge-accueil"
+      ],
+      "note": "Le portail annonce des places en MP pour 2026-2027."
+    },
+    {
+      "nom": "Économique et commerciale, voie technologique (ECT)",
+      "specialites": [
+        "cpge-economie"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "cpge-accueil"
+      ],
+      "note": "Le portail annonce des places en deuxième année. L'ouverture de la première année reste à vérifier."
+    }
+  ],
+  "frais": {
+    "valeur": "Une classe avec bourse (cours, logement, repas) et une classe payante.",
+    "annee": "2023-2024",
+    "sources": [
+      "lematin-2023"
+    ],
+    "note": "Information de 2023, à confirmer. Montant à vérifier."
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "cpge-accueil",
+      "titre": "Portail des CPGE : actualités et liste des centres",
+      "url": "https://www.cpge.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cpge-rapport",
+      "titre": "Portail des CPGE : rapport de rentrée 2025-2026 (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lematin-2023",
+      "titre": "Le Matin : le lycée d'excellence Mohammed VI ouvre ses portes à Casablanca (2023)",
+      "url": "https://lematin.ma/express/2023/lycee-dexcellence-mohammed-vi-ouvre-portes-casablanca/389162.html",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
