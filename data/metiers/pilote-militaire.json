@@ -56,7 +56,13 @@
     ],
     "note": "La durée et les conditions d'accès sont à vérifier. Source : MAP."
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-pilote-militaire.webp",
+    "alt": "Un pilote casqué dans le cockpit d'un avion militaire",
+    "auteur": "Necati Ömer Karpuzoğlu",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/close-up-of-military-jet-fighter-cockpit-in-flight-31162804/"
+  },
   "sources": [
     {
       "id": "map-pilotes",

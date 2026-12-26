@@ -1,0 +1,68 @@
+{
+  "id": "sciences-humaines",
+  "nom": "Sciences humaines et sociales",
+  "icone": "users",
+  "couleur": "#8a4a6f",
+  "en_gros": "Comprendre les gens : comment on pense, comment on vit ensemble, pourquoi une société change. On y trouve la psychologie, la sociologie et le travail social.",
+  "resume": "Comprendre les personnes et la société pour mieux aider.",
+  "etudes": {
+    "valeur": "Une licence à l'université. En psychologie, à Marrakech : psychologie sociale, clinique, du développement et statistiques. À Agadir, une licence mêle sociologie, psychologie, anthropologie et travail social.",
+    "annee": null,
+    "sources": [
+      "psy-programme",
+      "uiz"
+    ]
+  },
+  "matieres_utiles": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Ressources humaines, conseil en recrutement, prévention des risques psychosociaux au travail, éducation spécialisée, métiers de la culture.",
+    "annee": null,
+    "sources": [
+      "psy",
+      "uiz"
+    ]
+  },
+  "idee_recue": {
+    "valeur": "La psychologie, ce n'est pas seulement écouter : on apprend aussi les statistiques, les tests et la biologie du comportement.",
+    "annee": null,
+    "sources": [
+      "psy-programme"
+    ]
+  },
+  "image": {
+    "fichier": "domaine-sciences-humaines.webp",
+    "alt": "Une personne prend des notes pendant un entretien",
+    "auteur": "SHVETS production",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/crop-counselor-writing-in-diary-while-talking-to-patient-7176323/"
+  },
+  "sources": [
+    {
+      "id": "psy-programme",
+      "titre": "Faculté des lettres de Marrakech : programme de la licence de psychologie",
+      "url": "https://flsh.uca.ma/psychologie-sociale-du-travail-et-des-organisations/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "psy",
+      "titre": "Université Cadi Ayyad, Marrakech : psychologie sociale du travail",
+      "url": "https://www.uca.ma/fr/formations/formation-initiale/%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%86%D9%81%D8%B3-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A-%D9%84%D9%84%D8%B9%D9%85%D9%84-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85%D8%A7%D8%AA",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uiz",
+      "titre": "Université Ibn Zohr, Agadir : métiers de la culture et travail social",
+      "url": "https://www.uiz.ac.ma/node/936",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

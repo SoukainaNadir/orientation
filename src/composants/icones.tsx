@@ -1,12 +1,13 @@
 import {
-  BookOpen, ChartColumn, Cog, DraftingCompass, Dumbbell, Laptop, Luggage, Megaphone,
-  Palette, Scale, Shapes, Shield, Sprout, Stethoscope, type LucideIcon,
+  BookOpen, ChartColumn, Cog, DraftingCompass, Droplets, Dumbbell, FlaskConical, Landmark, Languages, Laptop, Luggage,
+  Megaphone, Palette, Scale, Shapes, Shield, Ship, Sigma, Sprout, Stethoscope, Users, type LucideIcon,
 } from 'lucide-react';
 
 const icones: Record<string, LucideIcon> = {
   'book-open': BookOpen, 'chart-column': ChartColumn, cog: Cog, 'drafting-compass': DraftingCompass,
-  dumbbell: Dumbbell, laptop: Laptop, luggage: Luggage, megaphone: Megaphone, palette: Palette,
-  scale: Scale, shield: Shield, sprout: Sprout, stethoscope: Stethoscope,
+  droplets: Droplets, dumbbell: Dumbbell, 'flask-conical': FlaskConical, landmark: Landmark, languages: Languages,
+  laptop: Laptop, luggage: Luggage, megaphone: Megaphone, palette: Palette, scale: Scale, shield: Shield, ship: Ship,
+  sigma: Sigma, sprout: Sprout, stethoscope: Stethoscope, users: Users,
 };
 
 export function IconeDomaine({ nom, className }: { nom: string; className?: string }) {

@@ -1,0 +1,53 @@
+{
+  "id": "statistique-economie",
+  "nom": "Statistique, économie et actuariat",
+  "icone": "sigma",
+  "couleur": "#4c6a2f",
+  "en_gros": "Faire parler les chiffres : compter, prévoir, mesurer un risque. L'actuariat, par exemple, sert à calculer le prix d'une assurance. C'est pour toi si les maths t'amusent et que tu veux les voir servir.",
+  "resume": "Utiliser les chiffres pour prévoir et décider.",
+  "etudes": {
+    "valeur": "L'INSEA propose plusieurs filières : actuariat et finance, science des données, économie appliquée, démographie, recherche opérationnelle.",
+    "annee": null,
+    "sources": [
+      "insea"
+    ],
+    "note": "La durée et les conditions d'accès sont à vérifier."
+  },
+  "matieres_utiles": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "Actuaire, statisticien, démographe, économètre ou consultant en données, dans les banques, les assurances, l'administration et l'industrie.",
+    "annee": null,
+    "sources": [
+      "insea"
+    ]
+  },
+  "idee_recue": {
+    "valeur": "Les statistiques ne servent pas qu'à la finance : une filière de l'INSEA porte sur la biostatistique et la démographie, donc sur la santé et la population.",
+    "annee": null,
+    "sources": [
+      "insea"
+    ]
+  },
+  "image": {
+    "fichier": "domaine-statistique-economie.webp",
+    "alt": "Une feuille avec des graphiques en barres et une courbe",
+    "auteur": "Lukas Blazek",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/analytics-blur-business-close-up-590045/"
+  },
+  "sources": [
+    {
+      "id": "insea",
+      "titre": "INSEA Rabat : les formations",
+      "url": "https://insea.ac.ma/index.php/programme/formation/com-jumi-menu/53-formation",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

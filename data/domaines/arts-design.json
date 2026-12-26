@@ -30,7 +30,13 @@
       "inba"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-artisan-d-art.webp",
+    "alt": "Un artisan trace des motifs géométriques sur une grande jarre",
+    "auteur": "Martin Bichsel",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/moroccan-artisan-crafting-traditional-pottery-30563522/"
+  },
   "sources": [
     {
       "id": "inba",

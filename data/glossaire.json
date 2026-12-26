@@ -24,18 +24,6 @@
       ]
     },
     {
-      "id": "bts",
-      "terme": "BTS",
-      "formes": [
-        "BTS",
-        "brevet de technicien supérieur"
-      ],
-      "definition": "Brevet de technicien supérieur. Un diplôme court et concret, préparé après le bac. La durée et les conditions sont à vérifier sur le site du ministère.",
-      "sources": [
-        "bts-presentation"
-      ]
-    },
-    {
       "id": "cnc",
       "terme": "Concours national commun (CNC)",
       "formes": [
@@ -349,17 +337,6 @@
       ]
     },
     {
-      "id": "ofppt",
-      "terme": "OFPPT",
-      "formes": [
-        "OFPPT"
-      ],
-      "definition": "L'Office de la formation professionnelle. Un organisme public qui forme à des métiers concrets, dans tout le pays.",
-      "sources": [
-        "ofppt-guide"
-      ]
-    },
-    {
       "id": "preselection",
       "terme": "Présélection",
       "formes": [
@@ -434,9 +411,9 @@
       "formes": [
         "technicien spécialisé"
       ],
-      "definition": "Un diplôme de la formation professionnelle, ouvert après le bac, pour apprendre un métier précis.",
+      "definition": "Un diplôme court, après le bac, pour apprendre un métier précis. On le prépare par exemple en 2 ans à l'ISTAHT de Tanger, dans l'hôtellerie et le tourisme.",
       "sources": [
-        "ofppt-guide"
+        "istaht"
       ]
     },
     {
@@ -458,13 +435,6 @@
       "url": "https://iro.umi.ac.ma/wp-content/uploads/2021/10/ODD-4-A1-Rapport-QualitA%C2%A9-Education-UMI.pdf",
       "officielle": true,
       "consulte_le": "2026-12-25"
-    },
-    {
-      "id": "bts-presentation",
-      "titre": "Ministère de l'Éducation nationale : présentation du BTS",
-      "url": "https://e-bts.men.gov.ma/Fr/BTS/Pages/presentation.aspx",
-      "officielle": true,
-      "consulte_le": null
     },
     {
       "id": "cpge-rapport",
@@ -579,9 +549,9 @@
       "consulte_le": "2026-12-24"
     },
     {
-      "id": "ofppt-guide",
-      "titre": "OFPPT : guide 2023, conditions d'accès (PDF)",
-      "url": "https://www.ofppt.ma/sites/default/files/publications/EXE-Guides%20CS-A4%202023.pdf",
+      "id": "istaht",
+      "titre": "ISTAHT Tanger : tourisme d'affaires et événementiel, technicien spécialisé",
+      "url": "https://istahttanger.ma/tourisme-daffaires-et-evenementiel/",
       "officielle": true,
       "consulte_le": "2026-12-25"
     }

@@ -1,0 +1,68 @@
+{
+  "id": "sciences-recherche",
+  "nom": "Sciences et recherche",
+  "icone": "flask-conical",
+  "couleur": "#7a3f8f",
+  "en_gros": "Chercher à comprendre le monde : la matière, le vivant, les nombres. On fait des expériences, on observe, on calcule. On peut ensuite enseigner, travailler dans un laboratoire, ou continuer jusqu'au doctorat pour faire de la recherche.",
+  "resume": "Observer, expérimenter et comprendre la matière et le vivant.",
+  "etudes": {
+    "valeur": "Une licence dans une faculté des sciences. À Marrakech, la physique commence par une base en physique, maths et chimie. En sciences de la vie : biologie cellulaire, biochimie, physiologie animale.",
+    "annee": null,
+    "sources": [
+      "physique",
+      "vie"
+    ]
+  },
+  "matieres_utiles": {
+    "valeur": [
+      "Physique",
+      "Mathématiques",
+      "Chimie"
+    ],
+    "annee": null,
+    "sources": [
+      "physique"
+    ],
+    "note": "C'est la base commune de la licence de physique de Marrakech."
+  },
+  "debouches": {
+    "valeur": "Enseignement, concours de la fonction publique, entreprises, ou suite des études en master et en école d'ingénieurs.",
+    "annee": null,
+    "sources": [
+      "vie",
+      "physique"
+    ]
+  },
+  "idee_recue": {
+    "valeur": "La fac de sciences ne ferme pas la porte des écoles d'ingénieurs : on peut y entrer après, sur concours ou sur dossier.",
+    "annee": null,
+    "sources": [
+      "physique"
+    ]
+  },
+  "image": {
+    "fichier": "domaine-sciences-recherche.webp",
+    "alt": "Deux personnes en blouse blanche travaillent autour d'un microscope",
+    "auteur": "Pavel Danilyuk",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/scientists-in-a-laboratory-8442111/"
+  },
+  "sources": [
+    {
+      "id": "physique",
+      "titre": "Faculté des sciences Semlalia, Marrakech : licence de physique",
+      "url": "https://www.uca.ma/fssm/fr/departement/physique/licence-detudes-fondamentales-sciences-de-la-matiere-physique",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "vie",
+      "titre": "Faculté des sciences Semlalia, Marrakech : licence sciences de la vie",
+      "url": "https://www.uca.ma/fssm/fr/departement/biologie/licence-detudes-fondamentales-sciences-de-la-vie",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

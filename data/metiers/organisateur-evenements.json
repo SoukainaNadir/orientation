@@ -10,25 +10,17 @@
   "quotidien": {
     "valeur": [
       "Concevoir l'événement",
-      "Organiser le matériel et la logistique",
-      "Réunir congrès, festivals, mariages ou rencontres d'entreprise"
+      "Organiser le matériel et la logistique"
     ],
     "annee": null,
     "sources": [
-      "istaht-evenementiel",
-      "ofppt-tourisme"
+      "istaht-evenementiel"
     ]
   },
   "qualites": {
-    "valeur": [
-      "Créativité",
-      "Sens de l'organisation",
-      "Attention aux clients"
-    ],
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "ofppt-tourisme"
-    ]
+    "sources": []
   },
   "debouches": {
     "valeur": "Chef de projet événementiel, promotion et vente d'événements, responsable des banquets.",
@@ -64,13 +56,6 @@
       "id": "istaht-evenementiel",
       "titre": "ISTAHT Tanger : tourisme d'affaires et événementiel",
       "url": "https://istahttanger.ma/tourisme-daffaires-et-evenementiel/",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "ofppt-tourisme",
-      "titre": "OFPPT : brochure tourisme, hôtellerie, restauration 2021 (PDF)",
-      "url": "https://www.ofppt.ma/sites/default/files/2021-09/Brochure-THR.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
     },

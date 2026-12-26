@@ -30,7 +30,13 @@
       "decret-crmef"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-professeur-du-secondaire.webp",
+    "alt": "Un professeur parle à sa classe devant un tableau noir",
+    "auteur": "Max Fischer",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/teacher-standing-in-front-of-a-blackboard-5212339/"
+  },
   "sources": [
     {
       "id": "esef-agadir",

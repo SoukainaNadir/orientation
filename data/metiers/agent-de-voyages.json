@@ -7,27 +7,14 @@
   "moins_connu": false,
   "resume": "Conseiller des voyageurs et construire leur séjour.",
   "quotidien": {
-    "valeur": [
-      "Conseiller les clients et vendre des séjours",
-      "Définir avec eux un budget",
-      "Travailler avec des sites et des applications de réservation"
-    ],
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "ofppt-tourisme",
-      "ofppt-hotellerie"
-    ]
+    "sources": []
   },
   "qualites": {
-    "valeur": [
-      "Langues étrangères",
-      "Qualité du service",
-      "Aisance avec le numérique"
-    ],
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "ofppt-hotellerie"
-    ]
+    "sources": []
   },
   "debouches": {
     "valeur": "Agences de voyages et voyagistes : réservations, création de produits, puis responsable d'agence.",
@@ -45,11 +32,10 @@
     ]
   },
   "etudes": {
-    "valeur": "Cycle normal de l'ISITT de Tanger, en 3 ans, ou technicien spécialisé dans le tourisme.",
+    "valeur": "Cycle normal de l'ISITT de Tanger, en 3 ans.",
     "annee": null,
     "sources": [
-      "amci",
-      "ofppt-hotellerie"
+      "amci"
     ]
   },
   "image": {
@@ -60,20 +46,6 @@
     "url_source": "https://www.pexels.com/photo/tourist-pointing-on-map-5137963/"
   },
   "sources": [
-    {
-      "id": "ofppt-tourisme",
-      "titre": "OFPPT : brochure tourisme, hôtellerie, restauration 2021 (PDF)",
-      "url": "https://www.ofppt.ma/sites/default/files/2021-09/Brochure-THR.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "ofppt-hotellerie",
-      "titre": "OFPPT : brochure tourisme et hôtellerie 2020 (PDF)",
-      "url": "https://www.ofppt.ma/sites/default/files/2020-10/BROCHURE-Tourisme-Hotellerie-10x21.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
     {
       "id": "isitt",
       "titre": "ISITT Tanger : cycle normal",

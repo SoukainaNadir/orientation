@@ -13,7 +13,9 @@
             "architecture",
             "commerce-gestion",
             "informatique",
-            "ingenierie"
+            "ingenierie",
+            "sciences-recherche",
+            "statistique-economie"
           ]
         },
         {
@@ -22,8 +24,10 @@
           "raison": "aimer la physique",
           "domaines": [
             "architecture",
+            "eau-energie-environnement",
             "ingenierie",
-            "militaire"
+            "militaire",
+            "sciences-recherche"
           ]
         },
         {
@@ -32,8 +36,10 @@
           "raison": "aimer la chimie",
           "domaines": [
             "agronomie-veterinaire",
+            "eau-energie-environnement",
             "ingenierie",
-            "sante"
+            "sante",
+            "sciences-recherche"
           ]
         },
         {
@@ -42,7 +48,9 @@
           "raison": "aimer les SVT",
           "domaines": [
             "agronomie-veterinaire",
+            "eau-energie-environnement",
             "sante",
+            "sciences-recherche",
             "sport"
           ]
         },
@@ -54,7 +62,8 @@
             "arts-design",
             "communication-medias",
             "droit",
-            "enseignement"
+            "enseignement",
+            "langues-traduction"
           ]
         },
         {
@@ -64,7 +73,8 @@
           "domaines": [
             "communication-medias",
             "droit",
-            "enseignement"
+            "enseignement",
+            "langues-traduction"
           ]
         },
         {
@@ -75,7 +85,9 @@
             "commerce-gestion",
             "communication-medias",
             "enseignement",
-            "tourisme-hotellerie"
+            "langues-traduction",
+            "tourisme-hotellerie",
+            "transport-logistique"
           ]
         },
         {
@@ -86,6 +98,8 @@
             "architecture",
             "droit",
             "enseignement",
+            "histoire-patrimoine",
+            "sciences-humaines",
             "tourisme-hotellerie"
           ]
         },
@@ -121,7 +135,9 @@
           "domaines": [
             "communication-medias",
             "enseignement",
-            "sante"
+            "sante",
+            "sciences-humaines",
+            "sciences-recherche"
           ]
         },
         {
@@ -141,7 +157,9 @@
           "domaines": [
             "arts-design",
             "communication-medias",
-            "droit"
+            "droit",
+            "langues-traduction",
+            "sciences-humaines"
           ]
         },
         {
@@ -151,7 +169,8 @@
           "domaines": [
             "commerce-gestion",
             "sport",
-            "tourisme-hotellerie"
+            "tourisme-hotellerie",
+            "transport-logistique"
           ]
         },
         {
@@ -171,7 +190,8 @@
           "domaines": [
             "arts-design",
             "informatique",
-            "ingenierie"
+            "ingenierie",
+            "statistique-economie"
           ]
         },
         {
@@ -224,7 +244,8 @@
           "raison": "vouloir réparer des injustices",
           "domaines": [
             "communication-medias",
-            "droit"
+            "droit",
+            "sciences-humaines"
           ]
         },
         {
@@ -234,7 +255,8 @@
           "domaines": [
             "informatique",
             "ingenierie",
-            "militaire"
+            "militaire",
+            "transport-logistique"
           ]
         },
         {
@@ -245,7 +267,8 @@
             "commerce-gestion",
             "droit",
             "informatique",
-            "ingenierie"
+            "ingenierie",
+            "statistique-economie"
           ]
         },
         {
@@ -255,6 +278,7 @@
           "domaines": [
             "architecture",
             "arts-design",
+            "histoire-patrimoine",
             "tourisme-hotellerie"
           ]
         },
@@ -265,6 +289,7 @@
           "domaines": [
             "enseignement",
             "sante",
+            "sciences-humaines",
             "sport"
           ]
         },
@@ -274,6 +299,7 @@
           "raison": "vouloir protéger la nature",
           "domaines": [
             "agronomie-veterinaire",
+            "eau-energie-environnement",
             "ingenierie"
           ]
         },
@@ -311,7 +337,10 @@
             "communication-medias",
             "droit",
             "informatique",
-            "ingenierie"
+            "ingenierie",
+            "langues-traduction",
+            "statistique-economie",
+            "transport-logistique"
           ]
         },
         {
@@ -321,6 +350,8 @@
           "domaines": [
             "agronomie-veterinaire",
             "architecture",
+            "eau-energie-environnement",
+            "histoire-patrimoine",
             "militaire",
             "sport"
           ]
@@ -350,8 +381,10 @@
           "raison": "te voir dans un laboratoire",
           "domaines": [
             "agronomie-veterinaire",
+            "eau-energie-environnement",
             "ingenierie",
-            "sante"
+            "sante",
+            "sciences-recherche"
           ]
         },
         {
@@ -360,8 +393,10 @@
           "raison": "vouloir changer souvent d'endroit",
           "domaines": [
             "communication-medias",
+            "histoire-patrimoine",
             "militaire",
-            "tourisme-hotellerie"
+            "tourisme-hotellerie",
+            "transport-logistique"
           ]
         },
         {
@@ -371,7 +406,8 @@
           "domaines": [
             "arts-design",
             "communication-medias",
-            "informatique"
+            "informatique",
+            "langues-traduction"
           ]
         }
       ]
@@ -388,6 +424,7 @@
           "domaines": [
             "enseignement",
             "sante",
+            "sciences-humaines",
             "sport"
           ]
         },
@@ -398,6 +435,7 @@
           "domaines": [
             "enseignement",
             "sante",
+            "sciences-humaines",
             "sport"
           ]
         },
@@ -419,7 +457,8 @@
             "ingenierie",
             "militaire",
             "sport",
-            "tourisme-hotellerie"
+            "tourisme-hotellerie",
+            "transport-logistique"
           ]
         },
         {
@@ -429,7 +468,10 @@
           "domaines": [
             "arts-design",
             "droit",
-            "informatique"
+            "informatique",
+            "langues-traduction",
+            "sciences-recherche",
+            "statistique-economie"
           ]
         },
         {
@@ -438,7 +480,8 @@
           "raison": "vouloir t'adresser à un public",
           "domaines": [
             "communication-medias",
-            "enseignement"
+            "enseignement",
+            "histoire-patrimoine"
           ]
         }
       ]
@@ -456,7 +499,8 @@
             "commerce-gestion",
             "droit",
             "enseignement",
-            "informatique"
+            "informatique",
+            "statistique-economie"
           ]
         },
         {
@@ -467,7 +511,8 @@
             "communication-medias",
             "militaire",
             "sante",
-            "tourisme-hotellerie"
+            "tourisme-hotellerie",
+            "transport-logistique"
           ]
         },
         {
@@ -477,8 +522,10 @@
           "domaines": [
             "architecture",
             "arts-design",
+            "histoire-patrimoine",
             "informatique",
-            "ingenierie"
+            "ingenierie",
+            "sciences-recherche"
           ]
         },
         {
@@ -511,9 +558,11 @@
           "raison": "vouloir te sentir utile",
           "domaines": [
             "droit",
+            "eau-energie-environnement",
             "enseignement",
             "militaire",
-            "sante"
+            "sante",
+            "sciences-humaines"
           ]
         },
         {
@@ -542,7 +591,8 @@
           "texte": "Agir pour la nature",
           "raison": "vouloir agir pour la nature",
           "domaines": [
-            "agronomie-veterinaire"
+            "agronomie-veterinaire",
+            "eau-energie-environnement"
           ]
         },
         {
@@ -551,6 +601,8 @@
           "raison": "vouloir découvrir des cultures",
           "domaines": [
             "communication-medias",
+            "histoire-patrimoine",
+            "langues-traduction",
             "tourisme-hotellerie"
           ]
         },
@@ -571,7 +623,10 @@
             "agronomie-veterinaire",
             "informatique",
             "ingenierie",
-            "sante"
+            "sante",
+            "sciences-humaines",
+            "sciences-recherche",
+            "statistique-economie"
           ]
         }
       ]
@@ -587,9 +642,11 @@
           "raison": "aimer apprendre par la pratique",
           "domaines": [
             "agronomie-veterinaire",
+            "eau-energie-environnement",
             "sante",
             "sport",
-            "tourisme-hotellerie"
+            "tourisme-hotellerie",
+            "transport-logistique"
           ]
         },
         {
@@ -599,7 +656,11 @@
           "domaines": [
             "droit",
             "enseignement",
-            "ingenierie"
+            "ingenierie",
+            "langues-traduction",
+            "sciences-humaines",
+            "sciences-recherche",
+            "statistique-economie"
           ]
         },
         {
@@ -657,7 +718,9 @@
           "domaines": [
             "commerce-gestion",
             "informatique",
-            "ingenierie"
+            "ingenierie",
+            "statistique-economie",
+            "transport-logistique"
           ]
         },
         {
@@ -697,7 +760,10 @@
           "raison": "préférer éviter les longs textes",
           "domaines": [
             "communication-medias",
-            "droit"
+            "droit",
+            "histoire-patrimoine",
+            "langues-traduction",
+            "sciences-humaines"
           ]
         },
         {
@@ -743,7 +809,8 @@
           "domaines": [
             "agronomie-veterinaire",
             "architecture",
-            "sante"
+            "sante",
+            "sciences-recherche"
           ]
         },
         {
@@ -754,7 +821,8 @@
             "agronomie-veterinaire",
             "communication-medias",
             "militaire",
-            "tourisme-hotellerie"
+            "tourisme-hotellerie",
+            "transport-logistique"
           ]
         },
         {

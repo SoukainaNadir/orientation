@@ -2,7 +2,8 @@
   "id": "enseignant-chercheur",
   "nom": "Enseignant-chercheur",
   "domaines": [
-    "enseignement"
+    "enseignement",
+    "sciences-recherche"
   ],
   "moins_connu": false,
   "resume": "Enseigner à l'université et faire avancer la recherche.",

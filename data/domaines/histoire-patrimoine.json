@@ -1,0 +1,59 @@
+{
+  "id": "histoire-patrimoine",
+  "nom": "Histoire et patrimoine",
+  "icone": "landmark",
+  "couleur": "#94602a",
+  "en_gros": "Retrouver, protéger et raconter le passé : sites anciens, monuments, objets de musée, traditions. Au Maroc, il y a beaucoup à découvrir, de Volubilis aux vieilles médinas.",
+  "resume": "Étudier, protéger et faire connaître les traces du passé.",
+  "etudes": {
+    "valeur": "Le cycle fondamental de l'INSAP, à Rabat, dure trois ans. On y entre avec le bac, sur concours, à 25 ans au maximum.",
+    "annee": "2025-2026",
+    "sources": [
+      "insap-concours"
+    ]
+  },
+  "matieres_utiles": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "debouches": {
+    "valeur": "L'État, des agences, des collectivités locales ou le privé : archéologie, monuments historiques, musées, inventaire et restauration.",
+    "annee": null,
+    "sources": [
+      "insap"
+    ]
+  },
+  "idee_recue": {
+    "valeur": "Ce n'est pas que des fouilles : on peut aussi diriger un établissement culturel ou s'occuper d'un musée.",
+    "annee": null,
+    "sources": [
+      "insap"
+    ]
+  },
+  "image": {
+    "fichier": "domaine-histoire-patrimoine.webp",
+    "alt": "Les ruines de la basilique de Volubilis, sous un ciel gris",
+    "auteur": "Christophe RASCLE",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/ruins-of-volubilis-basilica-in-morocco-18767562/"
+  },
+  "sources": [
+    {
+      "id": "insap",
+      "titre": "INSAP Rabat : à propos et débouchés",
+      "url": "https://insap.ac.ma/a-propos",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "insap-concours",
+      "titre": "INSAP Rabat : concours du cycle fondamental 2025-2026",
+      "url": "https://insap.ac.ma/concours/cycle-fondamental",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

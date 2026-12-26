@@ -30,7 +30,13 @@
       "droit-francais"
     ]
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-avocat.webp",
+    "alt": "Une balance de la justice et un marteau sur un bureau en bois",
+    "auteur": "Sora Shimazaki",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/justice-scales-and-gavel-on-wooden-surface-5668882/"
+  },
   "sources": [
     {
       "id": "fsjes-souissi",

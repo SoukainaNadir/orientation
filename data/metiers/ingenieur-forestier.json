@@ -2,7 +2,8 @@
   "id": "ingenieur-forestier",
   "nom": "Ingénieur des Eaux et Forêts",
   "domaines": [
-    "agronomie-veterinaire"
+    "agronomie-veterinaire",
+    "eau-energie-environnement"
   ],
   "moins_connu": true,
   "resume": "Protéger les forêts, les sols et la faune, et organiser leur gestion.",

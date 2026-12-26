@@ -6,7 +6,8 @@
   "secteur": "public",
   "ville": "casablanca",
   "domaines": [
-    "arts-design"
+    "arts-design",
+    "histoire-patrimoine"
   ],
   "presentation": "L'école de la Fondation de la Mosquée Hassan II forme des maîtres artisans : plâtre, zellige, pierre, bijouterie, ferronnerie, bois, cuir, tissage et calligraphie. La moitié du temps se passe à l'atelier.",
   "pour_qui": "Pour toi si tu aimes travailler de tes mains autant que les sciences, et que le patrimoine marocain te parle. On y entre après un bac+2.",
@@ -39,7 +40,7 @@
       "note": "Bac scientifique ou technique, plus un bac+2, sauf pour la calligraphie."
     },
     "conditions": {
-      "valeur": "Nationalité marocaine, 25 ans au plus, bac scientifique ou technique et diplôme de technicien spécialisé, DUT ou BTS. Présélection sur notes, écrits de mathématiques, physique, chimie, français et dessin, puis entretien. Calligraphie : 18 à 30 ans, niveau bac.",
+      "valeur": "Nationalité marocaine, 25 ans au plus, bac scientifique ou technique et diplôme bac+2, comme un DUT. Présélection sur notes, écrits de mathématiques, physique, chimie, français et dessin, puis entretien. Calligraphie : 18 à 30 ans, niveau bac.",
       "annee": null,
       "sources": [
         "aat-acces"

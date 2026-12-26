@@ -2,7 +2,8 @@
   "id": "professeur-du-secondaire",
   "nom": "Professeur au collège ou au lycée",
   "domaines": [
-    "enseignement"
+    "enseignement",
+    "langues-traduction"
   ],
   "moins_connu": false,
   "resume": "Transmettre une matière à des adolescents, au collège ou au lycée.",

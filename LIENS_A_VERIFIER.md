@@ -24,7 +24,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Académie des arts traditionnels : conditions d'accès](https://www.aat.ac.ma/fr/admissions/conditions-d%E2%80%99acc%C3%A8s)
   - acces / mode : concours
   - acces / bac sciences physiques : sous conditions
-  - acces / conditions : Nationalité marocaine, 25 ans au plus, bac scientifique ou technique et diplôme de technicien spécialisé, DUT ou BTS. Présélection sur notes, écrits de mathématiques, physique, chimie, français et dessin, puis entretien. Calligraphie : 18 à 30 ans, niveau bac.
+  - acces / conditions : Nationalité marocaine, 25 ans au plus, bac scientifique ou technique et diplôme bac+2, comme un DUT. Présélection sur notes, écrits de mathématiques, physique, chimie, français et dessin, puis entretien. Calligraphie : 18 à 30 ans, niveau bac.
   - frais : Formation gratuite, avec une bourse de 3 000 dirhams par mois.
 - [ ] [Académie des arts traditionnels : formation initiale](https://www.aat.ac.ma/fr/formations/formation-initiale)
   - formations / duree annees : 3
@@ -507,19 +507,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
 - [ ] [IRFC : site officiel](https://irfc.ac.ma/)
 
-### Institut spécialisé dans les métiers du cinéma de Ouarzazate
-
-- [ ] [OFPPT : guide des diplômes de technicien 2023 (PDF)](https://www.ofppt.ma/sites/default/files/publications/EXE-Guides%20DT%202023.pdf)
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Baccalauréat ou diplôme de technicien, 30 ans maximum. Préinscription en ligne.
-  - formations / diplome : Diplôme de technicien spécialisé
-  - formations / diplome : Diplôme de technicien spécialisé
-- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
-  - formations / duree annees : 2
-- [ ] [OFPPT : brochure audiovisuel et cinéma (PDF)](https://www.ofppt.ma/sites/default/files/2020-12/Brochure-Audio-Visuel-et-Cinema-def.pdf)
-- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/399301529)
-  - coordonnees : 30.92458, -6.90169
-
 ### Institut spécialisé de technologie appliquée hôtelière et touristique de Ouarzazate
 
 - [ ] [Ministère du Tourisme : concours des instituts hôteliers 2025-2026 (PDF)](https://mtaess.gov.ma/wp-content/uploads/2025/06/ANNONCE-DU-CONCOURS-DACCES-au-EFPHT-AU-TITRE-DE-2025-2026.pdf)
@@ -766,18 +753,12 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### Agent de voyages
 
-- [ ] [OFPPT : brochure tourisme, hôtellerie, restauration 2021 (PDF)](https://www.ofppt.ma/sites/default/files/2021-09/Brochure-THR.pdf)
-  - quotidien : Conseiller les clients et vendre des séjours, Définir avec eux un budget, Travailler avec des sites et des applications de réservation
-- [ ] [OFPPT : brochure tourisme et hôtellerie 2020 (PDF)](https://www.ofppt.ma/sites/default/files/2020-10/BROCHURE-Tourisme-Hotellerie-10x21.pdf)
-  - quotidien : Conseiller les clients et vendre des séjours, Définir avec eux un budget, Travailler avec des sites et des applications de réservation
-  - qualites : Langues étrangères, Qualité du service, Aisance avec le numérique
-  - etudes : Cycle normal de l'ISITT de Tanger, en 3 ans, ou technicien spécialisé dans le tourisme.
 - [ ] [ISITT Tanger : cycle normal](https://www.isitt.ma/index.php/formations/cycle-normal)
   - debouches : Agences de voyages et voyagistes : réservations, création de produits, puis responsable d'agence.
 - [ ] [Ministère du Tourisme : agents de voyages](https://mtaess.gov.ma/fr/tourisme/metiers-tourisme/agents-de-voyages/)
   - bon a savoir : Pour ouvrir sa propre agence, il faut une licence délivrée par le ministère du Tourisme.
 - [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
-  - etudes : Cycle normal de l'ISITT de Tanger, en 3 ans, ou technicien spécialisé dans le tourisme.
+  - etudes : Cycle normal de l'ISITT de Tanger, en 3 ans.
 
 ### Analyste de la performance sportive
 
@@ -893,9 +874,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - quotidien : Préparer les plats et les envoyer en salle, Organiser son poste, Participer aux achats et au stockage, Respecter l'hygiène et la sécurité
   - debouches : Commis, cuisinier, cuisine de collectivité, chef à domicile, traiteur.
   - etudes : Formation de cuisine de l'ISTAHT de Tanger, en 2 ans, ouverte dès la fin de la 2e année du bac.
-- [ ] [OFPPT : brochure tourisme, hôtellerie, restauration 2021 (PDF)](https://www.ofppt.ma/sites/default/files/2021-09/Brochure-THR.pdf)
-  - qualites : Rigueur, Technique, Sens de l'innovation, Hygiène
-  - bon a savoir : On débute souvent comme commis, sous la direction d'un cuisinier confirmé, avant de prendre des responsabilités.
 - [ ] [ISTAHT Tanger : avis de concours 2026-2027](https://istahttanger.ma/avis-de-concours-2026-2027/)
   - etudes : Formation de cuisine de l'ISTAHT de Tanger, en 2 ans, ouverte dès la fin de la 2e année du bac.
 
@@ -914,18 +892,13 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### Designer graphique
 
-- [ ] [OFPPT : dépliant arts graphiques (PDF)](https://www.ofppt.ma/sites/default/files/publications/Depliant_OFPPT_Arts_Graphiques.pdf)
-  - quotidien : Concevoir des supports de communication, Réaliser la maquette et la mise en page, Traiter les textes et les images, Produire aussi pour l'écran : vidéo, site web, diaporama
-  - etudes : Filière design de l'INBA de Tétouan, sur concours, ou formation de technicien spécialisé en infographie.
-- [ ] [OFPPT : brochure du secteur arts graphiques (PDF)](https://www.ofppt.ma/sites/default/files/2021-09/Brochure-secteur-arts-graphiques.pdf)
-  - qualites : Créativité, Rigueur, Esprit d'équipe, Observation et écoute
 - [ ] [INBA Tétouan : présentation](https://inba.ma/index.php/presentation/)
   - debouches : Publicité, illustration, web design, animation, cinéma et télévision.
-  - etudes : Filière design de l'INBA de Tétouan, sur concours, ou formation de technicien spécialisé en infographie.
+  - etudes : Filière design de l'INBA de Tétouan, sur concours.
 - [ ] [Loi 68-16 sur l'artiste et les métiers artistiques (ministère de la Justice)](https://adala.justice.gov.ma/api/uploads/2024/03/27/Artiste%20et%20m%C3%A9tiers%20artistiques-1711542119027.pdf)
   - bon a savoir : La loi marocaine range les graphistes parmi les arts plastiques et visuels, un domaine où existe une carte professionnelle d'artiste.
 - [ ] [INBA Tétouan : admission](https://inba.ma/index.php/admission/)
-  - etudes : Filière design de l'INBA de Tétouan, sur concours, ou formation de technicien spécialisé en infographie.
+  - etudes : Filière design de l'INBA de Tétouan, sur concours.
 
 ### Développeur web, mobile et logiciel
 
@@ -1146,12 +1119,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### Monteur
 
-- [ ] [OFPPT : brochure audiovisuel et cinéma (PDF)](https://www.ofppt.ma/sites/default/files/2020-12/Brochure-Audio-Visuel-et-Cinema-def.pdf)
-  - quotidien : Monter les images, Ajouter les trucages et l'habillage, Étalonner les couleurs, Suivre parfois le montage et le mixage du son
-  - qualites : Organisation, Esprit d'équipe, Autonomie, Écoute, Résistance au stress
-  - bon a savoir : On travaille en postproduction, seul ou avec un réalisateur, un producteur ou un directeur artistique.
-- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
-  - etudes : Technicien spécialisé en audiovisuel, option montage, en 2 ans.
+- [ ] [Ministère de la Communication : annexe de l'ISMAC à Dakhla](https://mjcs.gov.ma/fr/m-bensaid-et-mme-rachida-dati-inaugurent-a-dakhla-une-annexe-regionale-de-lismac/)
+  - etudes : L'ISMAC, l'institut public du cinéma et de l'audiovisuel, forme au montage.
 
 ### Notaire
 
@@ -1192,13 +1161,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Organisateur d'événements
 
 - [ ] [ISTAHT Tanger : tourisme d'affaires et événementiel](https://istahttanger.ma/tourisme-daffaires-et-evenementiel/)
-  - quotidien : Concevoir l'événement, Organiser le matériel et la logistique, Réunir congrès, festivals, mariages ou rencontres d'entreprise
+  - quotidien : Concevoir l'événement, Organiser le matériel et la logistique
   - debouches : Chef de projet événementiel, promotion et vente d'événements, responsable des banquets.
   - bon a savoir : La formation de Tanger prévoit 600 heures de stage sur deux ans.
   - etudes : Tourisme d'affaires et événementiel à l'ISTAHT de Tanger, en 2 ans après le bac.
-- [ ] [OFPPT : brochure tourisme, hôtellerie, restauration 2021 (PDF)](https://www.ofppt.ma/sites/default/files/2021-09/Brochure-THR.pdf)
-  - quotidien : Concevoir l'événement, Organiser le matériel et la logistique, Réunir congrès, festivals, mariages ou rencontres d'entreprise
-  - qualites : Créativité, Sens de l'organisation, Attention aux clients
 - [ ] [Ministère du Tourisme : concours des instituts hôteliers 2025-2026 (PDF)](https://mtaess.gov.ma/wp-content/uploads/2025/06/ANNONCE-DU-CONCOURS-DACCES-au-EFPHT-AU-TITRE-DE-2025-2026.pdf)
   - etudes : Tourisme d'affaires et événementiel à l'ISTAHT de Tanger, en 2 ans après le bac.
 
@@ -1273,17 +1239,12 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### Technicien du son
 
-- [ ] [OFPPT : brochure audiovisuel et cinéma (PDF)](https://www.ofppt.ma/sites/default/files/2020-12/Brochure-Audio-Visuel-et-Cinema-def.pdf)
-  - quotidien : Faire la prise de son, Sonoriser un lieu, Monter le son, Mixer
-  - qualites : Organisation, Esprit d'équipe, Autonomie, Écoute, Résistance au stress
 - [ ] [Ministère de la Communication : organismes sous tutelle](https://mjcs.gov.ma/fr/departements/communication/organismes-sous-tutelle/)
   - debouches : Audiovisuel et cinéma.
 - [ ] [Loi 68-16 sur l'artiste et les métiers artistiques (ministère de la Justice)](https://adala.justice.gov.ma/api/uploads/2024/03/27/Artiste%20et%20m%C3%A9tiers%20artistiques-1711542119027.pdf)
   - bon a savoir : Une carte professionnelle existe aussi pour les techniciens des spectacles vivants et enregistrés.
-- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
-  - etudes : Technicien spécialisé en audiovisuel, option son, en 2 ans. L'ISMAC de Rabat forme aussi au son.
 - [ ] [Ministère de la Communication : nouveau directeur de l'ISMAC (2019)](https://mjcs.gov.ma/fr/installation-du-nouveau-directeur-de-linstitut-superieur-des-metiers-de-laudiovisuel-et-du-cinema/)
-  - etudes : Technicien spécialisé en audiovisuel, option son, en 2 ans. L'ISMAC de Rabat forme aussi au son.
+  - etudes : L'ISMAC de Rabat, institut public du cinéma et de l'audiovisuel, forme au son.
 
 ### Urbaniste
 
@@ -1369,6 +1330,19 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [FSJES Salé : licence de droit en français (PDF)](https://fsjes-sale.um5.ac.ma/sites/default/files/Droit%20en%20fran%C3%A7ait.pdf)
   - idee recue : Ce n'est pas réservé aux bacs littéraires : à Salé, la licence de droit en français accepte toutes les séries.
 
+### Eau, énergie et environnement
+
+- [ ] [ENSC Kénitra : technologie de l'eau et de l'énergie](https://ensc.uit.ac.ma/technologie-de-leau-et-de-lenergie/)
+  - etudes : Un cycle ingénieur de trois ans à l'ENSC de Kénitra : chimie, maths, hydrologie, énergies renouvelables. À l'université d'Agadir, une licence sur les énergies solaire, éolienne et la biomasse.
+  - matieres utiles : Chimie, Mathématiques
+  - debouches : Traitement de l'eau, stations d'épuration, études d'impact, efficacité énergétique, agences de bassin, bureaux d'études, installation et maintenance d'équipements solaires ou éoliens.
+  - idee recue : Protéger l'environnement, c'est aussi de la technique : dimensionner un barrage, un réseau d'irrigation ou une station de pompage.
+- [ ] [ENSA Al Hoceïma : génie de l'eau et de l'environnement](https://www.uae.ac.ma/formations/ensah/genie-de-leau-et-de-lenvironnement-0)
+  - debouches : Traitement de l'eau, stations d'épuration, études d'impact, efficacité énergétique, agences de bassin, bureaux d'études, installation et maintenance d'équipements solaires ou éoliens.
+- [ ] [Université Ibn Zohr, Agadir : exploitation des énergies renouvelables](https://www.uiz.ac.ma/node/229)
+  - etudes : Un cycle ingénieur de trois ans à l'ENSC de Kénitra : chimie, maths, hydrologie, énergies renouvelables. À l'université d'Agadir, une licence sur les énergies solaire, éolienne et la biomasse.
+  - debouches : Traitement de l'eau, stations d'épuration, études d'impact, efficacité énergétique, agences de bassin, bureaux d'études, installation et maintenance d'équipements solaires ou éoliens.
+
 ### Enseignement
 
 - [ ] [ESEF Agadir : licence d'éducation, sciences de la vie et de la Terre](https://esef.uiz.ac.ma/en/education-license-secondary-teaching-life-and-earth-sciences/)
@@ -1376,6 +1350,14 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - debouches : Enseignement dans le public ou le privé, autres concours liés à l'éducation, ou poursuite en master.
 - [ ] [Décret 2-11-672 sur les CRMEF, version 2024, en arabe (PDF)](https://crmef-ms.ac.ma/uploads/textes-reglementaires/decret-2-11-672-crmef-consolide-2024.pdf)
   - idee recue : La licence d'éducation ne suffit pas pour enseigner dans le public : il faut ensuite un concours et un an de formation.
+
+### Histoire et patrimoine
+
+- [ ] [INSAP Rabat : à propos et débouchés](https://insap.ac.ma/a-propos)
+  - debouches : L'État, des agences, des collectivités locales ou le privé : archéologie, monuments historiques, musées, inventaire et restauration.
+  - idee recue : Ce n'est pas que des fouilles : on peut aussi diriger un établissement culturel ou s'occuper d'un musée.
+- [ ] [INSAP Rabat : concours du cycle fondamental 2025-2026](https://insap.ac.ma/concours/cycle-fondamental)
+  - etudes : Le cycle fondamental de l'INSAP, à Rabat, dure trois ans. On y entre avec le bac, sur concours, à 25 ans au maximum.
 
 ### Informatique
 
@@ -1397,6 +1379,16 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ENSA El Jadida : formation initiale et débouchés](https://www.ensaj.ucd.ac.ma/formation-initiale-2/)
   - debouches : Bureaux d'études, production, qualité, maintenance, logistique ou conseil, dans l'industrie, le bâtiment et les travaux publics, les services et l'administration.
 
+### Langues, lettres et traduction
+
+- [ ] [Faculté des lettres Dhar El Mahraz, Fès : études anglaises](https://www.fldm.usmba.ac.ma/formation/cycle-licence-fondamentale/l-l-anglaises/)
+  - etudes : Une licence à la faculté des lettres. En études anglaises, à Fès et à Marrakech : grammaire, rédaction, expression orale, littérature, linguistique et traduction.
+  - debouches : Enseignement, traduction, interprétariat, culture, communication, médias, fonction publique et tourisme.
+- [ ] [Université Cadi Ayyad, Marrakech : études littéraires avancées (anglais)](https://www.uca.ma/fr/formations/formation-initiale/advanced-literary-studies)
+  - etudes : Une licence à la faculté des lettres. En études anglaises, à Fès et à Marrakech : grammaire, rédaction, expression orale, littérature, linguistique et traduction.
+  - debouches : Enseignement, traduction, interprétariat, culture, communication, médias, fonction publique et tourisme.
+  - idee recue : Étudier une langue, ce n'est pas seulement lire des romans : à Marrakech, le programme contient aussi une introduction à l'intelligence artificielle et la prise de parole en public.
+
 ### Militaire
 
 - [ ] [École Mohammadia d'Ingénieurs : formation militaire](https://www.emi.ac.ma/formation/formation-militaire/)
@@ -1417,6 +1409,28 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - debouches : Médecine dans le secteur public ou privé. Métiers infirmiers : soins généraux, anesthésie-réanimation, santé mentale, urgences, santé communautaire, néonatologie.
   - idee recue : La santé ne se limite pas au métier de médecin : les ISPITS, instituts du ministère de la Santé, forment aussi aux soins infirmiers, avec six options.
 
+### Sciences et recherche
+
+- [ ] [Faculté des sciences Semlalia, Marrakech : licence de physique](https://www.uca.ma/fssm/fr/departement/physique/licence-detudes-fondamentales-sciences-de-la-matiere-physique)
+  - etudes : Une licence dans une faculté des sciences. À Marrakech, la physique commence par une base en physique, maths et chimie. En sciences de la vie : biologie cellulaire, biochimie, physiologie animale.
+  - matieres utiles : Physique, Mathématiques, Chimie
+  - debouches : Enseignement, concours de la fonction publique, entreprises, ou suite des études en master et en école d'ingénieurs.
+  - idee recue : La fac de sciences ne ferme pas la porte des écoles d'ingénieurs : on peut y entrer après, sur concours ou sur dossier.
+- [ ] [Faculté des sciences Semlalia, Marrakech : licence sciences de la vie](https://www.uca.ma/fssm/fr/departement/biologie/licence-detudes-fondamentales-sciences-de-la-vie)
+  - etudes : Une licence dans une faculté des sciences. À Marrakech, la physique commence par une base en physique, maths et chimie. En sciences de la vie : biologie cellulaire, biochimie, physiologie animale.
+  - debouches : Enseignement, concours de la fonction publique, entreprises, ou suite des études en master et en école d'ingénieurs.
+
+### Sciences humaines et sociales
+
+- [ ] [Faculté des lettres de Marrakech : programme de la licence de psychologie](https://flsh.uca.ma/psychologie-sociale-du-travail-et-des-organisations/)
+  - etudes : Une licence à l'université. En psychologie, à Marrakech : psychologie sociale, clinique, du développement et statistiques. À Agadir, une licence mêle sociologie, psychologie, anthropologie et travail social.
+  - idee recue : La psychologie, ce n'est pas seulement écouter : on apprend aussi les statistiques, les tests et la biologie du comportement.
+- [ ] [Université Cadi Ayyad, Marrakech : psychologie sociale du travail](https://www.uca.ma/fr/formations/formation-initiale/%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%86%D9%81%D8%B3-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A-%D9%84%D9%84%D8%B9%D9%85%D9%84-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85%D8%A7%D8%AA)
+  - debouches : Ressources humaines, conseil en recrutement, prévention des risques psychosociaux au travail, éducation spécialisée, métiers de la culture.
+- [ ] [Université Ibn Zohr, Agadir : métiers de la culture et travail social](https://www.uiz.ac.ma/node/936)
+  - etudes : Une licence à l'université. En psychologie, à Marrakech : psychologie sociale, clinique, du développement et statistiques. À Agadir, une licence mêle sociologie, psychologie, anthropologie et travail social.
+  - debouches : Ressources humaines, conseil en recrutement, prévention des risques psychosociaux au travail, éducation spécialisée, métiers de la culture.
+
 ### Sport
 
 - [ ] [Institut des Sciences du Sport de Settat : licence entraînement sportif](https://www.i2s.uh1.ac.ma/LES)
@@ -1427,6 +1441,13 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Institut des sciences du sport de Settat : licence analyse de la performance](https://www.i2s.uh1.ac.ma/LAPS)
   - matieres utiles : Français, Anglais, Éducation physique
 
+### Statistique, économie et actuariat
+
+- [ ] [INSEA Rabat : les formations](https://insea.ac.ma/index.php/programme/formation/com-jumi-menu/53-formation)
+  - etudes : L'INSEA propose plusieurs filières : actuariat et finance, science des données, économie appliquée, démographie, recherche opérationnelle.
+  - debouches : Actuaire, statisticien, démographe, économètre ou consultant en données, dans les banques, les assurances, l'administration et l'industrie.
+  - idee recue : Les statistiques ne servent pas qu'à la finance : une filière de l'INSEA porte sur la biostatistique et la démographie, donc sur la santé et la population.
+
 ### Tourisme et hôtellerie
 
 - [ ] [ISITT Tanger : cycle normal](https://www.isitt.ma/index.php/formations/cycle-normal)
@@ -1434,6 +1455,17 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - matieres utiles : Français
   - debouches : Agences de voyages, voyagistes, villages de vacances, tourisme d'affaires, hôtels et restaurants.
   - idee recue : On peut évoluer vers le marketing, la finance ou les ressources humaines.
+
+### Transport, logistique et mer
+
+- [ ] [Université Cadi Ayyad, Marrakech : logistique et supply chain management](https://www.uca.ma/fr/formations/formation-initiale/logistique-et-supply-chain-management)
+  - etudes : Une licence de logistique à l'université de Marrakech : gestion, économie, maths, puis logistique. Pour la mer, l'ISEM forme des ingénieurs en trois ans, surtout après les classes préparatoires.
+  - matieres utiles : Mathématiques, Économie
+  - debouches : Responsable d'entrepôt, approvisionnement, chef de projet logistique. En mer : officier mécanicien, puis des postes à terre dans les ports, les chantiers maritimes ou les assurances.
+- [ ] [ISEM Casablanca : ingénieur en mécanique navale](https://isem.ac.ma/formation-initiale/architecture-pedagogique/ingenieur-en-mecanique-navale-imn/)
+  - etudes : Une licence de logistique à l'université de Marrakech : gestion, économie, maths, puis logistique. Pour la mer, l'ISEM forme des ingénieurs en trois ans, surtout après les classes préparatoires.
+  - debouches : Responsable d'entrepôt, approvisionnement, chef de projet logistique. En mer : officier mécanicien, puis des postes à terre dans les ports, les chantiers maritimes ou les assurances.
+  - idee recue : Travailler dans le maritime ne veut pas dire rester en mer toute sa vie : il existe aussi des postes à terre, dans les ports ou les bureaux d'études.
 
 ## Après le bac
 
@@ -1465,7 +1497,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
   - voies / duree : 5 ans pour un diplôme d'ingénieur ou de l'ENCG, 7 ans pour la médecine.
   - voies / duree : 2 ans.
-  - voies / duree : 3 ans pour une licence en soins infirmiers, 6 ans pour l'architecture.
+  - voies / duree : 2 ans à l'institut de tourisme ISTAHT de Tanger, 3 ans pour une licence en soins infirmiers, 6 ans pour l'architecture.
   - diplomes / annees : 2, 2
   - diplomes / annees : 5, 5
   - diplomes / annees : 6, 6
@@ -1480,10 +1512,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Classes préparatoires : rapport de rentrée 2025-2026 (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
   - voies / duree : 2 ans.
   - voies / ensuite : Une école d'ingénieurs avec le Concours national commun, ou une école de commerce avec un autre concours.
-- [ ] [OFPPT : guide 2023, conditions d'accès (PDF)](https://www.ofppt.ma/sites/default/files/publications/EXE-Guides%20CS-A4%202023.pdf)
-  - voies / acces : Bac ou équivalent, et 30 ans au maximum au 1er septembre, pour le niveau technicien spécialisé à l'OFPPT.
 - [ ] [ISTAHT Tanger : tourisme d'affaires et événementiel, technicien spécialisé](https://istahttanger.ma/tourisme-daffaires-et-evenementiel/)
-  - voies / duree : 2 ans, par exemple à l'ISTAHT de Tanger.
+  - voies / duree : 2 ans à l'institut de tourisme ISTAHT de Tanger, 3 ans pour une licence en soins infirmiers, 6 ans pour l'architecture.
   - diplomes / annees : 2, 2
 - [ ] [ENA Rabat : modalités d'accès](https://www.enarabat.ac.ma/modalite-dacces-modalite-dacces/)
   - voies / acces : Souvent un concours, propre à l'école ou commun à plusieurs. Par exemple pour l'architecture, les ISPITS et l'ISCAE.
@@ -1500,8 +1530,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - etapes / texte : Plusieurs écoles calculent une note avec ton bac : souvent 75 % pour l'examen national et 25 % pour l'examen régional. Il faut dépasser le seuil pour passer à la suite.
 - [ ] [ENSA Marrakech : consignes du concours commun 2026-2027 (PDF)](https://ensa-marrakech.uca.ma/wp-content/uploads/2026/07/Consignes_2026_2027.pdf)
   - etapes / texte : Si tu es dans la liste, tu passes les épreuves : un écrit, et parfois un oral. Certaines écoles s'arrêtent au dossier, sans concours.
-- [ ] [Ministère de l'Éducation nationale : présentation du BTS](https://e-bts.men.gov.ma/Fr/BTS/Pages/presentation.aspx) (page pas encore ouverte)
-- [ ] [Ministère de l'Éducation nationale : conditions d'accès au BTS](https://e-bts.men.gov.ma/Fr/Candidature/Pages/Conditions-dacces.aspx) (page pas encore ouverte)
 
 ## Glossaire
 
@@ -1515,8 +1543,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - termes / EST : École supérieure de technologie. On y prépare un DUT en deux ans. Rien à voir avec l'est, le point cardinal !
   - termes / FSJES : Faculté des sciences juridiques, économiques et sociales : le droit, l'économie et la gestion à l'université.
   - termes / FST : Faculté des sciences et techniques. Une faculté publique à accès régulé : deux ans de base commune, puis une spécialité.
-- [ ] [Ministère de l'Éducation nationale : présentation du BTS](https://e-bts.men.gov.ma/Fr/BTS/Pages/presentation.aspx) (page pas encore ouverte)
-  - termes / BTS : Brevet de technicien supérieur. Un diplôme court et concret, préparé après le bac. La durée et les conditions sont à vérifier sur le site du ministère.
 - [ ] [Classes préparatoires : rapport de rentrée 2025-2026 (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
   - termes / Concours national commun (CNC) : Le concours passé après les classes préparatoires pour entrer dans une grande école d'ingénieurs au Maroc.
   - termes / CPGE (classes préparatoires) : Classes préparatoires aux grandes écoles. Deux années de cours intenses après le bac, pour préparer les concours des écoles d'ingénieurs ou de commerce.
@@ -1566,9 +1592,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - termes / FST : Faculté des sciences et techniques. Une faculté publique à accès régulé : deux ans de base commune, puis une spécialité.
 - [ ] [ENSAM Casablanca : deux années préparatoires](https://ensam-casa.ma/filieres/details?id=47)
   - termes / Diplôme d'ingénieur d'État : Le diplôme public d'ingénieur, obtenu cinq ans après le bac.
-- [ ] [OFPPT : guide 2023, conditions d'accès (PDF)](https://www.ofppt.ma/sites/default/files/publications/EXE-Guides%20CS-A4%202023.pdf)
-  - termes / OFPPT : L'Office de la formation professionnelle. Un organisme public qui forme à des métiers concrets, dans tout le pays.
-  - termes / Technicien spécialisé : Un diplôme de la formation professionnelle, ouvert après le bac, pour apprendre un métier précis.
+- [ ] [ISTAHT Tanger : tourisme d'affaires et événementiel, technicien spécialisé](https://istahttanger.ma/tourisme-daffaires-et-evenementiel/)
+  - termes / Technicien spécialisé : Un diplôme court, après le bac, pour apprendre un métier précis. On le prépare par exemple en 2 ans à l'ISTAHT de Tanger, dans l'hôtellerie et le tourisme.
 
 ## Checklist
 

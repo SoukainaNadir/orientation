@@ -51,7 +51,13 @@
     ],
     "note": "Source : MAP."
   },
-  "image": null,
+  "image": {
+    "fichier": "metier-officier-de-marine.webp",
+    "alt": "Un navire militaire et un hélicoptère au coucher du soleil",
+    "auteur": "Germannavyphotograph",
+    "licence": "licence Pexels",
+    "url_source": "https://www.pexels.com/photo/silhouette-of-warship-on-the-sea-18959229/"
+  },
   "sources": [
     {
       "id": "map-marine-2021",
