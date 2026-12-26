@@ -2,11 +2,10 @@
   "id": "concours-medecine",
   "nom": "Concours commun médecine, pharmacie et médecine dentaire",
   "en_gros": "C'est l'examen à passer pour entrer en médecine, en pharmacie ou en médecine dentaire. On regarde d'abord tes notes du bac : il faut au moins 12/20 en 2026. Si tu es dans la liste, tu passes un écrit de 2 heures, en juillet.",
-  "ecoles": [
-    "fmp-rabat",
-    "fmp-marrakech",
-    "fmd-rabat",
-    "fmp-casablanca"
+  "ecoles": [],
+  "reseaux": [
+    "fmp",
+    "fmd"
   ],
   "lien_officiel": "https://www.cursussup.gov.ma/",
   "epreuves": {

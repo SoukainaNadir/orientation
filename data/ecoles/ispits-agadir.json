@@ -1,0 +1,48 @@
+{
+  "id": "ispits-agadir",
+  "nom": "Institut supérieur des professions infirmières et techniques de santé d'Agadir",
+  "sigle": "ISPITS Agadir",
+  "en_gros": "C'est une école publique de santé, à Agadir. En 3 ans après le bac, on y prépare une licence pour un métier du soin. On y entre par le concours commun des ISPITS.",
+  "type": "ispits",
+  "reseau": "ispits",
+  "secteur": "public",
+  "ville": "agadir",
+  "presentation": "Un institut public du ministère de la Santé, à Agadir. Les options ouvertes ici et leurs places sont à vérifier.",
+  "lien_officiel": "http://ispits.sante.gov.ma/AGADIR/Pages/default.aspx",
+  "coordonnees": {
+    "valeur": {
+      "lat": 30.43706,
+      "lon": -9.58835
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "page",
+      "titre": "ISPITS d'Agadir : page officielle",
+      "url": "http://ispits.sante.gov.ma/AGADIR/Pages/default.aspx",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "dreamjob-instituts",
+      "titre": "Dreamjob : instituts et annexes des ISPITS 2026-2027",
+      "url": "https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/437290612",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

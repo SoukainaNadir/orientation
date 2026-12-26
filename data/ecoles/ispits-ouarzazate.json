@@ -1,0 +1,30 @@
+{
+  "id": "ispits-ouarzazate",
+  "nom": "Institut supérieur des professions infirmières et techniques de santé d'Ouarzazate",
+  "sigle": "ISPITS Ouarzazate",
+  "en_gros": "C'est une école publique de santé, à Ouarzazate. En 3 ans après le bac, on y prépare une licence pour un métier du soin. On y entre par le concours commun des ISPITS.",
+  "type": "ispits",
+  "reseau": "ispits",
+  "secteur": "public",
+  "ville": "ouarzazate",
+  "presentation": "Un établissement public du ministère de la Santé, à Ouarzazate. C'est une annexe de l'ISPITS d'Errachidia. Les options ouvertes ici et leurs places sont à vérifier.",
+  "lien_officiel": "http://ispits.sante.gov.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Position à placer : l'institut n'a pas été trouvé sur OpenStreetMap ni sur Wikidata."
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "dreamjob-instituts",
+      "titre": "Dreamjob : instituts et annexes des ISPITS 2026-2027",
+      "url": "https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

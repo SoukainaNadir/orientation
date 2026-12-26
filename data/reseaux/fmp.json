@@ -1,0 +1,175 @@
+{
+  "id": "fmp",
+  "nom": "Facultés de médecine et de pharmacie",
+  "sigle": "FMP",
+  "en_gros": "Ce sont les facultés publiques pour devenir médecin ou pharmacien. On y entre après le bac, par un concours commun à tout le pays. Les études durent 6 ans, avec des stages à l'hôpital.",
+  "type": "fmp",
+  "domaines": [
+    "sante"
+  ],
+  "presentation": "Treize facultés publiques participent au concours de 2026. Toutes forment en médecine. Huit forment aussi en pharmacie. La faculté de Fès ajoute la médecine dentaire.",
+  "pour_qui": "Pour toi si tu aimes la biologie et le contact humain, et que des études longues ne te font pas peur.",
+  "lien_officiel": "https://www.cursussup.gov.ma/",
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "uit-avis"
+      ]
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "uit-avis",
+        "fmpe-admission"
+      ],
+      "note": "Le même concours pour toutes les facultés publiques."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "fmpe-admission",
+        "lematin-places"
+      ]
+    },
+    "conditions": {
+      "valeur": "Un bac sciences physiques, SVT ou sciences mathématiques, obtenu en 2025 ou en 2026. Inscription en ligne sur CursusSup, présélection sur les notes du bac, puis un écrit.",
+      "annee": "2026-2027",
+      "sources": [
+        "uit-avis",
+        "fmpe-admission",
+        "lematin-places"
+      ],
+      "note": "Les facultés de Rabat et de Marrakech citent aussi le bac sciences agronomiques, sans préciser l'année : à vérifier."
+    },
+    "seuil": {
+      "valeur": "12/20 au concours de 2026, pour être présélectionné. Calcul : 75 % examen national, 25 % examen régional.",
+      "annee": "2026-2027",
+      "sources": [
+        "lematin-seuil"
+      ],
+      "note": "C'est un minimum : l'atteindre ne garantit pas une place. Il peut changer chaque année."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Médecine",
+      "diplome": {
+        "valeur": "Docteur en médecine",
+        "annee": "2026-2027",
+        "sources": [
+          "lematin-places"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": "2026-2027",
+        "sources": [
+          "fmpe-accueil",
+          "lematin-places"
+        ],
+        "note": "Six ans depuis la réforme de 2022."
+      },
+      "metiers": [
+        "medecin-generaliste"
+      ],
+      "debouches": "Exercer la médecine générale, ou passer un autre concours pour devenir spécialiste."
+    },
+    {
+      "nom": "Pharmacie",
+      "diplome": {
+        "valeur": "Docteur en pharmacie",
+        "annee": "2026-2027",
+        "sources": [
+          "lematin-places"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": "2026-2027",
+        "sources": [
+          "lematin-places"
+        ]
+      },
+      "metiers": [
+        "pharmacien"
+      ],
+      "debouches": "Officine, laboratoire ou industrie du médicament."
+    },
+    {
+      "nom": "Spécialités (après le doctorat)",
+      "diplome": {
+        "valeur": "Diplôme de spécialité médicale",
+        "annee": null,
+        "sources": [
+          "fmpm-guide"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "4 ans pour les spécialités médicales et 5 ans pour les spécialités chirurgicales, selon la faculté de Marrakech. En plus des 6 ans de médecine."
+      },
+      "metiers": [],
+      "debouches": "Médecin spécialiste ou chirurgien. On y entre par un concours (résidanat) ou après l'internat. Les spécialités ouvertes changent selon la faculté : à vérifier."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "uit-avis",
+      "titre": "Université Ibn Tofaïl : concours d'accès à la faculté de médecine de Kénitra 2026-2027 (PDF)",
+      "url": "https://www.uit.ac.ma/wp-content/uploads/2026/06/Concours-dacces-aux-Facultes-de-Medecine-de-KENITRA-vf.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fmpe-admission",
+      "titre": "FMP Errachidia : conditions d'admission",
+      "url": "https://www.fmpe.umi.ac.ma/admission",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fmpe-accueil",
+      "titre": "FMP Errachidia : site de la faculté",
+      "url": "https://www.fmpe.umi.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fmpm-guide",
+      "titre": "FMP Marrakech : guide de l'étudiant 2024 (PDF)",
+      "url": "https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "lematin-places",
+      "titre": "Le Matin : concours de médecine 2026, plus de 7 000 places",
+      "url": "https://lematin.ma/enseignement/concours-medecine-2026-plus-de-7000-places-ouvertes-au-maroc/351395",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lematin-seuil",
+      "titre": "Le Matin : seuil d'admission au concours de médecine 2026-2027",
+      "url": "https://lematin.ma/enseignement/concours-de-medecine-voici-le-seuil-dadmission-pour-lannee-2026-2027/352025",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

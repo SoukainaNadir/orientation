@@ -4,11 +4,9 @@
   "sigle": "FMD Rabat",
   "en_gros": "C'est une faculté publique pour devenir dentiste, en 6 ans. On apprend la biologie et les gestes précis, puis on soigne de vrais patients, avec l'aide des professeurs.",
   "type": "fmd",
+  "reseau": "fmd",
   "secteur": "public",
   "ville": "rabat",
-  "domaines": [
-    "sante"
-  ],
   "presentation": "Une faculté publique de l'Université Mohammed V, consacrée aux dents et à la bouche. Les premières années mêlent sciences de base et travaux de précision, puis viennent les stages cliniques auprès des patients.",
   "pour_qui": "Pour toi si tu aimes la biologie, que tu es à l'aise avec le travail manuel précis et que le contact avec les patients t'attire.",
   "lien_officiel": "https://fmd.um5.ac.ma/",
@@ -21,50 +19,6 @@
     "sources": [
       "osm"
     ]
-  },
-  "acces": {
-    "niveaux": {
-      "valeur": [
-        "après le bac"
-      ],
-      "annee": "2026-2027",
-      "sources": [
-        "fmd-guide",
-        "lematin-places"
-      ]
-    },
-    "mode": {
-      "valeur": "concours",
-      "annee": "2019-2020",
-      "sources": [
-        "fmd-guide"
-      ]
-    },
-    "bac_sciences_physiques": {
-      "valeur": "oui",
-      "annee": "2026-2027",
-      "sources": [
-        "fmd-guide",
-        "lematin-places"
-      ]
-    },
-    "conditions": {
-      "valeur": "Baccalauréat sciences physiques, SVT ou sciences mathématiques. Candidature en ligne, présélection sur les notes du bac, puis écrit.",
-      "annee": "2026-2027",
-      "sources": [
-        "fmd-guide",
-        "lematin-places"
-      ],
-      "note": "Le guide de la faculté (2019-2020) accepte aussi le bac sciences agronomiques : à vérifier pour cette année."
-    },
-    "seuil": {
-      "valeur": "12/20 au concours de 2026, pour être présélectionné. Calcul : 75 % examen national, 25 % examen régional.",
-      "annee": "2026-2027",
-      "sources": [
-        "lematin-seuil"
-      ],
-      "note": "C'est un minimum : l'atteindre ne garantit pas une place. Il peut changer chaque année."
-    }
   },
   "formations": [
     {
@@ -110,6 +64,21 @@
       "debouches": "Laboratoires de prothèse publics ou privés."
     }
   ],
+  "filieres": [
+    {
+      "nom": "Médecine dentaire",
+      "specialites": [
+        "medecine-dentaire"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "fmd-guide",
+        "lematin-places"
+      ]
+    }
+  ],
   "frais": {
     "valeur": null,
     "annee": null,
@@ -142,13 +111,6 @@
       "id": "lematin-places",
       "titre": "Le Matin : concours de médecine 2026, plus de 7 000 places",
       "url": "https://lematin.ma/enseignement/concours-medecine-2026-plus-de-7000-places-ouvertes-au-maroc/351395",
-      "officielle": false,
-      "consulte_le": "2026-12-26"
-    },
-    {
-      "id": "lematin-seuil",
-      "titre": "Le Matin : seuil d'admission au concours de médecine 2026-2027",
-      "url": "https://lematin.ma/enseignement/concours-de-medecine-voici-le-seuil-dadmission-pour-lannee-2026-2027/352025",
       "officielle": false,
       "consulte_le": "2026-12-26"
     },

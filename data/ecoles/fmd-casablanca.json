@@ -1,0 +1,44 @@
+{
+  "id": "fmd-casablanca",
+  "nom": "Faculté de médecine dentaire de Casablanca",
+  "sigle": "FMD Casablanca",
+  "en_gros": "C'est une faculté publique pour devenir dentiste. On y entre après le bac par le concours commun, et les études durent 6 ans.",
+  "type": "fmd",
+  "reseau": "fmd",
+  "secteur": "public",
+  "ville": "casablanca",
+  "presentation": "Une faculté publique de l'Université Hassan II, consacrée à la médecine dentaire. Elle propose aussi des spécialités et un doctorat après le diplôme de dentiste.",
+  "lien_officiel": "https://www.fmd-uh2c.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Position à placer : la faculté n'a pas été trouvée sur OpenStreetMap ni sur Wikidata."
+  },
+  "filieres": [
+    {
+      "nom": "Médecine dentaire",
+      "specialites": [
+        "medecine-dentaire"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "fmdc-formation"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "fmdc-formation",
+      "titre": "FMD Casablanca : formation de docteur en médecine dentaire",
+      "url": "https://www.fmd-uh2c.ac.ma/?page_id=59",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

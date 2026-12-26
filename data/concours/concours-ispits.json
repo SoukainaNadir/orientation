@@ -1,24 +1,93 @@
 {
   "id": "concours-ispits",
   "nom": "Concours d'accès aux ISPITS",
-  "en_gros": "C'est l'examen à passer pour entrer dans un ISPITS, l'école des soins infirmiers. On regarde d'abord tes notes du bac. Si elles suffisent, tu passes ensuite des épreuves.",
-  "ecoles": [
-    "ispits-rabat"
+  "en_gros": "C'est l'examen à passer pour entrer dans un ISPITS, l'école des infirmiers et des techniciens de santé. On regarde d'abord tes notes du bac. Si elles suffisent, tu passes un écrit, puis un entretien.",
+  "ecoles": [],
+  "reseaux": [
+    "ispits"
   ],
   "lien_officiel": "http://ispits.sante.gov.ma/Admission/Pages/default.aspx",
   "epreuves": {
-    "valeur": null,
-    "annee": null,
-    "sources": []
+    "valeur": [
+      "Une matière liée à l'option choisie (1 h 30, coefficient 2)",
+      "Français (1 h, coefficient 1)",
+      "Entretien devant un jury"
+    ],
+    "annee": "2026-2027",
+    "sources": [
+      "dreamjob",
+      "dreamjob-instituts"
+    ],
+    "note": "Matière selon l'option : SVT, physique-chimie, mathématiques, philosophie ou sociologie. Une note en dessous de 5/20 élimine."
   },
   "modalites": {
-    "valeur": "Présélection électronique sur les notes du bac (75 % examen national, 25 % examen régional), puis des épreuves.",
-    "annee": "2025-2026",
+    "valeur": "Candidature en ligne : un seul institut, une seule filière et une seule option. Présélection sur les notes du bac (75 % examen national, 25 % examen régional), puis un écrit et un entretien. Il y a une liste d'attente.",
+    "annee": "2026-2027",
     "sources": [
-      "ispits-communique"
-    ]
+      "ispits-communique",
+      "dreamjob",
+      "dreamjob-instituts"
+    ],
+    "note": "4 985 places en 2026 pour tout le réseau. Source secondaire : Dreamjob. À vérifier chaque année."
   },
-  "sessions": [],
+  "sessions": [
+    {
+      "annee": "2026",
+      "etapes": [
+        {
+          "type": "inscription",
+          "debut": {
+            "valeur": "2026-07-06",
+            "annee": "2026-2027",
+            "sources": [
+              "dreamjob"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-07-13",
+            "annee": "2026-2027",
+            "sources": [
+              "dreamjob"
+            ]
+          }
+        },
+        {
+          "type": "écrit",
+          "debut": {
+            "valeur": "2026-07-25",
+            "annee": "2026-2027",
+            "sources": [
+              "dreamjob"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-07-26",
+            "annee": "2026-2027",
+            "sources": [
+              "dreamjob"
+            ]
+          }
+        },
+        {
+          "type": "oral",
+          "debut": {
+            "valeur": "2026-09-15",
+            "annee": "2026-2027",
+            "sources": [
+              "dreamjob-oral"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-09-18",
+            "annee": "2026-2027",
+            "sources": [
+              "dreamjob-oral"
+            ]
+          }
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "id": "ispits-communique",
@@ -33,6 +102,27 @@
       "url": "http://ispits.sante.gov.ma/Admission/Pages/default.aspx",
       "officielle": true,
       "consulte_le": null
+    },
+    {
+      "id": "dreamjob",
+      "titre": "Dreamjob : concours des ISPITS 2026-2027",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ispits-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "dreamjob-instituts",
+      "titre": "Dreamjob : instituts et annexes des ISPITS 2026-2027",
+      "url": "https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "dreamjob-oral",
+      "titre": "Dreamjob : résultats de l'écrit des ISPITS et dates du test d'aptitude 2026",
+      "url": "https://www.dreamjob.ma/orientation/resultats-definitifs-concours-ispits-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
   "image": null,

@@ -4,11 +4,9 @@
   "sigle": "FMP Casablanca",
   "en_gros": "C'est une faculté publique pour devenir médecin ou pharmacien. On y entre par un concours, après le bac. Après le doctorat, un autre concours permet de choisir une spécialité : cœur, enfants, chirurgie…",
   "type": "fmp",
+  "reseau": "fmp",
   "secteur": "public",
   "ville": "casablanca",
-  "domaines": [
-    "sante"
-  ],
   "presentation": "Une faculté publique qui forme des médecins et des pharmaciens. En 2026, elle a ouvert 352 postes avec contrat à son concours de résidanat, la porte d'entrée des spécialités.",
   "pour_qui": "Pour toi si tu aimes la biologie et le contact humain, et que des études longues ne te font pas peur.",
   "lien_officiel": "https://www.fmpc.ac.ma/",
@@ -21,47 +19,6 @@
     "sources": [
       "osm"
     ]
-  },
-  "acces": {
-    "niveaux": {
-      "valeur": [
-        "après le bac"
-      ],
-      "annee": "2026-2027",
-      "sources": [
-        "lematin-places"
-      ]
-    },
-    "mode": {
-      "valeur": "concours",
-      "annee": "2026-2027",
-      "sources": [
-        "fmpc-communique"
-      ]
-    },
-    "bac_sciences_physiques": {
-      "valeur": "oui",
-      "annee": "2026-2027",
-      "sources": [
-        "lematin-places"
-      ]
-    },
-    "conditions": {
-      "valeur": "Baccalauréat sciences physiques, SVT ou sciences mathématiques, obtenu en 2025 ou en 2026. Présélection sur les notes du bac, puis écrit.",
-      "annee": "2026-2027",
-      "sources": [
-        "lematin-places"
-      ],
-      "note": "Le communiqué officiel de la faculté est un PDF que nous n'avons pas pu lire."
-    },
-    "seuil": {
-      "valeur": "12/20 au concours de 2026, pour être présélectionné. Calcul : 75 % examen national, 25 % examen régional.",
-      "annee": "2026-2027",
-      "sources": [
-        "lematin-seuil"
-      ],
-      "note": "C'est un minimum : l'atteindre ne garantit pas une place. Il peut changer chaque année."
-    }
   },
   "formations": [
     {
@@ -159,6 +116,32 @@
       "debouches": "Chirurgien dans la spécialité choisie, à l'hôpital, en clinique ou en cabinet."
     }
   ],
+  "filieres": [
+    {
+      "nom": "Médecine",
+      "specialites": [
+        "medecine"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "fmpc-accueil"
+      ]
+    },
+    {
+      "nom": "Pharmacie",
+      "specialites": [
+        "pharmacie"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "fmpc-accueil"
+      ]
+    }
+  ],
   "frais": {
     "valeur": null,
     "annee": null,
@@ -195,17 +178,17 @@
       "consulte_le": "2026-12-26"
     },
     {
-      "id": "lematin-seuil",
-      "titre": "Le Matin : seuil d'admission au concours de médecine 2026-2027",
-      "url": "https://lematin.ma/enseignement/concours-de-medecine-voici-le-seuil-dadmission-pour-lannee-2026-2027/352025",
-      "officielle": false,
-      "consulte_le": "2026-12-26"
-    },
-    {
       "id": "lematin-reforme",
       "titre": "Le Matin : la formation en médecine passe à 6 ans (2023)",
       "url": "https://lematin.ma/express/2023/medecine-voici-details-nouveau-cursus-formation-6-ans/387969.html",
       "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fmpc-accueil",
+      "titre": "FMP Casablanca : site de la faculté",
+      "url": "https://www.fmpc.ac.ma/",
+      "officielle": true,
       "consulte_le": "2026-12-26"
     },
     {

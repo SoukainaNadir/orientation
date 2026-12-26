@@ -1,0 +1,98 @@
+{
+  "id": "fmp-kenitra",
+  "nom": "Faculté de médecine, de pharmacie et de médecine dentaire de Kénitra",
+  "sigle": "FMP Kénitra",
+  "en_gros": "C'est une faculté publique à Kénitra pour devenir médecin. On y entre après le bac par le concours commun, et les études durent 6 ans.",
+  "type": "fmp",
+  "reseau": "fmp",
+  "secteur": "public",
+  "ville": "kenitra",
+  "presentation": "Une faculté publique de l'Université Ibn Tofaïl. Son nom cite la pharmacie et la médecine dentaire, mais son site ne présente que la médecine.",
+  "lien_officiel": "https://fmpd.uit.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Position à placer : la faculté n'a pas été trouvée sur OpenStreetMap ni sur Wikidata."
+  },
+  "formations": [
+    {
+      "nom": "Médecine",
+      "diplome": {
+        "valeur": "Docteur en médecine",
+        "annee": "2026-2027",
+        "sources": [
+          "lematin-places"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": "2026-2027",
+        "sources": [
+          "fmpe-accueil",
+          "lematin-places"
+        ],
+        "note": "Six ans depuis la réforme de 2022."
+      },
+      "metiers": [
+        "medecin-generaliste"
+      ],
+      "debouches": "Exercer la médecine générale, ou passer un autre concours pour devenir spécialiste."
+    }
+  ],
+  "filieres": [
+    {
+      "nom": "Médecine",
+      "specialites": [
+        "medecine"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "uit-site",
+        "tawjihnet-listes"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "uit-site",
+      "titre": "FMP Kénitra : site de la faculté",
+      "url": "https://fmpd.uit.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "uit-avis",
+      "titre": "Université Ibn Tofaïl : concours d'accès à la faculté de médecine de Kénitra 2026-2027 (PDF)",
+      "url": "https://www.uit.ac.ma/wp-content/uploads/2026/06/Concours-dacces-aux-Facultes-de-Medecine-de-KENITRA-vf.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "tawjihnet-listes",
+      "titre": "Tawjihnet : listes d'attente 2026-2027, facultés et filières",
+      "url": "https://www.tawjihnet.net/listes-dattente-medecine-pharmacie-dentaire-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lematin-places",
+      "titre": "Le Matin : concours de médecine 2026, plus de 7 000 places",
+      "url": "https://lematin.ma/enseignement/concours-medecine-2026-plus-de-7000-places-ouvertes-au-maroc/351395",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fmpe-accueil",
+      "titre": "FMP Errachidia : site de la faculté",
+      "url": "https://www.fmpe.umi.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

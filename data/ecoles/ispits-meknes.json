@@ -1,0 +1,41 @@
+{
+  "id": "ispits-meknes",
+  "nom": "Institut supérieur des professions infirmières et techniques de santé de Meknès",
+  "sigle": "ISPITS Meknès",
+  "en_gros": "C'est une école publique de santé, à Meknès. En 3 ans après le bac, on y prépare une licence pour un métier du soin. On y entre par le concours commun des ISPITS.",
+  "type": "ispits",
+  "reseau": "ispits",
+  "secteur": "public",
+  "ville": "meknes",
+  "presentation": "Un établissement public du ministère de la Santé, à Meknès. C'est une annexe de l'ISPITS de Fès. Les options ouvertes ici et leurs places sont à vérifier.",
+  "lien_officiel": "http://ispits.sante.gov.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.90274,
+      "lon": -5.54135
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "dreamjob-instituts",
+      "titre": "Dreamjob : instituts et annexes des ISPITS 2026-2027",
+      "url": "https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/738914399",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
