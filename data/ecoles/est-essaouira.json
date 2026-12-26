@@ -1,0 +1,255 @@
+{
+  "id": "est-essaouira",
+  "nom": "École supérieure de technologie d'Essaouira",
+  "sigle": "EST Essaouira",
+  "en_gros": "C'est une école publique avec des études courtes et concrètes. En deux ans après le bac, on prépare un DUT, puis on peut ajouter un an de bachelor. Exemples ici : l'informatique, le tourisme, l'environnement.",
+  "type": "est",
+  "reseau": "est",
+  "secteur": "public",
+  "ville": "essaouira",
+  "domaines": [
+    "informatique",
+    "eau-energie-environnement",
+    "commerce-gestion"
+  ],
+  "presentation": "Une école de l'Université Cadi Ayyad. En 2026-2027 : 500 places en première année de DUT.",
+  "lien_officiel": "https://www.uca.ma/este/fr",
+  "coordonnees": {
+    "valeur": {
+      "lat": 31.5074,
+      "lon": -9.76044
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "formations": [
+    {
+      "nom": "DUT",
+      "diplome": {
+        "valeur": "Diplôme universitaire de technologie (DUT), bac + 2",
+        "annee": "2026-2027",
+        "sources": [
+          "note-est"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": "2026-2027",
+        "sources": [
+          "note-est"
+        ],
+        "note": "Quatre semestres."
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Un emploi de technicien supérieur, un bachelor, ou un concours pour entrer dans une école d'ingénieurs après un bac + 2."
+    },
+    {
+      "nom": "Bachelor en technologie",
+      "diplome": {
+        "valeur": "Bachelor (bac + 3)",
+        "annee": null,
+        "sources": [
+          "bachelor-meknes"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 1,
+        "annee": null,
+        "sources": [
+          "bachelor-meknes"
+        ],
+        "note": "Un an après un bac + 2."
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Un emploi, ou un master. L'entrée se fait après un DUT ou un diplôme équivalent, avec une présélection et un concours."
+    }
+  ],
+  "dut": [
+    {
+      "nom": "Énergies renouvelables",
+      "specialites": [
+        "energie"
+      ],
+      "places": 70,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Génie de l'environnement",
+      "specialites": [
+        "eau-environnement"
+      ],
+      "places": 70,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": 70,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Informatique décisionnelle et science de données",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": 70,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Management du tourisme",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": 110,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Techniques de management",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": 110,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    }
+  ],
+  "bachelors": [
+    {
+      "nom": "Énergies renouvelables et développement durable",
+      "specialites": [
+        "energie"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "bachelor"
+      ]
+    },
+    {
+      "nom": "Ingénierie des systèmes informatiques et logiciels",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "bachelor"
+      ]
+    },
+    {
+      "nom": "Management financier",
+      "specialites": [
+        "finance-comptabilite"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "bachelor"
+      ]
+    },
+    {
+      "nom": "Sciences de l'eau et de l'environnement",
+      "specialites": [
+        "eau-environnement"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "bachelor"
+      ]
+    },
+    {
+      "nom": "Management du tourisme",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "bachelor"
+      ]
+    },
+    {
+      "nom": "Ingénierie informatique en intelligence artificielle et sciences des données",
+      "specialites": [
+        "data-ia",
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "bachelor"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-est",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux EST 2026-2027 (PDF, copie publiée par 9rayti)",
+      "url": "https://uploads.9rayti.com/2026/07/EST_2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "bachelor",
+      "titre": "EST Essaouira : les bachelors",
+      "url": "https://www.uca.ma/este/fr/page/bachelor",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "bachelor-meknes",
+      "titre": "EST Meknès : bachelor génie civil BTP et BIM",
+      "url": "https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/node/1187021184",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

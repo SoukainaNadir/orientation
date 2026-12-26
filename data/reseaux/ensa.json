@@ -1,0 +1,112 @@
+{
+  "id": "ensa",
+  "nom": "Écoles nationales des sciences appliquées",
+  "sigle": "ENSA",
+  "en_gros": "Les ENSA sont des écoles publiques d'ingénieurs où l'on peut entrer juste après le bac, avec un concours commun. Deux ans de bases en maths et en physique, puis trois ans de spécialité. Le même concours sert pour les treize écoles.",
+  "type": "ensa",
+  "domaines": [
+    "ingenierie",
+    "informatique"
+  ],
+  "presentation": "Treize écoles publiques, avec un seul concours et 4 520 places en première année en 2026-2027. On classe les écoles par ordre de préférence. Ce qui change d'une ville à l'autre : les places et les spécialités.",
+  "pour_qui": "Pour toi si tu aimes les maths et la physique et que tu veux faire de l'ingénierie sans passer par une classe préparatoire séparée.",
+  "lien_officiel": "https://www.cursussup.gov.ma/",
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac",
+        "après bac+2",
+        "après bac+3"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "note-ensa"
+      ],
+      "note": "Après un bac+2 : concours national commun des classes prépas, ou concours propre à chaque école. Après un bac+3 : concours de l'école, pour entrer en quatrième année."
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "note-ensa"
+      ],
+      "note": "D'abord une présélection avec les notes du bac, puis un écrit national."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "note-ensa"
+      ],
+      "note": "Il fait partie des « sciences expérimentales » de la note."
+    },
+    "conditions": {
+      "valeur": "Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Inscription en ligne sur CursusSup : du 19 juin au 10 juillet en 2026. La présélection compte 75 % de l'examen national et 25 % de l'examen régional.",
+      "annee": "2026-2027",
+      "sources": [
+        "note-ensa"
+      ]
+    },
+    "seuil": {
+      "valeur": "Présélection 2026 : 12 en sciences mathématiques, 14 en sciences physiques, 15 en SVT, 15 en bac technique ou professionnel.",
+      "annee": "2026-2027",
+      "sources": [
+        "9rayti-seuils"
+      ],
+      "note": "Ce seuil ouvre seulement la porte du concours. Il change chaque année."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur (années préparatoires comprises)",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "presentation-marrakech"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "presentation-marrakech"
+        ],
+        "note": "Deux années préparatoires, puis trois années de cycle ingénieur."
+      },
+      "metiers": [],
+      "debouches": "Un métier d'ingénieur ou un doctorat. La liste des spécialités est plus bas."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "note-ensa",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)",
+      "url": "https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "9rayti-seuils",
+      "titre": "9rayti : seuils de présélection des ENSA 2026-2027",
+      "url": "https://www.9rayti.com/actualite/resultats-de-preselection-ensa-2026-2027-seuils-et-date-du-concours",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "presentation-marrakech",
+      "titre": "ENSA Marrakech : présentation de l'établissement",
+      "url": "https://ensa-marrakech.uca.ma/en/school/presentation-of-the-institution/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

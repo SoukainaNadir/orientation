@@ -2,8 +2,9 @@
   "id": "concours-ensa",
   "nom": "Concours commun des ENSA",
   "en_gros": "C'est l'examen pour entrer dans une ENSA, une école publique d'ingénieurs, juste après le bac. Il y a des questions à choix multiples en maths et en physique. Attention : une mauvaise réponse fait perdre des points.",
-  "ecoles": [
-    "ensa-marrakech"
+  "ecoles": [],
+  "reseaux": [
+    "ensa"
   ],
   "lien_officiel": "https://www.cursussup.gov.ma/",
   "epreuves": {
@@ -28,6 +29,38 @@
     {
       "annee": "2026",
       "etapes": [
+        {
+          "type": "inscription",
+          "debut": {
+            "valeur": "2026-06-19",
+            "annee": "2026-2027",
+            "sources": [
+              "note-ensa"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-07-10",
+            "annee": "2026-2027",
+            "sources": [
+              "note-ensa"
+            ]
+          }
+        },
+        {
+          "type": "présélection",
+          "debut": {
+            "valeur": "2026-07-16",
+            "annee": "2026-2027",
+            "sources": [
+              "note-ensa"
+            ]
+          },
+          "fin": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          }
+        },
         {
           "type": "écrit",
           "debut": {
@@ -70,6 +103,13 @@
       "url": "https://ensa-marrakech.uca.ma/wp-content/uploads/2026/07/Consignes_2026_2027.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "note-ensa",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)",
+      "url": "https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "image": null,
