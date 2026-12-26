@@ -19,6 +19,15 @@
     "sources": []
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "upf-dai"
+      ]
+    },
     "mode": {
       "valeur": "sélection sur dossier",
       "annee": null,

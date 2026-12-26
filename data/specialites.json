@@ -1,0 +1,232 @@
+[
+  {
+    "id": "agroalimentaire",
+    "nom": "Agroalimentaire",
+    "domaine": "agronomie-veterinaire"
+  },
+  {
+    "id": "agriculture",
+    "nom": "Agriculture et plantes",
+    "domaine": "agronomie-veterinaire"
+  },
+  {
+    "id": "aquaculture",
+    "nom": "Aquaculture",
+    "domaine": "agronomie-veterinaire"
+  },
+  {
+    "id": "commerce-marketing",
+    "nom": "Commerce et marketing",
+    "domaine": "commerce-gestion"
+  },
+  {
+    "id": "gestion-management",
+    "nom": "Gestion et management",
+    "domaine": "commerce-gestion"
+  },
+  {
+    "id": "finance-comptabilite",
+    "nom": "Finance et comptabilité",
+    "domaine": "commerce-gestion"
+  },
+  {
+    "id": "audit-controle",
+    "nom": "Audit et contrôle de gestion",
+    "domaine": "commerce-gestion"
+  },
+  {
+    "id": "ressources-humaines",
+    "nom": "Ressources humaines",
+    "domaine": "commerce-gestion"
+  },
+  {
+    "id": "commerce-international",
+    "nom": "Commerce international",
+    "domaine": "commerce-gestion"
+  },
+  {
+    "id": "cpge-economie",
+    "nom": "Prépa économique et commerciale",
+    "domaine": "commerce-gestion"
+  },
+  {
+    "id": "eau-environnement",
+    "nom": "Eau et environnement",
+    "domaine": "eau-energie-environnement"
+  },
+  {
+    "id": "energie",
+    "nom": "Énergie",
+    "domaine": "eau-energie-environnement"
+  },
+  {
+    "id": "genie-informatique",
+    "nom": "Génie informatique et logiciels",
+    "domaine": "informatique"
+  },
+  {
+    "id": "data-ia",
+    "nom": "Données et intelligence artificielle",
+    "domaine": "informatique"
+  },
+  {
+    "id": "cybersecurite",
+    "nom": "Cybersécurité",
+    "domaine": "informatique"
+  },
+  {
+    "id": "reseaux-telecoms",
+    "nom": "Réseaux et télécoms",
+    "domaine": "informatique"
+  },
+  {
+    "id": "web-multimedia",
+    "nom": "Web et multimédia",
+    "domaine": "informatique"
+  },
+  {
+    "id": "systemes-embarques",
+    "nom": "Systèmes embarqués et objets connectés",
+    "domaine": "informatique"
+  },
+  {
+    "id": "genie-electrique",
+    "nom": "Génie électrique et électronique",
+    "domaine": "ingenierie"
+  },
+  {
+    "id": "genie-mecanique",
+    "nom": "Génie mécanique",
+    "domaine": "ingenierie"
+  },
+  {
+    "id": "mecatronique",
+    "nom": "Mécatronique",
+    "domaine": "ingenierie"
+  },
+  {
+    "id": "genie-industriel",
+    "nom": "Génie industriel",
+    "domaine": "ingenierie"
+  },
+  {
+    "id": "genie-civil",
+    "nom": "Génie civil et BTP",
+    "domaine": "ingenierie"
+  },
+  {
+    "id": "genie-chimique",
+    "nom": "Génie chimique et procédés",
+    "domaine": "ingenierie"
+  },
+  {
+    "id": "materiaux",
+    "nom": "Matériaux",
+    "domaine": "ingenierie"
+  },
+  {
+    "id": "biomedical",
+    "nom": "Génie biomédical",
+    "domaine": "ingenierie"
+  },
+  {
+    "id": "aeronautique",
+    "nom": "Aéronautique",
+    "domaine": "ingenierie"
+  },
+  {
+    "id": "textile",
+    "nom": "Textile",
+    "domaine": "ingenierie"
+  },
+  {
+    "id": "medecine",
+    "nom": "Médecine",
+    "domaine": "sante"
+  },
+  {
+    "id": "pharmacie",
+    "nom": "Pharmacie",
+    "domaine": "sante"
+  },
+  {
+    "id": "medecine-dentaire",
+    "nom": "Médecine dentaire",
+    "domaine": "sante"
+  },
+  {
+    "id": "soins-infirmiers",
+    "nom": "Soins infirmiers",
+    "domaine": "sante"
+  },
+  {
+    "id": "sage-femme",
+    "nom": "Sage-femme",
+    "domaine": "sante"
+  },
+  {
+    "id": "reeducation",
+    "nom": "Rééducation",
+    "domaine": "sante"
+  },
+  {
+    "id": "techniques-sante",
+    "nom": "Techniques de santé",
+    "domaine": "sante"
+  },
+  {
+    "id": "assistance-sociale-sante",
+    "nom": "Assistance sociale",
+    "domaine": "sante"
+  },
+  {
+    "id": "mathematiques",
+    "nom": "Mathématiques",
+    "domaine": "sciences-recherche"
+  },
+  {
+    "id": "physique",
+    "nom": "Physique",
+    "domaine": "sciences-recherche"
+  },
+  {
+    "id": "chimie",
+    "nom": "Chimie et contrôle qualité",
+    "domaine": "sciences-recherche"
+  },
+  {
+    "id": "biologie",
+    "nom": "Biologie et biotechnologie",
+    "domaine": "sciences-recherche"
+  },
+  {
+    "id": "geosciences",
+    "nom": "Géosciences et mines",
+    "domaine": "sciences-recherche"
+  },
+  {
+    "id": "geomatique",
+    "nom": "Géomatique et cartes numériques",
+    "domaine": "sciences-recherche"
+  },
+  {
+    "id": "cpge-mpsi",
+    "nom": "Prépa MPSI, puis MP",
+    "domaine": "sciences-recherche"
+  },
+  {
+    "id": "cpge-pcsi",
+    "nom": "Prépa PCSI, puis PSI",
+    "domaine": "sciences-recherche"
+  },
+  {
+    "id": "cpge-tsi",
+    "nom": "Prépa TSI",
+    "domaine": "sciences-recherche"
+  },
+  {
+    "id": "logistique-transport",
+    "nom": "Logistique et transport",
+    "domaine": "transport-logistique"
+  }
+]

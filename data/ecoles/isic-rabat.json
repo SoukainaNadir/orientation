@@ -1,8 +1,8 @@
 {
   "id": "isic-rabat",
   "nom": "Institut supérieur de l'information et de la communication",
-  "en_gros": "C'est l'école publique du journalisme et de la communication. La licence dure trois ans. Pour y entrer, il faut de bonnes notes au bac et en langues, puis réussir un concours.",
   "sigle": "ISIC",
+  "en_gros": "C'est l'école publique du journalisme et de la communication. La licence dure trois ans. Pour y entrer, il faut de bonnes notes au bac et en langues, puis réussir un concours.",
   "type": "institut-specialise",
   "secteur": "public",
   "ville": "rabat",
@@ -23,6 +23,15 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "avis"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2026-2027",
@@ -82,6 +91,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "licence",
@@ -105,7 +115,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

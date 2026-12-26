@@ -1,8 +1,8 @@
 {
   "id": "i2s-settat",
   "nom": "Institut des sciences du sport de Settat",
-  "en_gros": "C'est un institut public pour étudier le sport : entraîner, analyser des performances, aider des malades à bouger ou gérer un club. On y entre après un bac scientifique, avec un dossier et des épreuves.",
   "sigle": "I2S",
+  "en_gros": "C'est un institut public pour étudier le sport : entraîner, analyser des performances, aider des malades à bouger ou gérer un club. On y entre après un bac scientifique, avec un dossier et des épreuves.",
   "type": "institut-sport",
   "secteur": "public",
   "ville": "settat",
@@ -18,6 +18,17 @@
     "sources": []
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "i2s-entrainement",
+        "i2s-management",
+        "i2s-performance"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": null,
@@ -142,6 +153,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "i2s-entrainement",
@@ -172,7 +184,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

@@ -1,8 +1,8 @@
 {
   "id": "ims-kenitra",
   "nom": "Institut des métiers de sport de Kénitra",
-  "en_gros": "C'est un institut public pour faire du sport son métier : encadrer, aider des personnes en situation de handicap ou gérer un club. On y entre après le bac, avec un dossier et des épreuves.",
   "sigle": "IMS",
+  "en_gros": "C'est un institut public pour faire du sport son métier : encadrer, aider des personnes en situation de handicap ou gérer un club. On y entre après le bac, avec un dossier et des épreuves.",
   "type": "institut-sport",
   "secteur": "public",
   "ville": "kenitra",
@@ -23,6 +23,16 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2025-2026",
+      "sources": [
+        "ims-encadrement",
+        "ims-inscription"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2025-2026",
@@ -128,6 +138,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "ims-inscription",
@@ -172,7 +183,6 @@
       "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

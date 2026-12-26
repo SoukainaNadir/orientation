@@ -1,8 +1,8 @@
 {
   "id": "isem-casablanca",
   "nom": "Institut supérieur d'études maritimes",
-  "en_gros": "C'est l'école publique des officiers de la marine marchande, ceux qui conduisent les grands navires de commerce. On y entre surtout après deux ans de classes préparatoires, pour trois ans d'école.",
   "sigle": "ISEM",
+  "en_gros": "C'est l'école publique des officiers de la marine marchande, ceux qui conduisent les grands navires de commerce. On y entre surtout après deux ans de classes préparatoires, pour trois ans d'école.",
   "type": "institut-specialise",
   "secteur": "public",
   "ville": "casablanca",
@@ -24,6 +24,18 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après bac+2",
+        "après bac+3"
+      ],
+      "annee": null,
+      "sources": [
+        "isem-isn",
+        "isem-imn",
+        "isem-concours"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": null,
@@ -149,6 +161,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "osm",
@@ -193,7 +206,6 @@
       "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

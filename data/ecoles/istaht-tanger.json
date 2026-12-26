@@ -1,8 +1,8 @@
 {
   "id": "istaht-tanger",
   "nom": "Institut spécialisé de technologie appliquée hôtelière et touristique de Tanger",
-  "en_gros": "C'est une école publique pour apprendre un métier de l'hôtellerie en deux ans. On s'entraîne dans un vrai hôtel d'application, puis on part en stage. On y entre par un concours.",
   "sigle": "ISTAHT Tanger",
+  "en_gros": "C'est une école publique pour apprendre un métier de l'hôtellerie en deux ans. On s'entraîne dans un vrai hôtel d'application, puis on part en stage. On y entre par un concours.",
   "type": "institut-tourisme",
   "secteur": "public",
   "ville": "tanger",
@@ -18,6 +18,15 @@
     "sources": []
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "istaht-2026"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2026-2027",
@@ -219,6 +228,7 @@
     "sources": [],
     "note": "Le ministère annonce l'hébergement et la restauration gratuits. Les autres frais restent à vérifier."
   },
+  "image": null,
   "sources": [
     {
       "id": "istaht-2025",
@@ -305,7 +315,6 @@
       "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

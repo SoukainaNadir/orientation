@@ -1,8 +1,8 @@
 {
   "id": "inba-tetouan",
   "nom": "Institut national des beaux-arts de Tétouan",
-  "en_gros": "C'est une école publique d'art. On y apprend à dessiner, peindre, créer des objets ou raconter en images. On y entre après le bac, avec un concours qui juge surtout tes aptitudes artistiques.",
   "sigle": "INBA",
+  "en_gros": "C'est une école publique d'art. On y apprend à dessiner, peindre, créer des objets ou raconter en images. On y entre après le bac, avec un concours qui juge surtout tes aptitudes artistiques.",
   "type": "ecole-art",
   "secteur": "public",
   "ville": "tetouan",
@@ -23,6 +23,15 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "inba-admission"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": null,
@@ -82,6 +91,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "inba-admission",
@@ -112,7 +122,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

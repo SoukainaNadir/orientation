@@ -4,6 +4,7 @@
   "sigle": "FST Guelmim",
   "en_gros": "C'est une petite faculté publique de sciences, aux portes du Sahara. Pour la rentrée 2026, elle ouvre deux parcours après le bac : l'informatique, et les maths avec les données. Les études mènent à une licence en trois ans.",
   "type": "fst",
+  "reseau": "fst",
   "secteur": "public",
   "ville": "guelmim",
   "domaines": [
@@ -14,40 +15,24 @@
   "pour_qui": "Pour toi si tu aimes les maths ou l'informatique, et que tu veux étudier dans le Sud.",
   "lien_officiel": "https://www.uiz.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 29.01204,
+      "lon": -10.07727
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap."
+    "sources": [
+      "osm"
+    ]
   },
   "acces": {
-    "mode": {
-      "valeur": "sélection sur dossier",
-      "annee": "2026-2027",
-      "sources": [
-        "note-fst"
+    "niveaux": {
+      "valeur": [
+        "après le bac"
       ],
-      "note": "Le ministère parle de concours, mais il n'y a pas d'épreuve : le classement se fait avec les notes du bac."
-    },
-    "bac_sciences_physiques": {
-      "valeur": "oui",
-      "annee": "2026-2027",
-      "sources": [
-        "note-fst"
-      ],
-      "note": "Coefficient des sciences physiques : 1,4 pour génie chimique et génie biologique, 1,3 pour les autres parcours."
-    },
-    "conditions": {
-      "valeur": "Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 180.",
       "annee": "2026-2027",
       "sources": [
         "note-fst"
       ]
-    },
-    "seuil": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "La note du ministère ne donne pas de seuil : le classement change chaque année."
     }
   },
   "formations": [
@@ -69,7 +54,7 @@
         "note": "Quatre semestres."
       },
       "metiers": [],
-      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours ouverts en 2026-2027 : mathématiques et sciences des données (60 places), génie informatique (120 places)."
+      "debouches": "Une licence, ou un concours pour devenir ingénieur. La liste des parcours et leurs places est plus bas."
     },
     {
       "nom": "Licence en sciences et techniques",
@@ -92,11 +77,33 @@
       "debouches": "Les spécialités de troisième année sont à vérifier auprès de la faculté. Pour devenir ingénieur ensuite, on peut passer le concours d'une autre FST."
     }
   ],
-  "frais": {
-    "valeur": null,
-    "annee": null,
-    "sources": []
-  },
+  "troncs_communs": [
+    {
+      "nom": "Mathématiques et sciences des données",
+      "specialites": [
+        "mathematiques",
+        "data-ia"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": 120,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    }
+  ],
   "image": null,
   "sources": [
     {
@@ -104,6 +111,13 @@
       "titre": "Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)",
       "url": "https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf",
       "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/node/14209476701",
+      "officielle": false,
       "consulte_le": "2026-12-26"
     }
   ],

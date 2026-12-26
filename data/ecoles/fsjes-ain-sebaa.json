@@ -1,8 +1,8 @@
 {
   "id": "fsjes-ain-sebaa",
   "nom": "Faculté des sciences juridiques, économiques et sociales Aïn Sebaâ",
-  "en_gros": "C'est une faculté publique où l'on étudie le droit et l'économie, à Casablanca. On y apprend les règles qui organisent la société et les entreprises. Une licence dure trois ans.",
   "sigle": "FSJES Aïn Sebaâ",
+  "en_gros": "C'est une faculté publique où l'on étudie le droit et l'économie, à Casablanca. On y apprend les règles qui organisent la société et les entreprises. Une licence dure trois ans.",
   "type": "fsjes",
   "secteur": "public",
   "ville": "casablanca",
@@ -24,6 +24,15 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2025-2026",
+      "sources": [
+        "precandidature-2025"
+      ]
+    },
     "mode": {
       "valeur": null,
       "annee": null,
@@ -104,6 +113,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "precandidature-2025",
@@ -134,7 +144,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

@@ -1,8 +1,8 @@
 {
   "id": "fmp-rabat",
   "nom": "Faculté de médecine et de pharmacie de Rabat",
-  "en_gros": "C'est une faculté publique pour devenir médecin ou pharmacien. On apprend d'abord comment marche le corps, puis on va à l'hôpital, de plus en plus souvent. Les études durent 6 ans, en médecine comme en pharmacie.",
   "sigle": "FMP Rabat",
+  "en_gros": "C'est une faculté publique pour devenir médecin ou pharmacien. On apprend d'abord comment marche le corps, puis on va à l'hôpital, de plus en plus souvent. Les études durent 6 ans, en médecine comme en pharmacie.",
   "type": "fmp",
   "secteur": "public",
   "ville": "rabat",
@@ -23,6 +23,15 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "formation"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2026-2027",
@@ -106,6 +115,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "formation",
@@ -171,7 +181,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

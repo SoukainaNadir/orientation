@@ -18,7 +18,7 @@ export const source = z
   })
   .refine(
     (s) => s.officielle === (natureDe(s.url) === 'officielle'),
-    '`officielle` vaut false pour OpenStreetMap, les sources secondaires et les universités privées, true pour les autres',
+    '`officielle` vaut false pour OpenStreetMap, Wikidata, les sources secondaires et les universités privées, true pour les autres',
   );
 
 /** Donnée sensible : `valeur: null` s'affiche « à vérifier ». */
@@ -58,7 +58,15 @@ const commun = {
   ...verification,
 };
 
+/** Moments d'entrée dans une école. */
+export const NIVEAUX = ['après le bac', 'après bac+2', 'après bac+3'] as const;
+
+/** Listes de filières d'une école, dans l'ordre des études. */
+export const LISTES = ['troncs_communs', 'dut', 'filieres', 'licences', 'bachelors', 'cycles_ingenieur'] as const;
+
 const annees = z.strictObject({ min: z.number().positive(), max: z.number().positive() }).refine((a) => a.min <= a.max, 'min dépasse max');
+
+const POSITION_SEULEMENT = 'OpenStreetMap et Wikidata ne servent que pour la position des écoles';
 
 type Verifiable = {
   sources: z.infer<typeof source>[];
@@ -78,12 +86,21 @@ function controler<T extends z.ZodType<Verifiable>>(schema: T) {
 
     const parcourir = (noeud: unknown, acces = false) => {
       if (!noeud || typeof noeud !== 'object') return;
+      if ('specialites' in noeud) {
+        const { nom, sources } = noeud as unknown as { nom: string; sources: string[] };
+        const citees = sources.map((id) => parId.get(id));
+        sources.forEach((id, i) => citees[i] || erreur(`source inconnue : ${id}`));
+        if (citees.some((s) => s && natureDe(s.url) === 'position')) erreur(POSITION_SEULEMENT);
+        if (!citees.some((s) => s?.consulte_le)) erreur(`« ${nom} » ne repose sur aucune source consultée`);
+        if (verifiee && !citees.some((s) => s?.officielle)) erreur(`« ${nom} » ne vient que d'une source secondaire : la fiche reste « à vérifier »`);
+        return;
+      }
       if ('valeur' in noeud) {
         const { valeur, sources } = noeud as { valeur: unknown; sources: string[] };
         const citees = sources.map((id) => parId.get(id));
         sources.forEach((id, i) => citees[i] || erreur(`source inconnue : ${id}`));
         const position = valeur !== null && typeof valeur === 'object' && 'lat' in valeur;
-        if (!position && citees.some((s) => s && natureDe(s.url) === 'position')) erreur('OpenStreetMap ne sert que pour la position des écoles');
+        if (!position && citees.some((s) => s && natureDe(s.url) === 'position')) erreur(POSITION_SEULEMENT);
         if (acces && citees.some((s) => s && estAmci(s.url))) erreur("le répertoire de l'AMCI vise les candidats étrangers : pas pour les conditions d'accès");
         if (verifiee && valeur !== null && !position && !citees.some((s) => s?.officielle))
           erreur(`« ${typeof valeur === 'object' ? JSON.stringify(valeur) : String(valeur)} » ne vient que d'une source secondaire : la fiche reste « à vérifier »`);
@@ -129,44 +146,99 @@ export const metier = controler(
   }),
 );
 
-export const ecole = controler(
+/** Une filière d'une école, rattachée à la liste commune `data/specialites.json`. */
+const filiere = z.strictObject({
+  nom: z.string().min(1),
+  specialites: z.array(identifiant).min(1),
+  places: z.number().int().positive().nullable(),
+  annee: z.string().nullable(),
+  acces: z.enum(NIVEAUX).optional(),
+  sources: z.array(identifiant).min(1),
+  note: z.string().optional(),
+});
+
+const filieres = Object.fromEntries(LISTES.map((l) => [l, z.array(filiere).min(1).optional()])) as Record<
+  (typeof LISTES)[number],
+  z.ZodOptional<z.ZodArray<typeof filiere>>
+>;
+
+const acces = z.strictObject({
+  /** À quel moment on peut entrer : le filtre de la carte s'en sert. */
+  niveaux: info(z.array(z.enum(NIVEAUX)).min(1)),
+  mode: info(z.enum(['concours', 'sélection sur dossier', 'inscription directe'])),
+  bac_sciences_physiques: info(z.enum(['oui', 'non', 'sous conditions'])),
+  conditions: info(z.string()),
+  seuil: info(z.string()),
+});
+
+const formations = z
+  .array(
+    z.strictObject({
+      nom: z.string(),
+      diplome: info(z.string()),
+      duree_annees: info(z.number().positive()),
+      metiers: z.array(identifiant),
+      debouches: z.string(),
+    }),
+  )
+  .min(1);
+
+const champsEcole = {
+  ...commun,
+  sigle: z.string().nullable(),
+  type: identifiant,
+  /** Réseau dont la fiche reprend les informations communes. */
+  reseau: identifiant.optional(),
+  secteur: z.enum(['public', 'privé']),
+  ville: identifiant,
+  domaines: z.array(identifiant).min(1),
+  presentation: z.string(),
+  pour_qui: z.string(),
+  lien_officiel: adresseMarocaine.nullable(),
+  // Bornes larges autour du Maroc : elles repèrent une latitude et une longitude inversées.
+  coordonnees: info(z.strictObject({ lat: z.number().min(20).max(36.5), lon: z.number().min(-18).max(-0.5) })),
+  acces,
+  formations,
+  ...filieres,
+  frais: info(z.string()),
+};
+
+/** Fiche complète, telle que l'application la lit. */
+export const ecole = controler(z.strictObject(champsEcole));
+
+/** Fiche telle qu'elle est écrite : dans un réseau, les champs absents viennent de la fiche du réseau. */
+export const ecoleEcrite = controler(
+  z.strictObject({
+    ...champsEcole,
+    domaines: champsEcole.domaines.optional(),
+    pour_qui: champsEcole.pour_qui.optional(),
+    acces: acces.partial().optional(),
+    formations: formations.optional(),
+    frais: champsEcole.frais.optional(),
+  }),
+);
+
+export const reseau = controler(
   z.strictObject({
     ...commun,
     sigle: z.string().nullable(),
     type: identifiant,
-    secteur: z.enum(['public', 'privé']),
-    ville: identifiant,
-    domaines: z.array(identifiant).min(1),
+    domaines: champsEcole.domaines,
     presentation: z.string(),
     pour_qui: z.string(),
     lien_officiel: adresseMarocaine.nullable(),
-    // Bornes larges autour du Maroc : elles repèrent une latitude et une longitude inversées.
-    coordonnees: info(z.strictObject({ lat: z.number().min(20).max(36.5), lon: z.number().min(-18).max(-0.5) })),
-    acces: z.strictObject({
-      mode: info(z.enum(['concours', 'sélection sur dossier', 'inscription directe'])),
-      bac_sciences_physiques: info(z.enum(['oui', 'non', 'sous conditions'])),
-      conditions: info(z.string()),
-      seuil: info(z.string()),
-    }),
-    formations: z
-      .array(
-        z.strictObject({
-          nom: z.string(),
-          diplome: info(z.string()),
-          duree_annees: info(z.number().positive()),
-          metiers: z.array(identifiant),
-          debouches: z.string(),
-        }),
-      )
-      .min(1),
-    frais: info(z.string()),
+    acces,
+    formations,
+    frais: champsEcole.frais,
   }),
 );
 
 export const concours = controler(
   z.strictObject({
     ...commun,
-    ecoles: z.array(identifiant).min(1),
+    ecoles: z.array(identifiant),
+    /** Réseaux dont toutes les écoles recrutent par ce concours. */
+    reseaux: z.array(identifiant).optional(),
     lien_officiel: adresseMarocaine.nullable(),
     epreuves: info(z.array(z.string()).min(1)),
     modalites: info(z.string()),
@@ -191,6 +263,8 @@ export const typeEtablissement = z.strictObject({
   nom_complet: z.string(),
   couleur: z.string().regex(/^#[0-9a-f]{6}$/),
 });
+
+export const specialite = z.strictObject({ id: identifiant, nom: z.string().min(1), domaine: identifiant });
 
 export const ville = z.strictObject({ id: identifiant, nom: z.string(), region: z.string() });
 
@@ -275,6 +349,9 @@ export type Localise = { nom_fr?: string; traduction?: 'complete' | 'partielle' 
 export type Domaine = z.infer<typeof domaine> & Localise;
 export type Metier = z.infer<typeof metier> & Localise;
 export type Ecole = z.infer<typeof ecole> & Localise;
+export type Filiere = z.infer<typeof filiere> & { secondaire?: boolean };
+export type EcoleEcrite = z.infer<typeof ecoleEcrite>;
+export type Reseau = z.infer<typeof reseau> & Localise;
 export type Concours = z.infer<typeof concours> & Localise;
 export type Checklist = z.infer<typeof checklist>;
 export type Questionnaire = z.infer<typeof questionnaire>;
@@ -293,7 +370,9 @@ export type Catalogue = {
   domaines: Domaine[];
   metiers: Metier[];
   ecoles: Ecole[];
+  reseaux: Reseau[];
   concours: Concours[];
+  specialites: z.infer<typeof specialite>[];
   types: z.infer<typeof typeEtablissement>[];
   villes: z.infer<typeof ville>[];
   checklist: Checklist;

@@ -1,8 +1,8 @@
 {
   "id": "esef-berrechid",
   "nom": "École supérieure de l'éducation et de la formation de Berrechid",
-  "en_gros": "C'est une école publique où l'on apprend à être professeur, avec des stages dans de vraies classes. La licence dure trois ans. L'école choisit sur dossier, puis avec un entretien.",
   "sigle": "ESEF Berrechid",
+  "en_gros": "C'est une école publique où l'on apprend à être professeur, avec des stages dans de vraies classes. La licence dure trois ans. L'école choisit sur dossier, puis avec un entretien.",
   "type": "esef",
   "secteur": "public",
   "ville": "berrechid",
@@ -23,6 +23,16 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "presentation",
+        "physique-chimie-berrechid"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": null,
@@ -105,6 +115,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "primaire-berrechid",
@@ -135,7 +146,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

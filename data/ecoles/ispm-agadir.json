@@ -1,8 +1,8 @@
 {
   "id": "ispm-agadir",
   "nom": "Institut supérieur des pêches maritimes",
-  "en_gros": "C'est l'école publique des métiers de la pêche. On y entre juste après un bac scientifique ou technique, par un concours, pour une licence en trois ans. On peut y dormir : il y a un internat.",
   "sigle": "ISPM",
+  "en_gros": "C'est l'école publique des métiers de la pêche. On y entre juste après un bac scientifique ou technique, par un concours, pour une licence en trois ans. On peut y dormir : il y a un internat.",
   "type": "institut-specialise",
   "secteur": "public",
   "ville": "agadir",
@@ -18,6 +18,18 @@
     "sources": []
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "ispm-acces",
+        "ispm-avis",
+        "tawjihnet-ispm",
+        "dreamjob-ispm"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": null,
@@ -146,6 +158,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "ispm-acces",
@@ -190,7 +203,6 @@
       "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

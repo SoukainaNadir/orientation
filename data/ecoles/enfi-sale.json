@@ -1,8 +1,8 @@
 {
   "id": "enfi-sale",
   "nom": "École nationale forestière d'ingénieurs",
-  "en_gros": "C'est l'école publique qui forme aux métiers de la forêt. On n'y entre pas juste après le bac. Il faut d'abord réussir deux années de préparation à l'IAV Hassan II (APESA) ou à l'ENA de Meknès, puis une sélection. En tout : environ 6 ans après le bac.",
   "sigle": "ENFI",
+  "en_gros": "C'est l'école publique qui forme aux métiers de la forêt. On n'y entre pas juste après le bac. Il faut d'abord réussir deux années de préparation à l'IAV Hassan II (APESA) ou à l'ENA de Meknès, puis une sélection. En tout : environ 6 ans après le bac.",
   "type": "institut-specialise",
   "secteur": "public",
   "ville": "sale",
@@ -24,6 +24,17 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après bac+2"
+      ],
+      "annee": null,
+      "sources": [
+        "enfi-formation",
+        "iav-prepa",
+        "etudiant-enfi"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": null,
@@ -88,6 +99,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "enfi-formation",
@@ -139,7 +151,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

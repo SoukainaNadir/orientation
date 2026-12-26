@@ -1,8 +1,8 @@
 {
   "id": "ena-meknes",
   "nom": "École nationale d'agriculture de Meknès",
-  "en_gros": "C'est une école publique où l'on devient ingénieur agronome en cinq ans, juste après le bac. On commence par deux années de base, puis on choisit une spécialité : élevage, plantes, économie ou développement rural.",
   "sigle": "ENA Meknès",
+  "en_gros": "C'est une école publique où l'on devient ingénieur agronome en cinq ans, juste après le bac. On commence par deux années de base, puis on choisit une spécialité : élevage, plantes, économie ou développement rural.",
   "type": "institut-specialise",
   "secteur": "public",
   "ville": "meknes",
@@ -23,6 +23,15 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "ena-admission"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2026-2027",
@@ -87,6 +96,7 @@
     "sources": [],
     "note": "Le dossier de candidature au concours coûte 100 DH ; les frais de scolarité sont à vérifier."
   },
+  "image": null,
   "sources": [
     {
       "id": "ena-admission",
@@ -124,7 +134,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

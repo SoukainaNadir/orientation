@@ -1,9 +1,9 @@
 import { ArrowLeft, ChevronRight, ExternalLink } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router';
-import { annees as enAnnees, enDate, enArabe, t, virgule } from '../langue/langue.ts';
+import { annees as enAnnees, compter, enDate, enArabe, t, virgule } from '../langue/langue.ts';
 import { domaines, types, villes } from '../modele/catalogue.ts';
-import type { Domaine, Ecole, Info, Localise, Metier, Source } from '../modele/schemas.ts';
+import type { Domaine, Ecole, Filiere as FiliereEcole, Info, LISTES, Localise, Metier, Reseau, Source } from '../modele/schemas.ts';
 import { natureDe } from '../modele/sources.ts';
 import { useSuivi } from '../suivi/suivi.ts';
 import { IconeDomaine } from './icones.tsx';
@@ -200,6 +200,15 @@ export function LigneFiche({ vers, titre, sous, domaine, apres }: {
   );
 }
 
+export const LigneReseau = ({ reseau }: { reseau: Reseau }) => (
+  <LigneFiche
+    vers={`/reseaux/${reseau.id}`}
+    titre={reseau.nom}
+    sous={t('Ce que ces écoles ont en commun')}
+    domaine={domaines.get(reseau.domaines[0]!)}
+  />
+);
+
 export function LigneEcole({ ecole }: { ecole: Ecole }) {
   const suivie = useSuivi().ecoles[ecole.id];
   return (
@@ -230,6 +239,26 @@ export const OngletsAgenda = () => (
       </NavLink>
     ))}
   </nav>
+);
+
+export const TITRES = {
+  troncs_communs: 'Troncs communs, après le bac',
+  dut: 'DUT, après le bac',
+  filieres: 'Filières',
+  licences: 'Licences',
+  bachelors: 'Bachelors, en un an après un bac+2',
+  cycles_ingenieur: "Cycles d'ingénieur",
+} as const satisfies Record<(typeof LISTES)[number], string>;
+
+export const Filiere = ({ filiere: f }: { filiere: FiliereEcole }) => (
+  <li className="flex items-baseline justify-between gap-3 py-2">
+    <span className="min-w-0">
+      {f.nom}
+      {f.note && <span className="block text-sm text-doux">{f.note}</span>}
+      {f.secondaire && <SourceSecondaire />}
+    </span>
+    {f.places && <span className="shrink-0 whitespace-nowrap text-sm text-doux">{compter(f.places, 'place')}</span>}
+  </li>
 );
 
 export const Pile = ({ children }: { children: ReactNode }) => <div className="grid gap-2">{children}</div>;

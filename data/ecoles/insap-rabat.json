@@ -1,8 +1,8 @@
 {
   "id": "insap-rabat",
   "nom": "Institut national des sciences de l'archéologie et du patrimoine",
-  "en_gros": "C'est l'école publique pour apprendre à fouiller, protéger et raconter le passé du Maroc. On y entre avec le bac, par un concours. La première étape dure trois ans.",
   "sigle": "INSAP",
+  "en_gros": "C'est l'école publique pour apprendre à fouiller, protéger et raconter le passé du Maroc. On y entre avec le bac, par un concours. La première étape dure trois ans.",
   "type": "institut-specialise",
   "secteur": "public",
   "ville": "rabat",
@@ -23,6 +23,16 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "insap-concours",
+        "etudiant-insap"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2025-2026",
@@ -86,6 +96,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "etudiant-insap",
@@ -116,7 +127,6 @@
       "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

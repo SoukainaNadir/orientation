@@ -1,8 +1,8 @@
 {
   "id": "esef-agadir",
   "nom": "École supérieure de l'éducation et de la formation d'Agadir",
-  "en_gros": "C'est une école publique pour apprendre à enseigner. En trois ans, on étudie une matière et la façon de l'expliquer à des élèves. L'école regarde d'abord le dossier, puis fait passer un concours.",
   "sigle": "ESEF Agadir",
+  "en_gros": "C'est une école publique pour apprendre à enseigner. En trois ans, on étudie une matière et la façon de l'expliquer à des élèves. L'école regarde d'abord le dossier, puis fait passer un concours.",
   "type": "esef",
   "secteur": "public",
   "ville": "agadir",
@@ -23,6 +23,16 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "physique-chimie",
+        "primaire"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": null,
@@ -126,6 +136,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "physique-chimie",
@@ -170,7 +181,6 @@
       "consulte_le": "2026-12-25"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

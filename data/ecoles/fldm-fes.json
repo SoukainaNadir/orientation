@@ -1,8 +1,8 @@
 {
   "id": "fldm-fes",
   "nom": "Faculté des lettres et des sciences humaines Dhar El Mahraz de Fès",
-  "en_gros": "C'est une faculté publique de Fès où l'on étudie les langues et la société. On peut par exemple y préparer une licence d'anglais ou de psychologie, en trois ans après le bac.",
   "sigle": "FLDM Fès",
+  "en_gros": "C'est une faculté publique de Fès où l'on étudie les langues et la société. On peut par exemple y préparer une licence d'anglais ou de psychologie, en trois ans après le bac.",
   "type": "flsh",
   "secteur": "public",
   "ville": "fes",
@@ -14,11 +14,26 @@
   "pour_qui": "Pour toi si une langue ou la psychologie te passionne et que tu veux rester à l'université publique.",
   "lien_officiel": "https://www.fldm.usmba.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 34.033,
+      "lon": -4.977
+    },
     "annee": null,
-    "sources": []
+    "sources": [
+      "wikidata"
+    ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "anglais",
+        "psychologie"
+      ]
+    },
     "mode": {
       "valeur": null,
       "annee": null,
@@ -121,6 +136,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "anglais",
@@ -142,9 +158,15 @@
       "url": "https://www.fldm.usmba.ac.ma/wp-content/uploads/2020/10/Master-SDL-S.ELAYACHI-Depliant.pdf",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "wikidata",
+      "titre": "Wikidata : position de l'école",
+      "url": "https://www.wikidata.org/wiki/Q16123198",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

@@ -3,7 +3,7 @@ import { useParams } from 'react-router';
 import { AVerifier, DatesIndicatives, Bandeau, Bientot, Donnee, Donnees, EnGros, LigneEcole, Pile, Section, Sources, SourceSecondaire } from '../composants/base.tsx';
 import { Mots } from '../composants/Mots.tsx';
 import { majuscule, t } from '../langue/langue.ts';
-import { concours, domaines, ecoles, trouver } from '../modele/catalogue.ts';
+import { concours, domaines, ecolesDuConcours } from '../modele/catalogue.ts';
 import { estPassee, periode } from '../modele/etapes.ts';
 import type { Info } from '../modele/schemas.ts';
 import { Introuvable } from './Introuvable.tsx';
@@ -11,7 +11,7 @@ import { Introuvable } from './Introuvable.tsx';
 export function FicheConcours() {
   const fiche = concours.get(useParams().id ?? '');
   if (!fiche) return <Introuvable />;
-  const ses = trouver(ecoles, fiche.ecoles);
+  const ses = ecolesDuConcours(fiche);
   return (
     <>
       <Bandeau fiche={fiche} domaine={domaines.get(ses[0]?.domaines[0] ?? '')} surtitre={majuscule(t('concours'))} titre={fiche.nom} />

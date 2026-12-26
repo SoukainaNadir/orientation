@@ -1,5 +1,5 @@
 import { enArabe } from '../langue/langue.ts';
-import type { Catalogue, Concours, Ecole } from './schemas.ts';
+import { LISTES, type Catalogue, type Concours, type Ecole, type Filiere } from './schemas.ts';
 
 // Seule la langue choisie est chargée ; les deux sont gardées hors ligne.
 const { default: brut } = enArabe ? await import('../genere/catalogue.ar.json') : await import('../genere/catalogue.json');
@@ -12,6 +12,8 @@ const parId = <T extends { id: string }>(liste: T[]) => new Map(liste.map((f) =>
 export const domaines = parId(catalogue.domaines);
 export const metiers = parId(catalogue.metiers);
 export const ecoles = parId(catalogue.ecoles);
+export const reseaux = parId(catalogue.reseaux);
+export const specialites = parId(catalogue.specialites);
 export const concours = parId(catalogue.concours);
 export const types = parId(catalogue.types);
 export const villes = parId(catalogue.villes);
@@ -22,7 +24,13 @@ export const metiersDuDomaine = (id: string) => catalogue.metiers.filter((m) => 
 export const ecolesDuDomaine = (id: string) => catalogue.ecoles.filter((e) => e.domaines.includes(id));
 export const ecolesDuMetier = (id: string) =>
   catalogue.ecoles.filter((e) => e.formations.some((f) => f.metiers.includes(id)));
-export const concoursDeLEcole = (id: string) => catalogue.concours.filter((c) => c.ecoles.includes(id));
+export const ecolesDuReseau = (id: string) => catalogue.ecoles.filter((e) => e.reseau === id);
+export const ecolesDuConcours = (c: Concours) =>
+  catalogue.ecoles.filter((e) => c.ecoles.includes(e.id) || Boolean(e.reseau && c.reseaux?.includes(e.reseau)));
+export const concoursDeLEcole = (id: string) => catalogue.concours.filter((c) => ecolesDuConcours(c).some((e) => e.id === id));
+/** Listes de filières remplies, dans l'ordre des études. */
+export const filieresDeLEcole = (e: Ecole) => LISTES.flatMap((liste) => (e[liste] ? [{ liste, filieres: e[liste] as Filiere[] }] : []));
+export const specialitesDeLEcole = (e: Ecole) => new Set(filieresDeLEcole(e).flatMap((l) => l.filieres.flatMap((f) => f.specialites)));
 export const metiersDeLEcole = (e: Ecole) => trouver(metiers, [...new Set(e.formations.flatMap((f) => f.metiers))]);
 
 const normaliser = (texte: string) =>
@@ -41,6 +49,7 @@ export function rechercher(requete: string) {
     return mots.every((m) => texte.includes(m));
   };
   return {
+    reseaux: catalogue.reseaux.filter((r) => correspond(r.nom, r.nom_fr, r.sigle, types.get(r.type)?.nom_complet)),
     domaines: catalogue.domaines.filter((d) => correspond(d.nom, d.nom_fr, d.resume)),
     metiers: catalogue.metiers.filter((m) => correspond(m.nom, m.nom_fr, m.resume)),
     ecoles: catalogue.ecoles.filter((e) => {

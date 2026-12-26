@@ -100,7 +100,9 @@
           "cpge-rapport"
         ]
       },
-      "types": []
+      "types": [
+        "cpge"
+      ]
     },
     {
       "id": "dut",

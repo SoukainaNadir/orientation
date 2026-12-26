@@ -1,8 +1,8 @@
 {
   "id": "erssm-rabat",
   "nom": "École Royale du Service de Santé Militaire",
-  "en_gros": "C'est l'école des soignants de l'armée : médecins, pharmaciens, dentistes et vétérinaires. On fait des études de santé et on est militaire en même temps.",
   "sigle": "ERSSM",
+  "en_gros": "C'est l'école des soignants de l'armée : médecins, pharmaciens, dentistes et vétérinaires. On fait des études de santé et on est militaire en même temps.",
   "type": "ecole-militaire",
   "secteur": "public",
   "ville": "rabat",
@@ -20,6 +20,15 @@
     "note": "Aucune position fiable trouvée."
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026",
+      "sources": [
+        "9rayti-erssm"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2026",
@@ -77,6 +86,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "map-archane",
@@ -128,7 +138,6 @@
       "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

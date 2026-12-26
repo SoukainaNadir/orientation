@@ -1,6 +1,6 @@
 import { Search } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router';
-import { Bientot, LigneEcole, LigneFiche, LigneMetier, Pile, Section, Titre } from '../composants/base.tsx';
+import { Bientot, LigneEcole, LigneFiche, LigneMetier, LigneReseau, Pile, Section, Titre } from '../composants/base.tsx';
 import { IconeDomaine } from '../composants/icones.tsx';
 import { compter, t } from '../langue/langue.ts';
 import { catalogue, rechercher } from '../modele/catalogue.ts';
@@ -9,7 +9,7 @@ export function Explorer() {
   const [parametres, changer] = useSearchParams();
   const requete = parametres.get('q') ?? '';
   const resultats = requete.trim() ? rechercher(requete) : null;
-  const vide = resultats && !resultats.domaines.length && !resultats.metiers.length && !resultats.ecoles.length;
+  const vide = resultats && !resultats.domaines.length && !resultats.metiers.length && !resultats.ecoles.length && !resultats.reseaux.length;
 
   return (
     <>
@@ -39,8 +39,8 @@ export function Explorer() {
       {resultats && resultats.metiers.length > 0 && (
         <Section titre={t('Métiers')}><Pile>{resultats.metiers.map((m) => <LigneMetier key={m.id} metier={m} />)}</Pile></Section>
       )}
-      {resultats && resultats.ecoles.length > 0 && (
-        <Section titre={t('Écoles')}><Pile>{resultats.ecoles.map((e) => <LigneEcole key={e.id} ecole={e} />)}</Pile></Section>
+      {resultats && resultats.ecoles.length + resultats.reseaux.length > 0 && (
+        <Section titre={t('Écoles')}><Pile>{resultats.reseaux.map((r) => <LigneReseau key={r.id} reseau={r} />)}{resultats.ecoles.map((e) => <LigneEcole key={e.id} ecole={e} />)}</Pile></Section>
       )}
 
       {!resultats && (

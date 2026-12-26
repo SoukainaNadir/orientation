@@ -1,8 +1,8 @@
 {
   "id": "esi-rabat",
   "nom": "École des sciences de l'information",
-  "en_gros": "C'est une école publique où l'on apprend à organiser l'information : données, documents, archives. On n'y entre pas juste après le bac. Il faut passer par les classes préparatoires, ou avoir déjà une licence pour le master.",
   "sigle": "ESI",
+  "en_gros": "C'est une école publique où l'on apprend à organiser l'information : données, documents, archives. On n'y entre pas juste après le bac. Il faut passer par les classes préparatoires, ou avoir déjà une licence pour le master.",
   "type": "ecole-ingenieurs",
   "secteur": "public",
   "ville": "rabat",
@@ -24,6 +24,17 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après bac+2",
+        "après bac+3"
+      ],
+      "annee": null,
+      "sources": [
+        "hcp-esi",
+        "esi-master"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": null,
@@ -107,6 +118,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "osm",
@@ -137,7 +149,6 @@
       "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

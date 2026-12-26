@@ -1,8 +1,8 @@
 {
   "id": "flsh-marrakech",
   "nom": "Faculté des lettres et des sciences humaines de Marrakech",
-  "en_gros": "C'est une faculté publique où l'on étudie les langues et la société. On peut y choisir l'anglais, le français, l'espagnol, la psychologie, la sociologie ou la géographie. Une licence dure trois ans après le bac.",
   "sigle": "FLSH Marrakech",
+  "en_gros": "C'est une faculté publique où l'on étudie les langues et la société. On peut y choisir l'anglais, le français, l'espagnol, la psychologie, la sociologie ou la géographie. Une licence dure trois ans après le bac.",
   "type": "flsh",
   "secteur": "public",
   "ville": "marrakech",
@@ -24,6 +24,18 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "psychologie",
+        "sociologie",
+        "francais",
+        "espagnol"
+      ]
+    },
     "mode": {
       "valeur": null,
       "annee": null,
@@ -180,6 +192,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "psychologie",
@@ -231,7 +244,6 @@
       "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

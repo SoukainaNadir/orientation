@@ -1,8 +1,8 @@
 {
   "id": "fmp-casablanca",
   "nom": "Faculté de médecine et de pharmacie de Casablanca",
-  "en_gros": "C'est une faculté publique pour devenir médecin ou pharmacien. On y entre par un concours, après le bac. Après le doctorat, un autre concours permet de choisir une spécialité : cœur, enfants, chirurgie…",
   "sigle": "FMP Casablanca",
+  "en_gros": "C'est une faculté publique pour devenir médecin ou pharmacien. On y entre par un concours, après le bac. Après le doctorat, un autre concours permet de choisir une spécialité : cœur, enfants, chirurgie…",
   "type": "fmp",
   "secteur": "public",
   "ville": "casablanca",
@@ -23,6 +23,15 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "lematin-places"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2026-2027",
@@ -155,6 +164,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "fmpc-communique",
@@ -206,7 +216,6 @@
       "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

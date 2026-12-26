@@ -15,11 +15,27 @@
   "pour_qui": "Pour toi si tu préfères le concret et que tu veux un premier diplôme après deux ans, sans fermer la porte à la suite.",
   "lien_officiel": "https://www.est.umi.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 33.85698,
+      "lon": -5.57994
+    },
     "annee": null,
-    "sources": []
+    "sources": [
+      "osm"
+    ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac",
+        "après bac+2"
+      ],
+      "annee": null,
+      "sources": [
+        "est-gc",
+        "est-bim"
+      ]
+    },
     "mode": {
       "valeur": "sélection sur dossier",
       "annee": null,
@@ -120,6 +136,243 @@
       "debouches": "Filières citées : génie informatique, développement web et multimédia, intelligence artificielle."
     }
   ],
+  "dut": [
+    {
+      "nom": "Génie civil",
+      "specialites": [
+        "genie-civil"
+      ],
+      "places": 30,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "dut",
+        "est-gc"
+      ]
+    },
+    {
+      "nom": "Génie électrique et technologies émergentes",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "dut"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "dut"
+      ]
+    },
+    {
+      "nom": "Intelligence artificielle et technologies émergentes",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "dut"
+      ]
+    },
+    {
+      "nom": "Développement web et multimédia",
+      "specialites": [
+        "web-multimedia"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "dut"
+      ]
+    },
+    {
+      "nom": "Génie thermique et énergétique",
+      "specialites": [
+        "energie"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "dut"
+      ]
+    },
+    {
+      "nom": "Techniques de management",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "dut"
+      ]
+    },
+    {
+      "nom": "Finance, banque et assurance",
+      "specialites": [
+        "finance-comptabilite"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "dut"
+      ]
+    },
+    {
+      "nom": "Techniques de commercialisation et de communication",
+      "specialites": [
+        "commerce-marketing"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "dut"
+      ]
+    },
+    {
+      "nom": "Publicité et marketing digital",
+      "specialites": [
+        "commerce-marketing"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "dut"
+      ]
+    }
+  ],
+  "bachelors": [
+    {
+      "nom": "Génie civil BTP et BIM",
+      "specialites": [
+        "genie-civil"
+      ],
+      "places": 40,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "bachelors",
+        "est-bim"
+      ]
+    },
+    {
+      "nom": "Ingénierie des systèmes électriques",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "bachelors"
+      ]
+    },
+    {
+      "nom": "Développement mobile et objets connectés",
+      "specialites": [
+        "genie-informatique",
+        "systemes-embarques"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "bachelors"
+      ]
+    },
+    {
+      "nom": "Ingénierie logicielle",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "bachelors"
+      ]
+    },
+    {
+      "nom": "Intelligence artificielle et sciences de données",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "bachelors"
+      ]
+    },
+    {
+      "nom": "Électronique des systèmes embarqués",
+      "specialites": [
+        "systemes-embarques",
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "bachelors"
+      ]
+    },
+    {
+      "nom": "Métiers de la transition énergétique et digitalisation",
+      "specialites": [
+        "energie"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "bachelors"
+      ]
+    },
+    {
+      "nom": "Finance, comptabilité et systèmes de contrôle",
+      "specialites": [
+        "finance-comptabilite",
+        "audit-controle"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "bachelors"
+      ]
+    },
+    {
+      "nom": "Ingénierie et innovation financière",
+      "specialites": [
+        "finance-comptabilite"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "bachelors"
+      ]
+    }
+  ],
   "frais": {
     "valeur": null,
     "annee": null,
@@ -146,6 +399,27 @@
       "titre": "EST Meknès : accueil",
       "url": "https://www.est.umi.ac.ma/",
       "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "dut",
+      "titre": "EST Meknès : les DUT",
+      "url": "https://www.est.umi.ac.ma/type-formation/dut/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "bachelors",
+      "titre": "EST Meknès : les bachelors",
+      "url": "https://www.est.umi.ac.ma/type-formation/bachelor/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/307417838",
+      "officielle": false,
       "consulte_le": "2026-12-26"
     }
   ],

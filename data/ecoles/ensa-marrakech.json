@@ -25,6 +25,15 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "ensa-safi"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2026-2027",
@@ -84,7 +93,127 @@
         "ingenieur-intelligence-artificielle",
         "ingenieur-biomedical"
       ],
-      "debouches": "Spécialités citées par l'école : informatique, cyberdéfense et télécoms, industrie et logistique, réseaux, électronique embarquée, data science et IA, biomédical, finance, mécatronique."
+      "debouches": "Un métier d'ingénieur ou un doctorat. La liste des spécialités est plus bas."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Cycle préparatoire : enseignements généraux et techniques",
+      "specialites": [
+        "mathematiques",
+        "physique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "filieres-fr"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Cyber-défense et systèmes de télécommunications embarqués",
+      "specialites": [
+        "cybersecurite",
+        "reseaux-telecoms",
+        "systemes-embarques"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres-fr"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres-fr"
+      ]
+    },
+    {
+      "nom": "Génie industriel et logistique",
+      "specialites": [
+        "genie-industriel",
+        "logistique-transport"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres-fr"
+      ]
+    },
+    {
+      "nom": "Réseaux, systèmes et services programmables",
+      "specialites": [
+        "reseaux-telecoms"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres-fr"
+      ]
+    },
+    {
+      "nom": "Systèmes électroniques embarqués et commande des systèmes",
+      "specialites": [
+        "systemes-embarques",
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres-fr"
+      ]
+    },
+    {
+      "nom": "Data sciences et intelligence artificielle",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres-fr"
+      ]
+    },
+    {
+      "nom": "Génie biomédical et hospitalier",
+      "specialites": [
+        "biomedical"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres-fr"
+      ]
+    },
+    {
+      "nom": "Ingénierie financière innovante",
+      "specialites": [
+        "finance-comptabilite"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres-fr"
+      ]
+    },
+    {
+      "nom": "Ingénierie mécatronique",
+      "specialites": [
+        "mecatronique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres-fr"
+      ]
     }
   ],
   "frais": {
@@ -92,6 +221,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "presentation",
@@ -127,9 +257,15 @@
       "url": "https://www.openstreetmap.org/way/317572788",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "filieres-fr",
+      "titre": "ENSA Marrakech : formations initiales (en français)",
+      "url": "https://ensa-marrakech.uca.ma/formations/formations-initiales/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

@@ -1,8 +1,8 @@
 {
   "id": "esrft-tanger",
   "nom": "École supérieure Roi Fahd de traduction de Tanger",
-  "en_gros": "C'est une école publique de Tanger pour devenir traducteur ou interprète. On n'y entre pas juste après le bac : il faut d'abord une licence, par exemple d'anglais ou de français. Ensuite, les études durent quatre semestres.",
   "sigle": "ESRFT",
+  "en_gros": "C'est une école publique de Tanger pour devenir traducteur ou interprète. On n'y entre pas juste après le bac : il faut d'abord une licence, par exemple d'anglais ou de français. Ensuite, les études durent quatre semestres.",
   "type": "institut-specialise",
   "secteur": "public",
   "ville": "tanger",
@@ -18,6 +18,16 @@
     "sources": []
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après bac+3"
+      ],
+      "annee": null,
+      "sources": [
+        "esrft-anglais",
+        "esrft-medias"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": "2026-2027",
@@ -121,6 +131,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "esrft",
@@ -151,7 +162,6 @@
       "consulte_le": "2026-12-26"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

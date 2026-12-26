@@ -11,6 +11,7 @@ import { Checklist } from './pages/Checklist.tsx';
 import { FicheConcours } from './pages/FicheConcours.tsx';
 import { FicheDomaine } from './pages/FicheDomaine.tsx';
 import { FicheEcole } from './pages/FicheEcole.tsx';
+import { FicheReseau } from './pages/FicheReseau.tsx';
 import { FicheMetier } from './pages/FicheMetier.tsx';
 import { Explorer } from './pages/Explorer.tsx';
 import { Glossaire } from './pages/Glossaire.tsx';
@@ -62,6 +63,7 @@ export function App() {
           <Route path="/metiers/:id" element={<FicheMetier />} />
           <Route path="/ecoles" element={<ListeEcoles />} />
           <Route path="/ecoles/:id" element={<FicheEcole />} />
+          <Route path="/reseaux/:id" element={<FicheReseau />} />
           <Route path="/concours/:id" element={<FicheConcours />} />
           <Route path="/carte" element={<Suspense fallback={<p className="p-5 text-doux">{t('Chargement')}</p>}><Carte /></Suspense>} />
           <Route path="/comparateur" element={<Comparateur />} />

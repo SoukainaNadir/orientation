@@ -4,6 +4,7 @@
   "sigle": "FST Settat",
   "en_gros": "C'est une faculté publique de sciences. Tu commences par deux ans de bases dans un des six parcours. Après, tu fais une troisième année de licence, ou tu essaies d'entrer en cycle d'ingénieur, qui dure trois ans.",
   "type": "fst",
+  "reseau": "fst",
   "secteur": "public",
   "ville": "settat",
   "domaines": [
@@ -25,6 +26,16 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac",
+        "après bac+2"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "note-fst"
+      ]
+    },
     "mode": {
       "valeur": "sélection sur dossier",
       "annee": "2026-2027",
@@ -81,7 +92,7 @@
         "note": "Quatre semestres."
       },
       "metiers": [],
-      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours ouverts en 2026-2027 : génie biologique (300 places), génie mécanique et systèmes industriels (160 places), mathématiques et sciences des données (100 places), génie informatique (440 places), génie électrique et systèmes embarqués (300 places), génie chimique (300 places)."
+      "debouches": "Une licence, ou un concours pour devenir ingénieur. La liste des parcours et leurs places est plus bas."
     },
     {
       "nom": "Licence en sciences et techniques",
@@ -105,7 +116,7 @@
         "developpeur",
         "ingenieur-genie-civil"
       ],
-      "debouches": "Par exemple : génie civil, génie mécanique et productique, mécatronique, génie informatique, génie digital et intelligence artificielle, sciences biomédicales, technologie agroalimentaire."
+      "debouches": "Un master, un emploi, ou une candidature en cycle d'ingénieur. La liste des licences est plus bas."
     },
     {
       "nom": "Cycle d'ingénieur",
@@ -142,7 +153,311 @@
         "administrateur-systemes-reseaux",
         "chef-de-projet-informatique"
       ],
-      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : il y a un concours. Filières : génie informatique, procédés et ingénierie chimique, biomédical, conception et productique, systèmes électriques et embarqués. Au total, 200 places en première année en 2026-2027."
+      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : il y a un concours. Au total, 200 places en première année en 2026-2027. La liste des filières est plus bas."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Génie biologique",
+      "specialites": [
+        "biologie"
+      ],
+      "places": 300,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie mécanique et systèmes industriels",
+      "specialites": [
+        "genie-mecanique",
+        "genie-industriel"
+      ],
+      "places": 160,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Mathématiques et sciences des données",
+      "specialites": [
+        "mathematiques",
+        "data-ia"
+      ],
+      "places": 100,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": 440,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie électrique et systèmes embarqués",
+      "specialites": [
+        "genie-electrique",
+        "systemes-embarques"
+      ],
+      "places": 300,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    },
+    {
+      "nom": "Génie chimique",
+      "specialites": [
+        "genie-chimique"
+      ],
+      "places": 300,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fst"
+      ]
+    }
+  ],
+  "licences": [
+    {
+      "nom": "Génie civil",
+      "specialites": [
+        "genie-civil"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fsts-licences"
+      ]
+    },
+    {
+      "nom": "Génie digital et intelligence artificielle",
+      "specialites": [
+        "data-ia",
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fsts-licences"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fsts-licences"
+      ]
+    },
+    {
+      "nom": "Mathématiques et sciences de données",
+      "specialites": [
+        "mathematiques",
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fsts-licences"
+      ]
+    },
+    {
+      "nom": "Génie chimique, environnement et digitalisation",
+      "specialites": [
+        "genie-chimique",
+        "eau-environnement"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fsts-licences"
+      ]
+    },
+    {
+      "nom": "Mécatronique",
+      "specialites": [
+        "mecatronique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fsts-licences"
+      ]
+    },
+    {
+      "nom": "Génie des procédés, techniques d'analyse et contrôle qualité",
+      "specialites": [
+        "genie-chimique",
+        "chimie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fsts-licences"
+      ]
+    },
+    {
+      "nom": "Sciences biomédicales",
+      "specialites": [
+        "biomedical",
+        "biologie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fsts-licences"
+      ]
+    },
+    {
+      "nom": "Agriculture et développement durable",
+      "specialites": [
+        "agriculture"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fsts-licences"
+      ]
+    },
+    {
+      "nom": "Électronique, électrotechnique et automatique",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fsts-licences"
+      ]
+    },
+    {
+      "nom": "Géophysique appliquée, matériaux et ingénierie minière",
+      "specialites": [
+        "geosciences",
+        "materiaux"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fsts-licences"
+      ]
+    },
+    {
+      "nom": "Systèmes intelligents et objets connectés",
+      "specialites": [
+        "systemes-embarques",
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fsts-licences"
+      ]
+    },
+    {
+      "nom": "Système d'information et transformation digitale",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fsts-licences"
+      ]
+    },
+    {
+      "nom": "Technologie agroalimentaire",
+      "specialites": [
+        "agroalimentaire"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "fsts-licences"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fsts-ingenieur"
+      ]
+    },
+    {
+      "nom": "Procédés et ingénierie chimique",
+      "specialites": [
+        "genie-chimique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fsts-ingenieur"
+      ]
+    },
+    {
+      "nom": "Ingénierie biomédicale : instrumentation et maintenance",
+      "specialites": [
+        "biomedical"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fsts-ingenieur"
+      ]
+    },
+    {
+      "nom": "Ingénierie de conception et productique",
+      "specialites": [
+        "genie-mecanique",
+        "genie-industriel"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fsts-ingenieur"
+      ]
+    },
+    {
+      "nom": "Systèmes électriques et systèmes embarqués",
+      "specialites": [
+        "genie-electrique",
+        "systemes-embarques"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "fsts-ingenieur"
+      ]
     }
   ],
   "frais": {
@@ -212,6 +527,20 @@
       "id": "fsts-elec",
       "titre": "FST Settat : cycle d'ingénieur systèmes électriques et systèmes embarqués",
       "url": "https://www.fsts.ac.ma/filieres/cycle-ingenieur-ingenierie-systemes-electriques-systemes-embarques",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-licences",
+      "titre": "FST Settat : les licences",
+      "url": "https://www.fsts.ac.ma/filieres/niveaux/licence",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fsts-ingenieur",
+      "titre": "FST Settat : les cycles d'ingénieur",
+      "url": "https://www.fsts.ac.ma/filieres/niveaux/cycle-ingenieur",
       "officielle": true,
       "consulte_le": "2026-12-26"
     }

@@ -1,12 +1,17 @@
 import { SlidersHorizontal } from 'lucide-react';
 import { useState, type ReactNode } from 'react';
 import { useSearchParams } from 'react-router';
-import { comparer, compter, t } from '../langue/langue.ts';
-import { catalogue } from '../modele/catalogue.ts';
+import { comparer, compter, majuscule, t } from '../langue/langue.ts';
+import { catalogue, specialitesDeLEcole } from '../modele/catalogue.ts';
 import { CLES } from '../modele/filtres.ts';
+import { NIVEAUX } from '../modele/schemas.ts';
 
 const typesUtilises = catalogue.types.filter((t) => catalogue.ecoles.some((e) => e.type === t.id));
 const domainesUtilises = catalogue.domaines.filter((d) => catalogue.ecoles.some((e) => e.domaines.includes(d.id)));
+const specialitesUtilisees = new Set(catalogue.ecoles.flatMap((e) => [...specialitesDeLEcole(e)]));
+const specialitesParDomaine = catalogue.domaines
+  .map((d) => ({ domaine: d, specialites: catalogue.specialites.filter((s) => s.domaine === d.id && specialitesUtilisees.has(s.id)) }))
+  .filter((g) => g.specialites.length > 0);
 const villesUtilisees = catalogue.villes
   .filter((v) => catalogue.ecoles.some((e) => e.ville === v.id))
   .sort((a, b) => comparer(a.nom, b.nom));
@@ -27,7 +32,8 @@ export function Filtres({ resultats }: { resultats: number }) {
   const [p, changer] = useSearchParams();
   const [ouvert, setOuvert] = useState(false);
   const types = p.getAll('type');
-  const actifs = CLES.filter((c) => c !== 'type' && p.has(c)).length;
+  const actifs = CLES.filter((c) => p.has(c)).length;
+  const replies = ['domaine', 'lieu', 'secteur', 'concours'].filter((c) => p.has(c)).length;
 
   const modifier = (f: (q: URLSearchParams) => void) => {
     const q = new URLSearchParams(p);
@@ -63,10 +69,27 @@ export function Filtres({ resultats }: { resultats: number }) {
           );
         })}
       </div>
+      <div className="mt-3 grid grid-cols-2 gap-3">
+        <Choix nom={t('Spécialité')} valeur={p.get('specialite') ?? ''} changer={poser('specialite')}>
+          <option value="">{t('Toutes')}</option>
+          {specialitesParDomaine.map(({ domaine, specialites }) => (
+            <optgroup key={domaine.id} label={domaine.nom}>
+              {specialites.map((s) => <option key={s.id} value={s.id}>{s.nom}</option>)}
+            </optgroup>
+          ))}
+        </Choix>
+        <Choix nom={t("Moment d'entrée")} valeur={p.get('niveau') ?? ''} changer={poser('niveau')}>
+          <option value="">{t('Tous')}</option>
+          {NIVEAUX.map((n) => <option key={n} value={n}>{majuscule(t(n))}</option>)}
+        </Choix>
+      </div>
+      {p.has('specialite') && (
+        <p className="mt-2 text-sm text-doux">{t("Seules les écoles dont la liste des filières est déjà remplie apparaissent avec ce filtre.")}</p>
+      )}
       <div className="mt-2 flex items-center justify-between gap-3">
         <button type="button" aria-expanded={ouvert} onClick={() => setOuvert(!ouvert)} className="flex min-h-11 items-center gap-2 font-medium text-majorelle">
           <SlidersHorizontal aria-hidden className="size-5" />
-          {actifs ? t('Filtres ({n})', { n: actifs }) : t('Plus de filtres')}
+          {replies ? t('Filtres ({n})', { n: replies }) : t('Plus de filtres')}
         </button>
         <p role="status" className="text-sm text-doux">{compter(resultats, 'ecole')}</p>
       </div>
@@ -98,7 +121,7 @@ export function Filtres({ resultats }: { resultats: number }) {
           <input type="checkbox" checked={p.has('liste')} onChange={(e) => poser('liste')(e.target.checked ? 'oui' : '')} className="size-5 accent-majorelle" />
           {t('Seulement ma liste')}
         </label>
-        {(actifs > 0 || types.length > 0) && (
+        {actifs > 0 && (
           <button type="button" onClick={() => modifier((q) => CLES.forEach((c) => q.delete(c)))} className="min-h-11 text-sm font-medium text-doux underline underline-offset-4">
             {t('Tout effacer')}
           </button>

@@ -1,8 +1,8 @@
 {
   "id": "fmp-marrakech",
   "nom": "Faculté de médecine et de pharmacie de Marrakech",
-  "en_gros": "C'est une faculté publique pour devenir médecin ou pharmacien. On fait des stages à l'hôpital dès l'été après la première année. Après le doctorat, on peut continuer pour devenir spécialiste, par exemple du cœur ou des enfants.",
   "sigle": "FMP Marrakech",
+  "en_gros": "C'est une faculté publique pour devenir médecin ou pharmacien. On fait des stages à l'hôpital dès l'été après la première année. Après le doctorat, on peut continuer pour devenir spécialiste, par exemple du cœur ou des enfants.",
   "type": "fmp",
   "secteur": "public",
   "ville": "marrakech",
@@ -23,6 +23,16 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "fmpm-med",
+        "fmpm-pharma"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": null,
@@ -150,6 +160,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "fmpm-med",
@@ -194,7 +205,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }

@@ -14,12 +14,26 @@
   "pour_qui": "Pour toi si le numérique t'attire et que tu acceptes de passer d'abord par une classe préparatoire ou une faculté de sciences.",
   "lien_officiel": "https://www.inpt.ac.ma/fr",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 33.98037,
+      "lon": -6.8676
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap."
+    "sources": [
+      "osm"
+    ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après bac+2"
+      ],
+      "annee": null,
+      "sources": [
+        "inpt-admission",
+        "inpt-guide"
+      ]
+    },
     "mode": {
       "valeur": "concours",
       "annee": null,
@@ -110,6 +124,13 @@
       "titre": "INPT : livret d'accueil 2024-2025 (PDF)",
       "url": "https://www.inpt.ac.ma/sites/default/files/DocSite/com/livret_d_accueil_INPT_2024-2025.pdf",
       "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/1014619931",
+      "officielle": false,
       "consulte_le": "2026-12-26"
     }
   ],

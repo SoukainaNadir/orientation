@@ -4,6 +4,7 @@
   "sigle": "FST Taourirt",
   "en_gros": "C'est une petite faculté publique de sciences dans l'Oriental. Pour la rentrée 2026, elle ouvre un seul parcours après le bac : génie informatique. On y apprend les bases pendant deux ans, puis on se spécialise.",
   "type": "fst",
+  "reseau": "fst",
   "secteur": "public",
   "ville": "taourirt",
   "domaines": [
@@ -20,104 +21,20 @@
     "sources": [],
     "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap."
   },
-  "acces": {
-    "mode": {
-      "valeur": "sélection sur dossier",
-      "annee": "2026-2027",
-      "sources": [
-        "note-fst"
+  "troncs_communs": [
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
       ],
-      "note": "Le ministère parle de concours, mais il n'y a pas d'épreuve : le classement se fait avec les notes du bac."
-    },
-    "bac_sciences_physiques": {
-      "valeur": "oui",
+      "places": 100,
       "annee": "2026-2027",
-      "sources": [
-        "note-fst"
-      ],
-      "note": "Coefficient des sciences physiques : 1,4 pour génie chimique et génie biologique, 1,3 pour les autres parcours."
-    },
-    "conditions": {
-      "valeur": "Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Demande en ligne sur CursusSup : du 31 juillet au 23 août en 2026. Le classement compte 75 % de l'examen national et 25 % de l'examen régional, puis multiplie par un coefficient selon le bac et le parcours. Places en première année : 100.",
-      "annee": "2026-2027",
+      "acces": "après le bac",
       "sources": [
         "note-fst"
       ]
-    },
-    "seuil": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "La note du ministère ne donne pas de seuil : le classement change chaque année."
-    }
-  },
-  "formations": [
-    {
-      "nom": "Deux premières années : le tronc commun",
-      "diplome": {
-        "valeur": "DEUST (bac + 2)",
-        "annee": "2026-2027",
-        "sources": [
-          "note-fst"
-        ]
-      },
-      "duree_annees": {
-        "valeur": 2,
-        "annee": "2026-2027",
-        "sources": [
-          "note-fst"
-        ],
-        "note": "Quatre semestres."
-      },
-      "metiers": [],
-      "debouches": "une licence, ou un concours pour devenir ingénieur. Parcours ouvert en 2026-2027 : génie informatique (100 places)."
-    },
-    {
-      "nom": "Licence en sciences et techniques",
-      "diplome": {
-        "valeur": "Licence en sciences et techniques (LST)",
-        "annee": "2026-2027",
-        "sources": [
-          "note-fst"
-        ]
-      },
-      "duree_annees": {
-        "valeur": 3,
-        "annee": "2026-2027",
-        "sources": [
-          "note-fst"
-        ],
-        "note": "Six semestres, tronc commun compris."
-      },
-      "metiers": [],
-      "debouches": "Les spécialités de troisième année sont à vérifier auprès de la faculté."
-    },
-    {
-      "nom": "Cycle d'ingénieur",
-      "diplome": {
-        "valeur": "Diplôme d'ingénieur d'État",
-        "annee": "2026-2027",
-        "sources": [
-          "note-fst"
-        ]
-      },
-      "duree_annees": {
-        "valeur": 3,
-        "annee": "2026-2027",
-        "sources": [
-          "note-fst"
-        ],
-        "note": "Six semestres, après un bac + 2."
-      },
-      "metiers": [],
-      "debouches": "Le passage en cycle d'ingénieur n'est pas automatique : il y a un concours. 40 places en première année en 2026-2027. Les filières ouvertes sont à vérifier auprès de la faculté."
     }
   ],
-  "frais": {
-    "valeur": null,
-    "annee": null,
-    "sources": []
-  },
   "image": null,
   "sources": [
     {

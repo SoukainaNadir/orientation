@@ -1,5 +1,6 @@
 // Textes à traduire de chaque type de fiche. Les nombres, dates et sources viennent toujours de la fiche française.
 import { z } from 'zod';
+import { LISTES } from './schemas.ts';
 
 type Champs = { [cle: string]: Modele };
 type Modele = 'texte' | { liste: Modele } | { parId: Champs } | { champs: Champs };
@@ -8,6 +9,16 @@ const T = 'texte';
 const info = (valeur: Modele): Modele => ({ champs: { valeur, note: T } });
 const noteSeule: Modele = { champs: { note: T } };
 const commun: Champs = { nom: T, en_gros: T, image: { champs: { alt: T } } };
+
+const ecole: Champs = {
+  ...commun,
+  presentation: T,
+  pour_qui: T,
+  acces: { champs: { niveaux: noteSeule, mode: noteSeule, bac_sciences_physiques: noteSeule, conditions: info(T), seuil: info(T) } },
+  formations: { liste: { champs: { nom: T, diplome: info(T), duree_annees: noteSeule, debouches: T } } },
+  frais: info(T),
+};
+const filieres: Champs = Object.fromEntries(LISTES.map((l) => [l, { liste: { champs: { nom: T, note: T } } }]));
 
 export const modeles = {
   domaines: { champs: { ...commun, resume: T, etudes: info(T), matieres_utiles: info({ liste: T }), debouches: info(T), idee_recue: info(T) } },
@@ -25,18 +36,11 @@ export const modeles = {
       etudes: info(T),
     },
   },
-  ecoles: {
-    champs: {
-      ...commun,
-      presentation: T,
-      pour_qui: T,
-      acces: { champs: { mode: noteSeule, bac_sciences_physiques: noteSeule, conditions: info(T), seuil: info(T) } },
-      formations: { liste: { champs: { nom: T, diplome: info(T), duree_annees: noteSeule, debouches: T } } },
-      frais: info(T),
-    },
-  },
+  ecoles: { champs: { ...ecole, ...filieres } },
+  reseaux: { champs: ecole },
   concours: { champs: { ...commun, epreuves: info({ liste: T }), modalites: info(T) } },
   types: { parId: { nom: T, nom_complet: T } },
+  specialites: { parId: { nom: T } },
   villes: { parId: { nom: T, region: T } },
   checklist: { champs: { groupes: { parId: { titre: T, note: T, elements: { parId: { texte: T } } } } } },
   questionnaire: { champs: { questions: { parId: { texte: T, options: { parId: { texte: T, raison: T } } } } } },

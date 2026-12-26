@@ -23,6 +23,18 @@
     ]
   },
   "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac",
+        "après bac+2"
+      ],
+      "annee": null,
+      "sources": [
+        "prepa",
+        "presentation"
+      ],
+      "note": "Après un bac+2 : concours national commun, en troisième ou en quatrième année."
+    },
     "mode": {
       "valeur": "concours",
       "annee": null,
@@ -78,7 +90,104 @@
         "ingenieur-genie-electrique",
         "ingenieur-intelligence-artificielle"
       ],
-      "debouches": "Spécialités citées par l'école : systèmes industriels, systèmes mécaniques, électromécanique, IA et génie informatique, cybersécurité et cloud, mécatronique pour l'automobile et l'aéronautique, systèmes électriques intelligents."
+      "debouches": "Un métier d'ingénieur ou un doctorat. La liste des spécialités est plus bas."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Deux années préparatoires intégrées",
+      "specialites": [
+        "mathematiques",
+        "physique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après le bac",
+      "sources": [
+        "prepa"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Génie des systèmes industriels",
+      "specialites": [
+        "genie-industriel"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "presentation"
+      ]
+    },
+    {
+      "nom": "Génie des systèmes mécaniques industriels",
+      "specialites": [
+        "genie-mecanique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "presentation"
+      ]
+    },
+    {
+      "nom": "Génie électromécanique",
+      "specialites": [
+        "genie-mecanique",
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "presentation"
+      ]
+    },
+    {
+      "nom": "Intelligence artificielle et génie informatique",
+      "specialites": [
+        "data-ia",
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "presentation"
+      ]
+    },
+    {
+      "nom": "Cybersécurité et cloud computing",
+      "specialites": [
+        "cybersecurite"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "presentation"
+      ]
+    },
+    {
+      "nom": "Génie mécatronique pour l'automobile et l'aéronautique",
+      "specialites": [
+        "mecatronique",
+        "aeronautique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "presentation"
+      ]
+    },
+    {
+      "nom": "Management des systèmes électriques intelligents",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "presentation"
+      ]
     }
   ],
   "frais": {
@@ -86,6 +195,7 @@
     "annee": null,
     "sources": []
   },
+  "image": null,
   "sources": [
     {
       "id": "presentation",
@@ -116,7 +226,6 @@
       "consulte_le": "2026-12-24"
     }
   ],
-  "image": null,
   "statut_verification": "à vérifier",
   "verifie_le": null
 }
