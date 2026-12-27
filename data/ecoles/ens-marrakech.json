@@ -26,15 +26,13 @@
   },
   "coordonnees": {
     "valeur": {
-      "lat": 31.6308,
-      "lon": -8.04472,
-      "approximative": true
+      "lat": 31.628627,
+      "lon": -8.0497976
     },
     "annee": null,
     "sources": [
-      "osm"
-    ],
-    "note": "Point du quartier Hay Hassani, pas de l'école."
+      "google-maps"
+    ]
   },
   "formations": [
     {
@@ -216,9 +214,9 @@
       "consulte_le": "2026-12-27"
     },
     {
-      "id": "osm",
-      "titre": "OpenStreetMap : quartier Hay Hassani, faute de repère de l'école",
-      "url": "https://www.openstreetmap.org/node/2255736185",
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=31.628627,-8.0497976",
       "officielle": false,
       "consulte_le": "2026-12-27"
     }

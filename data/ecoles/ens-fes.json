@@ -26,14 +26,13 @@
   },
   "coordonnees": {
     "valeur": {
-      "lat": 34.01622,
-      "lon": -5.04991
+      "lat": 34.0162201,
+      "lon": -5.04734
     },
     "annee": null,
     "sources": [
-      "carte"
-    ],
-    "note": "Centre de la carte affichée sur le site de l'école : le bâtiment peut être un peu à côté."
+      "google-maps"
+    ]
   },
   "formations": [
     {
@@ -213,9 +212,9 @@
       "consulte_le": "2026-12-27"
     },
     {
-      "id": "carte",
-      "titre": "Google Maps : carte affichée sur le site de l'ENS Fès",
-      "url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4060.6430765576374!2d-5.049914923716265!3d34.01622451963027!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd9f8a902f7f6547%3A0x969eef4186176f44!2s%C3%89cole%20Normale%20Sup%C3%A9rieure%20de%20F%C3%A8s!5e1!3m2!1sfr!2sma!4v1741175403822!5m2!1sfr!2sma",
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=34.0162201,-5.04734",
       "officielle": false,
       "consulte_le": "2026-12-27"
     }

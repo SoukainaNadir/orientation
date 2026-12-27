@@ -14,7 +14,7 @@
     "valeur": null,
     "annee": null,
     "sources": [],
-    "note": "La note du ministère indique seulement « 60000 Oujda »."
+    "note": "La note du ministère indique seulement « 60000 Oujda ». Sur Google Maps, l'école est dans le campus de l'Université Mohammed Premier."
   },
   "telephone": {
     "valeur": "0536 50 06 12",
@@ -25,15 +25,13 @@
   },
   "coordonnees": {
     "valeur": {
-      "lat": 34.67787,
-      "lon": -1.92931,
-      "approximative": true
+      "lat": 34.6514358,
+      "lon": -1.9016651
     },
     "annee": null,
     "sources": [
-      "osm"
-    ],
-    "note": "Centre-ville, pas l'école."
+      "google-maps"
+    ]
   },
   "formations": [
     {
@@ -244,9 +242,9 @@
       "consulte_le": "2026-12-27"
     },
     {
-      "id": "osm",
-      "titre": "OpenStreetMap : centre d'Oujda, faute de repère de l'école",
-      "url": "https://www.openstreetmap.org/relation/2527998",
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=34.6514358,-1.9016651",
       "officielle": false,
       "consulte_le": "2026-12-27"
     }

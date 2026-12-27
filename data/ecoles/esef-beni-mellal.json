@@ -15,7 +15,8 @@
     "annee": "2026-2027",
     "sources": [
       "note-licence-education"
-    ]
+    ],
+    "note": "Adresse postale de la note du ministère. Sur Google Maps, l'école est sur le campus M'ghila."
   },
   "telephone": {
     "valeur": "0523 48 02 18",
@@ -26,15 +27,13 @@
   },
   "coordonnees": {
     "valeur": {
-      "lat": 32.33419,
-      "lon": -6.35334,
-      "approximative": true
+      "lat": 32.3666337,
+      "lon": -6.3155367
     },
     "annee": null,
     "sources": [
-      "osm"
-    ],
-    "note": "Centre-ville, pas l'école."
+      "google-maps"
+    ]
   },
   "formations": [
     {
@@ -196,9 +195,9 @@
       "consulte_le": "2026-12-27"
     },
     {
-      "id": "osm",
-      "titre": "OpenStreetMap : centre de Béni Mellal, faute de repère de l'école",
-      "url": "https://www.openstreetmap.org/relation/2882613",
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=32.3666337,-6.3155367",
       "officielle": false,
       "consulte_le": "2026-12-27"
     }

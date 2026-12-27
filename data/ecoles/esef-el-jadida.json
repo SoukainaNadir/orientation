@@ -26,15 +26,13 @@
   },
   "coordonnees": {
     "valeur": {
-      "lat": 33.24439,
-      "lon": -8.45751,
-      "approximative": true
+      "lat": 33.2514983,
+      "lon": -8.4344371
     },
     "annee": null,
     "sources": [
-      "osm"
-    ],
-    "note": "Point pris à El Haouzia, pas à l'école."
+      "google-maps"
+    ]
   },
   "formations": [
     {
@@ -208,9 +206,9 @@
       "consulte_le": "2026-12-27"
     },
     {
-      "id": "osm",
-      "titre": "OpenStreetMap : quartier d'El Haouzia, faute de repère de l'école",
-      "url": "https://www.openstreetmap.org/node/12121418682",
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=33.2514983,-8.4344371",
       "officielle": false,
       "consulte_le": "2026-12-27"
     }
