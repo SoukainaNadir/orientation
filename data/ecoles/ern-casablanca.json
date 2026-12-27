@@ -12,6 +12,20 @@
   "presentation": "L'école des officiers de la Marine Royale. On y apprend la navigation, les radars, les télécommunications et l'énergie, avec des simulateurs et des embarquements sur les frégates.",
   "pour_qui": "Pour toi si tu aimes la physique, la technique et la mer, et que partir en mission loin de chez toi ne te fait pas peur.",
   "lien_officiel": null,
+  "adresse": {
+    "valeur": "Boulevard Sour Jdid, Casablanca",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0522 27 84 51",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.6056,
@@ -149,6 +163,13 @@
       "url": "https://www.openstreetmap.org/way/591899001",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "Portail des CPGE : établissements publics, adresses et téléphones",
+      "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

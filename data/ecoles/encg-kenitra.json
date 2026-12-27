@@ -9,6 +9,20 @@
   "ville": "kenitra",
   "presentation": "Une école publique de l'Université Ibn Tofaïl, sur le campus universitaire. En 2026-2027 : 450 places en première année, 130 en 3e année et 40 en 4e année.",
   "lien_officiel": "https://encg.uit.ac.ma/",
+  "adresse": {
+    "valeur": "Campus universitaire, BP 1420, 14000 Kénitra",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 32 94 21",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 34.24756,
@@ -170,6 +184,13 @@
       "url": "https://www.openstreetmap.org/node/6176287049",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "Etudiant.ma : fiche ENCG Kénitra",
+      "url": "https://www.etudiant.ma/etablissements/encg-kenitra",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

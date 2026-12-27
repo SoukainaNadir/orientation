@@ -9,6 +9,20 @@
   "ville": "agadir",
   "presentation": "Une faculté publique de l'Université Ibn Zohr, dans le quartier Tilila. Elle recrute en médecine et en pharmacie.",
   "lien_officiel": "https://fmpa.uiz.ac.ma/",
+  "adresse": {
+    "valeur": "Quartier Tilila, BP 7519, 80060 Agadir",
+    "annee": null,
+    "sources": [
+      "fmpa-site"
+    ]
+  },
+  "telephone": {
+    "valeur": "0528 22 71 70",
+    "annee": null,
+    "sources": [
+      "fmpa-site"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 30.40688,

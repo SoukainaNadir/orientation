@@ -16,6 +16,20 @@
   "presentation": "Une école publique de l'Université Hassan II, créée en 1986. Elle forme en deux ans, avec des stages en entreprise, à des métiers techniques, mais aussi à la gestion et à la finance. En 2026-2027 : 920 places en première année de DUT.",
   "pour_qui": "Pour toi si tu veux des études courtes et concrètes, avec la possibilité de travailler ou de continuer ensuite.",
   "lien_officiel": "https://www.est-uh2c.ac.ma/",
+  "adresse": {
+    "valeur": "Km 7, route d'El Jadida, Casablanca",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0522 25 22 45",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.54141,
@@ -316,6 +330,13 @@
       "url": "https://www.est-uh2c.ac.ma/formation/formation-initiale/",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "EST Casablanca : site officiel, contact",
+      "url": "https://www.est-uh2c.ac.ma/contact/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

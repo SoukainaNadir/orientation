@@ -9,6 +9,20 @@
   "ville": "settat",
   "presentation": "Une école publique de l'Université Hassan Ier, créée en 1994. Trois stages sont prévus : un mois, deux mois, puis quatre mois pour le projet de fin d'études. En 2026-2027 : 550 places en première année, 130 en 3e année et 40 en 4e année.",
   "lien_officiel": "https://encg-settat.ma/",
+  "adresse": {
+    "valeur": "Km 3, route de Casablanca, BP 658, Settat",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0523 40 12 02",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.03358,
@@ -163,6 +177,13 @@
       "url": "https://www.openstreetmap.org/way/292378419",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "Etudiant.ma : fiche ENCG Settat",
+      "url": "https://www.etudiant.ma/etablissements/encg-settat",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

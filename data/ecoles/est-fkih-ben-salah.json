@@ -16,6 +16,20 @@
   ],
   "presentation": "Une école de l'Université Sultan Moulay Slimane. En 2026-2027 : 960 places en première année de DUT.",
   "lien_officiel": "https://estfbs.usms.ac.ma/",
+  "adresse": {
+    "valeur": "Route de Oued Zem, BP 399, Fquih Ben Salah",
+    "annee": null,
+    "sources": [
+      "accueil"
+    ]
+  },
+  "telephone": {
+    "valeur": "0523 43 49 99",
+    "annee": null,
+    "sources": [
+      "accueil"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 32.5179181,

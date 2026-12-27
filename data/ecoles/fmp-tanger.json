@@ -9,6 +9,13 @@
   "ville": "tanger",
   "presentation": "Une faculté publique de l'Université Abdelmalek Essaâdi. Le bâtiment est à Gzenaya, au sud-ouest de Tanger. Elle recrute en médecine et en pharmacie.",
   "lien_officiel": "http://www.fmpt.ac.ma/",
+  "telephone": {
+    "valeur": "0539 40 38 04",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 35.6859,
@@ -76,6 +83,13 @@
       "url": "https://www.openstreetmap.org/way/1185138225",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "FMP Tanger : site officiel, contact",
+      "url": "http://www.fmpt.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

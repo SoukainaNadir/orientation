@@ -10,6 +10,13 @@
   "presentation": "Une faculté publique de l'Université Mohammed V. On y apprend d'abord les sciences de base (anatomie, biochimie, physiologie), puis la médecine à l'hôpital, avec des stages de plus en plus longs.",
   "pour_qui": "Pour toi si tu aimes la biologie, le contact humain et que des études longues ne te font pas peur.",
   "lien_officiel": "https://fmp.um5.ac.ma/",
+  "adresse": {
+    "valeur": "Avenue Mohamed Belarbi El Alaoui, BP 6203, Rabat",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.98423,
@@ -148,6 +155,13 @@
       "url": "https://www.openstreetmap.org/way/152610309",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche FMP Rabat",
+      "url": "https://www.9rayti.com/ecole/fmp-rabat",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

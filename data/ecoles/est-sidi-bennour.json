@@ -15,6 +15,13 @@
   ],
   "presentation": "Une école de l'Université Chouaïb Doukkali. En 2026-2027 : 280 places en première année de DUT. Les bachelors ouverts restent à trouver.",
   "lien_officiel": "https://www.estsb.ucd.ac.ma/",
+  "adresse": {
+    "valeur": "Avenue des FAR, BP 180, 24350 Sidi Bennour",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 32.64861,
@@ -134,6 +141,13 @@
       "url": "https://www.wikidata.org/wiki/Q98182325",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "EST Sidi Bennour : site officiel, contact",
+      "url": "https://www.estsb.ucd.ac.ma/contact/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

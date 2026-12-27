@@ -14,6 +14,20 @@
   ],
   "presentation": "Une école de l'Université Abdelmalek Essaâdi. En 2026-2027 : 350 places en première année, et 60 places pour les entrées après un bac+2 ou un bac+3. L'école est à Ajdir, à côté d'Al Hoceïma.",
   "lien_officiel": "https://ensah.ma/",
+  "adresse": {
+    "valeur": "Ajdir, BP 03, Al Hoceïma",
+    "annee": null,
+    "sources": [
+      "accueil"
+    ]
+  },
+  "telephone": {
+    "valeur": "0539 80 57 12",
+    "annee": null,
+    "sources": [
+      "accueil"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 35.1727096,

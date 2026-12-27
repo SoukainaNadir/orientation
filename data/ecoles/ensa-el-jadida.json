@@ -14,6 +14,20 @@
   ],
   "presentation": "Une école de l'Université Chouaïb Doukkali. En 2026-2027 : 360 places en première année, et 100 places pour les entrées après un bac+2 ou un bac+3.",
   "lien_officiel": "https://www.ensaj.ucd.ac.ma/",
+  "adresse": {
+    "valeur": "Route d'Azemmour, El Haouzia, BP 5096, 24002 El Jadida",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0523 34 48 22",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.25083,
@@ -193,6 +207,13 @@
       "url": "https://www.openstreetmap.org/way/414813392",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "ENSA El Jadida : site officiel, contact",
+      "url": "https://www.ensaj.ucd.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

@@ -16,6 +16,20 @@
   ],
   "presentation": "Une école de l'Université Mohammed V. En 2026-2027 : 910 places en première année de DUT. Les bachelors ouverts restent à trouver.",
   "lien_officiel": "https://est.um5.ac.ma/",
+  "telephone": {
+    "valeur": "0537 88 15 62",
+    "annee": null,
+    "sources": [
+      "telephone"
+    ]
+  },
+  "adresse": {
+    "valeur": "Avenue Prince Héritier Sidi Mohammed, BP 227, Salé Médina",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 34.04981,
@@ -238,6 +252,20 @@
       "url": "https://www.openstreetmap.org/way/384086919",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche EST Salé",
+      "url": "https://www.9rayti.com/ecole/est-sale-bis",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "telephone",
+      "titre": "Etudiant.ma : fiche EST Salé",
+      "url": "https://www.etudiant.ma/etablissements/est-sale",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

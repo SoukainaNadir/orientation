@@ -14,6 +14,20 @@
   ],
   "presentation": "Une école de l'Université Cadi Ayyad. En 2026-2027 : 500 places en première année de DUT.",
   "lien_officiel": "https://www.uca.ma/este/fr",
+  "adresse": {
+    "valeur": "Km 9, route d'Agadir, Essaouira Al Jadida, BP 383, Essaouira",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0524 79 20 64",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 31.5074,
@@ -248,6 +262,13 @@
       "url": "https://www.openstreetmap.org/node/1187021184",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "Université Cadi Ayyad : liste des établissements",
+      "url": "https://www.uca.ma/fr/etablissements",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

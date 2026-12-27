@@ -9,6 +9,13 @@
   "ville": "fes",
   "presentation": "Une faculté publique de l'Université Sidi Mohamed Ben Abdellah. C'est la seule faculté publique qui réunit la médecine, la pharmacie et la médecine dentaire au concours de 2026.",
   "lien_officiel": "https://ww2.fmp-usmba.ac.ma/",
+  "adresse": {
+    "valeur": "Km 2,2, route de Sidi Harazem, BP 1893, 30000 Fès",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 34.00632,
@@ -164,6 +171,13 @@
       "url": "https://www.openstreetmap.org/way/72852389",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche FMP Fès",
+      "url": "https://www.9rayti.com/ecole/fmp-fes",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

@@ -14,6 +14,20 @@
   ],
   "presentation": "Une école de l'Université Ibn Tofaïl. En 2026-2027 : 400 places en première année, et 100 places pour les entrées après un bac+2 ou un bac+3.",
   "lien_officiel": "https://ensa.uit.ac.ma/",
+  "adresse": {
+    "valeur": "Avenue de l'Université, BP 241, 14000 Kénitra",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0530 21 45 79",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 34.24757,
@@ -167,6 +181,13 @@
       "url": "https://www.openstreetmap.org/node/6176411908",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "ENSA Kénitra : site officiel, contact",
+      "url": "https://ensa.uit.ac.ma/contact/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

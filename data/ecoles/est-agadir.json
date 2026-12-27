@@ -17,6 +17,20 @@
   "presentation": "Une école publique qui propose des études courtes. En Techniques de management, on choisit en deuxième année entre comptabilité et finance, ou opérations internationales. La formation se termine par un projet et un stage. En 2026-2027 : 1 000 places en première année de DUT.",
   "pour_qui": "Pour toi si tu préfères une formation courte et concrète.",
   "lien_officiel": "https://www.esta.ac.ma/",
+  "telephone": {
+    "valeur": "0528 23 25 83",
+    "annee": null,
+    "sources": [
+      "telephone"
+    ]
+  },
+  "adresse": {
+    "valeur": "Boulevard Abderrahim Bouabid, cité Riad Salam, BP 33/S, Agadir",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 30.4066,
@@ -310,6 +324,20 @@
       "url": "https://www.wikidata.org/wiki/Q3578466",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche EST Agadir",
+      "url": "https://www.9rayti.com/ecole/est-agadir",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "telephone",
+      "titre": "Université Ibn Zohr : EST Agadir",
+      "url": "https://www.uiz.ac.ma/ecole-superieure-de-technologie-agadir",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

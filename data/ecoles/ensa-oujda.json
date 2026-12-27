@@ -14,6 +14,13 @@
   ],
   "presentation": "Une école de l'Université Mohammed Premier. En 2026-2027 : 400 places en première année, et 130 places pour les entrées après un bac+2 ou un bac+3. Le site de l'école n'a pas pu être lu : la liste des spécialités vient d'une source secondaire.",
   "lien_officiel": "https://ensao.ump.ma/",
+  "adresse": {
+    "valeur": "Complexe universitaire, Hay Al Qods, BP 669, 60000 Oujda",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 34.6512,
@@ -204,6 +211,13 @@
       "url": "https://www.openstreetmap.org/node/2965762269",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche ENSA Oujda",
+      "url": "https://www.9rayti.com/ecole/ensa-oujda",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

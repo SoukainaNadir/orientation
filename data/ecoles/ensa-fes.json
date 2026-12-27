@@ -14,6 +14,13 @@
   ],
   "presentation": "Une école de l'Université Sidi Mohamed Ben Abdellah. En 2026-2027 : 360 places en première année, et 100 places pour les entrées après un bac+2 ou un bac+3.",
   "lien_officiel": "https://ensaf.ac.ma/",
+  "adresse": {
+    "valeur": "Avenue Moulay Abdallah, km 5, route d'Imouzzer, Fès",
+    "annee": null,
+    "sources": [
+      "accueil"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.99641,
