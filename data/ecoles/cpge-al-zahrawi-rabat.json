@@ -1,0 +1,88 @@
+{
+  "id": "cpge-al-zahrawi-rabat",
+  "nom": "CPGE de Rabat, lycée Al-Zahrawi",
+  "sigle": "CPGE Al-Zahrawi Rabat",
+  "type": "cpge",
+  "reseau": "cpge",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "ingenierie",
+    "informatique"
+  ],
+  "presentation": "Un lycée en partenariat entre le ministère et une fondation, à Rabat. En 2025-2026 : 24 élèves en première année.",
+  "pour_qui": "Pour toi si tu vises une école d'ingénieurs et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : MPSI.",
+  "lien_officiel": "https://az-cpge.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.97828,
+      "lon": -6.87153
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "Position approximative."
+  },
+  "filieres": [
+    {
+      "nom": "Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP)",
+      "specialites": [
+        "cpge-mpsi"
+      ],
+      "places": null,
+      "annee": "2020-2021",
+      "acces": "après le bac",
+      "sources": [
+        "cpge-rapport-2021"
+      ],
+      "note": "Dernier rapport officiel lisible : 2020-2021. À confirmer pour cette année."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Le site du lycée ne donne pas les frais."
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "cpge-accueil",
+      "titre": "Portail des CPGE : actualités et liste des centres",
+      "url": "https://www.cpge.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cpge-rapport",
+      "titre": "Portail des CPGE : rapport de rentrée 2025-2026 (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cpge-rapport-2021",
+      "titre": "Portail des CPGE : rapport de rentrée 2020-2021 (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2021.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "az-cpge",
+      "titre": "CPGE Al Zahrawi : site officiel",
+      "url": "https://az-cpge.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position du lycée",
+      "url": "https://www.openstreetmap.org/node/8738795367",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

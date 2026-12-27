@@ -1,0 +1,81 @@
+{
+  "id": "cpge-mohammed-v-beni-mellal",
+  "nom": "CPGE de Béni Mellal, lycée Mohammed V",
+  "sigle": "CPGE Béni Mellal",
+  "type": "cpge",
+  "reseau": "cpge",
+  "secteur": "public",
+  "ville": "beni-mellal",
+  "domaines": [
+    "ingenierie",
+    "informatique"
+  ],
+  "presentation": "Un centre public de classes préparatoires, à Béni Mellal, avec deux filières. Au total, 128 places en première année en 2026-2027.",
+  "pour_qui": "Pour toi si tu vises une école d'ingénieurs et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : MPSI.",
+  "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+  "coordonnees": {
+    "valeur": {
+      "lat": 32.34954,
+      "lon": -6.34373
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "Le lycée est noté « Lycée technique Mohammed V » sur la carte, avenue du 20 Août, comme l'adresse officielle."
+  },
+  "filieres": [
+    {
+      "nom": "Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP)",
+      "specialites": [
+        "cpge-mpsi"
+      ],
+      "places": 64,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "cpge-annexes-2026"
+      ],
+      "note": "Recrute dans : Béni Mellal-Khénifra."
+    },
+    {
+      "nom": "Technologie et sciences industrielles (TSI)",
+      "specialites": [
+        "cpge-tsi"
+      ],
+      "places": 64,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "cpge-annexes-2026"
+      ],
+      "note": "Recrute dans : Béni Mellal-Khénifra."
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "cpge-annexes-2026",
+      "titre": "Annexes de la note 055x26 : places par centre, parts par bac et calendrier 2026 (PDF en arabe)",
+      "url": "https://www.cpge.ac.ma/documents/Selection/2026/CPGE_NoteSelection_Annexes.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cpge-acces",
+      "titre": "Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027",
+      "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position du lycée",
+      "url": "https://www.openstreetmap.org/node/11187355969",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

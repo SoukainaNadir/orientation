@@ -1,0 +1,95 @@
+{
+  "id": "cpge-moulay-idriss-fes",
+  "nom": "CPGE de Fès, lycée Moulay Idriss",
+  "sigle": "CPGE Fès",
+  "type": "cpge",
+  "reseau": "cpge",
+  "secteur": "public",
+  "ville": "fes",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "commerce-gestion"
+  ],
+  "presentation": "Un centre public de classes préparatoires, à Fès, avec trois filières. Au total, 280 places en première année en 2026-2027.",
+  "pour_qui": "Pour toi si tu vises une école d'ingénieurs ou une école de commerce et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : PCSI, MPSI.",
+  "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.06022,
+      "lon": -4.98599
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "Position approximative."
+  },
+  "filieres": [
+    {
+      "nom": "Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP)",
+      "specialites": [
+        "cpge-mpsi"
+      ],
+      "places": 140,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "cpge-annexes-2026"
+      ],
+      "note": "Recrute dans : Fès-Meknès."
+    },
+    {
+      "nom": "Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI)",
+      "specialites": [
+        "cpge-pcsi"
+      ],
+      "places": 68,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "cpge-annexes-2026"
+      ],
+      "note": "Recrute dans : Fès-Meknès et Oriental."
+    },
+    {
+      "nom": "Économique et commerciale, voie technologique (ECT)",
+      "specialites": [
+        "cpge-economie"
+      ],
+      "places": 72,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "cpge-annexes-2026"
+      ],
+      "note": "Recrute dans : Fès-Meknès et Béni Mellal-Khénifra. La filière ne s'ouvre pas dans ce centre si 20 personnes ou moins s'y inscrivent."
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "cpge-annexes-2026",
+      "titre": "Annexes de la note 055x26 : places par centre, parts par bac et calendrier 2026 (PDF en arabe)",
+      "url": "https://www.cpge.ac.ma/documents/Selection/2026/CPGE_NoteSelection_Annexes.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cpge-acces",
+      "titre": "Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027",
+      "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position du lycée",
+      "url": "https://www.openstreetmap.org/way/317530083",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
