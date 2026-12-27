@@ -14,10 +14,16 @@
   "pour_qui": "Pour toi si tu vises une école d'ingénieurs et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : PCSI, MPSI.",
   "lien_officiel": "https://www.cpge.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 32.23274,
+      "lon": -7.9465,
+      "approximative": true
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : le lycée n'a pas été trouvé sur OpenStreetMap."
+    "sources": [
+      "osm"
+    ],
+    "note": "L'adresse du lycée n'a pas été trouvée."
   },
   "filieres": [
     {
@@ -100,6 +106,13 @@
       "url": "https://www.tawjihnet.net/vb/threads/35562",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : centre de Benguerir, faute d'adresse",
+      "url": "https://www.openstreetmap.org/relation/5175806",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",
