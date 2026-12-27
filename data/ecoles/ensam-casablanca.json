@@ -13,6 +13,20 @@
   "presentation": "Une école d'ingénieurs publique de l'Université Hassan II, créée en 2010 et accessible juste après le bac. Deux années préparatoires intégrées, puis trois années de cycle ingénieur, avec trois stages obligatoires.",
   "pour_qui": "Pour toi si tu aimes comprendre comment fonctionnent les machines et les usines, et que tu veux entrer dans une école d'ingénieurs dès le bac.",
   "lien_officiel": "https://www.ensam-casa.ma/",
+  "adresse": {
+    "valeur": "50, avenue Nil, Sidi Othmane, 20670 Casablanca",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0522 56 42 22",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.5594,
@@ -206,6 +220,13 @@
       "url": "https://www.dreamjob.ma/orientation/inscription-concours-ensam-2026-2027/",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "ENSAM Casablanca : site officiel, contact",
+      "url": "https://www.ensam-casa.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

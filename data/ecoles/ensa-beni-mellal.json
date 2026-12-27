@@ -15,6 +15,13 @@
   ],
   "presentation": "Une école de l'Université Sultan Moulay Slimane. En 2026-2027 : 250 places en première année, et 60 places pour les entrées après un bac+2 ou un bac+3.",
   "lien_officiel": "https://ensabm.usms.ac.ma/",
+  "adresse": {
+    "valeur": "Campus universitaire M'ghila, BP 591, 23000 Béni Mellal",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 32.37501,
@@ -149,6 +156,13 @@
       "url": "https://www.wikidata.org/wiki/Q124908420",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "ENSA Béni Mellal : site officiel, contact",
+      "url": "https://ensabm.usms.ac.ma/contact-us/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

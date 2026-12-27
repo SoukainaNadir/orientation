@@ -14,11 +14,29 @@
   "presentation": "Un centre public de classes préparatoires, à Safi, avec trois filières. Au total, 232 places en première année en 2026-2027.",
   "pour_qui": "Pour toi si tu vises une école d'ingénieurs ou une école de commerce et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : MPSI, ECS.",
   "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
-  "coordonnees": {
-    "valeur": null,
+  "adresse": {
+    "valeur": "Quartier Sidi Abdelkarim, BP 275, Safi",
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : le lycée n'a pas été trouvé sur OpenStreetMap. Adresse officielle : quartier Sidi Abdelkarim."
+    "sources": [
+      "cpge-acces"
+    ]
+  },
+  "telephone": {
+    "valeur": "0524 66 94 45",
+    "annee": null,
+    "sources": [
+      "cpge-acces"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 32.3086843,
+      "lon": -9.2250993
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
   },
   "filieres": [
     {
@@ -76,6 +94,13 @@
       "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=32.3086843,-9.2250993",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

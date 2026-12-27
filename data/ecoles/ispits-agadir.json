@@ -9,6 +9,13 @@
   "ville": "agadir",
   "presentation": "Un institut public du ministère de la Santé, à Agadir. En 2026 : 370 places, dans 17 options.",
   "lien_officiel": "http://ispits.sante.gov.ma/AGADIR/Pages/default.aspx",
+  "adresse": {
+    "valeur": "Hôpital Hassan II, Agadir",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 30.43706,
@@ -351,6 +358,13 @@
       "url": "https://www.openstreetmap.org/way/437290612",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche ISPITS Agadir",
+      "url": "https://www.9rayti.com/ecole/ifcs-agadir",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

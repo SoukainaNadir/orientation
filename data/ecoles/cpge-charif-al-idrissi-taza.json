@@ -14,11 +14,29 @@
   "presentation": "Un centre public de classes préparatoires, à Taza, avec deux filières. Au total, 134 places en première année en 2026-2027.",
   "pour_qui": "Pour toi si tu vises une école d'ingénieurs ou une école de commerce et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : MPSI, ECS.",
   "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
-  "coordonnees": {
-    "valeur": null,
+  "adresse": {
+    "valeur": "Hay Mssilla, Taza Haut, 35010 Taza",
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : le lycée n'a pas été trouvé sur OpenStreetMap. Adresse officielle : Hay Mssilla, Taza Haut."
+    "sources": [
+      "cpge-acces"
+    ]
+  },
+  "telephone": {
+    "valeur": "0535 27 09 10",
+    "annee": null,
+    "sources": [
+      "cpge-acces"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.2038965,
+      "lon": -4.0201908
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
   },
   "filieres": [
     {
@@ -63,6 +81,13 @@
       "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=34.2038965,-4.0201908",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

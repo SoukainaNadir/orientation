@@ -13,11 +13,22 @@
   "presentation": "Un centre public de classes préparatoires, à Dakhla, avec une seule filière. Au total, 36 places en première année en 2026-2027.",
   "pour_qui": "Pour toi si tu vises une école d'ingénieurs et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : PCSI.",
   "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
-  "coordonnees": {
-    "valeur": null,
+  "telephone": {
+    "valeur": "0528 93 16 34",
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : le lycée n'a pas été trouvé sur OpenStreetMap."
+    "sources": [
+      "cpge-acces"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 23.7124333,
+      "lon": -15.9476567
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
   },
   "filieres": [
     {
@@ -49,6 +60,13 @@
       "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=23.7124333,-15.9476567",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

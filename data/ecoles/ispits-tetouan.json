@@ -9,6 +9,13 @@
   "ville": "tetouan",
   "presentation": "Un établissement public du ministère de la Santé, à Tétouan. C'est une annexe de l'ISPITS de Tanger. En 2026 : 185 places, dans 9 options.",
   "lien_officiel": "http://ispits.sante.gov.ma/",
+  "adresse": {
+    "valeur": "Hôpital civil, Tétouan",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 35.5726388,
@@ -222,6 +229,13 @@
       "id": "google-maps",
       "titre": "Google Maps (fiche de l'établissement)",
       "url": "https://www.google.com/maps?q=35.5726388,-5.3552578",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche ISPITS Tétouan",
+      "url": "https://www.9rayti.com/ecole/ifcs-tetouan",
       "officielle": false,
       "consulte_le": "2026-12-27"
     }

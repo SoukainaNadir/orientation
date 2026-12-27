@@ -11,7 +11,7 @@ const universitesPrivees = ['uir.ac.ma', 'upf.ac.ma', 'upm.ac.ma'];
  */
 const officiels = [
   // Universités et écoles
-  'uca.ma', 'ump.ma', 'univh2c.ma', 'aiac.ma', 'az-cpge.ma', 'concoursena.ma', 'cope.ma', 'encg-settat.ma', 'encgcasa.ma', 'encgt.ma',
+  'uca.ma', 'ump.ma', 'univh2c.ma', 'aiac.ma', 'az-cpge.ma', 'concoursena.ma', 'cope.ma', 'enafes.ma', 'encg-settat.ma', 'encgcasa.ma', 'encgt.ma',
   'ensah.ma', 'ensam-casa.ma', 'fsth.ma', 'groupeiscae.ma', 'inba.ma', 'irfc.ma', 'isadac.ma', 'isitt.ma', 'ism.ma', 'istahttanger.ma', 'lymed.ma',
   // Institutions et organismes
   'abhsebou.ma', 'amci.ma', 'archivesdumaroc.ma', 'casablancacity.ma', 'cese.ma', 'chumarrakech.ma', 'cnesten.org.ma', 'courdescomptes.ma',

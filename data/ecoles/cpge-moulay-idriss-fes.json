@@ -14,16 +14,29 @@
   "presentation": "Un centre public de classes préparatoires, à Fès, avec trois filières. Au total, 280 places en première année en 2026-2027.",
   "pour_qui": "Pour toi si tu vises une école d'ingénieurs ou une école de commerce et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : PCSI, MPSI.",
   "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+  "adresse": {
+    "valeur": "Bab Jiaf, Al Batha, Fès",
+    "annee": null,
+    "sources": [
+      "cpge-acces"
+    ]
+  },
+  "telephone": {
+    "valeur": "0535 63 31 60",
+    "annee": null,
+    "sources": [
+      "cpge-acces"
+    ]
+  },
   "coordonnees": {
     "valeur": {
-      "lat": 34.06022,
-      "lon": -4.98599
+      "lat": 34.0539393,
+      "lon": -4.9859777
     },
     "annee": null,
     "sources": [
-      "osm"
-    ],
-    "note": "Position approximative."
+      "google-maps"
+    ]
   },
   "filieres": [
     {
@@ -83,11 +96,11 @@
       "consulte_le": "2026-12-26"
     },
     {
-      "id": "osm",
-      "titre": "OpenStreetMap : position du lycée",
-      "url": "https://www.openstreetmap.org/way/317530083",
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=34.0539393,-4.9859777",
       "officielle": false,
-      "consulte_le": "2026-12-26"
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

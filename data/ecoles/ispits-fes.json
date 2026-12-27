@@ -9,6 +9,13 @@
   "ville": "fes",
   "presentation": "Un institut public du ministère de la Santé, à Fès. En 2026 : 390 places, dans 20 options.",
   "lien_officiel": "http://ispits.sante.gov.ma/F%C3%88S/Pages/default.aspx",
+  "adresse": {
+    "valeur": "Hôpital Ibn Al Khatib, Fès",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 34.0448268,
@@ -400,6 +407,13 @@
       "id": "google-maps",
       "titre": "Google Maps (fiche de l'établissement)",
       "url": "https://www.google.com/maps?q=34.0448268,-4.9868191",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche ISPITS Fès",
+      "url": "https://www.9rayti.com/ecole/ifcs-fes",
       "officielle": false,
       "consulte_le": "2026-12-27"
     }

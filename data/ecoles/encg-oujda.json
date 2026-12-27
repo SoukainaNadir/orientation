@@ -9,6 +9,20 @@
   "ville": "oujda",
   "presentation": "Une école publique de l'Université Mohammed Premier, dans le complexe universitaire. Ses filières ouvertes sont à vérifier auprès de l'école. En 2026-2027 : 360 places en première année, 130 en 3e année et 40 en 4e année.",
   "lien_officiel": "https://encgo.ump.ma/",
+  "adresse": {
+    "valeur": "Complexe universitaire, BP 658, 60000 Oujda",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0536 50 69 89",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 34.65195,
@@ -62,6 +76,13 @@
       "url": "https://www.openstreetmap.org/way/326451350",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "Etudiant.ma : fiche ENCG Oujda",
+      "url": "https://www.etudiant.ma/etablissements/encg-oujda/contacter",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

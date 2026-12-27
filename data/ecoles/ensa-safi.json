@@ -13,6 +13,20 @@
   ],
   "presentation": "Une école de l'Université Cadi Ayyad. En 2026-2027 : 350 places en première année, et 130 places pour les entrées après un bac+2 ou un bac+3.",
   "lien_officiel": "https://ensas.uca.ma/",
+  "adresse": {
+    "valeur": "Route Sidi Bouzid, BP 63, 46000 Safi",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0656 20 00 07",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 32.32638,
@@ -168,6 +182,13 @@
       "url": "https://www.openstreetmap.org/way/323033278",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "Université Cadi Ayyad : liste des établissements",
+      "url": "https://www.uca.ma/fr/etablissements",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

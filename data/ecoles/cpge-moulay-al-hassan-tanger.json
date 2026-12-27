@@ -14,16 +14,29 @@
   "presentation": "Un centre public de classes préparatoires, à Tanger, avec quatre filières. Au total, 248 places en première année en 2026-2027.",
   "pour_qui": "Pour toi si tu vises une école d'ingénieurs ou une école de commerce et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : PCSI, MPSI, ECS.",
   "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+  "adresse": {
+    "valeur": "Alochar, BP 12044, Tanger",
+    "annee": null,
+    "sources": [
+      "cpge-acces"
+    ]
+  },
+  "telephone": {
+    "valeur": "0539 93 50 98",
+    "annee": null,
+    "sources": [
+      "cpge-acces"
+    ]
+  },
   "coordonnees": {
     "valeur": {
-      "lat": 35.78234,
-      "lon": -5.82393
+      "lat": 35.7823397,
+      "lon": -5.8239355
     },
     "annee": null,
     "sources": [
-      "osm"
-    ],
-    "note": "À contrôler en premier : le lycée porte le même nom sur la carte, mais l'adresse officielle cite un autre lieu, « Alochar »."
+      "google-maps"
+    ]
   },
   "filieres": [
     {
@@ -96,11 +109,11 @@
       "consulte_le": "2026-12-26"
     },
     {
-      "id": "osm",
-      "titre": "OpenStreetMap : position du lycée",
-      "url": "https://www.openstreetmap.org/node/14015549527",
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=35.7823397,-5.8239355",
       "officielle": false,
-      "consulte_le": "2026-12-26"
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

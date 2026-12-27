@@ -14,11 +14,29 @@
   "presentation": "Un centre public de classes préparatoires, à Marrakech, avec trois filières. Au total, 353 places en première année en 2026-2027.",
   "pour_qui": "Pour toi si tu vises une école d'ingénieurs ou une école de commerce et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : PCSI, MPSI.",
   "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
-  "coordonnees": {
-    "valeur": null,
+  "adresse": {
+    "valeur": "Hay Hassani, BP 851, 40000 Marrakech",
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : le lycée n'a pas été trouvé sur OpenStreetMap. Adresse officielle : Hay Hassani."
+    "sources": [
+      "cpge-acces"
+    ]
+  },
+  "telephone": {
+    "valeur": "0524 34 15 49",
+    "annee": null,
+    "sources": [
+      "cpge-acces"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 31.6296148,
+      "lon": -8.0505967
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
   },
   "filieres": [
     {
@@ -76,6 +94,13 @@
       "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=31.6296148,-8.0505967",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

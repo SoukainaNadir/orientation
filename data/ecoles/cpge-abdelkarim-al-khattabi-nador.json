@@ -12,16 +12,29 @@
   "presentation": "Un centre public de classes préparatoires, à Nador, avec deux filières. Au total, 72 places en première année en 2026-2027.",
   "pour_qui": "Pour toi si l'économie et la gestion t'attirent et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : ECS.",
   "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+  "adresse": {
+    "valeur": "BP 133, Nador",
+    "annee": null,
+    "sources": [
+      "cpge-acces"
+    ]
+  },
+  "telephone": {
+    "valeur": "0536 33 16 37",
+    "annee": null,
+    "sources": [
+      "cpge-acces"
+    ]
+  },
   "coordonnees": {
     "valeur": {
-      "lat": 35.17148,
-      "lon": -2.92332
+      "lat": 35.1720809,
+      "lon": -2.9230975
     },
     "annee": null,
     "sources": [
-      "osm"
-    ],
-    "note": "Position approximative."
+      "google-maps"
+    ]
   },
   "filieres": [
     {
@@ -68,11 +81,11 @@
       "consulte_le": "2026-12-26"
     },
     {
-      "id": "osm",
-      "titre": "OpenStreetMap : position du lycée",
-      "url": "https://www.openstreetmap.org/way/225661898",
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=35.1720809,-2.9230975",
       "officielle": false,
-      "consulte_le": "2026-12-26"
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

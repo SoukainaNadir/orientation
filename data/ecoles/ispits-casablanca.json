@@ -9,6 +9,13 @@
   "ville": "casablanca",
   "presentation": "Un institut public du ministère de la Santé, à Casablanca. En 2026 : 480 places, dans 21 options.",
   "lien_officiel": "http://ispits.sante.gov.ma/",
+  "adresse": {
+    "valeur": "Rue Mohamed El Faidouzi (ex-rue Jenner), Casablanca",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.57617,
@@ -409,6 +416,13 @@
       "url": "https://www.openstreetmap.org/node/2902579298",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche ISPITS Casablanca",
+      "url": "https://www.9rayti.com/ecole/ifcs-casablanca",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

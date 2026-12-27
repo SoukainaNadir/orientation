@@ -9,6 +9,20 @@
   "ville": "tanger",
   "presentation": "Une école publique de l'Université Abdelmalek Essaâdi. La liste de filières affichée sur son site date d'avant la réforme : les filières ouvertes sont à vérifier. En 2026-2027 : 500 places en première année, 130 en 3e année et 40 en 4e année.",
   "lien_officiel": "https://encgt.ma/",
+  "adresse": {
+    "valeur": "Route de l'Aéroport, BP 1255, 90000 Tanger",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0539 31 34 87",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 35.75578,
@@ -56,6 +70,13 @@
       "url": "https://www.openstreetmap.org/way/1593718372",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "ENCG Tanger : site officiel, contact",
+      "url": "https://encgt.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",
