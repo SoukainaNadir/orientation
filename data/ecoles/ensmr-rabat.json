@@ -69,14 +69,14 @@
       "note": "Pas d'entrée directe après le bac : il faut d'abord deux ans d'études, par exemple une classe préparatoire MP ou PSI."
     },
     "conditions": {
-      "valeur": "Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DUT, un DEUP ou une licence : ces candidats représentent au plus 20 % de la promotion.",
+      "valeur": "Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DUT, un DEUP ou une licence scientifique : au moins 13/20 de moyenne, deux mentions Assez bien et, pour les bac+2, un diplôme obtenu en quatre semestres. Écrits de maths et de physique.",
       "annee": "2026-2027",
       "sources": [
-        "ensmr-reglement",
-        "ensmr-avis",
+        "ensmr-deug",
+        "ensmr-licence",
         "cnc-rapport"
       ],
-      "note": "Moyennes demandées à vérifier : elles sont dans les avis de l'école."
+      "note": "Les candidats de ce concours représentent au plus 20 % de la promotion."
     },
     "seuil": {
       "valeur": null,
@@ -84,9 +84,12 @@
       "sources": []
     },
     "age": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
+      "valeur": "Concours de l'école : 22 ans au plus à la date du concours avec un bac+2, 23 ans au plus avec une licence.",
+      "annee": "2026-2027",
+      "sources": [
+        "ensmr-deug",
+        "ensmr-licence"
+      ],
       "note": "Pour les élèves de classe préparatoire, la notice 2023 du concours national commun demandait moins de 24 ans au 31 décembre."
     }
   },
@@ -291,6 +294,20 @@
       "id": "ensmr-avis",
       "titre": "ENSMR : avis des concours parallèles 2026",
       "url": "https://www.enim.ac.ma/avis-de-concours-paralleles-de-lensmr-2026/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ensmr-deug",
+      "titre": "ENSMR : concours 2026 après un bac+2, conditions (PDF)",
+      "url": "https://www.enim.ac.ma/wp-content/uploads/2026/06/ConcoursParallele-26_DEUG.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ensmr-licence",
+      "titre": "ENSMR : concours 2026 après une licence, conditions (PDF)",
+      "url": "https://www.enim.ac.ma/wp-content/uploads/2026/06/Concours-dacces-en-1e-Annee-cycle-ingenieur-de-ENSMR-2026-Licence-FS-FST.pdf",
       "officielle": true,
       "consulte_le": "2026-12-27"
     },

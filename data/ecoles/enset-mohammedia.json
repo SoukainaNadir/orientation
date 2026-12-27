@@ -11,7 +11,7 @@
     "informatique",
     "eau-energie-environnement"
   ],
-  "presentation": "Une école de l'Université Hassan II de Casablanca, avec six filières d'ingénieur. Elle recrute par le concours national commun, dans le même groupe que les ENSA et les ENSAM. Elle propose aussi deux DUT en gestion : leur accès est à vérifier.",
+  "presentation": "Une école de l'Université Hassan II de Casablanca, fondée en 1985, avec sept filières d'ingénieur. Elle recrute par le concours national commun, dans le même groupe que les ENSA et les ENSAM.",
   "pour_qui": "Pour toi si l'informatique, l'électricité ou la mécanique t'attirent, avec un côté pratique.",
   "lien_officiel": "https://www.enset-media.ac.ma/",
   "adresse": {
@@ -94,25 +94,30 @@
         "valeur": "Diplôme d'ingénieur d'État",
         "annee": null,
         "sources": [
-          "chabab"
+          "enset-formations",
+          "enset-geer"
         ]
       },
       "duree_annees": {
-        "valeur": null,
+        "valeur": 3,
         "annee": null,
-        "sources": []
+        "sources": [
+          "enset-geer"
+        ],
+        "note": "Six semestres après un bac+2."
       },
       "metiers": [
         "developpeur",
         "data-scientist",
         "ingenieur-cloud",
+        "ingenieur-cybersecurite",
         "ingenieur-genie-electrique",
         "ingenieur-energies-renouvelables",
         "ingenieur-mecanique",
         "ingenieur-industriel",
         "responsable-logistique"
       ],
-      "debouches": "Les métiers suivent la filière choisie : logiciels, données et cloud, électricité, énergies renouvelables, mécanique ou logistique."
+      "debouches": "Les métiers suivent la filière choisie : logiciels, données et cloud, cybersécurité, électricité, énergies renouvelables, mécanique ou logistique."
     }
   ],
   "cycles_ingenieur": [
@@ -126,7 +131,7 @@
       "annee": null,
       "acces": "après bac+2",
       "sources": [
-        "enset-filieres"
+        "enset-formations"
       ]
     },
     {
@@ -138,7 +143,7 @@
       "annee": null,
       "acces": "après bac+2",
       "sources": [
-        "enset-filieres"
+        "enset-formations"
       ]
     },
     {
@@ -150,11 +155,24 @@
       "annee": null,
       "acces": "après bac+2",
       "sources": [
-        "enset-filieres"
+        "enset-formations"
       ]
     },
     {
-      "nom": "Génie électrique, systèmes électriques et énergies renouvelables",
+      "nom": "Ingénierie informatique, cybersécurité et confiance numérique",
+      "specialites": [
+        "cybersecurite",
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "enset-formations"
+      ]
+    },
+    {
+      "nom": "Génie électrique et énergies renouvelables",
       "specialites": [
         "genie-electrique",
         "energie"
@@ -163,7 +181,7 @@
       "annee": null,
       "acces": "après bac+2",
       "sources": [
-        "enset-filieres"
+        "enset-formations"
       ]
     },
     {
@@ -176,7 +194,7 @@
       "annee": null,
       "acces": "après bac+2",
       "sources": [
-        "enset-filieres"
+        "enset-formations"
       ]
     },
     {
@@ -188,7 +206,7 @@
       "annee": null,
       "acces": "après bac+2",
       "sources": [
-        "enset-filieres"
+        "enset-formations"
       ]
     }
   ],
@@ -200,9 +218,23 @@
   "image": null,
   "sources": [
     {
-      "id": "enset-filieres",
-      "titre": "ENSET Mohammedia : filières",
-      "url": "https://www.enset-media.ac.ma/inscription/filieres",
+      "id": "enset-formations",
+      "titre": "ENSET Mohammedia : formation initiale",
+      "url": "https://enset-media.ac.ma/formation-initiale/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "enset-geer",
+      "titre": "ENSET Mohammedia : génie électrique et énergies renouvelables",
+      "url": "https://enset-media.ac.ma/formation/geer-genie-electrique-et-energies-renouvelables/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "enset-presentation",
+      "titre": "ENSET Mohammedia : présentation",
+      "url": "https://enset-media.ac.ma/presentation-de-lenset/",
       "officielle": true,
       "consulte_le": "2026-12-27"
     },
