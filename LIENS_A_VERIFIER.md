@@ -3505,11 +3505,11 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Institut supérieur des professions infirmières et techniques de santé de Rabat
 
 - [ ] [ISPITS de Rabat](http://ispits.sante.gov.ma/RABAT/Pages/Rabat.aspx) (page pas encore ouverte)
+- [ ] [9rayti : fiche ISPITS Rabat](https://www.9rayti.com/ecole/ifcs-rabat) **(source secondaire)**
+  - adresse : Avenue Hassan II, km 4,5, route de Casablanca, Rabat
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1207715420)
   - coordonnees : 33.99648, -6.86336
 - [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
-- [ ] [9rayti : fiche ISPITS Rabat](https://www.9rayti.com/ecole/ifcs-rabat) **(source secondaire)**
-  - adresse : Avenue Hassan II, km 4,5, route de Casablanca, Rabat
 
 ### Institut supérieur des professions infirmières et techniques de santé de Safi
 
