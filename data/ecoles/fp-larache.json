@@ -30,15 +30,13 @@
   },
   "coordonnees": {
     "valeur": {
-      "lat": 35.19509,
-      "lon": -6.15403,
-      "approximative": true
+      "lat": 35.1485305,
+      "lon": -6.1443203
     },
     "annee": null,
     "sources": [
-      "osm"
-    ],
-    "note": "Point placé au centre-ville : adresse exacte à confirmer."
+      "google-maps"
+    ]
   },
   "acces": {
     "niveaux": {
@@ -313,9 +311,9 @@
       "consulte_le": "2026-12-25"
     },
     {
-      "id": "osm",
-      "titre": "OpenStreetMap : centre-ville, faute d'adresse localisée",
-      "url": "https://www.openstreetmap.org/relation/2754034",
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=35.1485305,-6.1443203",
       "officielle": false,
       "consulte_le": "2026-12-27"
     }

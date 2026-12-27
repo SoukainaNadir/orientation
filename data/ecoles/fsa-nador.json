@@ -29,15 +29,14 @@
   },
   "coordonnees": {
     "valeur": {
-      "lat": 35.07284,
-      "lon": -2.94172,
-      "approximative": true
+      "lat": 35.0653598,
+      "lon": -2.9119402
     },
     "annee": null,
     "sources": [
-      "osm"
+      "google-maps"
     ],
-    "note": "Point placé au centre de Selouane : adresse exacte à confirmer."
+    "note": "Fiche Google au nom de l'ancienne faculté polydisciplinaire : adresse exacte à confirmer."
   },
   "acces": {
     "niveaux": {
@@ -289,9 +288,9 @@
       "consulte_le": "2026-12-25"
     },
     {
-      "id": "osm",
-      "titre": "OpenStreetMap : centre-ville, faute d'adresse localisée",
-      "url": "https://www.openstreetmap.org/relation/2457863",
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=35.0653598,-2.9119402",
       "officielle": false,
       "consulte_le": "2026-12-27"
     }

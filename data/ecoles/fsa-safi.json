@@ -30,15 +30,14 @@
   },
   "coordonnees": {
     "valeur": {
-      "lat": 32.26508,
-      "lon": -9.23055,
-      "approximative": true
+      "lat": 32.3286092,
+      "lon": -9.267827
     },
     "annee": null,
     "sources": [
-      "osm"
+      "google-maps"
     ],
-    "note": "Point placé au centre-ville : adresse exacte à confirmer."
+    "note": "Fiche Google au nom de l'ancienne faculté polydisciplinaire : adresse exacte à confirmer."
   },
   "acces": {
     "niveaux": {
@@ -336,9 +335,9 @@
       "consulte_le": "2026-12-25"
     },
     {
-      "id": "osm",
-      "titre": "OpenStreetMap : centre-ville, faute d'adresse localisée",
-      "url": "https://www.openstreetmap.org/relation/2827820",
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=32.3286092,-9.267827",
       "officielle": false,
       "consulte_le": "2026-12-27"
     }
