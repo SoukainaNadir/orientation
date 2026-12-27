@@ -10,10 +10,14 @@
   "presentation": "Une école publique de l'Université Ibn Zohr. Ses filières ouvertes sont à vérifier auprès de l'école. En 2026-2027 : 300 places en première année, 110 en 3e année et 40 en 4e année.",
   "lien_officiel": "https://www.encg-dakhla.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 23.7610094,
+      "lon": -15.9142945
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : école introuvable sur OpenStreetMap et Wikidata."
+    "sources": [
+      "google-maps"
+    ]
   },
   "troncs_communs": [
     {
@@ -44,6 +48,13 @@
       "url": "https://www.9rayti.com/ecole/encg-dakhla",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=23.7610094,-15.9142945",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

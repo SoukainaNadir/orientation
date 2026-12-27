@@ -10,10 +10,14 @@
   "presentation": "Un institut public du ministère de la Santé, à Fès. Les options ouvertes ici et leurs places sont à vérifier.",
   "lien_officiel": "http://ispits.sante.gov.ma/F%C3%88S/Pages/default.aspx",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 34.0448268,
+      "lon": -4.9868191
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : l'institut n'a pas été trouvé sur OpenStreetMap ni sur Wikidata."
+    "sources": [
+      "google-maps"
+    ]
   },
   "image": null,
   "sources": [
@@ -30,6 +34,13 @@
       "url": "https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=34.0448268,-4.9868191",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

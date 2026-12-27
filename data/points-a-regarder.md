@@ -26,4 +26,5 @@
 - **Adresses et téléphones :** quand le site de l'école n'a pas pu être lu, ils viennent de 9rayti ou d'Etudiant.ma et portent la mention « Source secondaire ». Certaines de ces pages sont anciennes : appeler avant de se déplacer.
 - **Faculté de droit et d'économie de Marrakech (FSJES) :** le site de l'université liste maintenant deux facultés, « Sciences juridiques et politiques » et « Économie et gestion ». La fiche reste à séparer en deux.
 - **ESEF Agadir :** le site donne deux lieux, Aït Melloul et le nouveau complexe universitaire d'Agadir.
-- **Positions relevées sur Google Maps :** 13 écoles. Celle de l'ESMAB est le campus de l'Université privée de Fès.
+- **Positions relevées sur Google Maps :** quatre sont à confirmer en premier. EST Ouarzazate : la fiche n'a pas de site officiel. EST Taounate : le repère montre l'Agence nationale des plantes médicinales. ISPITS Tanger : deux sites existent, le repère montre celui de la ville. ISPITS Guelmim : fiche presque vide. Celle de l'ESMAB est le campus de l'Université privée de Fès, et celle de la FMP Errachidia montre ses locaux provisoires à la FST.
+- **Positions approximatives, au centre-ville :** EST, ISPITS et ENCG d'Al Hoceïma, ISPITS Zagora, FMP Kénitra et FMP Settat. Adresse exacte à confirmer.

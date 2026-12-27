@@ -10,10 +10,15 @@
   "presentation": "Selon la presse, les cours ont lieu pour l'instant dans les locaux de l'ENSA et de la FST, en attendant le campus d'Aït Kamra. Ses filières ouvertes sont à vérifier auprès de l'école. En 2026-2027 : 140 places, en première année seulement.",
   "lien_officiel": "https://www.uae.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 35.2472,
+      "lon": -3.9322,
+      "approximative": true
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : l'école est récente et installée dans des locaux provisoires."
+    "sources": [
+      "google-maps"
+    ]
   },
   "troncs_communs": [
     {
@@ -44,6 +49,13 @@
       "url": "https://lematin.ma/regions/al-hoceima-se-dote-de-3-nouveaux-etablissements-denseignement-superieur/365488",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (centre-ville, faute d'adresse)",
+      "url": "https://www.google.com/maps?q=35.2472,-3.9322",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

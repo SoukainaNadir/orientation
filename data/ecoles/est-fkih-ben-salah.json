@@ -17,10 +17,14 @@
   "presentation": "Une école de l'Université Sultan Moulay Slimane. En 2026-2027 : 960 places en première année de DUT.",
   "lien_officiel": "https://estfbs.usms.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 32.5179181,
+      "lon": -6.6690809
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap ni sur Wikidata."
+    "sources": [
+      "google-maps"
+    ]
   },
   "formations": [
     {
@@ -293,6 +297,13 @@
       "url": "https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=32.5179181,-6.6690809",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

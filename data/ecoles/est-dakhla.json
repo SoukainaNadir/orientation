@@ -16,10 +16,14 @@
   "presentation": "Une école de l'Université Ibn Zohr. En 2026-2027 : 510 places en première année de DUT.",
   "lien_officiel": "https://estd.uiz.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 23.7611875,
+      "lon": -15.9148125
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap ni sur Wikidata."
+    "sources": [
+      "google-maps"
+    ]
   },
   "formations": [
     {
@@ -233,6 +237,13 @@
       "url": "https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=23.7611875,-15.9148125",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

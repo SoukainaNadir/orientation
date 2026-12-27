@@ -10,10 +10,14 @@
   "presentation": "Un institut public du ministère de la Santé, à Béni Mellal. Les options ouvertes ici et leurs places sont à vérifier.",
   "lien_officiel": "http://ispits.sante.gov.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 32.3307948,
+      "lon": -6.3516952
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : l'institut n'a pas été trouvé sur OpenStreetMap ni sur Wikidata."
+    "sources": [
+      "google-maps"
+    ]
   },
   "image": null,
   "sources": [
@@ -23,6 +27,13 @@
       "url": "https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=32.3307948,-6.3516952",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

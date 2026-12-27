@@ -13,10 +13,15 @@
   "presentation": "Une école de l'Université Sidi Mohamed Ben Abdellah. En 2026-2027 : 40 places en première année de DUT. Les bachelors ouverts restent à trouver.",
   "lien_officiel": "https://www.usmba.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 34.49811,
+      "lon": -4.8029268
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap ni sur Wikidata."
+    "sources": [
+      "google-maps"
+    ],
+    "note": "Position à confirmer : le repère montre l'Agence nationale des plantes médicinales, où l'école semble installée."
   },
   "formations": [
     {
@@ -70,6 +75,13 @@
       "url": "https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=34.49811,-4.8029268",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

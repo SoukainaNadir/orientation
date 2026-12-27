@@ -16,14 +16,13 @@
   "lien_officiel": "https://ensah.ma/",
   "coordonnees": {
     "valeur": {
-      "lat": 35.172,
-      "lon": -3.86172
+      "lat": 35.1727096,
+      "lon": -3.8620479
     },
     "annee": null,
     "sources": [
-      "wikidata"
-    ],
-    "note": "Position approximative."
+      "google-maps"
+    ]
   },
   "formations": [
     {
@@ -174,11 +173,11 @@
       "consulte_le": "2026-12-24"
     },
     {
-      "id": "wikidata",
-      "titre": "Wikidata : position de l'école",
-      "url": "https://www.wikidata.org/wiki/Q8077988",
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=35.1727096,-3.8620479",
       "officielle": false,
-      "consulte_le": "2026-12-26"
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

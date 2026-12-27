@@ -10,10 +10,15 @@
   "presentation": "Une faculté publique de l'Université Hassan Premier. L'avis d'inscription de 2026 ne concerne que la médecine.",
   "lien_officiel": "https://www.uh1.ac.ma/composantes/sciences-de-la-sante-et-sports/faculte-de-medecine-et-de-pharmacie/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 33.001,
+      "lon": -7.6166,
+      "approximative": true
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : la faculté n'a pas été trouvée sur OpenStreetMap ni sur Wikidata."
+    "sources": [
+      "google-maps"
+    ]
   },
   "formations": [
     {
@@ -76,6 +81,13 @@
       "url": "https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (centre-ville, faute d'adresse)",
+      "url": "https://www.google.com/maps?q=33.0010,-7.6166",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",
