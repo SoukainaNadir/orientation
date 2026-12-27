@@ -73,9 +73,10 @@
     "valeur": "Licence professionnelle dans un ISPITS, filière orthoprothèse, en 3 ans.",
     "annee": "2025-2026",
     "sources": [
-      "amci"
+      "amci",
+      "avis-ispits"
     ],
-    "note": "Les villes où cette filière est ouverte sont à vérifier auprès des ISPITS."
+    "note": "En 2026, aucun ISPITS n'a ouvert cette filière au concours. À vérifier chaque année."
   },
   "image": {
     "fichier": "metier-orthoprothesiste.webp",
@@ -105,6 +106,13 @@
       "url": "https://adala.justice.gov.ma/api/uploads/2025/10/23/Dahir%20n%C2%BA%201-19-119%20portant%20promulgation%20de%20la%20loi%20n%C2%B0%2045-13%20relative%20%C3%A0%20l'exercice%20des%20professions%20de%20r%C3%A9%C3%A9ducation-1761208890894.pdf",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "avis-ispits",
+      "titre": "Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)",
+      "url": "https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",
