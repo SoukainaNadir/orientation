@@ -9,6 +9,20 @@
   "ville": "el-jadida",
   "presentation": "Une école publique de l'Université Chouaïb Doukkali. Ses filières ouvertes sont à vérifier auprès de l'école. En 2026-2027 : 330 places en première année, 130 en 3e année et 40 en 4e année.",
   "lien_officiel": "https://www.encg.ucd.ac.ma/",
+  "adresse": {
+    "valeur": "Angle avenue Ahmed Chaouki et rue de Fès, BP 122, 24000 El Jadida",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0523 39 44 35",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.24882,
@@ -62,6 +76,13 @@
       "url": "https://www.openstreetmap.org/way/320947331",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "Etudiant.ma : fiche ENCG El Jadida",
+      "url": "https://www.etudiant.ma/etablissements/encg-el-jadida/contacter",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

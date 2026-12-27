@@ -9,6 +9,13 @@
   "ville": "oujda",
   "presentation": "Une faculté publique de l'Université Mohammed Premier, à Oujda. Elle recrute en médecine et en pharmacie.",
   "lien_officiel": "http://fmpo.ump.ma/",
+  "adresse": {
+    "valeur": "BP 4867, 60049 Oujda",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 34.65856,
@@ -69,6 +76,13 @@
       "url": "https://www.openstreetmap.org/way/251532785",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche FMP Oujda",
+      "url": "https://www.9rayti.com/ecole/fmp-oujda",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

@@ -9,6 +9,13 @@
   "ville": "laayoune",
   "presentation": "Une faculté publique de l'Université Ibn Zohr, à Laâyoune. Elle recrute en médecine et en pharmacie.",
   "lien_officiel": "http://fmpl.uiz.ac.ma/",
+  "adresse": {
+    "valeur": "Quartier 25 Mars, 70000 Laâyoune",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 27.12934,
@@ -121,6 +128,13 @@
       "url": "https://www.openstreetmap.org/way/1463668305",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche FMP Laâyoune",
+      "url": "https://www.9rayti.com/ecole/fmp-laayoune",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

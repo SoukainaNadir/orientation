@@ -17,6 +17,13 @@
   "presentation": "Une école publique de l'Université Moulay Ismaïl, avec des formations courtes et concrètes. Son bachelor en bâtiment apprend le BIM : construire un bâtiment en 3D avant le chantier. En 2026-2027 : 1 040 places en première année de DUT.",
   "pour_qui": "Pour toi si tu préfères le concret et que tu veux un premier diplôme après deux ans, sans fermer la porte à la suite.",
   "lien_officiel": "https://www.est.umi.ac.ma/",
+  "telephone": {
+    "valeur": "0535 46 70 86",
+    "annee": null,
+    "sources": [
+      "telephone"
+    ]
+  },
   "adresse": {
     "valeur": "Km 5, route d'Agouray, Toulal, BP 3103, 50040 Meknès",
     "annee": null,
@@ -400,6 +407,13 @@
       "id": "contact",
       "titre": "9rayti : fiche EST Meknès",
       "url": "https://www.9rayti.com/ecole/est-meknes",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "telephone",
+      "titre": "Etudiant.ma : fiche EST Meknès",
+      "url": "https://etudiant.ma/etablissements/est-meknes/contacter",
       "officielle": false,
       "consulte_le": "2026-12-27"
     }

@@ -9,6 +9,13 @@
   "ville": "meknes",
   "presentation": "Un établissement public du ministère de la Santé, à Meknès. C'est une annexe de l'ISPITS de Fès. Les options ouvertes ici et leurs places sont à vérifier.",
   "lien_officiel": "http://ispits.sante.gov.ma/",
+  "adresse": {
+    "valeur": "Rue Omar El Farouki, BP 267, Meknès",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.90274,
@@ -34,6 +41,13 @@
       "url": "https://www.openstreetmap.org/way/738914399",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche ISPITS Meknès",
+      "url": "https://www.9rayti.com/ecole/ifcs-meknes",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

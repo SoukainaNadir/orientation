@@ -9,6 +9,13 @@
   "ville": "rabat",
   "presentation": "Un institut public du ministère de la Santé, à Rabat. L'annexe de Kénitra lui est rattachée. Les options ouvertes ici et leurs places sont à vérifier.",
   "lien_officiel": "http://ispits.sante.gov.ma/",
+  "adresse": {
+    "valeur": "Avenue Hassan II, km 4,5, route de Casablanca, Rabat",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.99648,
@@ -41,6 +48,13 @@
       "url": "https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche ISPITS Rabat",
+      "url": "https://www.9rayti.com/ecole/ifcs-rabat",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

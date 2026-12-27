@@ -9,6 +9,20 @@
   "ville": "dakhla",
   "presentation": "Une école publique de l'Université Ibn Zohr. Ses filières ouvertes sont à vérifier auprès de l'école. En 2026-2027 : 300 places en première année, 110 en 3e année et 40 en 4e année.",
   "lien_officiel": "https://www.encg-dakhla.ac.ma/",
+  "adresse": {
+    "valeur": "BP 386, Dakhla",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0528 93 58 53",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 23.7610094,
@@ -54,6 +68,13 @@
       "titre": "Google Maps (fiche de l'établissement)",
       "url": "https://www.google.com/maps?q=23.7610094,-15.9142945",
       "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "contact",
+      "titre": "Université Ibn Zohr : ENCG Dakhla",
+      "url": "https://www.uiz.ac.ma/ecole-nationale-de-commerce-et-de-gestion-dakhla",
+      "officielle": true,
       "consulte_le": "2026-12-27"
     }
   ],

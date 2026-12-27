@@ -28,6 +28,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - **Positions relevées sur OpenStreetMap :** le repère de la FST Guelmim et celui de la faculté des langues d'Aït Melloul ont été posés par des contributeurs, sans contour du bâtiment.
 - **Positions relevées sur Wikidata :** AIAC, École des beaux-arts de Casablanca, EST Agadir, FST Fès et faculté des lettres Dhar El Mehraz. Celle de l'EST Agadir est approximative.
 - **Adresses et téléphones :** quand le site de l'école n'a pas pu être lu, ils viennent de 9rayti ou d'Etudiant.ma et portent la mention « Source secondaire ». Certaines de ces pages sont anciennes : appeler avant de se déplacer.
+- **ISPITS, adresses :** elles viennent de 9rayti, qui cite encore l'ancien nom (IFCS). Celle de Marrakech n'est pas reprise : 9rayti la place dans la médina, alors que Google Maps montre l'hôpital Ibn Tofaïl. Aucun téléphone n'a été trouvé.
+- **Adresses anciennes écartées :** ENCG Béni Mellal (l'école a un nouveau siège au campus M'ghila) et le téléphone de l'ENSA Fès, donné avec une ancienne adresse.
 - **Faculté de droit et d'économie de Marrakech (FSJES) :** le site de l'université liste maintenant deux facultés, « Sciences juridiques et politiques » et « Économie et gestion ». La fiche reste à séparer en deux.
 - **ESEF Agadir :** le site donne deux lieux, Aït Melloul et le nouveau complexe universitaire d'Agadir.
 - **Positions relevées sur Google Maps :** quatre sont à confirmer en premier. EST Ouarzazate : la fiche n'a pas de site officiel. EST Taounate : le repère montre l'Agence nationale des plantes médicinales. ISPITS Tanger : deux sites existent, le repère montre celui de la ville. ISPITS Guelmim : fiche presque vide. Celle de l'ESMAB est le campus de l'Université privée de Fès, et celle de la FMP Errachidia montre ses locaux provisoires à la FST.
@@ -266,6 +268,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (72 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Quartier Mohammed VI, Ihchach, BP 1301, 80030 Agadir
+  - telephone : 0528 22 91 15
 
 ### CPGE d'El Jadida, lycée Errazi
 
@@ -275,6 +279,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (72 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - telephone : 0523 34 32 87
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/?mlat=33.23905&mlon=-8.49978#map=18/33.23905/-8.49978)
   - coordonnees : 33.23905, -8.49978
 
@@ -291,6 +296,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (93 places, 2026-2027)
   - filieres : Technologie et sciences industrielles (TSI) (64 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Boulevard Allal Ben Abdellah, Sidi Ziane, Oujda
+  - telephone : 0536 68 31 89
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/293798141)
   - coordonnees : 34.67755, -1.92053
 
@@ -314,6 +321,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (64 places, 2026-2027)
   - filieres : Technologie et sciences industrielles (TSI) (64 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Boulevard du 20 Août, Aïn Asserdoun, 23002 Béni Mellal
+  - telephone : 0523 48 32 43
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/node/11187355969)
   - coordonnees : 32.34954, -6.34373
 
@@ -324,6 +333,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (36 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : 15, rue Riad, Sidi Belyout, Casablanca
+  - telephone : 0522 22 33 07
 
 ### CPGE de Casablanca, lycée d'excellence Mohammed VI
 
@@ -342,6 +353,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (175 places, 2026-2027)
   - filieres : Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI) (70 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Boulevard du 2 Mars, Derb Soltan, 20000 Casablanca
+  - telephone : 0522 28 60 01
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/214267811)
   - coordonnees : 33.57748, -7.61374
 
@@ -350,6 +363,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Annexes de la note 055x26 : places par centre, parts par bac et calendrier 2026 (PDF en arabe)](https://www.cpge.ac.ma/documents/Selection/2026/CPGE_NoteSelection_Annexes.pdf)
   - filieres : Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - telephone : 0528 93 16 34
 
 ### CPGE de Fès, lycée Moulay Idriss
 
@@ -358,6 +372,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI) (68 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Bab Jiaf, Al Batha, Fès
+  - telephone : 0535 63 31 60
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/317530083)
   - coordonnees : 34.06022, -4.98599
 
@@ -368,6 +384,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI) (60 places, 2026-2027)
   - filieres : Économique et commerciale, voie scientifique (ECS) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - telephone : 0528 87 21 09
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/node/5247477223)
   - coordonnees : 28.99498, -10.05118
 
@@ -379,6 +396,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (36 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Route 405, près de l'Institut royal de police, Kénitra
+  - telephone : 0537 37 99 16
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/node/11519279939)
   - coordonnees : 34.24366, -6.57486
 
@@ -387,6 +406,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Annexes de la note 055x26 : places par centre, parts par bac et calendrier 2026 (PDF en arabe)](https://www.cpge.ac.ma/documents/Selection/2026/CPGE_NoteSelection_Annexes.pdf)
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (70 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Boulevard Ibrahim Erroudani, Khouribga
+  - telephone : 0523 49 74 58
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/530082232)
   - coordonnees : 32.88678, -6.91847
 
@@ -396,6 +417,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (60 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (30 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - telephone : 0528 89 23 38
 
 ### CPGE de Marrakech, lycée Ibn Timiya
 
@@ -404,12 +426,16 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI) (105 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Hay Hassani, BP 851, 40000 Marrakech
+  - telephone : 0524 34 15 49
 
 ### CPGE de Martil, Lycée Méditerranéen (LYMED)
 
 - [ ] [Portail des CPGE : actualités et liste des centres](https://www.cpge.ac.ma/)
 - [ ] [Portail des CPGE : rapport de rentrée 2025-2026 (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
 - [ ] [Lycée Méditerranéen : site officiel](https://lymed.ma/)
+  - adresse : Tétouan Shore, route de Cabo Negro, Martil
+  - telephone : 0539 97 83 07
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP)
   - frais : Bourse complète (cours, logement, repas) pour les élèves les mieux classés, bourse partielle selon les revenus de la famille.
 
@@ -419,6 +445,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (108 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - telephone : 0535 52 02 17
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/308236948)
   - coordonnees : 33.90433, -5.54554
 
@@ -428,6 +455,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (124 places, 2026-2027)
   - filieres : Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI) (64 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Boulevard Abdelkrim El Khattabi, Sebata, Meknès
+  - telephone : 0535 53 67 90
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/1214627130)
   - coordonnees : 33.88062, -5.56956
 
@@ -437,6 +466,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (64 places, 2026-2027)
   - filieres : Technologie et sciences industrielles (TSI) (96 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Boulevard Hassan II, Mohammedia
+  - telephone : 0523 32 29 52
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/422884241)
   - coordonnees : 33.70484, -7.36392
 
@@ -446,6 +477,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (36 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : BP 133, Nador
+  - telephone : 0536 33 16 37
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/225661898)
   - coordonnees : 35.17148, -2.92332
 
@@ -473,6 +506,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (137 places, 2026-2027)
   - filieres : Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI) (68 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Avenue Mohammed V, Rabat
+  - telephone : 0537 70 74 60
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/987232937)
   - coordonnees : 34.01252, -6.83425
 
@@ -482,6 +517,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (72 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Avenue Abdelouahed El Marrakchi, Agdal Riyad, Rabat
+  - telephone : 0537 72 63 92
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/330101118)
   - coordonnees : 34.01588, -6.84292
 
@@ -492,6 +529,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Technologie et sciences industrielles (TSI) (96 places, 2026-2027)
   - filieres : Économique et commerciale, voie scientifique (ECS) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Quartier Sidi Abdelkarim, BP 275, Safi
+  - telephone : 0524 66 94 45
 
 ### CPGE de Salé, lycée Salmane Al Farissi
 
@@ -499,6 +538,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (105 places, 2026-2027)
   - filieres : Technologie et sciences industrielles (TSI) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Boulevard de la Marche Verte, Bettana, Salé
+  - telephone : 0579 79 86 88
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/542241660)
   - coordonnees : 34.03389, -6.79518
 
@@ -509,6 +550,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (36 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : BP 576, Settat
+  - telephone : 0523 72 09 71
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/457969356)
   - coordonnees : 32.99151, -7.61116
 
@@ -520,6 +563,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (36 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Alochar, BP 12044, Tanger
+  - telephone : 0539 93 50 98
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/node/14015549527)
   - coordonnees : 35.78234, -5.82393
 
@@ -529,6 +574,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (64 places, 2026-2027)
   - filieres : Économique et commerciale, voie scientifique (ECS) (70 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Hay Mssilla, Taza Haut, 35010 Taza
+  - telephone : 0535 27 09 10
 
 ### CPGE de Tétouan
 
@@ -536,6 +583,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (70 places, 2026-2027)
   - filieres : Technologie et sciences industrielles (TSI) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Avenue El Joulane, quartier administratif, Tétouan
 - [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/node/14015225700)
   - coordonnees : 35.5853, -5.33867
 
@@ -658,6 +706,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Marketing digital (2024-2025)
   - filieres : Commerce international (2024-2025)
 - [ ] [ENCG Agadir : présentation](https://encga.uiz.ac.ma/)
+  - adresse : Rue Hachtouka, Hay Salam, BP 37/S, Agadir
+  - telephone : 0528 22 57 48
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/381332272)
   - coordonnees : 30.40263, -9.55512
 
@@ -677,6 +727,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [9rayti : ENCG El Jadida](https://www.9rayti.com/ecole/encg-el-jadida) **(source secondaire)**
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/320947331)
   - coordonnees : 33.24882, -8.51302
+- [ ] [Etudiant.ma : fiche ENCG El Jadida](https://www.etudiant.ma/etablissements/encg-el-jadida/contacter) **(source secondaire)**
+  - adresse : Angle avenue Ahmed Chaouki et rue de Fès, BP 122, 24000 El Jadida
+  - telephone : 0523 39 44 35
 
 ### École nationale de commerce et de gestion d'Oujda
 
@@ -686,6 +739,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [9rayti : ENCG Oujda](https://www.9rayti.com/ecole/encg-oujda) **(source secondaire)**
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/326451350)
   - coordonnees : 34.65195, -1.89779
+- [ ] [Etudiant.ma : fiche ENCG Oujda](https://www.etudiant.ma/etablissements/encg-oujda/contacter) **(source secondaire)**
+  - adresse : Complexe universitaire, BP 658, 60000 Oujda
+  - telephone : 0536 50 69 89
 
 ### École nationale de commerce et de gestion de Béni Mellal
 
@@ -704,6 +760,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ENCG Béni Mellal : présentation](https://encgbm.usms.ac.ma/)
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.3715114,-6.3150881)
   - coordonnees : 32.3715114, -6.3150881
+- [ ] [ENCG Béni Mellal : site officiel, contact](https://encgbm.usms.ac.ma/contact/)
+  - telephone : 0523 42 84 44
 
 ### École nationale de commerce et de gestion de Casablanca
 
@@ -717,6 +775,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Marketing et action commerciale (2026-2027)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/422448530)
   - coordonnees : 33.59293, -7.53269
+- [ ] [ENCG Casablanca : site officiel, contact](https://www.encgcasa.ma/)
+  - adresse : BP 2725, Aïn Sebaâ, Casablanca
+  - telephone : 0522 66 08 52
 
 ### École nationale de commerce et de gestion de Dakhla
 
@@ -725,12 +786,17 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [9rayti : ENCG Dakhla](https://www.9rayti.com/ecole/encg-dakhla) **(source secondaire)**
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=23.7610094,-15.9142945)
   - coordonnees : 23.7610094, -15.9142945
+- [ ] [Université Ibn Zohr : ENCG Dakhla](https://www.uiz.ac.ma/ecole-nationale-de-commerce-et-de-gestion-dakhla)
+  - adresse : BP 386, Dakhla
+  - telephone : 0528 93 58 53
 
 ### École nationale de commerce et de gestion de Fès
 
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux ENCG 2026-2027 (PDF en arabe, sur le site de l'ENCG Béni Mellal)](https://encgbm.usms.ac.ma/wp-content/uploads/2026/07/Note-ENCG_2026_2027.pdf)
   - troncs communs : Années préparatoires (430 places, 2026-2027)
 - [ ] [ENCG Fès : présentation](https://www.encg.usmba.ac.ma/)
+  - adresse : Route d'Imouzzer, BP A81, 30000 Fès
+  - telephone : 0535 62 29 32
 - [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q3578114)
   - coordonnees : 34.0011, -4.9915
 
@@ -752,6 +818,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Notice du concours CNAEM 2024 : adresses des ENCG (PDF, sur le site de l'ENCG Casablanca)](https://encgcasa.ma/documents/346/notice_cnaem_2024.pdf)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/6176287049)
   - coordonnees : 34.24756, -6.58473
+- [ ] [Etudiant.ma : fiche ENCG Kénitra](https://www.etudiant.ma/etablissements/encg-kenitra) **(source secondaire)**
+  - adresse : Campus universitaire, BP 1420, 14000 Kénitra
+  - telephone : 0537 32 94 21
 
 ### École nationale de commerce et de gestion de Marrakech
 
@@ -771,6 +840,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Notice du concours CNAEM 2024 : adresses des ENCG (PDF, sur le site de l'ENCG Casablanca)](https://encgcasa.ma/documents/346/notice_cnaem_2024.pdf)
 - [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q3578116)
   - coordonnees : 31.6517, -8.00172
+- [ ] [Université Cadi Ayyad : liste des établissements](https://www.uca.ma/fr/etablissements)
+  - adresse : Avenue Allal El Fassi, Amerchich, BP 3748, Marrakech
+  - telephone : 0524 30 46 92
 
 ### École nationale de commerce et de gestion de Meknès
 
@@ -782,6 +854,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Commerce international
   - filieres : Marketing digital
 - [ ] [ENCG Meknès : présentation](https://www.encg.umi.ac.ma/)
+  - adresse : BP 3102, Toulal, Meknès
+  - telephone : 0535 45 20 92
 - [ ] [Notice du concours CNAEM 2024 : adresses des ENCG (PDF, sur le site de l'ENCG Casablanca)](https://encgcasa.ma/documents/346/notice_cnaem_2024.pdf)
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.8841608,-5.5845084)
   - coordonnees : 33.8841608, -5.5845084
@@ -803,6 +877,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Université Hassan Ier : ENCG de Settat](https://www.uh1.ac.ma/composantes/sciences-juridiques-politiques-economiques-et-de-gestion/ecole-nationale-de-commerce-et-de-gestion-de-settat/)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/292378419)
   - coordonnees : 33.03358, -7.61659
+- [ ] [Etudiant.ma : fiche ENCG Settat](https://www.etudiant.ma/etablissements/encg-settat) **(source secondaire)**
+  - adresse : Km 3, route de Casablanca, BP 658, Settat
+  - telephone : 0523 40 12 02
 
 ### École nationale de commerce et de gestion de Tanger
 
@@ -811,6 +888,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ENCG Tanger : diplôme de l'ENCG et accès](https://encgt.ma/diplome-de-lencg/)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1593718372)
   - coordonnees : 35.75578, -5.8437
+- [ ] [ENCG Tanger : site officiel, contact](https://encgt.ma/)
+  - adresse : Route de l'Aéroport, BP 1255, 90000 Tanger
+  - telephone : 0539 31 34 87
 
 ### École nationale des sciences appliquées d'Agadir
 
@@ -832,12 +912,17 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/387621328)
   - coordonnees : 30.40606, -9.52981
+- [ ] [ENSA Agadir : site officiel, contact](https://www.ensa-agadir.ac.ma/)
+  - adresse : Avenue Tamsoult, 80000 Agadir
+  - telephone : 0528 22 83 13
 
 ### École nationale des sciences appliquées d'Al Hoceïma
 
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)](https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf)
   - troncs communs : Deux années préparatoires (350 places, 2026-2027)
 - [ ] [ENSA Al Hoceïma : formations](https://ensah.ma/)
+  - adresse : Ajdir, BP 03, Al Hoceïma
+  - telephone : 0539 80 57 12
   - cycles ingenieur : Génie civil
   - cycles ingenieur : Génie informatique
   - cycles ingenieur : Ingénierie des données
@@ -869,6 +954,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/414813392)
   - coordonnees : 33.25083, -8.43471
+- [ ] [ENSA El Jadida : site officiel, contact](https://www.ensaj.ucd.ac.ma/)
+  - adresse : Route d'Azemmour, El Haouzia, BP 5096, 24002 El Jadida
+  - telephone : 0523 34 48 22
 
 ### École nationale des sciences appliquées d'Oujda
 
@@ -889,6 +977,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/2965762269)
   - coordonnees : 34.6512, -1.89667
+- [ ] [9rayti : fiche ENSA Oujda](https://www.9rayti.com/ecole/ensa-oujda) **(source secondaire)**
+  - adresse : Complexe universitaire, Hay Al Qods, BP 669, 60000 Oujda
 
 ### École nationale des sciences appliquées de Béni Mellal
 
@@ -904,6 +994,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q124908420)
   - coordonnees : 32.37501, -6.31634
+- [ ] [ENSA Béni Mellal : site officiel, contact](https://ensabm.usms.ac.ma/contact-us/)
+  - adresse : Campus universitaire M'ghila, BP 591, 23000 Béni Mellal
 
 ### École nationale des sciences appliquées de Berrechid
 
@@ -918,12 +1010,16 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1301400055)
   - coordonnees : 33.25849, -7.58379
+- [ ] [Etudiant.ma : fiche ENSA Berrechid](https://www.etudiant.ma/etablissements/ensa-berrechid) **(source secondaire)**
+  - adresse : Avenue de l'Université, BP 218, Berrechid
+  - telephone : 0522 32 47 58
 
 ### École nationale des sciences appliquées de Fès
 
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)](https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf)
   - troncs communs : Deux années préparatoires (360 places, 2026-2027)
 - [ ] [ENSA Fès : filières](https://ensaf.ac.ma/)
+  - adresse : Avenue Moulay Abdallah, km 5, route d'Imouzzer, Fès
   - cycles ingenieur : Génie du développement numérique et cybersécurité
   - cycles ingenieur : Génie énergétique et systèmes intelligents
   - cycles ingenieur : Génie industriel
@@ -957,12 +1053,16 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/6176411908)
   - coordonnees : 34.24757, -6.58408
+- [ ] [ENSA Kénitra : site officiel, contact](https://ensa.uit.ac.ma/contact/)
+  - adresse : Avenue de l'Université, BP 241, 14000 Kénitra
+  - telephone : 0530 21 45 79
 
 ### École nationale des sciences appliquées de Khouribga
 
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)](https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf)
   - troncs communs : Deux années préparatoires (350 places, 2026-2027)
 - [ ] [9rayti : ENSA Khouribga](https://www.9rayti.com/ecole/ensa-khouribga) **(source secondaire)**
+  - adresse : Boulevard Béni Amir, BP 77, Khouribga
   - cycles ingenieur : Génie électrique : systèmes électroniques embarqués et commandes numériques
   - cycles ingenieur : Génie industriel
   - cycles ingenieur : Génie des procédés de l'énergie et de l'environnement
@@ -971,6 +1071,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q3578142)
   - coordonnees : 32.89718, -6.91376
+- [ ] [ENSA Khouribga : site officiel, contact](http://ensak.usms.ac.ma/ensak/)
+  - telephone : 0523 49 23 35
 
 ### École nationale des sciences appliquées de Marrakech
 
@@ -994,6 +1096,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - cycles ingenieur : Génie biomédical et hospitalier
   - cycles ingenieur : Ingénierie financière innovante
   - cycles ingenieur : Ingénierie mécatronique
+- [ ] [Université Cadi Ayyad : liste des établissements](https://www.uca.ma/fr/etablissements)
+  - adresse : Boulevard Abdelkrim El Khattabi, Guéliz, BP 575, 40000 Marrakech
+  - telephone : 0524 43 47 45
 
 ### École nationale des sciences appliquées de Safi
 
@@ -1011,6 +1116,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/323033278)
   - coordonnees : 32.32638, -9.26359
+- [ ] [Université Cadi Ayyad : liste des établissements](https://www.uca.ma/fr/etablissements)
+  - adresse : Route Sidi Bouzid, BP 63, 46000 Safi
+  - telephone : 0656 20 00 07
 
 ### École nationale des sciences appliquées de Tanger
 
@@ -1028,6 +1136,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/274100247)
   - coordonnees : 35.73702, -5.89514
+- [ ] [ENSA Tanger : site officiel, contact](https://ensat.ac.ma/Portail/contact/)
+  - telephone : 0667 31 21 85
+- [ ] [9rayti : fiche ENSA Tanger](https://www.9rayti.com/ecole/ensa-tanger) **(source secondaire)**
+  - adresse : Route Achakar, BP 1818, Tanger
 
 ### École nationale des sciences appliquées de Tétouan
 
@@ -1045,6 +1157,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/798304262)
   - coordonnees : 35.56231, -5.36442
+- [ ] [9rayti : fiche ENSA Tétouan](https://www.9rayti.com/ecole/ensa-tetouan) **(source secondaire)**
+  - adresse : M'haneche II, BP 2121, Tétouan
 
 ### École nationale forestière d'ingénieurs
 
@@ -1094,6 +1208,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - coordonnees : 33.5594, -7.56616
 - [ ] [Dreamjob : concours des ENSAM 2026-2027, conditions et places](https://www.dreamjob.ma/orientation/inscription-concours-ensam-2026-2027/) **(source secondaire)**
   - troncs communs : Deux années préparatoires intégrées (280 places, 2026-2027)
+- [ ] [ENSAM Casablanca : site officiel, contact](https://www.ensam-casa.ma/)
+  - adresse : 50, avenue Nil, Sidi Othmane, 20670 Casablanca
+  - telephone : 0522 56 42 22
 
 ### École nationale supérieure d'arts et métiers de Meknès
 
@@ -1121,6 +1238,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / diplome : Diplôme d'ingénieur d'État
 - [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q3578197)
   - coordonnees : 33.8571, -5.57162
+- [ ] [ENSAM Meknès : site officiel, contact](https://www.ensam-umi.ac.ma/contact)
+  - adresse : Marjane 2, Al Mansour, BP 15290, 50500 Meknès
+  - telephone : 0535 46 71 60
 
 ### École nationale supérieure d'arts et métiers de Rabat
 
@@ -1133,6 +1253,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - cycles ingenieur : Ingénierie numérique : data science, intelligence artificielle et santé digitale
   - cycles ingenieur : Ingénierie des systèmes énergétiques et environnement
 - [ ] [9rayti : ENSAM Rabat](https://www.9rayti.com/ecole/ensam-rabat) **(source secondaire)**
+  - adresse : Avenue de l'Armée Royale, Madinat Al Irfane, BP 6207, Rabat
   - formations / diplome : Diplôme d'ingénieur d'État
   - formations / duree annees : 5
   - troncs communs : Deux années préparatoires (300 places, 2026-2027)
@@ -1219,6 +1340,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Forces Armées Royales : portail de recrutement](https://recrutement.far.ma/Concours?categorieId=3) (page pas encore ouverte)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/591899001)
   - coordonnees : 33.6056, -7.62517
+- [ ] [Portail des CPGE : établissements publics, adresses et téléphones](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Boulevard Sour Jdid, Casablanca
+  - telephone : 0522 27 84 51
 
 ### École supérieure de l'éducation et de la formation d'Agadir
 
@@ -1298,6 +1422,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - bachelors : Audit et contrôle de gestion
 - [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q3578466)
   - coordonnees : 30.4066, -9.57953
+- [ ] [9rayti : fiche EST Agadir](https://www.9rayti.com/ecole/est-agadir) **(source secondaire)**
+  - adresse : Boulevard Abderrahim Bouabid, cité Riad Salam, BP 33/S, Agadir
+- [ ] [Université Ibn Zohr : EST Agadir](https://www.uiz.ac.ma/ecole-superieure-de-technologie-agadir)
+  - telephone : 0528 23 25 83
 
 ### École supérieure de technologie d'Al Hoceïma
 
@@ -1333,6 +1461,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 1
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/1187021184)
   - coordonnees : 31.5074, -9.76044
+- [ ] [Université Cadi Ayyad : liste des établissements](https://www.uca.ma/fr/etablissements)
+  - adresse : Km 9, route d'Agadir, Essaouira Al Jadida, BP 383, Essaouira
+  - telephone : 0524 79 20 64
 
 ### École supérieure de technologie d'Oujda
 
@@ -1359,6 +1490,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [EST Meknès : bachelor génie civil BTP et BIM](https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/2965762266)
   - coordonnees : 34.64915, -1.89776
+- [ ] [Etudiant.ma : fiche EST Oujda](https://etudiant.ma/entities/est-oujda) **(source secondaire)**
+  - adresse : Complexe universitaire, cité Al Qods, BP 473, Oujda
+  - telephone : 0536 50 02 28
 
 ### École supérieure de technologie de Béni Mellal
 
@@ -1378,6 +1512,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [EST Meknès : bachelor génie civil BTP et BIM](https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/)
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.3756615,-6.31674)
   - coordonnees : 32.3756615, -6.31674
+- [ ] [EST Béni Mellal : site officiel, contact](https://estbm.ac.ma/)
+  - telephone : 0523 48 41 68
+- [ ] [9rayti : fiche EST Béni Mellal](https://www.9rayti.com/ecole/est-beni-mellal) **(source secondaire)**
+  - adresse : Campus universitaire M'ghila, BP 591, 23000 Béni Mellal
 
 ### École supérieure de technologie de Casablanca
 
@@ -1408,6 +1546,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - bachelors : E-commerce et marketing digital
   - bachelors : Comptabilité, finance et audit
   - bachelors : Entrepreneuriat digital
+- [ ] [EST Casablanca : site officiel, contact](https://www.est-uh2c.ac.ma/contact/)
+  - adresse : Km 7, route d'El Jadida, Casablanca
+  - telephone : 0522 25 22 45
 
 ### École supérieure de technologie de Dakhla
 
@@ -1462,6 +1603,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 1
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.9886619,-5.0024372)
   - coordonnees : 33.9886619, -5.0024372
+- [ ] [EST Fès : site officiel, contact](https://www.est-usmba.ac.ma/)
+  - adresse : Route d'Imouzzer, BP 2427, 30000 Fès
+  - telephone : 0666 21 46 30
 
 ### École supérieure de technologie de Fquih Ben Salah
 
@@ -1480,6 +1624,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - dut : Industries agroalimentaires (80 places, 2026-2027)
   - dut : Informatique décisionnelle et statistiques (130 places, 2026-2027)
 - [ ] [EST Fquih Ben Salah : formations](https://estfbs.usms.ac.ma/)
+  - adresse : Route de Oued Zem, BP 399, Fquih Ben Salah
+  - telephone : 0523 43 49 99
   - bachelors : Génie civil
   - bachelors : Infrastructures, traitement et analyse de données massives
   - bachelors : Sciences agronomiques
@@ -1513,6 +1659,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 1
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/190824961)
   - coordonnees : 29.0014, -10.0828
+- [ ] [Université Ibn Zohr : EST Guelmim](https://www.uiz.ac.ma/ecole-superieure-de-technologie-guelmim)
+  - adresse : Avenue Abou Maachar Al Balkhi, BP 1317, Guelmim
+  - telephone : 0528 77 02 73
 
 ### École supérieure de technologie de Kénitra
 
@@ -1558,6 +1707,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [EST Meknès : bachelor génie civil BTP et BIM](https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/)
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.9783278,-5.6518669)
   - coordonnees : 32.9783278, -5.6518669
+- [ ] [Etudiant.ma : fiche EST Khénifra](https://www.etudiant.ma/etablissements/est-khenifra) **(source secondaire)**
+  - adresse : BP 170, 54000 Khénifra
+  - telephone : 0535 38 45 91
 
 ### École supérieure de technologie de Laâyoune
 
@@ -1578,6 +1730,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [EST Meknès : bachelor génie civil BTP et BIM](https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/316771246)
   - coordonnees : 27.13026, -13.1382
+- [ ] [EST Laâyoune : site officiel, contact](https://w2.estl.ac.ma/)
+  - adresse : Quartier 25 Mars, BP 3007, Laâyoune
+- [ ] [Université Ibn Zohr : EST Laâyoune](https://www.uiz.ac.ma/ecole-superieure-de-technologie-laayoune)
+  - telephone : 0658 56 60 33
 
 ### École supérieure de technologie de Meknès
 
@@ -1615,6 +1771,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - bachelors : Ingénierie et innovation financière
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/307417838)
   - coordonnees : 33.85698, -5.57994
+- [ ] [9rayti : fiche EST Meknès](https://www.9rayti.com/ecole/est-meknes) **(source secondaire)**
+  - adresse : Km 5, route d'Agouray, Toulal, BP 3103, 50040 Meknès
+- [ ] [Etudiant.ma : fiche EST Meknès](https://etudiant.ma/etablissements/est-meknes/contacter) **(source secondaire)**
+  - telephone : 0535 46 70 86
 
 ### École supérieure de technologie de Nador
 
@@ -1636,6 +1796,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [EST Meknès : bachelor génie civil BTP et BIM](https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/)
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.0663826,-2.9127911)
   - coordonnees : 35.0663826, -2.9127911
+- [ ] [9rayti : fiche EST Nador](https://www.9rayti.com/ecole/est-nador) **(source secondaire)**
+  - adresse : BP 1458, 62000 Nador
 
 ### École supérieure de technologie de Ouarzazate
 
@@ -1672,6 +1834,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 1
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.3078107,-9.2165602)
   - coordonnees : 32.3078107, -9.2165602
+- [ ] [Université Cadi Ayyad : liste des établissements](https://www.uca.ma/fr/etablissements)
+  - adresse : Route Dar Si Aïssa, BP 89, 46000 Safi
+  - telephone : 0524 62 50 53
 
 ### École supérieure de technologie de Salé
 
@@ -1694,6 +1859,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [EST Meknès : bachelor génie civil BTP et BIM](https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/384086919)
   - coordonnees : 34.04981, -6.81243
+- [ ] [9rayti : fiche EST Salé](https://www.9rayti.com/ecole/est-sale-bis) **(source secondaire)**
+  - adresse : Avenue Prince Héritier Sidi Mohammed, BP 227, Salé Médina
+- [ ] [Etudiant.ma : fiche EST Salé](https://www.etudiant.ma/etablissements/est-sale) **(source secondaire)**
+  - telephone : 0537 88 15 62
 
 ### École supérieure de technologie de Sidi Bennour
 
@@ -1708,6 +1877,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [EST Meknès : bachelor génie civil BTP et BIM](https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/)
 - [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q98182325)
   - coordonnees : 32.64861, -8.42369
+- [ ] [EST Sidi Bennour : site officiel, contact](https://www.estsb.ucd.ac.ma/contact/)
+  - adresse : Avenue des FAR, BP 180, 24350 Sidi Bennour
 
 ### École supérieure de technologie de Taounate
 
@@ -1747,6 +1918,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [EST Meknès : bachelor génie civil BTP et BIM](https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1190283389)
   - coordonnees : 32.06279, -7.37554
+- [ ] [Université Cadi Ayyad : liste des établissements](https://www.uca.ma/fr/etablissements)
+  - adresse : Km 8, route de Béni Mellal, BP 104, El Kelaa des Sraghna
+  - telephone : 0524 41 65 86
 
 ### École supérieure des beaux-arts de Casablanca
 
@@ -1803,6 +1977,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Médecine dentaire (190 places, 2026-2027)
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.5729851,-7.6210203)
   - coordonnees : 33.5729851, -7.6210203
+- [ ] [FMD Casablanca : site officiel, contact](https://www.fmd-uh2c.ac.ma/?page_id=1148)
+  - adresse : Rue Abou Al Alaa Zahar, Mers Sultan, BP 9157, 21100 Casablanca
+  - telephone : 0522 27 31 30
 
 ### Faculté de médecine dentaire de Rabat
 
@@ -1819,10 +1996,16 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Médecine dentaire (170 places, 2026-2027)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/482731506)
   - coordonnees : 33.98043, -6.87046
+- [ ] [9rayti : fiche FMD Rabat](https://www.9rayti.com/ecole/fmd-rabat) **(source secondaire)**
+  - adresse : Madinat Al Irfane, BP 6212, Rabat
+- [ ] [Etudiant.ma : fiche FMD Rabat](https://www.etudiant.ma/etablissements/fmd-rabat) **(source secondaire)**
+  - telephone : 0537 77 07 97
 
 ### Faculté de médecine et de pharmacie d'Agadir
 
 - [ ] [FMP Agadir : site de la faculté](https://fmpa.uiz.ac.ma/)
+  - adresse : Quartier Tilila, BP 7519, 80060 Agadir
+  - telephone : 0528 22 71 70
 - [ ] [Université Ibn Zohr : doctorat en médecine, Agadir](https://www.uiz.ac.ma/node/812)
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)](https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf)
   - filieres : Médecine (450 places, 2026-2027)
@@ -1833,6 +2016,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Faculté de médecine et de pharmacie d'Errachidia
 
 - [ ] [FMP Errachidia : site de la faculté](https://www.fmpe.umi.ac.ma/)
+  - adresse : Faculté des sciences et techniques et complexe culturel Ouled Lahaj (locaux provisoires), Errachidia
+  - telephone : 0535 57 44 97
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)](https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf)
   - formations / diplome : Docteur en médecine
   - formations / duree annees : 6
@@ -1848,6 +2033,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Pharmacie (90 places, 2026-2027)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/251532785)
   - coordonnees : 34.65856, -1.91089
+- [ ] [9rayti : fiche FMP Oujda](https://www.9rayti.com/ecole/fmp-oujda) **(source secondaire)**
+  - adresse : BP 4867, 60049 Oujda
 
 ### Faculté de médecine et de pharmacie de Béni Mellal
 
@@ -1867,6 +2054,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / diplome : Doctorat en pharmacie
 - [ ] [FMP Casablanca : concours de résidanat 2026, spécialités ouvertes (PDF)](https://www.fmpc.ac.ma/wp-content/uploads/2026/06/Concours-R%C3%A9sidanat-2026.pdf)
 - [ ] [FMP Casablanca : site de la faculté](https://www.fmpc.ac.ma/)
+  - adresse : 19, rue Tarik Ibnou Ziad, BP 9154, Casablanca
+  - telephone : 0522 27 16 30
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)](https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf)
   - formations / duree annees : 6
   - formations / duree annees : 6
@@ -1898,6 +2087,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Pharmacie (50 places, 2026-2027)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1463668305)
   - coordonnees : 27.12934, -13.13633
+- [ ] [9rayti : fiche FMP Laâyoune](https://www.9rayti.com/ecole/fmp-laayoune) **(source secondaire)**
+  - adresse : Quartier 25 Mars, 70000 Laâyoune
 
 ### Faculté de médecine et de pharmacie de Marrakech
 
@@ -1919,6 +2110,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Pharmacie (150 places, 2026-2027)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/328962592)
   - coordonnees : 31.64235, -8.013
+- [ ] [Université Cadi Ayyad : liste des établissements](https://www.uca.ma/fr/etablissements)
+  - adresse : Sidi Abbad, BP 7010, 40000 Marrakech
+  - telephone : 0524 33 98 99
 
 ### Faculté de médecine et de pharmacie de Rabat
 
@@ -1936,6 +2130,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Pharmacie (240 places, 2026-2027)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/152610309)
   - coordonnees : 33.98423, -6.85704
+- [ ] [9rayti : fiche FMP Rabat](https://www.9rayti.com/ecole/fmp-rabat) **(source secondaire)**
+  - adresse : Avenue Mohamed Belarbi El Alaoui, BP 6203, Rabat
 
 ### Faculté de médecine et de pharmacie de Settat
 
@@ -1957,6 +2153,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Pharmacie (100 places, 2026-2027)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1185138225)
   - coordonnees : 35.6859, -5.92249
+- [ ] [FMP Tanger : site officiel, contact](http://www.fmpt.ac.ma/)
+  - telephone : 0539 40 38 04
 
 ### Faculté de médecine, de pharmacie et de médecine dentaire de Fès
 
@@ -1973,10 +2171,14 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Médecine dentaire (90 places, 2026-2027)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/72852389)
   - coordonnees : 34.00632, -4.96383
+- [ ] [9rayti : fiche FMP Fès](https://www.9rayti.com/ecole/fmp-fes) **(source secondaire)**
+  - adresse : Km 2,2, route de Sidi Harazem, BP 1893, 30000 Fès
 
 ### Faculté de médecine, de pharmacie et de médecine dentaire de Kénitra
 
 - [ ] [FMP Kénitra : site de la faculté](https://fmpd.uit.ac.ma/)
+  - adresse : BP 242, Kénitra
+  - telephone : 0537 32 92 00
 - [ ] [Université Ibn Tofaïl : concours d'accès à la faculté de médecine de Kénitra 2026-2027 (PDF)](https://www.uit.ac.ma/wp-content/uploads/2026/06/Concours-dacces-aux-Facultes-de-Medecine-de-KENITRA-vf.pdf)
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)](https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf)
   - formations / diplome : Docteur en médecine
@@ -2011,6 +2213,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - coordonnees : 30.40665, -9.54668
 - [ ] [9rayti : fiche FLSH Agadir](https://www.9rayti.com/ecole/flsh-agadir) **(source secondaire)**
   - adresse : Cité Dakhla, BP 29/S, Agadir
+- [ ] [Université Ibn Zohr : FLSH Agadir](https://www.uiz.ac.ma/faculte-des-lettres-et-des-sciences-humaines-agadir)
+  - telephone : 0528 22 08 78
 
 ### Faculté des lettres et des sciences humaines de Marrakech
 
@@ -3187,6 +3391,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/437290612)
   - coordonnees : 30.43706, -9.58835
+- [ ] [9rayti : fiche ISPITS Agadir](https://www.9rayti.com/ecole/ifcs-agadir) **(source secondaire)**
+  - adresse : Hôpital Hassan II, Agadir
 
 ### Institut supérieur des professions infirmières et techniques de santé d'Al Hoceïma
 
@@ -3219,6 +3425,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/2955836861)
   - coordonnees : 34.67676, -1.9144
+- [ ] [9rayti : fiche ISPITS Oujda](https://www.9rayti.com/ecole/ifcs-oujda) **(source secondaire)**
+  - adresse : Boulevard El Maghreb El Arabi, Oujda
 
 ### Institut supérieur des professions infirmières et techniques de santé de Béni Mellal
 
@@ -3231,6 +3439,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/2902579298)
   - coordonnees : 33.57617, -7.62543
+- [ ] [9rayti : fiche ISPITS Casablanca](https://www.9rayti.com/ecole/ifcs-casablanca) **(source secondaire)**
+  - adresse : Rue Mohamed El Faidouzi (ex-rue Jenner), Casablanca
 
 ### Institut supérieur des professions infirmières et techniques de santé de Dakhla
 
@@ -3244,6 +3454,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0448268,-4.9868191)
   - coordonnees : 34.0448268, -4.9868191
+- [ ] [9rayti : fiche ISPITS Fès](https://www.9rayti.com/ecole/ifcs-fes) **(source secondaire)**
+  - adresse : Hôpital Ibn Al Khatib, Fès
 
 ### Institut supérieur des professions infirmières et techniques de santé de Guelmim
 
@@ -3281,6 +3493,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/738914399)
   - coordonnees : 33.90274, -5.54135
+- [ ] [9rayti : fiche ISPITS Meknès](https://www.9rayti.com/ecole/ifcs-meknes) **(source secondaire)**
+  - adresse : Rue Omar El Farouki, BP 267, Meknès
 
 ### Institut supérieur des professions infirmières et techniques de santé de Nador
 
@@ -3294,6 +3508,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1207715420)
   - coordonnees : 33.99648, -6.86336
 - [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [9rayti : fiche ISPITS Rabat](https://www.9rayti.com/ecole/ifcs-rabat) **(source secondaire)**
+  - adresse : Avenue Hassan II, km 4,5, route de Casablanca, Rabat
 
 ### Institut supérieur des professions infirmières et techniques de santé de Safi
 
@@ -3324,6 +3540,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.5726388,-5.3552578)
   - coordonnees : 35.5726388, -5.3552578
+- [ ] [9rayti : fiche ISPITS Tétouan](https://www.9rayti.com/ecole/ifcs-tetouan) **(source secondaire)**
+  - adresse : Hôpital civil, Tétouan
 
 ### Institut supérieur des professions infirmières et techniques de santé de Tiznit
 
