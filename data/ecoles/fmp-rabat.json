@@ -4,11 +4,9 @@
   "sigle": "FMP Rabat",
   "en_gros": "C'est une faculté publique pour devenir médecin ou pharmacien. On apprend d'abord comment marche le corps, puis on va à l'hôpital, de plus en plus souvent. Les études durent 6 ans, en médecine comme en pharmacie.",
   "type": "fmp",
+  "reseau": "fmp",
   "secteur": "public",
   "ville": "rabat",
-  "domaines": [
-    "sante"
-  ],
   "presentation": "Une faculté publique de l'Université Mohammed V. On y apprend d'abord les sciences de base (anatomie, biochimie, physiologie), puis la médecine à l'hôpital, avec des stages de plus en plus longs.",
   "pour_qui": "Pour toi si tu aimes la biologie, le contact humain et que des études longues ne te font pas peur.",
   "lien_officiel": "https://fmp.um5.ac.ma/",
@@ -21,48 +19,6 @@
     "sources": [
       "osm"
     ]
-  },
-  "acces": {
-    "niveaux": {
-      "valeur": [
-        "après le bac"
-      ],
-      "annee": null,
-      "sources": [
-        "formation"
-      ]
-    },
-    "mode": {
-      "valeur": "concours",
-      "annee": "2026-2027",
-      "sources": [
-        "lematin-places"
-      ],
-      "note": "Concours commun à toutes les facultés publiques de médecine."
-    },
-    "bac_sciences_physiques": {
-      "valeur": "oui",
-      "annee": null,
-      "sources": [
-        "formation"
-      ],
-      "note": "Déduit de « Sciences expérimentales », qui regroupe la filière Sciences Physiques."
-    },
-    "conditions": {
-      "valeur": "Baccalauréat Sciences expérimentales, Sciences mathématiques, Sciences agronomiques ou équivalent, dans la limite des places disponibles.",
-      "annee": null,
-      "sources": [
-        "formation"
-      ]
-    },
-    "seuil": {
-      "valeur": "12/20 au concours de 2026, pour être présélectionné. Calcul : 75 % examen national, 25 % examen régional.",
-      "annee": "2026-2027",
-      "sources": [
-        "lematin-seuil"
-      ],
-      "note": "C'est un minimum : l'atteindre ne garantit pas une place. Il peut changer chaque année."
-    }
   },
   "formations": [
     {
@@ -78,8 +34,7 @@
         "valeur": 6,
         "annee": "2026-2027",
         "sources": [
-          "lematin-reforme",
-          "lematin-places"
+          "note-fmp"
         ],
         "note": "Six ans depuis la réforme de 2022. Le document de la faculté indique encore 7 ans, la durée d'avant."
       },
@@ -99,15 +54,43 @@
       },
       "duree_annees": {
         "valeur": 6,
-        "annee": "2025-2026",
+        "annee": "2026-2027",
         "sources": [
-          "amci"
+          "note-fmp"
         ]
       },
       "metiers": [
         "pharmacien"
       ],
       "debouches": "Officine ou établissement pharmaceutique."
+    }
+  ],
+  "filieres": [
+    {
+      "nom": "Médecine",
+      "specialites": [
+        "medecine"
+      ],
+      "places": 660,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fmp"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Rabat, Salé, Skhirate-Témara. En plus : 360 places pour les candidats militaires."
+    },
+    {
+      "nom": "Pharmacie",
+      "specialites": [
+        "pharmacie"
+      ],
+      "places": 240,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fmp"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Rabat, Salé, Skhirate-Témara, Kénitra, Khémisset, Sidi Kacem, Sidi Slimane, Azilal, Khénifra. En plus : 10 places pour les candidats militaires."
     }
   ],
   "frais": {
@@ -153,24 +136,10 @@
       "consulte_le": "2026-12-24"
     },
     {
-      "id": "lematin-places",
-      "titre": "Le Matin : concours de médecine 2026, plus de 7 000 places",
-      "url": "https://lematin.ma/enseignement/concours-medecine-2026-plus-de-7000-places-ouvertes-au-maroc/351395",
-      "officielle": false,
-      "consulte_le": "2026-12-26"
-    },
-    {
-      "id": "lematin-seuil",
-      "titre": "Le Matin : seuil d'admission au concours de médecine 2026-2027",
-      "url": "https://lematin.ma/enseignement/concours-de-medecine-voici-le-seuil-dadmission-pour-lannee-2026-2027/352025",
-      "officielle": false,
-      "consulte_le": "2026-12-26"
-    },
-    {
-      "id": "lematin-reforme",
-      "titre": "Le Matin : la formation en médecine passe à 6 ans (2023)",
-      "url": "https://lematin.ma/express/2023/medecine-voici-details-nouveau-cursus-formation-6-ans/387969.html",
-      "officielle": false,
+      "id": "note-fmp",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)",
+      "url": "https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf",
+      "officielle": true,
       "consulte_le": "2026-12-26"
     },
     {

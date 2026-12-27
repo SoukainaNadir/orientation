@@ -4,11 +4,9 @@
   "sigle": "FMP Marrakech",
   "en_gros": "C'est une faculté publique pour devenir médecin ou pharmacien. On fait des stages à l'hôpital dès l'été après la première année. Après le doctorat, on peut continuer pour devenir spécialiste, par exemple du cœur ou des enfants.",
   "type": "fmp",
+  "reseau": "fmp",
   "secteur": "public",
   "ville": "marrakech",
-  "domaines": [
-    "sante"
-  ],
   "presentation": "Une faculté publique de l'Université Cadi Ayyad. Elle forme en médecine et en pharmacie, avec des stages dès l'été qui suit la première année.",
   "pour_qui": "Pour toi si tu aimes la biologie et la chimie, et que des études longues avec beaucoup de stages te conviennent.",
   "lien_officiel": "https://fmpm.uca.ma/",
@@ -21,51 +19,6 @@
     "sources": [
       "osm"
     ]
-  },
-  "acces": {
-    "niveaux": {
-      "valeur": [
-        "après le bac"
-      ],
-      "annee": null,
-      "sources": [
-        "fmpm-med",
-        "fmpm-pharma"
-      ]
-    },
-    "mode": {
-      "valeur": "concours",
-      "annee": null,
-      "sources": [
-        "fmpm-med",
-        "fmpm-pharma"
-      ]
-    },
-    "bac_sciences_physiques": {
-      "valeur": "oui",
-      "annee": null,
-      "sources": [
-        "fmpm-med",
-        "fmpm-pharma"
-      ],
-      "note": "Déduit de « Sciences expérimentales », qui regroupe la filière Sciences Physiques."
-    },
-    "conditions": {
-      "valeur": "Baccalauréat Sciences expérimentales, Sciences mathématiques A ou B, Sciences agronomiques, ou diplôme équivalent.",
-      "annee": null,
-      "sources": [
-        "fmpm-med",
-        "fmpm-pharma"
-      ]
-    },
-    "seuil": {
-      "valeur": "12/20 au concours de 2026, pour être présélectionné. Calcul : 75 % examen national, 25 % examen régional.",
-      "annee": "2026-2027",
-      "sources": [
-        "lematin-seuil"
-      ],
-      "note": "C'est un minimum : l'atteindre ne garantit pas une place. Il peut changer chaque année."
-    }
   },
   "formations": [
     {
@@ -155,6 +108,34 @@
       "debouches": "Chirurgien dans la spécialité choisie, à l'hôpital, en clinique ou en cabinet. La liste des spécialités ouvertes est à vérifier."
     }
   ],
+  "filieres": [
+    {
+      "nom": "Médecine",
+      "specialites": [
+        "medecine"
+      ],
+      "places": 650,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fmp"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Marrakech, Chichaoua, Al Haouz, El Kelâa des Sraghna, Rehamna, Essaouira, Safi, Youssoufia."
+    },
+    {
+      "nom": "Pharmacie",
+      "specialites": [
+        "pharmacie"
+      ],
+      "places": 150,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fmp"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Marrakech, Chichaoua, Al Haouz, El Kelâa des Sraghna, Rehamna, Essaouira, Safi, Youssoufia, Béni Mellal, Fquih Ben Salah, Khouribga, Ouarzazate, Tinghir, Zagora."
+    }
+  ],
   "frais": {
     "valeur": null,
     "annee": null,
@@ -184,17 +165,10 @@
       "consulte_le": "2026-12-24"
     },
     {
-      "id": "lematin-places",
-      "titre": "Le Matin : concours de médecine 2026, plus de 7 000 places",
-      "url": "https://lematin.ma/enseignement/concours-medecine-2026-plus-de-7000-places-ouvertes-au-maroc/351395",
-      "officielle": false,
-      "consulte_le": "2026-12-26"
-    },
-    {
-      "id": "lematin-seuil",
-      "titre": "Le Matin : seuil d'admission au concours de médecine 2026-2027",
-      "url": "https://lematin.ma/enseignement/concours-de-medecine-voici-le-seuil-dadmission-pour-lannee-2026-2027/352025",
-      "officielle": false,
+      "id": "note-fmp",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)",
+      "url": "https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf",
+      "officielle": true,
       "consulte_le": "2026-12-26"
     },
     {

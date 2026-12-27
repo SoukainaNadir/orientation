@@ -1,0 +1,126 @@
+{
+  "id": "fmd",
+  "nom": "Facultés de médecine dentaire",
+  "sigle": "FMD",
+  "en_gros": "Ce sont les facultés publiques pour devenir dentiste. On y entre après le bac, par le même concours que la médecine. Les études durent 6 ans et mêlent biologie, gestes précis et soins aux patients.",
+  "type": "fmd",
+  "domaines": [
+    "sante"
+  ],
+  "presentation": "Deux facultés publiques sont consacrées à la médecine dentaire : Rabat et Casablanca. La faculté de médecine de Fès l'enseigne aussi. En tout, 460 places en 2026, en comptant les places militaires.",
+  "pour_qui": "Pour toi si tu aimes la biologie, que tu es à l'aise avec le travail manuel précis et que le contact avec les patients t'attire.",
+  "lien_officiel": "https://www.cursussup.gov.ma/",
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "note-fmp"
+      ]
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "note-fmp",
+        "fmdc-admission"
+      ],
+      "note": "Le même concours que pour la médecine et la pharmacie."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "note-fmp",
+        "lematin-places"
+      ]
+    },
+    "conditions": {
+      "valeur": "Un bac de 2025 ou de 2026, en sciences expérimentales (sciences physiques, SVT…) ou en sciences mathématiques. Inscription en ligne sur CursusSup, présélection sur les notes du bac, puis un écrit. On ne choisit pas librement sa ville : la faculté dépend de l'endroit où on a passé le bac.",
+      "annee": "2026-2027",
+      "sources": [
+        "note-fmp"
+      ],
+      "note": "Le bac sciences agronomiques fait partie des sciences expérimentales, mais la presse ne le cite pas pour 2026 : à vérifier."
+    },
+    "seuil": {
+      "valeur": "12/20 au concours de 2026, pour être présélectionné. Calcul : 75 % examen national, 25 % examen régional.",
+      "annee": "2026-2027",
+      "sources": [
+        "lematin-seuil"
+      ],
+      "note": "C'est un minimum : l'atteindre ne garantit pas une place. Il peut changer chaque année."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Médecine dentaire",
+      "diplome": {
+        "valeur": "Docteur en médecine dentaire",
+        "annee": "2026-2027",
+        "sources": [
+          "fmdc-formation",
+          "note-fmp"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": "2026-2027",
+        "sources": [
+          "note-fmp"
+        ]
+      },
+      "metiers": [
+        "chirurgien-dentiste"
+      ],
+      "debouches": "Exercer comme dentiste, ou continuer vers une spécialité ou l'enseignement."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "note-fmp",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)",
+      "url": "https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fmdc-admission",
+      "titre": "FMD Casablanca : modalités d'admission",
+      "url": "https://www.fmd-uh2c.ac.ma/?page_id=708",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fmdc-formation",
+      "titre": "FMD Casablanca : formation de docteur en médecine dentaire",
+      "url": "https://www.fmd-uh2c.ac.ma/?page_id=59",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lematin-places",
+      "titre": "Le Matin : concours de médecine 2026, plus de 7 000 places",
+      "url": "https://lematin.ma/enseignement/concours-medecine-2026-plus-de-7000-places-ouvertes-au-maroc/351395",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lematin-seuil",
+      "titre": "Le Matin : seuil d'admission au concours de médecine 2026-2027",
+      "url": "https://lematin.ma/enseignement/concours-de-medecine-voici-le-seuil-dadmission-pour-lannee-2026-2027/352025",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
