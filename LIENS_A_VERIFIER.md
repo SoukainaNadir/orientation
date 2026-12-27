@@ -270,6 +270,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : Quartier Mohammed VI, Ihchach, BP 1301, 80030 Agadir
   - telephone : 0528 22 91 15
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=30.4240666,-9.5791604)
+  - coordonnees : 30.4240666, -9.5791604
 
 ### CPGE d'El Jadida, lycée Errazi
 
@@ -280,8 +282,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie technologique (ECT) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - telephone : 0523 34 32 87
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/?mlat=33.23905&mlon=-8.49978#map=18/33.23905/-8.49978)
-  - coordonnees : 33.23905, -8.49978
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.2376508,-8.5004133)
+  - coordonnees : 33.2376508, -8.5004133
 
 ### CPGE d'Errachidia, lycée Moulay Ali Chérif
 
@@ -289,6 +291,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (128 places, 2026-2027)
   - filieres : Technologie et sciences industrielles (TSI) (30 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=31.920657,-4.425885)
+  - coordonnees : 31.920657, -4.425885
 
 ### CPGE d'Oujda, lycée Omar Ibn Abdelaziz
 
@@ -298,8 +302,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : Boulevard Allal Ben Abdellah, Sidi Ziane, Oujda
   - telephone : 0536 68 31 89
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/293798141)
-  - coordonnees : 34.67755, -1.92053
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.6776383,-1.9200516)
+  - coordonnees : 34.6776383, -1.9200516
 
 ### CPGE de Benguerir, lycée Mohammed VI d'excellence
 
@@ -314,6 +318,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI) (2026)
   - filieres : Technologie et sciences industrielles (TSI) (2026)
   - frais : Bourse complète (cours, logement, repas) pour les admissions par le classement national. Pour les admissions sur tests ou entretien : participation selon les revenus, avec des bourses partielles.
+- [ ] [OpenStreetMap : centre de Benguerir, faute d'adresse](https://www.openstreetmap.org/relation/5175806)
+  - coordonnees : 32.23274, -7.9465, approximative
 
 ### CPGE de Béni Mellal, lycée Mohammed V
 
@@ -323,8 +329,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : Boulevard du 20 Août, Aïn Asserdoun, 23002 Béni Mellal
   - telephone : 0523 48 32 43
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/node/11187355969)
-  - coordonnees : 32.34954, -6.34373
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.3498256,-6.3452151)
+  - coordonnees : 32.3498256, -6.3452151
 
 ### CPGE de Casablanca, lycée Al Khansaa
 
@@ -335,6 +341,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : 15, rue Riad, Sidi Belyout, Casablanca
   - telephone : 0522 22 33 07
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.5852257,-7.617004)
+  - coordonnees : 33.5852257, -7.617004
 
 ### CPGE de Casablanca, lycée d'excellence Mohammed VI
 
@@ -355,8 +363,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : Boulevard du 2 Mars, Derb Soltan, 20000 Casablanca
   - telephone : 0522 28 60 01
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/214267811)
-  - coordonnees : 33.57748, -7.61374
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.5779418,-7.6121595)
+  - coordonnees : 33.5779418, -7.6121595
 
 ### CPGE de Dakhla, centre Okba Ibn Nafea
 
@@ -364,6 +372,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - telephone : 0528 93 16 34
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=23.7124333,-15.9476567)
+  - coordonnees : 23.7124333, -15.9476567
 
 ### CPGE de Fès, lycée Moulay Idriss
 
@@ -374,8 +384,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : Bab Jiaf, Al Batha, Fès
   - telephone : 0535 63 31 60
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/317530083)
-  - coordonnees : 34.06022, -4.98599
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0539393,-4.9859777)
+  - coordonnees : 34.0539393, -4.9859777
 
 ### CPGE de Guelmim, lycée Bab Essahra
 
@@ -385,8 +395,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - telephone : 0528 87 21 09
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/node/5247477223)
-  - coordonnees : 28.99498, -10.05118
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=28.9947362,-10.0508273)
+  - coordonnees : 28.9947362, -10.0508273
 
 ### CPGE de Kénitra, lycée Mohammed VI
 
@@ -398,8 +408,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : Route 405, près de l'Institut royal de police, Kénitra
   - telephone : 0537 37 99 16
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/node/11519279939)
-  - coordonnees : 34.24366, -6.57486
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.2435225,-6.573019)
+  - coordonnees : 34.2435225, -6.573019
 
 ### CPGE de Khouribga, lycée Ibn Abdoun
 
@@ -408,8 +418,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : Boulevard Ibrahim Erroudani, Khouribga
   - telephone : 0523 49 74 58
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/530082232)
-  - coordonnees : 32.88678, -6.91847
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.8872051,-6.9193202)
+  - coordonnees : 32.8872051, -6.9193202
 
 ### CPGE de Laâyoune, lycée Lissane Eddine Ibn Al-Khatib
 
@@ -418,6 +428,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie technologique (ECT) (30 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - telephone : 0528 89 23 38
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=27.1506357,-13.2057692)
+  - coordonnees : 27.1506357, -13.2057692
 
 ### CPGE de Marrakech, lycée Ibn Timiya
 
@@ -428,6 +440,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : Hay Hassani, BP 851, 40000 Marrakech
   - telephone : 0524 34 15 49
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=31.6296148,-8.0505967)
+  - coordonnees : 31.6296148, -8.0505967
 
 ### CPGE de Martil, Lycée Méditerranéen (LYMED)
 
@@ -438,6 +452,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - telephone : 0539 97 83 07
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP)
   - frais : Bourse complète (cours, logement, repas) pour les élèves les mieux classés, bourse partielle selon les revenus de la famille.
+- [ ] [OpenStreetMap : centre de Martil, faute de repère plus précis](https://www.openstreetmap.org/relation/2464645)
+  - coordonnees : 35.61744, -5.27415, approximative
 
 ### CPGE de Meknès, lycée Moulay Ismail
 
@@ -446,8 +462,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie technologique (ECT) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - telephone : 0535 52 02 17
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/308236948)
-  - coordonnees : 33.90433, -5.54554
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.9047346,-5.5451778)
+  - coordonnees : 33.9047346, -5.5451778
 
 ### CPGE de Meknès, lycée Omar Ibn Al-Khattab
 
@@ -457,8 +473,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : Boulevard Abdelkrim El Khattabi, Sebata, Meknès
   - telephone : 0535 53 67 90
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/1214627130)
-  - coordonnees : 33.88062, -5.56956
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.8808864,-5.5694228)
+  - coordonnees : 33.8808864, -5.5694228
 
 ### CPGE de Mohammedia, lycée technique
 
@@ -468,8 +484,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : Boulevard Hassan II, Mohammedia
   - telephone : 0523 32 29 52
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/422884241)
-  - coordonnees : 33.70484, -7.36392
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.7058141,-7.3638078)
+  - coordonnees : 33.7058141, -7.3638078
 
 ### CPGE de Nador, lycée Abdelkarim Al Khattabi
 
@@ -479,8 +495,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : BP 133, Nador
   - telephone : 0536 33 16 37
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/225661898)
-  - coordonnees : 35.17148, -2.92332
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.1720809,-2.9230975)
+  - coordonnees : 35.1720809, -2.9230975
 
 ### CPGE de Ouarzazate, lycée Prince Moulay Al Hassan
 
@@ -489,6 +505,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (36 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=30.9228343,-6.9179371)
+  - coordonnees : 30.9228343, -6.9179371
 
 ### CPGE de Rabat, lycée Al-Zahrawi
 
@@ -508,8 +526,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : Avenue Mohammed V, Rabat
   - telephone : 0537 70 74 60
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/987232937)
-  - coordonnees : 34.01252, -6.83425
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0130159,-6.8341137)
+  - coordonnees : 34.0130159, -6.8341137
 
 ### CPGE de Rabat, lycée Omar Al-Khayyam
 
@@ -519,8 +537,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : Avenue Abdelouahed El Marrakchi, Agdal Riyad, Rabat
   - telephone : 0537 72 63 92
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/330101118)
-  - coordonnees : 34.01588, -6.84292
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0164642,-6.8430018)
+  - coordonnees : 34.0164642, -6.8430018
 
 ### CPGE de Safi, lycée Moulay Abdellah
 
@@ -531,6 +549,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : Quartier Sidi Abdelkarim, BP 275, Safi
   - telephone : 0524 66 94 45
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.3086843,-9.2250993)
+  - coordonnees : 32.3086843, -9.2250993
 
 ### CPGE de Salé, lycée Salmane Al Farissi
 
@@ -540,8 +560,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : Boulevard de la Marche Verte, Bettana, Salé
   - telephone : 0579 79 86 88
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/542241660)
-  - coordonnees : 34.03389, -6.79518
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0340816,-6.7952484)
+  - coordonnees : 34.0340816, -6.7952484
 
 ### CPGE de Settat, lycée technique
 
@@ -552,8 +572,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : BP 576, Settat
   - telephone : 0523 72 09 71
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/457969356)
-  - coordonnees : 32.99151, -7.61116
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.990375,-7.6094313)
+  - coordonnees : 32.990375, -7.6094313
 
 ### CPGE de Tanger, lycée Moulay Al Hassan
 
@@ -565,8 +585,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : Alochar, BP 12044, Tanger
   - telephone : 0539 93 50 98
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/node/14015549527)
-  - coordonnees : 35.78234, -5.82393
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.7823397,-5.8239355)
+  - coordonnees : 35.7823397, -5.8239355
 
 ### CPGE de Taza, lycée Charif Al Idrissi
 
@@ -576,6 +596,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : Hay Mssilla, Taza Haut, 35010 Taza
   - telephone : 0535 27 09 10
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.2038965,-4.0201908)
+  - coordonnees : 34.2038965, -4.0201908
 
 ### CPGE de Tétouan
 
@@ -584,8 +606,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Technologie et sciences industrielles (TSI) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
   - adresse : Avenue El Joulane, quartier administratif, Tétouan
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/node/14015225700)
-  - coordonnees : 35.5853, -5.33867
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.5853006,-5.3386654)
+  - coordonnees : 35.5853006, -5.3386654
 
 ### École des sciences de l'information
 
@@ -649,6 +671,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - telephone : 0528 22 50 41
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=30.4104456,-9.5433195)
   - coordonnees : 30.4104456, -9.5433195
+- [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
 
 ### École nationale d'architecture d'Oujda
 
@@ -668,6 +691,56 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - adresse : Campus du Savoir, Technopole, route nationale N2, BP 432, 60000 Oujda
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.7694662,-1.9454211)
   - coordonnees : 34.7694662, -1.9454211
+- [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
+
+### École nationale d'architecture de Fès
+
+- [ ] [ENA Fès : admission](https://www.enafes.ma/Admission)
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+- [ ] [ENA Fès : programme académique](https://www.enafes.ma/programme)
+  - formations / diplome : Diplôme national d'architecte
+  - formations / duree annees : 6
+- [ ] [ENA Fès : présentation](https://www.enafes.ma/presentation)
+- [ ] [ENA Fès : stages](https://www.enafes.ma/stage)
+- [ ] [ENA Fès : contact](https://www.enafes.ma/contact)
+  - adresse : Parc Fès Shore, route Sidi Hrazem, Fès
+  - telephone : 0535 96 38 32
+- [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
+  - acces / conditions : Nationalité marocaine, moins de 25 ans à la date du concours, baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional et à l'examen national. Présélection sur ces notes : 75 % pour le national, 25 % pour le régional.
+  - acces / age : Moins de 25 ans à la date du concours.
+- [ ] [Tawjihnet : concours des ENA 2026-2027 (source secondaire)](https://www.tawjihnet.net/inscription-ena-architecture-2026-2027/) **(source secondaire)**
+  - acces / conditions : Nationalité marocaine, moins de 25 ans à la date du concours, baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional et à l'examen national. Présélection sur ces notes : 75 % pour le national, 25 % pour le régional.
+  - acces / age : Moins de 25 ans à la date du concours.
+  - frais : Frais de dossier du concours : 100 DH. Frais de scolarité : à vérifier.
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/8244893628)
+  - coordonnees : 34.0041839, -4.9592057
+
+### École nationale d'architecture de Marrakech
+
+- [ ] [ENA Marrakech : site officiel, inscriptions 2026-2027 et contact](https://www.enamarrakech.ac.ma)
+  - adresse : Rue du Temple, Hivernage, BP 40020, Marrakech
+  - telephone : 0524 42 39 91
+- [ ] [ENA Rabat : notre histoire](https://enarabat.ac.ma/ecole-nationale-darchitecture-de-rabat-ecole-nationale-darchitecture-de-rabat-maroc/notre-histoire)
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / diplome : Diplôme d'architecte
+  - formations / duree annees : 6
+- [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Nationalité marocaine, moins de 25 ans à la date du concours, baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional et à l'examen national. Présélection sur ces notes : 75 % pour le national, 25 % pour le régional.
+  - acces / age : Moins de 25 ans à la date du concours.
+- [ ] [Tawjihnet : concours des ENA 2026-2027 (source secondaire)](https://www.tawjihnet.net/inscription-ena-architecture-2026-2027/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Nationalité marocaine, moins de 25 ans à la date du concours, baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional et à l'examen national. Présélection sur ces notes : 75 % pour le national, 25 % pour le régional.
+  - acces / age : Moins de 25 ans à la date du concours.
+  - frais : Frais de dossier du concours : 100 DH. Frais de scolarité : à vérifier.
+- [ ] [OpenStreetMap : rue du Temple, position approximative](https://www.openstreetmap.org/way/15164222)
+  - coordonnees : 31.622884, -8.0012721, approximative
 
 ### École nationale d'architecture de Rabat
 
@@ -690,6 +763,34 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ENA Rabat : site officiel, contact](https://www.enarabat.ac.ma/)
   - adresse : Avenue Allal El Fassi, Madinat Al Irfane, Rabat
   - telephone : 0537 67 84 51
+- [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
+
+### École nationale d'architecture de Tétouan
+
+- [ ] [ENA Rabat : notre histoire](https://enarabat.ac.ma/ecole-nationale-darchitecture-de-rabat-ecole-nationale-darchitecture-de-rabat-maroc/notre-histoire)
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / diplome : Diplôme d'architecte
+  - formations / duree annees : 6
+- [ ] [Site des inscriptions au concours des ENA](https://www.concoursena.ma) (page pas encore ouverte)
+- [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
+  - adresse : Avenue 9 Avril, Mhannech II, BP 2111, 93002 Tétouan
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Nationalité marocaine, moins de 25 ans à la date du concours, baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional et à l'examen national. Présélection sur ces notes : 75 % pour le national, 25 % pour le régional.
+  - acces / age : Moins de 25 ans à la date du concours.
+- [ ] [Tawjihnet : concours des ENA 2026-2027 (source secondaire)](https://www.tawjihnet.net/inscription-ena-architecture-2026-2027/) **(source secondaire)**
+  - adresse : Avenue 9 Avril, Mhannech II, BP 2111, 93002 Tétouan
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Nationalité marocaine, moins de 25 ans à la date du concours, baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional et à l'examen national. Présélection sur ces notes : 75 % pour le national, 25 % pour le régional.
+  - acces / age : Moins de 25 ans à la date du concours.
+  - frais : Frais de dossier du concours : 100 DH. Frais de scolarité : à vérifier.
+- [ ] [Orientation Chabab : ENA Tétouan (source secondaire)](https://orientation-chabab.com/ecole/ena-tetouan) **(source secondaire)**
+  - telephone : 0539 99 88 57
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1456607519)
+  - coordonnees : 35.5594026, -5.3666681
 
 ### École nationale de commerce et de gestion d'Agadir
 
@@ -3804,6 +3905,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - modalites : Présélection sur les notes de l'examen régional et du baccalauréat, puis épreuves pour les candidatures présélectionnées.
 - [ ] [ENA Agadir : clôture des pré-inscriptions 2026-2027](https://enaagadir.ac.ma/2026/07/13/cloture-des-pre-inscriptions-en-ligne-2026-2027/)
   - sessions / etapes / fin : 2026-07-13
+- [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
+  - modalites : Présélection sur les notes de l'examen régional et du baccalauréat, puis épreuves pour les candidatures présélectionnées.
 
 ### Concours des licences d'éducation (ESEF)
 
