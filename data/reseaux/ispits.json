@@ -1,0 +1,242 @@
+{
+  "id": "ispits",
+  "nom": "Instituts supérieurs des professions infirmières et techniques de santé",
+  "sigle": "ISPITS",
+  "en_gros": "Ce sont des écoles publiques de santé, plus courtes que la médecine : on y prépare une licence en 3 ans. On y apprend un métier précis, comme infirmier, sage-femme, kinésithérapeute ou technicien de laboratoire.",
+  "type": "ispits",
+  "domaines": [
+    "sante"
+  ],
+  "presentation": "Un réseau du ministère de la Santé, présent dans 25 villes, avec des instituts et leurs annexes. Le concours est le même partout, avec 4 985 places en 2026 selon la presse d'orientation. Toutes les options n'existent pas dans toutes les villes.",
+  "pour_qui": "Pour toi si tu veux soigner et accompagner les patients au quotidien, avec des études plus courtes que la médecine.",
+  "lien_officiel": "http://ispits.sante.gov.ma/",
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2025-2026",
+      "sources": [
+        "ispits-communique"
+      ]
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": "2025-2026",
+      "sources": [
+        "ispits-communique"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "orientation-chabab"
+      ],
+      "note": "La liste des bacs acceptés pour chaque option est à vérifier dans l'avis officiel."
+    },
+    "conditions": {
+      "valeur": "Un bac scientifique de 2025 ou de 2026. Trois options acceptent aussi le bac lettres : orthophonie, psychomotricité et assistant social. On choisit un seul institut, une seule filière et une seule option. L'institut possible dépend de la filière et de la direction provinciale où le bac a été obtenu.",
+      "annee": "2026-2027",
+      "sources": [
+        "ispits-communique",
+        "dreamjob",
+        "dreamjob-instituts",
+        "orientation-chabab"
+      ],
+      "note": "L'âge limite, s'il y en a un, est à vérifier."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Le ministère indique qu'il change selon la spécialité et l'institut. La présélection compte 75 % de l'examen national et 25 % de l'examen régional."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Soins infirmiers",
+      "diplome": {
+        "valeur": "Licence en sciences infirmières",
+        "annee": null,
+        "sources": [
+          "ispits-soins"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "infirmier"
+      ],
+      "debouches": "Options citées en 2026 : infirmier polyvalent, anesthésie et réanimation, bloc opératoire, urgences et soins intensifs, santé mentale, santé de famille, néonatologie et pédiatrie, gériatrie, néphro-dialyse."
+    },
+    {
+      "nom": "Sage-femme",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "sage-femme"
+      ],
+      "debouches": "Suivre les grossesses et les naissances."
+    },
+    {
+      "nom": "Rééducation",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "kinesitherapeute",
+        "orthophoniste",
+        "psychomotricien",
+        "orthoprothesiste"
+      ],
+      "debouches": "Options citées en 2026 : kinésithérapie, orthophonie, psychomotricité, ergothérapie, orthoptie. L'orthoprothèse figurait dans le répertoire 2025-2026, mais pas dans la liste de 2026 : à vérifier."
+    },
+    {
+      "nom": "Techniques de santé",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "technicien-de-laboratoire",
+        "manipulateur-radiologie",
+        "dieteticien"
+      ],
+      "debouches": "Options citées en 2026 : laboratoire, radiologie, diététique, préparateur en pharmacie, maintenance biomédicale, statistiques sanitaires, santé et environnement."
+    },
+    {
+      "nom": "Assistance médico-sociale",
+      "diplome": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "metiers": [],
+      "debouches": "Option citée en 2026 : assistant social. Aider les malades et leur famille dans leurs démarches."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "ispits-communique",
+      "titre": "Maroc.ma : communiqué du ministère de la Santé sur le concours des ISPITS (2025)",
+      "url": "https://www.maroc.ma/fr/actualites/concours-dacces-aux-ispits-le-ministere-de-la-sante-affirme-son-engagement-pour-lequite-et",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ispits-soins",
+      "titre": "ISPITS, ministère de la Santé : soins infirmiers",
+      "url": "http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ispits-ministere",
+      "titre": "Ministère de la Santé : présentation des ISPITS",
+      "url": "https://www.sante.gov.ma/Pages/Org%20sous-tutelle/ISPITS.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ispits-admission",
+      "titre": "ISPITS : admission",
+      "url": "http://ispits.sante.gov.ma/Admission/Pages/default.aspx",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "ispits-licence",
+      "titre": "ISPITS : la licence",
+      "url": "http://ispits.sante.gov.ma/Formation/Pages/Licence.aspx",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "dreamjob",
+      "titre": "Dreamjob : concours des ISPITS 2026-2027",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ispits-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "dreamjob-instituts",
+      "titre": "Dreamjob : instituts et annexes des ISPITS 2026-2027",
+      "url": "https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "dreamjob-options",
+      "titre": "Dreamjob : options et calendrier des épreuves des ISPITS 2026-2027",
+      "url": "https://www.dreamjob.ma/orientation/resultats-preselection-concours-ispits-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "orientation-chabab",
+      "titre": "Orientation-Chabab : concours des ISPITS 2026-2027",
+      "url": "https://orientation-chabab.com/actualite/inscription-concours-ispits",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

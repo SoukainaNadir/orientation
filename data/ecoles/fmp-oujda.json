@@ -1,0 +1,76 @@
+{
+  "id": "fmp-oujda",
+  "nom": "Faculté de médecine et de pharmacie d'Oujda",
+  "sigle": "FMP Oujda",
+  "en_gros": "C'est une faculté publique dans l'Oriental pour devenir médecin ou pharmacien. On y entre après le bac par le concours commun, et les études durent 6 ans.",
+  "type": "fmp",
+  "reseau": "fmp",
+  "secteur": "public",
+  "ville": "oujda",
+  "presentation": "Une faculté publique de l'Université Mohammed Premier, à Oujda. Elle recrute en médecine et en pharmacie.",
+  "lien_officiel": "http://fmpo.ump.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.65856,
+      "lon": -1.91089
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "filieres": [
+    {
+      "nom": "Médecine",
+      "specialites": [
+        "medecine"
+      ],
+      "places": 540,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fmp"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Oujda-Angad, Berkane, Taourirt, Driouch, Jerada, Figuig, Nador, Guercif."
+    },
+    {
+      "nom": "Pharmacie",
+      "specialites": [
+        "pharmacie"
+      ],
+      "places": 90,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fmp"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Oujda-Angad, Berkane, Taourirt, Driouch, Jerada, Figuig, Nador, Guercif."
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "fmpo-site",
+      "titre": "FMP Oujda : formations",
+      "url": "http://fmpo.ump.ma/fr/formations",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "note-fmp",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)",
+      "url": "https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/251532785",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,88 @@
+{
+  "id": "fmp-guelmim",
+  "nom": "Faculté de médecine et de pharmacie de Guelmim",
+  "sigle": "FMP Guelmim",
+  "en_gros": "C'est une faculté publique aux portes du Sahara pour devenir médecin. On y entre après le bac par le concours commun, et les études durent 6 ans.",
+  "type": "fmp",
+  "reseau": "fmp",
+  "secteur": "public",
+  "ville": "guelmim",
+  "presentation": "Une jeune faculté publique de l'Université Ibn Zohr, ouverte en 2023-2024. En 2026, seule la médecine y figure au concours.",
+  "lien_officiel": "http://fmpg.uiz.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 29.00286,
+      "lon": -10.06888
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "Repère posé par des contributeurs, sans contour du bâtiment."
+  },
+  "formations": [
+    {
+      "nom": "Médecine",
+      "diplome": {
+        "valeur": "Docteur en médecine",
+        "annee": "2026-2027",
+        "sources": [
+          "note-fmp"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": "2026-2027",
+        "sources": [
+          "note-fmp"
+        ],
+        "note": "Six ans depuis la réforme de 2022."
+      },
+      "metiers": [
+        "medecin-generaliste"
+      ],
+      "debouches": "Exercer la médecine générale, ou passer un autre concours pour devenir spécialiste."
+    }
+  ],
+  "filieres": [
+    {
+      "nom": "Médecine",
+      "specialites": [
+        "medecine"
+      ],
+      "places": 140,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fmp"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Guelmim, Assa-Zag, Sidi Ifni, Tan-Tan."
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "fmpg-site",
+      "titre": "FMP Guelmim : site de la faculté",
+      "url": "http://fmpg.uiz.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "note-fmp",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)",
+      "url": "https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/node/14475529901",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

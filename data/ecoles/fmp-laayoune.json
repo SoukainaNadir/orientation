@@ -1,0 +1,128 @@
+{
+  "id": "fmp-laayoune",
+  "nom": "Faculté de médecine et de pharmacie de Laâyoune",
+  "sigle": "FMP Laâyoune",
+  "en_gros": "C'est une faculté publique dans le Sud pour devenir médecin ou pharmacien. On y entre après le bac par le concours commun, et les études durent 6 ans.",
+  "type": "fmp",
+  "reseau": "fmp",
+  "secteur": "public",
+  "ville": "laayoune",
+  "presentation": "Une faculté publique de l'Université Ibn Zohr, à Laâyoune. Elle recrute en médecine et en pharmacie.",
+  "lien_officiel": "http://fmpl.uiz.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 27.12934,
+      "lon": -13.13633
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "formations": [
+    {
+      "nom": "Médecine",
+      "diplome": {
+        "valeur": "Docteur en médecine",
+        "annee": "2026-2027",
+        "sources": [
+          "note-fmp"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": "2026-2027",
+        "sources": [
+          "note-fmp"
+        ],
+        "note": "Six ans depuis la réforme de 2022."
+      },
+      "metiers": [
+        "medecin-generaliste"
+      ],
+      "debouches": "Exercer la médecine générale, ou passer un autre concours pour devenir spécialiste."
+    },
+    {
+      "nom": "Pharmacie",
+      "diplome": {
+        "valeur": "Docteur en pharmacie",
+        "annee": "2026-2027",
+        "sources": [
+          "note-fmp"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": "2026-2027",
+        "sources": [
+          "note-fmp"
+        ]
+      },
+      "metiers": [
+        "pharmacien"
+      ],
+      "debouches": "Officine, laboratoire ou industrie du médicament."
+    }
+  ],
+  "filieres": [
+    {
+      "nom": "Médecine",
+      "specialites": [
+        "medecine"
+      ],
+      "places": 250,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fmp"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Laâyoune, Tarfaya, Aousserd, Oued Ed-Dahab, Es-Semara, Boujdour. En plus : 10 places pour les candidats militaires."
+    },
+    {
+      "nom": "Pharmacie",
+      "specialites": [
+        "pharmacie"
+      ],
+      "places": 50,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-fmp"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Laâyoune, Tarfaya, Aousserd, Oued Ed-Dahab, Es-Semara, Boujdour, Guelmim, Assa-Zag, Sidi Ifni, Tan-Tan."
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "uiz-dm",
+      "titre": "Université Ibn Zohr : doctorat en médecine, Laâyoune",
+      "url": "https://www.uiz.ac.ma/node/813",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "fmpl-site",
+      "titre": "FMP Laâyoune : avis du concours commun 2026-2027",
+      "url": "http://fmpl.uiz.ac.ma/2026/07/16/concours-commun-dacces-aux-filieres-de-medecine-pharmacie-et-medecine-dentaire-annee-universitaire-2026-2027/",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "note-fmp",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)",
+      "url": "https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/1463668305",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
