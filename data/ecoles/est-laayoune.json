@@ -15,6 +15,13 @@
   ],
   "presentation": "Une école de l'Université Ibn Zohr. En 2026-2027 : 660 places en première année de DUT. L'école propose aussi des bachelors, dont le génie civil et la cybersécurité : leur liste complète reste à trouver.",
   "lien_officiel": "https://w2.estl.ac.ma/",
+  "adresse": {
+    "valeur": "Quartier 25 Mars, BP 3007, Laâyoune",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 27.13026,
@@ -214,6 +221,13 @@
       "url": "https://www.openstreetmap.org/way/316771246",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "EST Laâyoune : site officiel, contact",
+      "url": "https://w2.estl.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

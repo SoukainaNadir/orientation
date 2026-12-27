@@ -12,6 +12,13 @@
   "presentation": "Un centre public de classes préparatoires, à Meknès, avec deux filières. Au total, 180 places en première année en 2026-2027.",
   "pour_qui": "Pour toi si l'économie et la gestion t'attirent et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : ECS.",
   "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+  "telephone": {
+    "valeur": "0535 52 02 17",
+    "annee": null,
+    "sources": [
+      "cpge-acces"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.90433,

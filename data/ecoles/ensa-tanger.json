@@ -14,6 +14,13 @@
   ],
   "presentation": "Une école de l'Université Abdelmalek Essaâdi. En 2026-2027 : 400 places en première année, et 60 places pour les entrées après un bac+2 ou un bac+3.",
   "lien_officiel": "https://ensat.ac.ma/",
+  "telephone": {
+    "valeur": "0667 31 21 85",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 35.73702,
@@ -167,6 +174,13 @@
       "url": "https://www.openstreetmap.org/way/274100247",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "ENSA Tanger : site officiel, contact",
+      "url": "https://ensat.ac.ma/Portail/contact/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

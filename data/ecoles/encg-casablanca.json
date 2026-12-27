@@ -9,6 +9,20 @@
   "ville": "casablanca",
   "presentation": "Une école publique de l'Université Hassan II, à Aïn Sebaâ. Pour 2026-2027, l'école a indiqué que marketing digital, Business Administration, ressources humaines et management de projet n'ouvraient pas. En 2026-2027 : 580 places en première année, 130 en 3e année et 40 en 4e année.",
   "lien_officiel": "https://www.encgcasa.ma/",
+  "adresse": {
+    "valeur": "BP 2725, Aïn Sebaâ, Casablanca",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0522 66 08 52",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.59293,
@@ -112,6 +126,13 @@
       "url": "https://www.openstreetmap.org/way/422448530",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "ENCG Casablanca : site officiel, contact",
+      "url": "https://www.encgcasa.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

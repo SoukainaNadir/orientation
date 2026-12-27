@@ -13,6 +13,20 @@
   "presentation": "Un lycée en partenariat entre le ministère et une fondation, à Martil, près de Tétouan. En 2025-2026 : 46 élèves en première année.",
   "pour_qui": "Pour toi si tu vises une école d'ingénieurs et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : MPSI.",
   "lien_officiel": "https://lymed.ma/",
+  "adresse": {
+    "valeur": "Tétouan Shore, route de Cabo Negro, Martil",
+    "annee": null,
+    "sources": [
+      "lymed"
+    ]
+  },
+  "telephone": {
+    "valeur": "0539 97 83 07",
+    "annee": null,
+    "sources": [
+      "lymed"
+    ]
+  },
   "coordonnees": {
     "valeur": null,
     "annee": null,

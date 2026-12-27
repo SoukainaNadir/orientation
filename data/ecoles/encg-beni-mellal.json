@@ -9,6 +9,13 @@
   "ville": "beni-mellal",
   "presentation": "Une école publique de l'Université Sultan Moulay Slimane, créée en 2019, avec un nouveau siège au campus M'ghila. En 2026-2027 : 400 places en première année, 120 en 3e année et 40 en 4e année.",
   "lien_officiel": "https://encgbm.usms.ac.ma/",
+  "telephone": {
+    "valeur": "0523 42 84 44",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 32.3715114,
@@ -171,6 +178,13 @@
       "titre": "Google Maps (fiche de l'établissement)",
       "url": "https://www.google.com/maps?q=32.3715114,-6.3150881",
       "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "contact",
+      "titre": "ENCG Béni Mellal : site officiel, contact",
+      "url": "https://encgbm.usms.ac.ma/contact/",
+      "officielle": true,
       "consulte_le": "2026-12-27"
     }
   ],

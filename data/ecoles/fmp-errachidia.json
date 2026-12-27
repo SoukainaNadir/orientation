@@ -9,6 +9,20 @@
   "ville": "errachidia",
   "presentation": "Une faculté publique de l'Université Moulay Ismaïl. Elle forme en médecine, avec des stages dès la troisième année. La filière pharmacie est annoncée comme « bientôt disponible ».",
   "lien_officiel": "https://www.fmpe.umi.ac.ma/",
+  "adresse": {
+    "valeur": "Faculté des sciences et techniques et complexe culturel Ouled Lahaj (locaux provisoires), Errachidia",
+    "annee": null,
+    "sources": [
+      "fmpe-accueil"
+    ]
+  },
+  "telephone": {
+    "valeur": "0535 57 44 97",
+    "annee": null,
+    "sources": [
+      "fmpe-accueil"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 31.94058,

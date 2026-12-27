@@ -14,6 +14,13 @@
   ],
   "presentation": "Une école de l'Université Sultan Moulay Slimane. En 2026-2027 : 350 places en première année, et 80 places pour les entrées après un bac+2 ou un bac+3. Le site de l'école n'a pas pu être lu : la liste des spécialités vient d'une source secondaire et peut être incomplète.",
   "lien_officiel": "http://ensak.usms.ac.ma/ensak/",
+  "telephone": {
+    "valeur": "0523 49 23 35",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 32.89718,
@@ -135,6 +142,13 @@
       "url": "https://www.wikidata.org/wiki/Q3578142",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "ENSA Khouribga : site officiel, contact",
+      "url": "http://ensak.usms.ac.ma/ensak/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

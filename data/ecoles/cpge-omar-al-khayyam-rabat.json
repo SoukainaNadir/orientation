@@ -12,6 +12,20 @@
   "presentation": "Un centre public de classes préparatoires, à Rabat, avec deux filières. Au total, 144 places en première année en 2026-2027.",
   "pour_qui": "Pour toi si l'économie et la gestion t'attirent et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : ECS.",
   "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+  "adresse": {
+    "valeur": "Avenue Abdelouahed El Marrakchi, Agdal Riyad, Rabat",
+    "annee": null,
+    "sources": [
+      "cpge-acces"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 72 63 92",
+    "annee": null,
+    "sources": [
+      "cpge-acces"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 34.01588,

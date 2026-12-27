@@ -14,6 +14,20 @@
   ],
   "presentation": "Une école de l'Université Moulay Ismaïl. D'après une source secondaire, 500 places en première année en 2026-2027 et 100 places pour les entrées en troisième et quatrième années.",
   "lien_officiel": "https://www.ensam-umi.ac.ma/",
+  "adresse": {
+    "valeur": "Marjane 2, Al Mansour, BP 15290, 50500 Meknès",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0535 46 71 60",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.8571,
@@ -253,6 +267,13 @@
       "url": "https://www.wikidata.org/wiki/Q3578197",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "ENSAM Meknès : site officiel, contact",
+      "url": "https://www.ensam-umi.ac.ma/contact",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

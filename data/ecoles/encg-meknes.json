@@ -9,6 +9,20 @@
   "ville": "meknes",
   "presentation": "Une école publique de l'Université Moulay Ismaïl. L'école est à Meknès, boulevard Mohammed VI d'après Google Maps, même si la note du ministère la nomme « El Hajeb ». En 2026-2027 : 200 places en première année, 100 en 3e année et 40 en 4e année.",
   "lien_officiel": "https://www.encg.umi.ac.ma/",
+  "adresse": {
+    "valeur": "BP 3102, Toulal, Meknès",
+    "annee": null,
+    "sources": [
+      "site-meknes"
+    ]
+  },
+  "telephone": {
+    "valeur": "0535 45 20 92",
+    "annee": null,
+    "sources": [
+      "site-meknes"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.8841608,

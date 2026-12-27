@@ -13,6 +13,20 @@
   "presentation": "Un centre public de classes préparatoires, à Meknès, avec deux filières. Au total, 188 places en première année en 2026-2027.",
   "pour_qui": "Pour toi si tu vises une école d'ingénieurs et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : PCSI, MPSI.",
   "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+  "adresse": {
+    "valeur": "Boulevard Abdelkrim El Khattabi, Sebata, Meknès",
+    "annee": null,
+    "sources": [
+      "cpge-acces"
+    ]
+  },
+  "telephone": {
+    "valeur": "0535 53 67 90",
+    "annee": null,
+    "sources": [
+      "cpge-acces"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.88062,

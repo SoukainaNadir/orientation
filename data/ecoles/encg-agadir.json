@@ -9,6 +9,20 @@
   "ville": "agadir",
   "presentation": "Une école publique de l'Université Ibn Zohr, créée en 1994. En 2026-2027 : 500 places en première année, 130 en 3e année et 40 en 4e année.",
   "lien_officiel": "https://encga.uiz.ac.ma/",
+  "adresse": {
+    "valeur": "Rue Hachtouka, Hay Salam, BP 37/S, Agadir",
+    "annee": null,
+    "sources": [
+      "site-agadir"
+    ]
+  },
+  "telephone": {
+    "valeur": "0528 22 57 48",
+    "annee": null,
+    "sources": [
+      "site-agadir"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 30.40263,

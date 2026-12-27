@@ -14,6 +14,13 @@
   ],
   "presentation": "Une école de l'Université Mohammed V. D'après une source secondaire, 300 places en première année en 2026-2027 et 100 places pour les entrées en troisième et quatrième années.",
   "lien_officiel": "https://ensam.um5.ac.ma/",
+  "adresse": {
+    "valeur": "Avenue de l'Armée Royale, Madinat Al Irfane, BP 6207, Rabat",
+    "annee": null,
+    "sources": [
+      "9rayti-ecole"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.96896,
