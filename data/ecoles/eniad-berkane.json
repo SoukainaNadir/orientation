@@ -1,0 +1,223 @@
+{
+  "id": "eniad-berkane",
+  "nom": "École nationale de l'intelligence artificielle et du digital de Berkane",
+  "sigle": "ENIAD Berkane",
+  "en_gros": "C'est une école publique d'ingénieurs pour l'intelligence artificielle et l'informatique. On y entre après le bac, par un concours. Deux ans de préparation, puis trois ans de cycle d'ingénieur.",
+  "type": "ecole-ingenieurs",
+  "secteur": "public",
+  "ville": "berkane",
+  "domaines": [
+    "informatique",
+    "ingenierie"
+  ],
+  "presentation": "Une école de l'Université Mohammed Premier d'Oujda, installée à Berkane. Cinq spécialités : informatique, intelligence artificielle, robots et objets connectés, réseaux et sécurité, données. Elle est entrée dans le concours national commun en 2025.",
+  "pour_qui": "Pour toi si l'intelligence artificielle, les robots ou la sécurité informatique t'attirent.",
+  "lien_officiel": "https://eniad.ump.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.9178009,
+      "lon": -2.361781
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac",
+        "après bac+2",
+        "après bac+3"
+      ],
+      "annee": null,
+      "sources": [
+        "eniad-admission"
+      ]
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "eniad-admission"
+      ],
+      "note": "Présélection avec la moyenne du bac, puis un écrit de maths et de physique."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet"
+      ]
+    },
+    "conditions": {
+      "valeur": "Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques, sciences et technologies électriques ou mécaniques. Inscription en ligne. Pour le cycle d'ingénieur : concours national commun après une classe préparatoire, ou concours de l'école avec un DUT, un DEUG, un DEUST, un DEUP ou une licence.",
+      "annee": "2026-2027",
+      "sources": [
+        "eniad-admission",
+        "tawjihnet",
+        "cnc-rapport"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur (années préparatoires comprises)",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "9rayti"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "eniad-admission",
+          "tawjihnet"
+        ],
+        "note": "Deux années préparatoires, puis trois années de cycle ingénieur."
+      },
+      "metiers": [
+        "ingenieur-intelligence-artificielle",
+        "data-scientist",
+        "developpeur",
+        "ingenieur-cybersecurite",
+        "administrateur-systemes-reseaux",
+        "ingenieur-systemes-embarques"
+      ],
+      "debouches": "Les métiers suivent la filière choisie : intelligence artificielle, données, logiciels, réseaux, sécurité ou robotique."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Deux années préparatoires",
+      "specialites": [
+        "mathematiques",
+        "physique",
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "eniad-admission"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "eniad-admission"
+      ]
+    },
+    {
+      "nom": "Intelligence artificielle",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "eniad-admission"
+      ]
+    },
+    {
+      "nom": "Robotique et objets connectés",
+      "specialites": [
+        "systemes-embarques",
+        "mecatronique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "eniad-admission"
+      ]
+    },
+    {
+      "nom": "Réseaux et sécurité informatique",
+      "specialites": [
+        "reseaux-telecoms",
+        "cybersecurite"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "eniad-admission"
+      ]
+    },
+    {
+      "nom": "Sciences et ingénierie des données",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "eniad-admission"
+      ]
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "eniad-admission",
+      "titre": "ENIAD Berkane : admission",
+      "url": "https://eniad.ump.ma/fr/admission",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "cnc-rapport",
+      "titre": "Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet",
+      "titre": "Tawjihnet : concours de l'ENIAD Berkane 2026-2027",
+      "url": "https://www.tawjihnet.net/bac-eniad-berkane-concours-cycle-preparatoire-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "9rayti",
+      "titre": "9rayti : ENIAD Berkane",
+      "url": "https://www.9rayti.com/ecole/eniad-berkane",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=34.9178009,-2.361781",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

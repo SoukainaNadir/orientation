@@ -2,16 +2,17 @@
   "id": "enset-mohammedia",
   "nom": "École normale supérieure de l'enseignement technique de Mohammedia",
   "sigle": "ENSET Mohammedia",
-  "en_gros": "Malgré son nom, cette école publique ne forme pas seulement des professeurs. Elle forme aussi des ingénieurs en informatique, en électricité et en mécanique. On entre dans le cycle d'ingénieur après deux ans d'études, par un concours.",
+  "en_gros": "Malgré son nom, cette école publique ne forme pas seulement des professeurs. Elle forme aussi des ingénieurs en informatique, en électricité et en mécanique. On entre dans le cycle d'ingénieur après deux ans d'études, par un concours. Une licence d'éducation est ouverte après le bac.",
   "type": "ecole-ingenieurs",
   "secteur": "public",
   "ville": "mohammedia",
   "domaines": [
     "ingenierie",
     "informatique",
-    "eau-energie-environnement"
+    "eau-energie-environnement",
+    "enseignement"
   ],
-  "presentation": "Une école de l'Université Hassan II de Casablanca, fondée en 1985, avec sept filières d'ingénieur. Elle recrute par le concours national commun, dans le même groupe que les ENSA et les ENSAM.",
+  "presentation": "Une école de l'Université Hassan II de Casablanca, fondée en 1985, avec sept filières d'ingénieur. Elle recrute par le concours national commun, dans le même groupe que les ENSA et les ENSAM. Après le bac, elle ouvre une seule licence d'éducation, en sciences économiques et gestion : 58 places en 2026-2027.",
   "pour_qui": "Pour toi si l'informatique, l'électricité ou la mécanique t'attirent, avec un côté pratique.",
   "lien_officiel": "https://www.enset-media.ac.ma/",
   "adresse": {
@@ -41,39 +42,45 @@
   "acces": {
     "niveaux": {
       "valeur": [
+        "après le bac",
         "après bac+2",
         "après bac+3"
       ],
-      "annee": null,
+      "annee": "2026-2027",
       "sources": [
+        "note-licence",
         "cnc-rapport",
         "chabab"
-      ]
+      ],
+      "note": "Après le bac : seulement la licence d'éducation. Le cycle d'ingénieur commence après un bac+2."
     },
     "mode": {
       "valeur": "concours",
-      "annee": null,
+      "annee": "2026-2027",
       "sources": [
+        "note-licence",
         "cnc-rapport",
         "chabab"
       ]
     },
     "bac_sciences_physiques": {
       "valeur": "sous conditions",
-      "annee": null,
+      "annee": "2026-2027",
       "sources": [
+        "note-licence",
         "cnc-rapport"
       ],
-      "note": "Pas d'entrée directe après le bac : il faut d'abord deux ans d'études, par exemple une classe préparatoire MP ou PSI."
+      "note": "Licence d'éducation : le bac Sciences physiques est accepté, avec des notes multipliées par 1,3. Cycle d'ingénieur : il faut d'abord deux ans d'études."
     },
     "conditions": {
-      "valeur": "Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST ou un DUT obtenu en quatre semestres avec au moins 12/20 de moyenne, ou avec une licence scientifique.",
-      "annee": null,
+      "valeur": "Licence d'éducation, après le bac : inscription sur cursussup.gov.ma. Sélection : 75 % sur les notes du bac et 25 % sur un oral ; une note d'oral de moins de 5 sur 20 élimine. Cycle d'ingénieur : après une classe préparatoire MP, PSI ou TSI, par le concours national commun, ou par un concours de l'école, avec un DEUG, un DEUST ou un DUT obtenu en quatre semestres avec au moins 12/20 de moyenne, ou avec une licence scientifique.",
+      "annee": "2026-2027",
       "sources": [
+        "note-licence",
         "cnc-rapport",
         "chabab"
       ],
-      "note": "La moyenne vient d'une source secondaire sans date : à confirmer dans l'avis de l'école."
+      "note": "La moyenne de 12/20 vient d'une source secondaire sans date : à confirmer dans l'avis de l'école."
     },
     "seuil": {
       "valeur": null,
@@ -81,9 +88,11 @@
       "sources": []
     },
     "age": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
+      "valeur": "Licence d'éducation : 21 ans au plus au 31 décembre de l'année du bac (de l'année du concours avec un bac de l'année d'avant).",
+      "annee": "2026-2027",
+      "sources": [
+        "note-licence"
+      ],
       "note": "Pour les élèves de classe préparatoire, la notice 2023 du concours national commun demandait moins de 24 ans au 31 décembre."
     }
   },
@@ -118,6 +127,42 @@
         "responsable-logistique"
       ],
       "debouches": "Les métiers suivent la filière choisie : logiciels, données et cloud, cybersécurité, électricité, énergies renouvelables, mécanique ou logistique."
+    },
+    {
+      "nom": "Licence d'éducation, enseignement secondaire",
+      "diplome": {
+        "valeur": "Licence d'éducation, avec la spécialité",
+        "annee": "2026-2027",
+        "sources": [
+          "note-licence"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2026-2027",
+        "sources": [
+          "note-licence"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "professeur-du-secondaire"
+      ],
+      "debouches": "Enseigner l'économie et la gestion au lycée, après un concours de recrutement."
+    }
+  ],
+  "licences": [
+    {
+      "nom": "Enseignement secondaire, sciences économiques et gestion",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": 58,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence"
+      ]
     }
   ],
   "cycles_ingenieur": [
@@ -217,6 +262,13 @@
   },
   "image": null,
   "sources": [
+    {
+      "id": "note-licence",
+      "titre": "Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence d'éducation, en arabe (PDF, copie publiée par 9rayti)",
+      "url": "https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
     {
       "id": "enset-formations",
       "titre": "ENSET Mohammedia : formation initiale",

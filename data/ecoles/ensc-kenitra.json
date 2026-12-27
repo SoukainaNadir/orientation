@@ -1,0 +1,244 @@
+{
+  "id": "ensc-kenitra",
+  "nom": "École nationale supérieure de chimie de Kénitra",
+  "sigle": "ENSC Kénitra",
+  "en_gros": "C'est une école publique d'ingénieurs consacrée à la chimie. On y entre après le bac, par un concours. Les études durent cinq ans : deux ans de préparation, puis trois ans de cycle d'ingénieur.",
+  "type": "ecole-ingenieurs",
+  "secteur": "public",
+  "ville": "kenitra",
+  "domaines": [
+    "ingenierie",
+    "sciences-recherche",
+    "eau-energie-environnement"
+  ],
+  "presentation": "Une école de l'Université Ibn Tofaïl, créée en 2019. Elle se présente comme la première école publique d'ingénieurs du pays consacrée à la chimie. Elle prépare aux secteurs de l'environnement, de l'énergie, de l'agroalimentaire et de la pharmacie.",
+  "pour_qui": "Pour toi si la chimie est ta matière préférée et que tu veux en faire un métier d'ingénieur.",
+  "lien_officiel": "https://ensc.uit.ac.ma/",
+  "adresse": {
+    "valeur": "Campus universitaire, B.P. 242, Kénitra",
+    "annee": null,
+    "sources": [
+      "ensc"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 32 94 48",
+    "annee": null,
+    "sources": [
+      "ensc"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.2473801,
+      "lon": -6.5875401
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac",
+        "après bac+2",
+        "après bac+3"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "ensc-admission",
+        "dreamjob"
+      ],
+      "note": "Après un bac+2 ou une licence, on entre directement dans le cycle d'ingénieur."
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "9rayti-concours",
+        "tawjihnet"
+      ],
+      "note": "Présélection avec les notes du bac, puis un écrit de chimie, physique et maths."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "dreamjob",
+        "9rayti-concours"
+      ]
+    },
+    "conditions": {
+      "valeur": "Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques ou SVT. Inscription en ligne sur le site de l'école. Pour le cycle d'ingénieur : concours national commun après une classe préparatoire, ou dossier et entretien avec un DEUG, un DUT ou une licence de maths, physique ou chimie.",
+      "annee": "2026-2027",
+      "sources": [
+        "ensc-admission",
+        "dreamjob",
+        "9rayti-concours"
+      ]
+    },
+    "seuil": {
+      "valeur": "Présélection 2026 : 14,00 en sciences mathématiques, 15,90 en sciences physiques et 17,00 en SVT.",
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet",
+        "tawjihnet-2025"
+      ],
+      "note": "Ce seuil ouvre seulement la porte du concours. Il change chaque année : en 2025, il était de 16,00 pour le bac Sciences physiques."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur (années préparatoires comprises)",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur de l'ENSC",
+        "annee": null,
+        "sources": [
+          "ensc-parcours"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "ensc-admission",
+          "ensc-parcours"
+        ],
+        "note": "Deux années préparatoires, puis trois années de cycle ingénieur."
+      },
+      "metiers": [
+        "chimiste",
+        "ingenieur-genie-chimique",
+        "ingenieur-traitement-de-l-eau",
+        "ingenieur-qualite",
+        "ingenieur-environnement"
+      ],
+      "debouches": "Secteurs cités par l'école : environnement, énergie, agroalimentaire et pharmacie."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Deux années préparatoires",
+      "specialites": [
+        "chimie",
+        "physique",
+        "mathematiques"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "ensc-admission"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Chimie des matériaux et procédés",
+      "specialites": [
+        "chimie",
+        "materiaux",
+        "genie-chimique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ensc-parcours"
+      ]
+    },
+    {
+      "nom": "Chimie et ingénierie de formulation",
+      "specialites": [
+        "chimie",
+        "genie-chimique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ensc-parcours"
+      ]
+    },
+    {
+      "nom": "Technologie de l'eau et de l'énergie",
+      "specialites": [
+        "eau-environnement",
+        "energie"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ensc-parcours"
+      ]
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "ensc",
+      "titre": "ENSC Kénitra : site officiel",
+      "url": "https://ensc.uit.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ensc-admission",
+      "titre": "ENSC Kénitra : modalités d'admission",
+      "url": "https://ensc.uit.ac.ma/modalites-dadmission/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ensc-parcours",
+      "titre": "ENSC Kénitra : architecture pédagogique",
+      "url": "https://ensc.uit.ac.ma/architecture-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "dreamjob",
+      "titre": "Dreamjob : concours de l'ENSC Kénitra 2026-2027",
+      "url": "https://www.dreamjob.ma/etudiants/inscription-concours-ensc-kenitra-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "9rayti-concours",
+      "titre": "9rayti : concours de l'ENSC Kénitra 2026-2027",
+      "url": "https://www.9rayti.com/concoursa/ensc-kenitra-concours-dacces-au-cycle-preparatoire-integre-cpi-2026-2027",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet",
+      "titre": "Tawjihnet : seuils de l'ENSC Kénitra 2026-2027",
+      "url": "https://www.tawjihnet.net/preselection-seuil-ensc-kenitra-ensck-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet-2025",
+      "titre": "Tawjihnet : seuils de l'ENSC Kénitra 2025-2026",
+      "url": "https://www.tawjihnet.net/preselction-seuil-ensc-kenitra-ensck-2025-2026/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=34.2473801,-6.5875401",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,212 @@
+{
+  "id": "centrale-casablanca",
+  "nom": "École Centrale Casablanca",
+  "sigle": "ECC",
+  "en_gros": "C'est une école d'ingénieurs généralistes : on y apprend un peu de tout avant de choisir un métier. On n'y entre pas juste après le bac : il faut d'abord une classe préparatoire ou des études de maths ou de physique.",
+  "type": "ecole-ingenieurs",
+  "secteur": "public",
+  "ville": "casablanca",
+  "domaines": [
+    "ingenierie",
+    "informatique"
+  ],
+  "presentation": "Une école née d'un accord entre le Maroc et la France en 2013. Elle est gérée par une fondation, dont le conseil est présidé par le ministre de l'Industrie. Un séjour d'au moins six mois à l'étranger est obligatoire. Elle est payante, avec des bourses selon les revenus. Places annoncées pour 2027 : 90 en MP, 25 en PSI et 5 en TSI.",
+  "pour_qui": "Pour toi si tu vises une classe préparatoire et que tu préfères rester généraliste plutôt que choisir une spécialité tout de suite.",
+  "lien_officiel": "https://centrale-casablanca.ma/",
+  "adresse": {
+    "valeur": "Ville Verte, côté latéral est, Bouskoura",
+    "annee": null,
+    "sources": [
+      "ecc-notice",
+      "cnc-rapport"
+    ]
+  },
+  "telephone": {
+    "valeur": "0522 49 35 00",
+    "annee": null,
+    "sources": [
+      "ecc-cursus",
+      "ecc-notice"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.4800758,
+      "lon": -7.6204414
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après bac+2",
+        "après bac+3"
+      ],
+      "annee": null,
+      "sources": [
+        "ecc-notice",
+        "ecc-licence"
+      ]
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": "2027",
+      "sources": [
+        "ecc-notice",
+        "ecc-licence"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "sous conditions",
+      "annee": null,
+      "sources": [
+        "ecc-notice",
+        "cnc-rapport"
+      ],
+      "note": "Pas d'entrée directe après le bac : il faut d'abord deux ans d'études, par exemple une classe préparatoire MP ou PSI."
+    },
+    "conditions": {
+      "valeur": "Après une classe préparatoire MP, PSI ou TSI : écrits du concours national commun, puis un oral propre à l'école. Ou par un concours pour les étudiants en maths ou en physique, en deuxième ou troisième année de licence : écrits de maths et de physique, puis entretien.",
+      "annee": "2027",
+      "sources": [
+        "ecc-notice",
+        "ecc-licence"
+      ],
+      "note": "La voie après la licence vient de la notice de 2024 : à confirmer pour cette année."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "age": {
+      "valeur": "Avec une licence : moins de 23 ans à la date du concours.",
+      "annee": "2024",
+      "sources": [
+        "ecc-licence"
+      ],
+      "note": "Pour les élèves de classe préparatoire, la notice 2023 du concours national commun demandait moins de 24 ans au 31 décembre."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur, diplôme d'État marocain",
+        "annee": null,
+        "sources": [
+          "ecc-diplome",
+          "ecc-cursus"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "ecc-cursus"
+        ],
+        "note": "Trois ans après une classe préparatoire."
+      },
+      "metiers": [
+        "ingenieur-industriel",
+        "chef-de-projet-informatique",
+        "data-scientist"
+      ],
+      "debouches": "Une formation générale : l'élève choisit un secteur et un métier en dernière année."
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Ingénieur généraliste",
+      "specialites": [
+        "genie-industriel"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ecc-cursus"
+      ]
+    }
+  ],
+  "frais": {
+    "valeur": "Jusqu'à 50 000 DH par an, selon les revenus de la famille : la scolarité peut être gratuite. S'ajoutent 1 600 DH d'inscription par an.",
+    "annee": "2027",
+    "sources": [
+      "ecc-frais",
+      "ecc-notice"
+    ],
+    "note": "Logement : jusqu'à 1 350 DH par mois, avec une caution de 2 700 DH. Montants à vérifier auprès de l'école."
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "ecc-notice",
+      "titre": "École Centrale Casablanca : notice du concours ECC-CNC 2027 (PDF)",
+      "url": "https://centrale-casablanca.ma/wp-content/uploads/2026/11/Notice-Concours-ECC-CNC-Session-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ecc-frais",
+      "titre": "École Centrale Casablanca : frais de scolarité",
+      "url": "https://centrale-casablanca.ma/formations-initiales/frais-de-scolarite/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ecc-cursus",
+      "titre": "École Centrale Casablanca : cursus",
+      "url": "https://centrale-casablanca.ma/en/initial-training-programs/centralien-engineering-program/the-curriculum-2/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ecc-diplome",
+      "titre": "École Centrale Casablanca : reconnaissance du diplôme",
+      "url": "https://centrale-casablanca.ma/en/the-school/institutional/diploma-recognition/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ecc-gouvernance",
+      "titre": "École Centrale Casablanca : gouvernance",
+      "url": "https://centrale-casablanca.ma/en/the-school/institutional/school-governance-and-organization/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ecc-licence",
+      "titre": "École Centrale Casablanca : admission sur licence 2024 (PDF)",
+      "url": "https://centrale-casablanca.ma/wp-content/uploads/2024/05/Notice-admission-sur-licence-Maroc-Edition-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "cnc-rapport",
+      "titre": "Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "cnc-notice",
+      "titre": "Notice du concours national commun 2023 : places, filières et adresses (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=33.4800758,-7.6204414",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
