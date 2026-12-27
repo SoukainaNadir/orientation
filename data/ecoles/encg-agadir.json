@@ -1,0 +1,179 @@
+{
+  "id": "encg-agadir",
+  "nom": "École nationale de commerce et de gestion d'Agadir",
+  "sigle": "ENCG Agadir",
+  "en_gros": "C'est une école publique de commerce et de gestion, en cinq ans après le bac. Après deux ans de bases, on choisit parmi neuf spécialités, de la finance au marketing digital.",
+  "type": "encg",
+  "reseau": "encg",
+  "secteur": "public",
+  "ville": "agadir",
+  "presentation": "Une école publique de l'Université Ibn Zohr, créée en 1994. En 2026-2027 : 500 places en première année, 130 en 3e année et 40 en 4e année.",
+  "lien_officiel": "https://encga.uiz.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 30.40263,
+      "lon": -9.55512
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "troncs_communs": [
+    {
+      "nom": "Années préparatoires",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": 500,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-encg"
+      ]
+    }
+  ],
+  "filieres": [
+    {
+      "nom": "Finance",
+      "specialites": [
+        "finance-comptabilite"
+      ],
+      "places": null,
+      "annee": "2024-2025",
+      "sources": [
+        "filieres-agadir"
+      ],
+      "note": "Annoncée en 2024 « en cours d'accréditation » : ouverture à vérifier."
+    },
+    {
+      "nom": "Contrôle, audit et conseil",
+      "specialites": [
+        "audit-controle"
+      ],
+      "places": null,
+      "annee": "2024-2025",
+      "sources": [
+        "filieres-agadir"
+      ],
+      "note": "Annoncée en 2024 « en cours d'accréditation » : ouverture à vérifier."
+    },
+    {
+      "nom": "Achats et supply chain (en anglais : Purchasing & Supply Chain Management)",
+      "specialites": [
+        "logistique-transport"
+      ],
+      "places": null,
+      "annee": "2024-2025",
+      "sources": [
+        "filieres-agadir"
+      ],
+      "note": "Annoncée en 2024 « en cours d'accréditation » : ouverture à vérifier."
+    },
+    {
+      "nom": "Management des ressources humaines",
+      "specialites": [
+        "ressources-humaines"
+      ],
+      "places": null,
+      "annee": "2024-2025",
+      "sources": [
+        "filieres-agadir"
+      ],
+      "note": "Annoncée en 2024 « en cours d'accréditation » : ouverture à vérifier."
+    },
+    {
+      "nom": "Management de projet",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": null,
+      "annee": "2024-2025",
+      "sources": [
+        "filieres-agadir"
+      ],
+      "note": "Annoncée en 2024 « en cours d'accréditation » : ouverture à vérifier."
+    },
+    {
+      "nom": "Business Administration (en anglais)",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": null,
+      "annee": "2024-2025",
+      "sources": [
+        "filieres-agadir"
+      ],
+      "note": "Annoncée en 2024 « en cours d'accréditation » : ouverture à vérifier."
+    },
+    {
+      "nom": "Marketing et action commerciale",
+      "specialites": [
+        "commerce-marketing"
+      ],
+      "places": null,
+      "annee": "2024-2025",
+      "sources": [
+        "filieres-agadir"
+      ],
+      "note": "Annoncée en 2024 « en cours d'accréditation » : ouverture à vérifier."
+    },
+    {
+      "nom": "Marketing digital",
+      "specialites": [
+        "commerce-marketing"
+      ],
+      "places": null,
+      "annee": "2024-2025",
+      "sources": [
+        "filieres-agadir"
+      ],
+      "note": "Annoncée en 2024 « en cours d'accréditation » : ouverture à vérifier."
+    },
+    {
+      "nom": "Commerce international",
+      "specialites": [
+        "commerce-international"
+      ],
+      "places": null,
+      "annee": "2024-2025",
+      "sources": [
+        "filieres-agadir"
+      ],
+      "note": "Annoncée en 2024 « en cours d'accréditation » : ouverture à vérifier."
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-encg",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENCG 2026-2027 (PDF en arabe, sur le site de l'ENCG Béni Mellal)",
+      "url": "https://encgbm.usms.ac.ma/wp-content/uploads/2026/07/Note-ENCG_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "filieres-agadir",
+      "titre": "ENCG Agadir : les nouvelles filières (septembre 2024)",
+      "url": "https://encga.uiz.ac.ma/?p=4756",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "site-agadir",
+      "titre": "ENCG Agadir : présentation",
+      "url": "https://encga.uiz.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/381332272",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

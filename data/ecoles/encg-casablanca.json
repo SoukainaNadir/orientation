@@ -2,15 +2,12 @@
   "id": "encg-casablanca",
   "nom": "École nationale de commerce et de gestion de Casablanca",
   "sigle": "ENCG Casablanca",
-  "en_gros": "C'est une école publique pour apprendre à faire vivre une entreprise : vendre, compter, organiser. Les études durent cinq ans après le bac. Pour y entrer, il y a un premier tri sur les notes du bac, puis un concours, le TAFEM.",
+  "en_gros": "C'est une école publique de commerce et de gestion, en cinq ans après le bac. C'est celle qui a le plus de places en première année. On y choisit une option, Commerce ou Gestion.",
   "type": "encg",
+  "reseau": "encg",
   "secteur": "public",
   "ville": "casablanca",
-  "domaines": [
-    "commerce-gestion"
-  ],
-  "presentation": "Une école publique de l'Université Hassan II. Les premières années donnent une base commune, puis on choisit une filière Commerce ou Gestion. Trois stages sont prévus, dont un de fin d'études.",
-  "pour_qui": "Pour toi si tu aimes organiser, convaincre ou manier les chiffres, et que l'entreprise t'attire.",
+  "presentation": "Une école publique de l'Université Hassan II, à Aïn Sebaâ. Pour 2026-2027, l'école a indiqué que marketing digital, Business Administration, ressources humaines et management de projet n'ouvraient pas. En 2026-2027 : 580 places en première année, 130 en 3e année et 40 en 4e année.",
   "lien_officiel": "https://www.encgcasa.ma/",
   "coordonnees": {
     "valeur": {
@@ -22,113 +19,99 @@
       "osm"
     ]
   },
-  "acces": {
-    "niveaux": {
-      "valeur": [
-        "après le bac"
-      ],
-      "annee": "2019-2020",
-      "sources": [
-        "admission"
-      ]
-    },
-    "mode": {
-      "valeur": "concours",
-      "annee": "2026-2027",
-      "sources": [
-        "avis-tafem"
-      ]
-    },
-    "bac_sciences_physiques": {
-      "valeur": "oui",
-      "annee": "2019-2020",
-      "sources": [
-        "admission"
-      ],
-      "note": "Déduit de « Sciences expérimentales ». La page de l'école date de 2019-2020."
-    },
-    "conditions": {
-      "valeur": "Baccalauréat Sciences expérimentales, Sciences mathématiques A ou B, filières techniques, économiques ou de gestion, ou bac étranger. Présélection par ordre de mérite.",
-      "annee": "2019-2020",
-      "sources": [
-        "admission"
-      ],
-      "note": "Page ancienne : à confirmer pour la prochaine rentrée."
-    },
-    "seuil": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "Le seuil de présélection varie selon la filière du bac."
-    }
-  },
-  "formations": [
+  "troncs_communs": [
     {
-      "nom": "Diplôme de l'ENCG",
-      "diplome": {
-        "valeur": "Diplôme de l'ENCG (DENCG)",
-        "annee": null,
-        "sources": [
-          "diplome"
-        ]
-      },
-      "duree_annees": {
-        "valeur": 5,
-        "annee": "2025-2026",
-        "sources": [
-          "amci",
-          "diplome"
-        ]
-      },
-      "metiers": [
-        "controleur-de-gestion",
-        "auditeur-interne",
-        "createur-d-entreprise"
+      "nom": "Années préparatoires",
+      "specialites": [
+        "gestion-management"
       ],
-      "debouches": "Postes de cadre en entreprise ou dans l'administration, ou création d'entreprise."
+      "places": 580,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-encg"
+      ]
     }
   ],
-  "frais": {
-    "valeur": null,
-    "annee": null,
-    "sources": []
-  },
+  "filieres": [
+    {
+      "nom": "Contrôle, audit et conseil",
+      "specialites": [
+        "audit-controle"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "filieres-casa"
+      ]
+    },
+    {
+      "nom": "Finance",
+      "specialites": [
+        "finance-comptabilite"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "filieres-casa"
+      ]
+    },
+    {
+      "nom": "Achats et supply chain (en anglais : Purchasing & Supply Chain Management)",
+      "specialites": [
+        "logistique-transport"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "filieres-casa"
+      ]
+    },
+    {
+      "nom": "Commerce international",
+      "specialites": [
+        "commerce-international"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "filieres-casa"
+      ]
+    },
+    {
+      "nom": "Marketing et action commerciale",
+      "specialites": [
+        "commerce-marketing"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "filieres-casa"
+      ]
+    }
+  ],
   "image": null,
   "sources": [
     {
-      "id": "diplome",
-      "titre": "ENCG Casablanca : diplôme de l'ENCG",
-      "url": "https://www.encgcasa.ma/formation/dipl%C3%B4me-de-lencg/",
+      "id": "note-encg",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENCG 2026-2027 (PDF en arabe, sur le site de l'ENCG Béni Mellal)",
+      "url": "https://encgbm.usms.ac.ma/wp-content/uploads/2026/07/Note-ENCG_2026_2027.pdf",
       "officielle": true,
-      "consulte_le": "2026-12-24"
+      "consulte_le": "2026-12-26"
     },
     {
-      "id": "admission",
-      "titre": "ENCG Casablanca : admission à l'ENCG",
-      "url": "https://www.encgcasa.ma/etudiant/admission-%C3%A0-lencg/",
+      "id": "filieres-casa",
+      "titre": "ENCG Casablanca : avis sur les filières non ouvertes en 2026-2027",
+      "url": "https://www.encgcasa.ma/etudiant/actualit%C3%A9s/avis-aux-%C3%A9tudiants--r%C3%A9orientation-obligatoire-pour-les-fili%C3%A8res-non-ouvertes-passage-en-2%C3%A8me-ann%C3%A9e-du-cycle-encg-4%C3%A8me-ann%C3%A9e---20262027/",
       "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "avis-tafem",
-      "titre": "ENCG Casablanca : avis aux candidats TAFEM 2026 (PDF)",
-      "url": "https://encgcasa.ma/documents/516/avis_aux_candidats_TAFEM_2026.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "amci",
-      "titre": "AMCI : répertoire des établissements 2025-2026",
-      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
+      "consulte_le": "2026-12-26"
     },
     {
       "id": "osm",
       "titre": "OpenStreetMap : position de l'école",
       "url": "https://www.openstreetmap.org/way/422448530",
       "officielle": false,
-      "consulte_le": "2026-12-24"
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",
