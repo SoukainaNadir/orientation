@@ -52,6 +52,8 @@ Dans l'ordre : l'en-tête, l'encadré « En bref », les sections à ouvrir, la 
 - `telephone`, écrit `"0524 43 47 45"` ;
 - `acces.age`, la limite d'âge, qui peut aussi être écrite une fois dans le réseau.
 
+Une école sans adresse connue peut être placée au centre-ville, avec `"approximative": true` à côté de `lat` et `lon` : la carte et la fiche l'indiquent. Deux écoles au même point sont écartées toutes seules sur la carte.
+
 ### Les filières d'une école
 
 Des listes facultatives alimentent le filtre « Spécialité » et la mini-fiche de la carte : `troncs_communs`, `dut`, `filieres` (cas général : CPGE, ENCG, facultés de médecine…), `licences`, `bachelors`, `cycles_ingenieur`.

@@ -10,10 +10,14 @@
   "presentation": "Une école publique de l'Université Sultan Moulay Slimane, créée en 2019, avec un nouveau siège au campus M'ghila. En 2026-2027 : 400 places en première année, 120 en 3e année et 40 en 4e année.",
   "lien_officiel": "https://encgbm.usms.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 32.3715114,
+      "lon": -6.3150881
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : école introuvable sur OpenStreetMap et Wikidata. Elle est au campus M'ghila."
+    "sources": [
+      "google-maps"
+    ]
   },
   "troncs_communs": [
     {
@@ -161,6 +165,13 @@
       "url": "https://encgbm.usms.ac.ma/",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=32.3715114,-6.3150881",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

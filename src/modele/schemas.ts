@@ -200,7 +200,10 @@ const champsEcole = {
   adresse: info(z.string()).optional(),
   telephone: info(z.string().regex(/^0[5-8]\d{2}( \d{2}){3}$/, 'téléphone à écrire « 0524 43 47 45 »')).optional(),
   // Bornes larges autour du Maroc : elles repèrent une latitude et une longitude inversées.
-  coordonnees: info(z.strictObject({ lat: z.number().min(20).max(36.5), lon: z.number().min(-18).max(-0.5) })),
+  coordonnees: info(z.strictObject({ lat: z.number().min(20).max(36.5), lon: z.number().min(-18).max(-0.5),
+      /** Point du centre-ville, faute d'adresse. */
+      approximative: z.literal(true).optional(),
+    })),
   acces,
   formations,
   ...filieres,

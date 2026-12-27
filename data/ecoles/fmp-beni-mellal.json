@@ -10,10 +10,14 @@
   "presentation": "Une faculté publique de l'Université Sultan Moulay Slimane. Son site annonce plus de 600 étudiants. En 2026, seule la médecine y figure au concours.",
   "lien_officiel": "https://fmpbm.usms.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 32.3676684,
+      "lon": -6.3152859
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : la faculté n'a pas été trouvée sur OpenStreetMap ni sur Wikidata."
+    "sources": [
+      "google-maps"
+    ]
   },
   "formations": [
     {
@@ -69,6 +73,13 @@
       "url": "https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=32.3676684,-6.3152859",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

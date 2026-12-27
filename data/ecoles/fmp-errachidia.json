@@ -10,10 +10,15 @@
   "presentation": "Une faculté publique de l'Université Moulay Ismaïl. Elle forme en médecine, avec des stages dès la troisième année. La filière pharmacie est annoncée comme « bientôt disponible ».",
   "lien_officiel": "https://www.fmpe.umi.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 31.94058,
+      "lon": -4.45658
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : la faculté est installée provisoirement dans les locaux de la FST Errachidia et du complexe culturel Ouled Lahaj."
+    "sources": [
+      "osm"
+    ],
+    "note": "Locaux provisoires : la faculté est installée à la FST Errachidia et au complexe culturel Ouled Lahaj. Le repère montre la FST."
   },
   "formations": [
     {
@@ -68,6 +73,13 @@
       "titre": "Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)",
       "url": "https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf",
       "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de la FST Errachidia",
+      "url": "https://www.openstreetmap.org/way/335567615",
+      "officielle": false,
       "consulte_le": "2026-12-26"
     }
   ],

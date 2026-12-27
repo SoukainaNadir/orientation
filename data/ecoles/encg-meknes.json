@@ -7,13 +7,17 @@
   "reseau": "encg",
   "secteur": "public",
   "ville": "meknes",
-  "presentation": "Une école publique de l'Université Moulay Ismaïl. Son adresse affichée est à Toulal, à Meknès, alors que la note du ministère la nomme « El Hajeb » : le lieu des cours est à vérifier. En 2026-2027 : 200 places en première année, 100 en 3e année et 40 en 4e année.",
+  "presentation": "Une école publique de l'Université Moulay Ismaïl. L'école est à Meknès, boulevard Mohammed VI d'après Google Maps, même si la note du ministère la nomme « El Hajeb ». En 2026-2027 : 200 places en première année, 100 en 3e année et 40 en 4e année.",
   "lien_officiel": "https://www.encg.umi.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 33.8841608,
+      "lon": -5.5845084
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : école introuvable sur OpenStreetMap et Wikidata, et lieu des cours à confirmer (Meknès ou El Hajeb)."
+    "sources": [
+      "google-maps"
+    ]
   },
   "troncs_communs": [
     {
@@ -104,6 +108,13 @@
       "url": "https://encgcasa.ma/documents/346/notice_cnaem_2024.pdf",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=33.8841608,-5.5845084",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

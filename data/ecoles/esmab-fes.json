@@ -114,7 +114,7 @@
     },
     {
       "id": "google-maps",
-      "titre": "Google Maps : fiche de l'établissement",
+      "titre": "Google Maps (fiche de l'établissement)",
       "url": "https://www.google.com/maps?q=34.0069335,-5.0166373",
       "officielle": false,
       "consulte_le": "2026-12-27"

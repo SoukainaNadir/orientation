@@ -20,10 +20,10 @@
 - **Facultés des sciences :** la brochure de Tétouan date de 2023-2024. L'accès à Marrakech reste à trouver.
 - **FST, licences et cycles d'ingénieur :** les places des troncs communs viennent de la note du ministère. Les listes de licences et de cycles d'ingénieur viennent des sites des facultés, souvent sans année. À Fès, le guide 2025 et la page « Formation initiale » ne donnent pas la même liste : la fiche suit le guide.
 - **FST Taourirt et Guelmim :** la liste des licences reste à trouver, comme celle des cycles d'ingénieur de Taourirt.
-- **EST Casablanca :** l'avis aux bacheliers en liste d'attente 2026-2027 donne des « places disponibles » par DUT. Rien ne dit s'il s'agit du total ou des places restantes : la fiche ne les affiche pas.
 - **Positions relevées sur OpenStreetMap :** le repère de la FST Guelmim et celui de la faculté des langues d'Aït Melloul ont été posés par des contributeurs, sans contour du bâtiment.
 - **Positions relevées sur Wikidata :** AIAC, École des beaux-arts de Casablanca, EST Agadir, FST Fès et faculté des lettres Dhar El Mehraz. Celle de l'EST Agadir est approximative.
 - **Adresses et téléphones :** quand le site de l'école n'a pas pu être lu, ils viennent de 9rayti ou d'Etudiant.ma et portent la mention « Source secondaire ». Certaines de ces pages sont anciennes : appeler avant de se déplacer.
 - **Faculté de droit et d'économie de Marrakech (FSJES) :** le site de l'université liste maintenant deux facultés, « Sciences juridiques et politiques » et « Économie et gestion ». La fiche reste à séparer en deux.
 - **ESEF Agadir :** le site donne deux lieux, Aït Melloul et le nouveau complexe universitaire d'Agadir.
-- **Positions relevées sur Google Maps :** 13 écoles. Celle de l'ESMAB est le campus de l'Université privée de Fès.
+- **Positions relevées sur Google Maps :** quatre sont à confirmer en premier. EST Ouarzazate : la fiche n'a pas de site officiel. EST Taounate : le repère montre l'Agence nationale des plantes médicinales. ISPITS Tanger : deux sites existent, le repère montre celui de la ville. ISPITS Guelmim : fiche presque vide. Celle de l'ESMAB est le campus de l'Université privée de Fès, et celle de la FMP Errachidia montre ses locaux provisoires à la FST.
+- **Positions approximatives, au centre-ville :** EST, ISPITS et ENCG d'Al Hoceïma, ISPITS Zagora, FMP Kénitra et FMP Settat. Adresse exacte à confirmer.

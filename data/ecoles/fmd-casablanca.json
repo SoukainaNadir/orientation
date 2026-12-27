@@ -10,10 +10,14 @@
   "presentation": "Une faculté publique de l'Université Hassan II, consacrée à la médecine dentaire. Elle propose aussi des spécialités et un doctorat après le diplôme de dentiste.",
   "lien_officiel": "https://www.fmd-uh2c.ac.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 33.5729851,
+      "lon": -7.6210203
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : la faculté n'a pas été trouvée sur OpenStreetMap ni sur Wikidata."
+    "sources": [
+      "google-maps"
+    ]
   },
   "filieres": [
     {
@@ -45,6 +49,13 @@
       "url": "https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=33.5729851,-7.6210203",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

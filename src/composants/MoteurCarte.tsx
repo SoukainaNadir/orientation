@@ -3,7 +3,7 @@ import adresseWorker from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { useEffect, useRef } from 'react';
 import { t } from '../langue/langue.ts';
-import { types } from '../modele/catalogue.ts';
+import { catalogue, types } from '../modele/catalogue.ts';
 import { STYLE_CARTE } from '../modele/reglages.ts';
 import type { Ecole } from '../modele/schemas.ts';
 
@@ -11,16 +11,28 @@ setWorkerUrl(new URL(adresseWorker, import.meta.url).href);
 
 type Props = { ecoles: Ecole[]; choisie: string | null; choisir: (id: string | null) => void; enPanne: () => void };
 
+/** Écarte de 90 m environ les écoles placées au même point : chacune reste facile à toucher. Leurs coordonnées ne changent pas. */
+const decalages = new Map(
+  catalogue.ecoles.flatMap((e) => {
+    const c = e.coordonnees.valeur;
+    const groupe = catalogue.ecoles.filter((x) => c && x.coordonnees.valeur?.lat === c.lat && x.coordonnees.valeur.lon === c.lon);
+    if (groupe.length < 2) return [];
+    const angle = (2 * Math.PI * groupe.indexOf(e)) / groupe.length;
+    return [[e.id, { lat: 0.0008 * Math.sin(angle), lon: 0.00095 * Math.cos(angle) }] as const];
+  }),
+);
+
 const enGeoJSON = (ecoles: Ecole[]) => ({
   type: 'FeatureCollection' as const,
   features: ecoles.flatMap((e) => {
     const c = e.coordonnees.valeur;
     if (!c) return [];
+    const d = decalages.get(e.id) ?? { lat: 0, lon: 0 };
     return [{
       type: 'Feature' as const,
-      geometry: { type: 'Point' as const, coordinates: [c.lon, c.lat] },
+      geometry: { type: 'Point' as const, coordinates: [c.lon + d.lon, c.lat + d.lat] },
       properties: { id: e.id, // Le moteur de carte ne sait pas lier les lettres arabes : le nom français reste sur la carte.
-      nom: (e.sigle ?? e.nom_fr ?? e.nom).replace('\u200f', ''), couleur: types.get(e.type)?.couleur ?? '#3338a8' },
+      nom: (e.sigle ?? e.nom_fr ?? e.nom).replace('\u200f', ''), couleur: types.get(e.type)?.couleur ?? '#3338a8', approximative: Boolean(c.approximative) },
     }];
   }),
 });
@@ -88,7 +100,7 @@ export default function MoteurCarte({ ecoles, choisie, choisir, enPanne }: Props
       });
       carte.addLayer({
         id: 'ecoles', type: 'circle', source: 'ecoles', filter: ['!', ['has', 'point_count']],
-        paint: { 'circle-color': ['get', 'couleur'], 'circle-radius': 11, 'circle-stroke-width': 3, 'circle-stroke-color': '#ffffff' },
+        paint: { 'circle-color': ['get', 'couleur'], 'circle-opacity': ['case', ['get', 'approximative'], 0.55, 1], 'circle-radius': 11, 'circle-stroke-width': 3, 'circle-stroke-color': '#ffffff' },
       });
       carte.addLayer({
         id: 'ecole-choisie', type: 'circle', source: 'ecoles', filter: ['==', ['get', 'id'], actuel.current.choisie ?? ''],
@@ -142,7 +154,7 @@ export default function MoteurCarte({ ecoles, choisie, choisir, enPanne }: Props
 }
 
 /** Petite carte d'une fiche école. Un seul doigt fait défiler la page, pas la carte. */
-export function MiniCarte({ lat, lon, couleur, enPanne }: { lat: number; lon: number; couleur: string; enPanne: () => void }) {
+export function MiniCarte({ lat, lon, approximative, couleur, enPanne }: { lat: number; lon: number; approximative?: boolean; couleur: string; enPanne: () => void }) {
   const cadre = useRef<HTMLDivElement>(null);
   const panne = useRef(enPanne);
   panne.current = enPanne;
@@ -154,7 +166,7 @@ export function MiniCarte({ lat, lon, couleur, enPanne }: { lat: number; lon: nu
         container: cadre.current!,
         style: STYLE_CARTE,
         center: [lon, lat],
-        zoom: 14.5,
+        zoom: approximative ? 12.5 : 14.5,
         attributionControl: false,
         dragRotate: false,
         pitchWithRotate: false,
@@ -175,7 +187,7 @@ export function MiniCarte({ lat, lon, couleur, enPanne }: { lat: number; lon: nu
     carte.touchZoomRotate.disableRotation();
     carte.addControl(new AttributionControl({ compact: false }));
     carte.addControl(new NavigationControl({ showCompass: false }), 'top-right');
-    new Marker({ color: couleur }).setLngLat([lon, lat]).addTo(carte);
+    new Marker({ color: couleur, opacity: approximative ? '0.55' : '1' }).setLngLat([lon, lat]).addTo(carte);
 
     let pret = false;
     carte.on('error', () => {
@@ -187,7 +199,7 @@ export function MiniCarte({ lat, lon, couleur, enPanne }: { lat: number; lon: nu
       cadre.current?.setAttribute('data-prete', '');
     });
     return () => carte.remove();
-  }, [lat, lon, couleur]);
+  }, [lat, lon, approximative, couleur]);
 
   return <div ref={cadre} dir="ltr" className="size-full" />;
 }
