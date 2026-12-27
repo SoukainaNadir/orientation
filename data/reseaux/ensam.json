@@ -1,0 +1,121 @@
+{
+  "id": "ensam",
+  "nom": "Écoles nationales supérieures d'arts et métiers",
+  "sigle": "ENSAM",
+  "en_gros": "Les ENSAM sont des écoles publiques d'ingénieurs tournées vers les machines, l'industrie et l'énergie. On y entre après le bac avec un concours commun. Deux ans de préparation, puis trois ans de spécialité.",
+  "type": "ensam",
+  "domaines": [
+    "ingenierie",
+    "informatique"
+  ],
+  "presentation": "Trois écoles publiques, à Meknès, Casablanca et Rabat, avec un seul concours. On les classe par ordre de préférence. Ce qui change d'une ville à l'autre : les places et les spécialités.",
+  "pour_qui": "Pour toi si tu aimes comprendre comment fonctionnent les machines et les usines, et que tu veux entrer dans une école d'ingénieurs dès le bac.",
+  "lien_officiel": "https://www.cursussup.gov.ma/",
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac",
+        "après bac+2",
+        "après bac+3"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "prepa-casa",
+        "dreamjob-ensam"
+      ],
+      "note": "Après le bac : première année. Les écoles recrutent aussi en troisième et en quatrième année."
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "prepa-casa"
+      ],
+      "note": "D'abord une présélection avec les notes du bac, puis un écrit national."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "prepa-casa"
+      ],
+      "note": "« Sciences physiques » figure dans la liste des bacs admis."
+    },
+    "conditions": {
+      "valeur": "Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Inscription en ligne sur CursusSup : du 19 juin au 10 juillet en 2026. La présélection compte 75 % de l'examen national et 25 % de l'examen régional.",
+      "annee": "2026-2027",
+      "sources": [
+        "prepa-casa",
+        "dreamjob-ensam"
+      ]
+    },
+    "seuil": {
+      "valeur": "Présélection 2026 : 12 en sciences mathématiques et en bac technique, 16 en sciences physiques, en SVT et en bac professionnel.",
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet-ensam"
+      ],
+      "note": "Ce seuil ouvre seulement la porte du concours. Il change chaque année."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur (années préparatoires comprises)",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "reglement-casa"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "reglement-casa"
+        ],
+        "note": "Deux années préparatoires, puis trois années de cycle ingénieur."
+      },
+      "metiers": [],
+      "debouches": "Un métier d'ingénieur ou un doctorat. La liste des spécialités est plus bas."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "prepa-casa",
+      "titre": "ENSAM Casablanca : deux années préparatoires",
+      "url": "https://ensam-casa.ma/filieres/details?id=47",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "reglement-casa",
+      "titre": "ENSAM Casablanca : règlement des études (PDF)",
+      "url": "https://ensam-casa.ma/assets/pj/R%C3%A8glement-des-Etudes-ENSAM-Casa_1760444220_68ee3f3c8dcb5.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "dreamjob-ensam",
+      "titre": "Dreamjob : concours des ENSAM 2026-2027, conditions et places",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ensam-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "tawjihnet-ensam",
+      "titre": "Tawjihnet : présélection des ENSAM 2026-2027",
+      "url": "https://www.tawjihnet.net/preselection-ensam-meknes-casa-rabat-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

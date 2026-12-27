@@ -1,0 +1,277 @@
+{
+  "id": "est-kenitra",
+  "nom": "École supérieure de technologie de Kénitra",
+  "sigle": "EST Kénitra",
+  "en_gros": "C'est une école publique avec des études courtes et concrètes. En deux ans après le bac, on prépare un DUT, puis on peut ajouter un an de bachelor. Exemples ici : les robots, l'automobile, la qualité.",
+  "type": "est",
+  "reseau": "est",
+  "secteur": "public",
+  "ville": "kenitra",
+  "domaines": [
+    "informatique",
+    "ingenierie",
+    "commerce-gestion",
+    "agronomie-veterinaire",
+    "transport-logistique"
+  ],
+  "presentation": "Une école de l'Université Ibn Tofaïl. En 2026-2027 : 545 places en première année de DUT.",
+  "lien_officiel": "https://est.uit.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Position à placer : l'école n'a pas été trouvée sur OpenStreetMap ni sur Wikidata."
+  },
+  "formations": [
+    {
+      "nom": "DUT",
+      "diplome": {
+        "valeur": "Diplôme universitaire de technologie (DUT), bac + 2",
+        "annee": "2026-2027",
+        "sources": [
+          "note-est"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": "2026-2027",
+        "sources": [
+          "note-est"
+        ],
+        "note": "Quatre semestres."
+      },
+      "metiers": [
+        "developpeur",
+        "administrateur-systemes-reseaux"
+      ],
+      "debouches": "Un emploi de technicien supérieur, un bachelor, ou un concours pour entrer dans une école d'ingénieurs après un bac + 2."
+    },
+    {
+      "nom": "Bachelor en technologie",
+      "diplome": {
+        "valeur": "Bachelor (bac + 3)",
+        "annee": null,
+        "sources": [
+          "bachelor-meknes"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 1,
+        "annee": null,
+        "sources": [
+          "bachelor-meknes"
+        ],
+        "note": "Un an après un bac + 2."
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Un emploi, ou un master. L'entrée se fait après un DUT ou un diplôme équivalent, avec une présélection et un concours."
+    }
+  ],
+  "dut": [
+    {
+      "nom": "Génie électrique et systèmes industriels",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Génie industriel et logistique",
+      "specialites": [
+        "genie-industriel",
+        "logistique-transport"
+      ],
+      "places": 65,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Génie logiciel",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Ingénierie informatique et sciences des données",
+      "specialites": [
+        "genie-informatique",
+        "data-ia"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Informatique industrielle et robotique",
+      "specialites": [
+        "genie-informatique",
+        "mecatronique"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Infrastructure digitale, réseau et sécurité",
+      "specialites": [
+        "reseaux-telecoms",
+        "cybersecurite"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Systèmes embarqués pour l'automobile",
+      "specialites": [
+        "systemes-embarques"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Techniques de management",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": 65,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Technologies agroalimentaires",
+      "specialites": [
+        "agroalimentaire"
+      ],
+      "places": 55,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    }
+  ],
+  "bachelors": [
+    {
+      "nom": "Génie informatique et gouvernance digitale",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Technologies industrielles et systèmes intelligents",
+      "specialites": [
+        "genie-industriel",
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Administration des affaires",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Biotechnologie agroalimentaire et valorisation des agroressources",
+      "specialites": [
+        "biologie",
+        "agroalimentaire"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Cybersécurité, cloud et intelligence artificielle",
+      "specialites": [
+        "cybersecurite",
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "accueil"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-est",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux EST 2026-2027 (PDF, copie publiée par 9rayti)",
+      "url": "https://uploads.9rayti.com/2026/07/EST_2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "accueil",
+      "titre": "EST Kénitra : formations",
+      "url": "https://est.uit.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "bachelor-meknes",
+      "titre": "EST Meknès : bachelor génie civil BTP et BIM",
+      "url": "https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

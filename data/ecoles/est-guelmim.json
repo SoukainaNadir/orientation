@@ -1,0 +1,248 @@
+{
+  "id": "est-guelmim",
+  "nom": "École supérieure de technologie de Guelmim",
+  "sigle": "EST Guelmim",
+  "en_gros": "C'est une école publique avec des études courtes et concrètes. En deux ans après le bac, on prépare un DUT, puis on peut ajouter un an de bachelor. Exemples ici : les énergies renouvelables, les réseaux, la gestion.",
+  "type": "est",
+  "reseau": "est",
+  "secteur": "public",
+  "ville": "guelmim",
+  "domaines": [
+    "informatique",
+    "eau-energie-environnement",
+    "commerce-gestion",
+    "ingenierie"
+  ],
+  "presentation": "Une école de l'Université Ibn Zohr. En 2026-2027 : 570 places en première année de DUT.",
+  "lien_officiel": "http://www.estg.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 29.0014,
+      "lon": -10.0828
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "formations": [
+    {
+      "nom": "DUT",
+      "diplome": {
+        "valeur": "Diplôme universitaire de technologie (DUT), bac + 2",
+        "annee": "2026-2027",
+        "sources": [
+          "note-est"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": "2026-2027",
+        "sources": [
+          "note-est"
+        ],
+        "note": "Quatre semestres."
+      },
+      "metiers": [
+        "developpeur",
+        "administrateur-systemes-reseaux"
+      ],
+      "debouches": "Un emploi de technicien supérieur, un bachelor, ou un concours pour entrer dans une école d'ingénieurs après un bac + 2."
+    },
+    {
+      "nom": "Bachelor en technologie",
+      "diplome": {
+        "valeur": "Bachelor (bac + 3)",
+        "annee": null,
+        "sources": [
+          "bachelor-meknes"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 1,
+        "annee": null,
+        "sources": [
+          "bachelor-meknes"
+        ],
+        "note": "Un an après un bac + 2."
+      },
+      "metiers": [
+        "administrateur-systemes-reseaux"
+      ],
+      "debouches": "Un emploi, ou un master. L'entrée se fait après un DUT ou un diplôme équivalent, avec une présélection et un concours."
+    }
+  ],
+  "dut": [
+    {
+      "nom": "Énergies renouvelables et efficacité énergétique",
+      "specialites": [
+        "energie"
+      ],
+      "places": 100,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Génie électrique",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": 100,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": 90,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Ingénierie des données",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": 90,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Réseaux informatiques et sécurité",
+      "specialites": [
+        "reseaux-telecoms",
+        "cybersecurite"
+      ],
+      "places": 90,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Techniques de management",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": 100,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    }
+  ],
+  "bachelors": [
+    {
+      "nom": "Science de données et systèmes intelligents",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "formations"
+      ]
+    },
+    {
+      "nom": "Génie électrique et informatique industrielle",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "formations"
+      ]
+    },
+    {
+      "nom": "Ingénierie de l'eau et de l'énergie",
+      "specialites": [
+        "eau-environnement",
+        "energie"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "formations"
+      ]
+    },
+    {
+      "nom": "Comptabilité, contrôle, audit",
+      "specialites": [
+        "finance-comptabilite",
+        "audit-controle"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "formations"
+      ]
+    },
+    {
+      "nom": "Sécurité informatique et réseaux",
+      "specialites": [
+        "cybersecurite",
+        "reseaux-telecoms"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "formations"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-est",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux EST 2026-2027 (PDF, copie publiée par 9rayti)",
+      "url": "https://uploads.9rayti.com/2026/07/EST_2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "formations",
+      "titre": "EST Guelmim : avis 2026-2027 et menu des formations",
+      "url": "http://www.estg.ac.ma/?p=2524",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "bachelor-meknes",
+      "titre": "EST Meknès : bachelor génie civil BTP et BIM",
+      "url": "https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/190824961",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
