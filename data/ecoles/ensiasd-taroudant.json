@@ -14,15 +14,13 @@
   "lien_officiel": "https://ensiasd.uiz.ac.ma/",
   "coordonnees": {
     "valeur": {
-      "lat": 30.470651,
-      "lon": -8.877922,
-      "approximative": true
+      "lat": 30.4933123,
+      "lon": -8.866443
     },
     "annee": null,
     "sources": [
-      "osm"
-    ],
-    "note": "Adresse exacte à confirmer."
+      "google-maps"
+    ]
   },
   "acces": {
     "niveaux": {
@@ -227,9 +225,9 @@
       "consulte_le": "2026-12-27"
     },
     {
-      "id": "osm",
-      "titre": "OpenStreetMap : centre de Taroudant",
-      "url": "https://www.openstreetmap.org/relation/2835912",
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=30.4933123,-8.866443",
       "officielle": false,
       "consulte_le": "2026-12-27"
     }

@@ -1513,8 +1513,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - acces / niveaux : après le bac, après bac+2
   - acces / bac sciences physiques : oui
   - acces / conditions : Après le bac : bac de 2025 ou 2026 en sciences physiques, SVT, sciences mathématiques, ou sciences et technologies électriques ou mécaniques. Inscription en ligne du 19 juin au 15 juillet 2026, écrit le 25 juillet 2026. Après une classe préparatoire MP, PSI ou TSI : concours national commun.
-- [ ] [OpenStreetMap : centre de Taroudant](https://www.openstreetmap.org/relation/2835912)
-  - coordonnees : 30.470651, -8.877922, approximative
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=30.4933123,-8.866443)
+  - coordonnees : 30.4933123, -8.866443
 
 ### École nationale supérieure des mines de Rabat
 
