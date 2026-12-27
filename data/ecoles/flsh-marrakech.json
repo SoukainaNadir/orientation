@@ -13,6 +13,20 @@
   "presentation": "Une faculté publique de l'Université Cadi Ayyad. Elle propose une dizaine de licences. Les programmes comprennent aussi le numérique et une introduction à l'intelligence artificielle.",
   "pour_qui": "Pour toi si tu aimes lire, comprendre les gens ou parler plusieurs langues, et que tu sais travailler en autonomie.",
   "lien_officiel": "https://flsh.uca.ma/",
+  "adresse": {
+    "valeur": "Rue Amerchich, 40000 Marrakech",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0524 31 20 31",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 31.66677,
@@ -241,6 +255,13 @@
       "titre": "OpenStreetMap : position de l'école",
       "url": "https://www.openstreetmap.org/way/127127593",
       "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "FLSH Marrakech : site officiel, contact",
+      "url": "https://flsh.uca.ma/",
+      "officielle": true,
       "consulte_le": "2026-12-26"
     }
   ],

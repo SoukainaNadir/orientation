@@ -1,7 +1,7 @@
 ## À regarder en premier
 
 - **Médecine :** 6 ans depuis la réforme de 2022 (Le Matin et la FMP Marrakech). Le document de la FMP Rabat affiche encore 7 ans. Le seuil (12/20), les places (7 340) et les bacs de 2026 viennent du Matin : à comparer avec la note du ministère. Le bac sciences agronomiques n'est cité que par certaines sources.
-- **Écoles militaires :** les informations viennent surtout de l'agence MAP. Le portail de recrutement des FAR n'a pas pu être ouvert. La ville de l'École Royale du Service de Santé Militaire est une déduction.
+- **Écoles militaires :** les informations viennent surtout de l'agence MAP. Le portail de recrutement des FAR n'a pas pu être ouvert. L'École Royale du Service de Santé Militaire a déménagé à Témara : adresse exacte à confirmer.
 - **ENFI :** pas d'accès direct après le bac. Les conditions de la sélection après les deux années de préparation ne sont pas publiées sur le site de l'école.
 - **Infirmier :** les secteurs d'exercice viennent d'un avant-projet de loi (43-13), pas du texte définitif.
 - **Limite d'âge des ENA :** moins de 25 ans selon Agadir, moins de 22 ans selon Rabat et Oujda.
@@ -23,3 +23,7 @@
 - **EST Casablanca :** l'avis aux bacheliers en liste d'attente 2026-2027 donne des « places disponibles » par DUT. Rien ne dit s'il s'agit du total ou des places restantes : la fiche ne les affiche pas.
 - **Positions relevées sur OpenStreetMap :** le repère de la FST Guelmim et celui de la faculté des langues d'Aït Melloul ont été posés par des contributeurs, sans contour du bâtiment.
 - **Positions relevées sur Wikidata :** AIAC, École des beaux-arts de Casablanca, EST Agadir, FST Fès et faculté des lettres Dhar El Mehraz. Celle de l'EST Agadir est approximative.
+- **Adresses et téléphones :** quand le site de l'école n'a pas pu être lu, ils viennent de 9rayti ou d'Etudiant.ma et portent la mention « Source secondaire ». Certaines de ces pages sont anciennes : appeler avant de se déplacer.
+- **Faculté de droit et d'économie de Marrakech (FSJES) :** le site de l'université liste maintenant deux facultés, « Sciences juridiques et politiques » et « Économie et gestion ». La fiche reste à séparer en deux.
+- **ESEF Agadir :** le site donne deux lieux, Aït Melloul et le nouveau complexe universitaire d'Agadir.
+- **Positions relevées sur Google Maps :** 13 écoles. Celle de l'ESMAB est le campus de l'Université privée de Fès.

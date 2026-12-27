@@ -14,6 +14,20 @@
   "presentation": "Une faculté publique de l'Université Cadi Ayyad. La licence commence par l'un des quatre troncs communs : maths et informatique, biologie et géologie, physique et chimie, informatique appliquée. Elle propose aussi douze masters.",
   "pour_qui": "Pour toi si tu aimes comprendre comment le monde marche et que tu sais travailler en autonomie : dans une faculté, on organise soi-même une grande partie de son travail.",
   "lien_officiel": "https://www.uca.ma/fssm/fr",
+  "adresse": {
+    "valeur": "Boulevard Prince Moulay Abdellah, BP 2390, 40000 Marrakech",
+    "annee": null,
+    "sources": [
+      "fssm"
+    ]
+  },
+  "telephone": {
+    "valeur": "0524 43 46 49",
+    "annee": null,
+    "sources": [
+      "fssm"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 31.64921,

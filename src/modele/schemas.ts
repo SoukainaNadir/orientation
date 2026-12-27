@@ -12,13 +12,13 @@ export const source = z
   .strictObject({
     id: identifiant,
     titre: z.string().min(1),
-    url: adresse.refine(natureDe, 'une source doit être un site marocain (.ma) ou figurer dans src/modele/sources.ts'),
+    url: adresse.refine(natureDe, 'site inconnu : une source est en .ac.ma, en .gov.ma ou figure dans src/modele/sources.ts'),
     officielle: z.boolean(),
     consulte_le: jour.nullable(),
   })
   .refine(
     (s) => s.officielle === (natureDe(s.url) === 'officielle'),
-    '`officielle` vaut false pour OpenStreetMap, Wikidata, les sources secondaires et les universités privées, true pour les autres',
+    '`officielle` vaut false pour OpenStreetMap, Wikidata, Google Maps, les sources secondaires et les universités privées, true pour les autres',
   );
 
 /** Donnée sensible : `valeur: null` s'affiche « à vérifier ». */
@@ -66,7 +66,7 @@ export const LISTES = ['troncs_communs', 'dut', 'filieres', 'licences', 'bachelo
 
 const annees = z.strictObject({ min: z.number().positive(), max: z.number().positive() }).refine((a) => a.min <= a.max, 'min dépasse max');
 
-const POSITION_SEULEMENT = 'OpenStreetMap et Wikidata ne servent que pour la position des écoles';
+const POSITION_SEULEMENT = 'OpenStreetMap, Wikidata et Google Maps ne servent que pour la position des écoles';
 
 type Verifiable = {
   sources: z.infer<typeof source>[];
@@ -169,6 +169,8 @@ const acces = z.strictObject({
   bac_sciences_physiques: info(z.enum(['oui', 'non', 'sous conditions'])),
   conditions: info(z.string()),
   seuil: info(z.string()),
+  /** Limite d'âge. Absente tant que personne ne l'a cherchée : la fiche affiche « à vérifier ». */
+  age: info(z.string()).optional(),
 });
 
 const formations = z
@@ -195,6 +197,8 @@ const champsEcole = {
   presentation: z.string(),
   pour_qui: z.string(),
   lien_officiel: adresseMarocaine.nullable(),
+  adresse: info(z.string()).optional(),
+  telephone: info(z.string().regex(/^0[5-8]\d{2}( \d{2}){3}$/, 'téléphone à écrire « 0524 43 47 45 »')).optional(),
   // Bornes larges autour du Maroc : elles repèrent une latitude et une longitude inversées.
   coordonnees: info(z.strictObject({ lat: z.number().min(20).max(36.5), lon: z.number().min(-18).max(-0.5) })),
   acces,

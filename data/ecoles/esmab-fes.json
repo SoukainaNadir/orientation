@@ -13,10 +13,30 @@
   "presentation": "Une école de l'Université privée de Fès. La formation en design et architecture d'intérieur mêle dessin, 3D, matériaux et création de meubles.",
   "pour_qui": "Pour toi si tu aimes dessiner, décorer et créer des ambiances, et que ton budget permet une école privée.",
   "lien_officiel": "https://upf.ac.ma/etab_esmab_form_dai.aspx",
-  "coordonnees": {
-    "valeur": null,
+  "adresse": {
+    "valeur": "Lotissement Quaraouiyine, route Aïn Chkef, 30000 Fès",
     "annee": null,
-    "sources": []
+    "sources": [
+      "upf-dai"
+    ]
+  },
+  "telephone": {
+    "valeur": "0535 61 03 20",
+    "annee": null,
+    "sources": [
+      "upf-dai"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.0069335,
+      "lon": -5.0166373
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ],
+    "note": "Position du campus de l'Université privée de Fès, dont fait partie l'ESMAB. À vérifier avant de se déplacer."
   },
   "acces": {
     "niveaux": {
@@ -91,6 +111,13 @@
       "url": "https://upf.ac.ma/etab_esmab_form_dai.aspx",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps : fiche de l'établissement",
+      "url": "https://www.google.com/maps?q=34.0069335,-5.0166373",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

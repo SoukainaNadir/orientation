@@ -1,11 +1,10 @@
 import { ExternalLink } from 'lucide-react';
 import { useParams } from 'react-router';
-import { AVerifier, DatesIndicatives, Bandeau, Bientot, Donnee, Donnees, EnGros, LigneEcole, Pile, Section, Sources, SourceSecondaire } from '../composants/base.tsx';
+import { Bandeau, Bientot, Donnee, Donnees, EnGros, LigneEcole, Pile, Section, Sources } from '../composants/base.tsx';
 import { Mots } from '../composants/Mots.tsx';
+import { Session } from '../composants/Session.tsx';
 import { majuscule, t } from '../langue/langue.ts';
 import { concours, domaines, ecolesDuConcours } from '../modele/catalogue.ts';
-import { estPassee, periode } from '../modele/etapes.ts';
-import type { Info } from '../modele/schemas.ts';
 import { Introuvable } from './Introuvable.tsx';
 
 export function FicheConcours() {
@@ -29,19 +28,7 @@ export function FicheConcours() {
       <Section titre={t('Dates')}>
         {fiche.sessions.length === 0 && <Bientot>{t('Les dates officielles restent à vérifier.')}</Bientot>}
         {fiche.sessions.map((s) => (
-          <div key={s.annee} className="mb-3 rounded-2xl bg-white px-4 py-3">
-            <h3 className="font-semibold">{t('Session {annee}', { annee: s.annee })}</h3>
-            {estPassee(s.etapes) && <DatesIndicatives annee={s.annee} />}
-            {s.etapes.flatMap((e): Info<string>[] => [e.debut, e.fin]).some((i) => i.secondaire) && <SourceSecondaire />}
-            <dl className="mt-1">
-              {s.etapes.map((e) => (
-                <div key={e.type} className="flex flex-wrap justify-between gap-x-4 border-t border-trait py-2.5">
-                  <dt className="text-doux">{majuscule(t(e.type))}</dt>
-                  <dd className="font-medium">{periode(e) ?? <AVerifier />}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
+          <Session key={s.annee} session={s} />
         ))}
       </Section>
       <Section titre={t('Écoles concernées')}>

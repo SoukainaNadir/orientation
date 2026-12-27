@@ -12,6 +12,20 @@
   "presentation": "L'institut public de l'archéologie et du patrimoine. Il a des laboratoires pour dater des objets, étudier l'ADN ancien et créer des images en 3D.",
   "pour_qui": "Pour toi si tu aimes l'histoire et le terrain, et que les sciences t'intéressent aussi.",
   "lien_officiel": "https://insap.ac.ma/",
+  "adresse": {
+    "valeur": "Angle rues 5 et 7, avenue Allal El Fassi, Hay Riad, BP 6828, Rabat",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 77 77 16",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.9774002,
@@ -61,6 +75,14 @@
       "valeur": null,
       "annee": null,
       "sources": []
+    },
+    "age": {
+      "valeur": "25 ans au plus.",
+      "annee": "2026-2027",
+      "sources": [
+        "insap-concours",
+        "etudiant-insap"
+      ]
     }
   },
   "formations": [
@@ -123,6 +145,13 @@
       "id": "amci",
       "titre": "AMCI : répertoire des établissements 2025-2026",
       "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "INSAP : site officiel, contact",
+      "url": "https://insap.ac.ma/contact",
       "officielle": true,
       "consulte_le": "2026-12-26"
     }

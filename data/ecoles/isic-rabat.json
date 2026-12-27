@@ -12,6 +12,20 @@
   "presentation": "Un institut public spécialisé dans le journalisme et la communication, héritier du Centre de formation des journalistes ouvert en 1969. La licence est organisée en sections arabophone, francophone et anglophone.",
   "pour_qui": "Pour toi si tu suis l'actualité, que tu aimes écrire et que tu es à l'aise en langues.",
   "lien_officiel": "https://isic.ac.ma/",
+  "adresse": {
+    "valeur": "Avenue Allal El Fassi, Madinat Al Irfane, Rabat",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 77 33 40",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.98324,
@@ -56,6 +70,13 @@
     },
     "seuil": {
       "valeur": "14/20 de moyenne générale au bac, et 14/20 en arabe, en français et en troisième langue.",
+      "annee": "2026-2027",
+      "sources": [
+        "avis"
+      ]
+    },
+    "age": {
+      "valeur": "De 17 à 25 ans au 31 décembre 2026.",
       "annee": "2026-2027",
       "sources": [
         "avis"
@@ -113,6 +134,13 @@
       "url": "https://www.openstreetmap.org/way/877468770",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "ISIC : site officiel, contact",
+      "url": "https://isic.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

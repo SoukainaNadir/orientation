@@ -13,6 +13,20 @@
   "presentation": "Une école publique installée à Salé, qui forme les ingénieurs des Eaux et Forêts. Elle a formé l'essentiel des ingénieurs forestiers du pays, avec beaucoup de stages et une formation militaire.",
   "pour_qui": "Pour toi si tu aimes la nature, la biologie et les cartes, et que travailler dehors t'attire.",
   "lien_officiel": "https://enfi.ac.ma/",
+  "adresse": {
+    "valeur": "BP 511, Tabriquet, Salé",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 86 37 04",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 34.04232,
@@ -149,6 +163,13 @@
       "url": "https://www.openstreetmap.org/way/315869687",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "Etudiant.ma : fiche ENFI",
+      "url": "https://www.etudiant.ma/etablissements/enfi",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

@@ -16,6 +16,20 @@
   "presentation": "Une faculté publique de l'Université Sultan Moulay Slimane. Son dépliant 2026-2027 parle d'une « nouvelle génération » de la licence, avec huit parcours dès le départ.",
   "pour_qui": "Pour toi si tu aimes les sciences et que tu veux étudier dans la région de Béni Mellal, avec presque tous les parcours possibles.",
   "lien_officiel": "https://fstbm.ac.ma/",
+  "adresse": {
+    "valeur": "Campus universitaire M'ghila, BP 523, 23000 Béni Mellal",
+    "annee": null,
+    "sources": [
+      "fstbm-guide"
+    ]
+  },
+  "telephone": {
+    "valeur": "0523 48 51 12",
+    "annee": null,
+    "sources": [
+      "fstbm-guide"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 32.37554,

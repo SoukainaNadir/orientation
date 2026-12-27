@@ -12,6 +12,20 @@
   "presentation": "Une école publique d'ingénieurs agronomes, accessible juste après le bac. Deux années préparatoires, puis trois années d'ingénieur avec sept filières : oliviers et vigne, élevage, protection des plantes, économie agricole, agroécologie et d'autres.",
   "pour_qui": "Pour toi si tu aimes les SVT, que le terrain te plaît et que tu veux un diplôme d'ingénieur tourné vers le vivant.",
   "lien_officiel": "https://www.enameknes.ac.ma/",
+  "adresse": {
+    "valeur": "Km 10, route Haj Kaddour, BP S/40, 50000 Meknès",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0535 30 02 39",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.8428,
@@ -58,6 +72,13 @@
       "annee": null,
       "sources": [],
       "note": "Présélection sur l'examen national du bac ; le seuil dépend du type de bac et des places."
+    },
+    "age": {
+      "valeur": "23 ans au plus au 31 décembre 2026.",
+      "annee": "2026-2027",
+      "sources": [
+        "ena-admission"
+      ]
     }
   },
   "formations": [
@@ -132,6 +153,13 @@
       "url": "https://www.openstreetmap.org/way/1498079736",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "ENA Meknès : site officiel, contact",
+      "url": "https://www.enameknes.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

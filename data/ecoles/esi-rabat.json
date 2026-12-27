@@ -13,6 +13,20 @@
   "presentation": "Une école publique créée en 1975, rattachée au Haut-Commissariat au Plan. Elle forme des ingénieurs en données et en systèmes d'information, et des spécialistes des archives et des bibliothèques.",
   "pour_qui": "Pour toi si tu aimes classer, chercher et comprendre l'information, avec un bon niveau en maths pour le cycle ingénieur.",
   "lien_officiel": "https://esi.ac.ma/en/",
+  "adresse": {
+    "valeur": "Avenue Allal El Fassi, Cité Al Irfane, BP 6204, Rabat",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 77 49 04",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.9823338,
@@ -145,6 +159,13 @@
       "id": "hcp-esi-plaquette",
       "titre": "Haut-Commissariat au Plan : plaquette de l'ESI",
       "url": "https://hcp.ma/attachment/2234997",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "ESI : site officiel, contact",
+      "url": "https://esi.ac.ma/en/",
       "officielle": true,
       "consulte_le": "2026-12-26"
     }

@@ -12,6 +12,20 @@
   "presentation": "Un institut public du ministère du Tourisme. Il propose notamment une filière de guide des espaces naturels, la cuisine marocaine et le tourisme en ligne.",
   "pour_qui": "Pour toi si tu aimes la nature, le terroir et la cuisine marocaine, et que tu veux vite un métier concret.",
   "lien_officiel": null,
+  "adresse": {
+    "valeur": "Avenue Moulay Rachid, BP 294, Ouarzazate",
+    "annee": null,
+    "sources": [
+      "istaht-2025"
+    ]
+  },
+  "telephone": {
+    "valeur": "0524 88 23 47",
+    "annee": null,
+    "sources": [
+      "istaht-2025"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 30.92194,
@@ -58,6 +72,13 @@
       "valeur": null,
       "annee": null,
       "sources": []
+    },
+    "age": {
+      "valeur": "Moins de 30 ans au début de la formation.",
+      "annee": "2025-2026",
+      "sources": [
+        "istaht-2025"
+      ]
     }
   },
   "formations": [

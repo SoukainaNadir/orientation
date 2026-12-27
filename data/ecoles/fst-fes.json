@@ -15,6 +15,20 @@
   "presentation": "Une faculté publique de l'Université Sidi Mohamed Ben Abdellah, à accès sélectif. En première année, les parcours proches ont les mêmes cours. En deuxième année, chacun a ses propres cours.",
   "pour_qui": "Pour toi si tu aimes les sciences et que tu veux préciser ton choix petit à petit, pas en une seule fois après le bac.",
   "lien_officiel": "https://fst-usmba.ac.ma/",
+  "adresse": {
+    "valeur": "Route d'Imouzzer, BP 2202, Fès",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0535 60 80 14",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 34.0016,
@@ -481,6 +495,13 @@
       "titre": "Wikidata : position de l'école",
       "url": "https://www.wikidata.org/wiki/Q30082408",
       "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "FST Fès : site officiel, contact",
+      "url": "https://fst-usmba.ac.ma/contact/",
+      "officielle": true,
       "consulte_le": "2026-12-26"
     }
   ],

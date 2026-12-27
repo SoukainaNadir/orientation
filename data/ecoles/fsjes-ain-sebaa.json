@@ -13,6 +13,13 @@
   "presentation": "Une faculté publique de l'Université Hassan II de Casablanca. En première année, elle a ouvert des troncs communs en droit privé et en droit public, et une licence en droit des affaires avec sélection.",
   "pour_qui": "Pour toi si tu hésites entre le droit et le monde de l'entreprise.",
   "lien_officiel": "https://fsjesas.univh2c.ma/",
+  "telephone": {
+    "valeur": "0522 34 34 82",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.59333,
@@ -142,6 +149,13 @@
       "url": "https://www.openstreetmap.org/way/285573275",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "FSJES Aïn Sebaâ : site officiel, contact",
+      "url": "https://fsjesas.univh2c.ma/contact/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

@@ -12,6 +12,20 @@
   "presentation": "L'institut public du tourisme et de l'hôtellerie. La filière du concours s'appelle « Administration et management des entreprises touristiques et hôtelières ». Cours en français, anglais obligatoire.",
   "pour_qui": "Pour toi si tu aimes les langues, le contact et l'idée de diriger un jour une équipe.",
   "lien_officiel": "https://www.isitt.ma/",
+  "adresse": {
+    "valeur": "BP 1651, 90000 Tanger",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0539 30 17 05",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 35.77407,
@@ -63,6 +77,13 @@
         "isitt-avis"
       ],
       "note": "À confirmer pour la prochaine session."
+    },
+    "age": {
+      "valeur": "25 ans au plus à la date du concours.",
+      "annee": "2024-2025",
+      "sources": [
+        "isitt-avis"
+      ]
     }
   },
   "formations": [
@@ -134,6 +155,13 @@
       "url": "https://www.openstreetmap.org/way/511058156",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "ISITT : site officiel, contact",
+      "url": "https://www.isitt.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

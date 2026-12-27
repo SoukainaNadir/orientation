@@ -13,6 +13,20 @@
   "presentation": "Une faculté publique de l'Université Sidi Mohamed Ben Abdellah. En anglais, on étudie la langue, la littérature et la traduction. En psychologie, on choisit entre deux options en troisième année.",
   "pour_qui": "Pour toi si une langue ou la psychologie te passionne et que tu veux rester à l'université publique.",
   "lien_officiel": "https://www.fldm.usmba.ac.ma/",
+  "adresse": {
+    "valeur": "Dhar El Mehraz, BP 50, 30000 Fès",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0535 64 08 43",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 34.033,
@@ -164,6 +178,13 @@
       "titre": "Wikidata : position de l'école",
       "url": "https://www.wikidata.org/wiki/Q16123198",
       "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "FLDM Fès : site officiel, contact",
+      "url": "https://www.fldm.usmba.ac.ma/",
+      "officielle": true,
       "consulte_le": "2026-12-26"
     }
   ],

@@ -13,6 +13,13 @@
   "presentation": "Une faculté publique de l'Université Ibn Zohr. Elle propose une licence en accompagnement social, avec trois spécialités : petite enfance, éducation spécialisée et intervention sociale. Elle a aussi un master sur les médias.",
   "pour_qui": "Pour toi si tu veux d'abord étudier la société, puis te spécialiser dans l'aide aux autres.",
   "lien_officiel": "https://www.uiz.ac.ma/",
+  "adresse": {
+    "valeur": "Cité Dakhla, BP 29/S, Agadir",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 30.40665,
@@ -134,6 +141,13 @@
       "id": "osm",
       "titre": "OpenStreetMap : position de l'école",
       "url": "https://www.openstreetmap.org/way/406698001",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche FLSH Agadir",
+      "url": "https://www.9rayti.com/ecole/flsh-agadir",
       "officielle": false,
       "consulte_le": "2026-12-26"
     }

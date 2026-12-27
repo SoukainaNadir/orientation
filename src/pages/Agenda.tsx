@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router';
 import { AVerifier, Bientot, DatesIndicatives, OngletsAgenda, Pile, Section, Titre } from '../composants/base.tsx';
 import { majuscule, t, virgule } from '../langue/langue.ts';
-import { catalogue, ecoles, trouver } from '../modele/catalogue.ts';
+import { catalogue, ecoles, ecolesDuConcours, reseaux, trouver } from '../modele/catalogue.ts';
 import { estDatee, estPassee, periode, type Etape } from '../modele/etapes.ts';
 import type { Concours } from '../modele/schemas.ts';
 import { useSuivi } from '../suivi/suivi.ts';
@@ -11,12 +11,12 @@ type Session = { concours: Concours; annee: string; etapes: Etape[] };
 
 const premiere = (s: Session) => s.etapes.flatMap((e) => e.debut.valeur ?? e.fin.valeur ?? []).sort()[0] ?? '';
 const parDate = (a: Session, b: Session) => premiere(a).localeCompare(premiere(b));
-const nomsEcoles = (c: Concours) => trouver(ecoles, c.ecoles).map((e) => e.sigle ?? e.nom).join(virgule);
+const nomsEcoles = (c: Concours) => [...trouver(reseaux, c.reseaux ?? []), ...trouver(ecoles, c.ecoles)].map((e) => e.sigle ?? e.nom).join(virgule);
 
 export function Agenda() {
   const suivi = useSuivi();
   const [maListe, setMaListe] = useState(false);
-  const visibles = catalogue.concours.filter((c) => !maListe || c.ecoles.some((e) => suivi.ecoles[e]));
+  const visibles = catalogue.concours.filter((c) => !maListe || ecolesDuConcours(c).some((e) => suivi.ecoles[e.id]));
   const sessions = visibles.flatMap((c) => c.sessions.filter((s) => estDatee(s.etapes)).map((s): Session => ({ concours: c, ...s })));
   const aVenir = sessions.filter((s) => !estPassee(s.etapes)).sort(parDate);
   const passees = sessions.filter((s) => estPassee(s.etapes)).sort(parDate);

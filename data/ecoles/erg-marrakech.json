@@ -13,10 +13,14 @@
   "pour_qui": "Pour toi si tu veux protéger les autres, que tu aimes le terrain et que la discipline te convient.",
   "lien_officiel": null,
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 31.6353523,
+      "lon": -8.02845
+    },
     "annee": null,
-    "sources": [],
-    "note": "Aucune position fiable trouvée."
+    "sources": [
+      "google-maps"
+    ]
   },
   "acces": {
     "niveaux": {
@@ -90,6 +94,13 @@
       "url": "http://www.mapexpress.ma/actualite/societe-et-regions/gendarme-fatima-zahra-khallouki-feminite-rime-discipline/",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps : fiche de l'établissement",
+      "url": "https://www.google.com/maps?q=31.6353523,-8.02845",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

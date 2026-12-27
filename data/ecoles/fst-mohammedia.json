@@ -16,6 +16,20 @@
   "presentation": "Une faculté publique de l'Université Hassan II. Six parcours en première année, 14 spécialités de licence citées par son guide et cinq filières d'ingénieur.",
   "pour_qui": "Pour toi si tu aimes les sciences et l'informatique, et que tu veux garder deux possibilités : la licence ou le diplôme d'ingénieur.",
   "lien_officiel": "https://www.fstm.ac.ma/",
+  "adresse": {
+    "valeur": "BP 146, 28806 Mohammedia",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0523 31 47 08",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.7064,
@@ -514,6 +528,13 @@
       "id": "fstm-lst",
       "titre": "FST Mohammedia : licences en sciences et techniques",
       "url": "https://www.fstm.ac.ma/formation_initiale/lst.php",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "FST Mohammedia : site officiel, contact",
+      "url": "https://www.fstm.ac.ma/",
       "officielle": true,
       "consulte_le": "2026-12-26"
     }

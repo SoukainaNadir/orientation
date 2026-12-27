@@ -12,10 +12,29 @@
   "presentation": "Un institut public installé au Centre national des sports Moulay Rachid. Il forme à l'entraînement sportif, et aussi aux métiers de l'enfance.",
   "pour_qui": "Pour toi si tu veux entraîner et encadrer des sportifs, dans un lieu consacré au sport.",
   "lien_officiel": "https://irfc.ac.ma/",
-  "coordonnees": {
-    "valeur": null,
+  "adresse": {
+    "valeur": "Centre national des sports Moulay Rachid, km 12, route de Meknès, Salé",
     "annee": null,
-    "sources": []
+    "sources": [
+      "irfc"
+    ]
+  },
+  "telephone": {
+    "valeur": "0660 06 80 43",
+    "annee": null,
+    "sources": [
+      "irfc"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.0290378,
+      "lon": -6.7214612
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
   },
   "acces": {
     "niveaux": {
@@ -90,6 +109,13 @@
       "url": "https://irfc.ac.ma/",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps : fiche de l'établissement",
+      "url": "https://www.google.com/maps?q=34.0290378,-6.7214612",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

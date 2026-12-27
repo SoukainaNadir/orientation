@@ -12,6 +12,20 @@
   "presentation": "Un institut public d'art, établissement d'enseignement supérieur depuis 1993. On y choisit entre arts plastiques, design et arts narratifs visuels (dessin, scénario, photographie, animation, cinéma).",
   "pour_qui": "Pour toi si tu dessines, photographies ou inventes des histoires en images, et que tu aimes travailler en atelier.",
   "lien_officiel": "https://inba.ma/",
+  "adresse": {
+    "valeur": "Avenue Mohammed V, cité scolaire, BP 89, Tétouan",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0539 96 15 45",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 35.5711,
@@ -91,7 +105,13 @@
     "annee": null,
     "sources": []
   },
-  "image": null,
+  "image": {
+    "fichier": "ecole-inba-tetouan.jpg",
+    "alt": "Entrée de l'Institut national des beaux-arts de Tétouan",
+    "auteur": "INBA Tétouan",
+    "licence": "CC BY-SA 4.0",
+    "url_source": "https://commons.wikimedia.org/wiki/File:Institut_National_des_Beaux-Arts_T%C3%A9touan.jpg"
+  },
   "sources": [
     {
       "id": "inba-admission",
@@ -120,6 +140,13 @@
       "url": "https://www.openstreetmap.org/node/2193213685",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "INBA : site officiel, contact",
+      "url": "https://inba.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

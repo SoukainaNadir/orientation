@@ -14,6 +14,13 @@
   "presentation": "Une faculté publique ouverte en 1983, de l'Université Abdelmalek Essaâdi. Pour 2023-2024, elle annonçait douze nouvelles licences, dont biotechnologie et santé, eau et environnement, et développement logiciel.",
   "pour_qui": "Pour toi si tu aimes comprendre comment le monde marche et que tu sais travailler en autonomie : dans une faculté, on organise soi-même une grande partie de son travail.",
   "lien_officiel": "https://www.fst.ac.ma/",
+  "adresse": {
+    "valeur": "M'hannech II, BP 2121, Tétouan",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 35.56143,
@@ -231,6 +238,13 @@
       "id": "osm",
       "titre": "OpenStreetMap : position de l'école",
       "url": "https://www.openstreetmap.org/way/600908280",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche FS Tétouan",
+      "url": "https://www.9rayti.com/ecole/fst-tetouan",
       "officielle": false,
       "consulte_le": "2026-12-26"
     }

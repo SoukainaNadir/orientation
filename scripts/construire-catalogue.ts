@@ -64,7 +64,7 @@ function heriter(e: s.EcoleEcrite, reseau: s.Reseau | undefined): s.EcoleEcrite 
         if (cle !== 'sources') return [cle, reprendre(v)];
         return [cle, (v as string[]).map((id) => {
           const source = reseau.sources.find((x) => x.id === id)!;
-          const connue = sources.find((x) => x.url === source.url && x.consulte_le);
+          const connue = sources.find((x) => x.url === source.url && (x.consulte_le || x.id === `reseau-${id}`));
           if (connue) return connue.id;
           const copie = { ...source, id: `reseau-${id}` };
           sources.push(copie);
@@ -74,6 +74,7 @@ function heriter(e: s.EcoleEcrite, reseau: s.Reseau | undefined): s.EcoleEcrite 
     ) as T;
   };
   const { acces } = reseau;
+  const age = e.acces?.age ?? (acces.age && reprendre(acces.age));
   return {
     ...e,
     domaines: e.domaines ?? reseau.domaines,
@@ -84,6 +85,7 @@ function heriter(e: s.EcoleEcrite, reseau: s.Reseau | undefined): s.EcoleEcrite 
       bac_sciences_physiques: e.acces?.bac_sciences_physiques ?? reprendre(acces.bac_sciences_physiques),
       conditions: e.acces?.conditions ?? reprendre(acces.conditions),
       seuil: e.acces?.seuil ?? reprendre(acces.seuil),
+      ...(age && { age }),
     },
     formations: e.formations ?? reprendre(reseau.formations),
     frais: e.frais ?? reprendre(reseau.frais),

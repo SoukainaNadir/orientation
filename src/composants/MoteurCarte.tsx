@@ -1,7 +1,8 @@
-import { AttributionControl, GeoJSONSource, LngLatBounds, Map as Carte, NavigationControl, setWorkerUrl } from 'maplibre-gl';
+import { AttributionControl, GeoJSONSource, LngLatBounds, Map as Carte, Marker, NavigationControl, setWorkerUrl } from 'maplibre-gl';
 import adresseWorker from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { useEffect, useRef } from 'react';
+import { t } from '../langue/langue.ts';
 import { types } from '../modele/catalogue.ts';
 import { STYLE_CARTE } from '../modele/reglages.ts';
 import type { Ecole } from '../modele/schemas.ts';
@@ -23,6 +24,14 @@ const enGeoJSON = (ecoles: Ecole[]) => ({
     }];
   }),
 });
+
+/** Noms de lieux en français quand OpenStreetMap les connaît. */
+function nommerEnFrancais(carte: Carte) {
+  for (const couche of carte.getStyle().layers) {
+    if (couche.type === 'symbol' && JSON.stringify(couche.layout?.['text-field'] ?? '').includes('name'))
+      carte.setLayoutProperty(couche.id, 'text-field', ['coalesce', ['get', 'name:fr'], ['get', 'name:latin'], ['get', 'name']]);
+  }
+}
 
 function cadrer(carte: Carte, ecoles: Ecole[]) {
   const points = ecoles.flatMap((e) => e.coordonnees.valeur ?? []);
@@ -66,11 +75,7 @@ export default function MoteurCarte({ ecoles, choisie, choisir, enPanne }: Props
     });
     carte.on('load', () => {
       pret = true;
-      // Noms de lieux en français quand OpenStreetMap les connaît.
-      for (const couche of carte.getStyle().layers) {
-        if (couche.type === 'symbol' && JSON.stringify(couche.layout?.['text-field'] ?? '').includes('name'))
-          carte.setLayoutProperty(couche.id, 'text-field', ['coalesce', ['get', 'name:fr'], ['get', 'name:latin'], ['get', 'name']]);
-      }
+      nommerEnFrancais(carte);
       carte.addSource('ecoles', { type: 'geojson', data: enGeoJSON(actuel.current.ecoles), cluster: true, clusterRadius: 42, clusterMaxZoom: 13 });
       carte.addLayer({
         id: 'groupes', type: 'circle', source: 'ecoles', filter: ['has', 'point_count'],
@@ -132,6 +137,57 @@ export default function MoteurCarte({ ecoles, choisie, choisir, enPanne }: Props
     const carte = carteRef.current;
     if (carte?.getLayer('ecole-choisie')) carte.setFilter('ecole-choisie', ['==', ['get', 'id'], choisie ?? '']);
   }, [choisie]);
+
+  return <div ref={cadre} dir="ltr" className="size-full" />;
+}
+
+/** Petite carte d'une fiche école. Un seul doigt fait défiler la page, pas la carte. */
+export function MiniCarte({ lat, lon, couleur, enPanne }: { lat: number; lon: number; couleur: string; enPanne: () => void }) {
+  const cadre = useRef<HTMLDivElement>(null);
+  const panne = useRef(enPanne);
+  panne.current = enPanne;
+
+  useEffect(() => {
+    let carte: Carte;
+    try {
+      carte = new Carte({
+        container: cadre.current!,
+        style: STYLE_CARTE,
+        center: [lon, lat],
+        zoom: 14.5,
+        attributionControl: false,
+        dragRotate: false,
+        pitchWithRotate: false,
+        cooperativeGestures: true,
+        locale: {
+          'CooperativeGesturesHandler.WindowsHelpText': t('Ctrl et molette pour zoomer'),
+          'CooperativeGesturesHandler.MacHelpText': t('⌘ et molette pour zoomer'),
+          'CooperativeGesturesHandler.MobileHelpText': t('Deux doigts pour déplacer la carte'),
+          'NavigationControl.ZoomIn': t('Zoomer'),
+          'NavigationControl.ZoomOut': t('Dézoomer'),
+        },
+      });
+    } catch {
+      // WebGL indisponible sur ce téléphone.
+      panne.current();
+      return;
+    }
+    carte.touchZoomRotate.disableRotation();
+    carte.addControl(new AttributionControl({ compact: false }));
+    carte.addControl(new NavigationControl({ showCompass: false }), 'top-right');
+    new Marker({ color: couleur }).setLngLat([lon, lat]).addTo(carte);
+
+    let pret = false;
+    carte.on('error', () => {
+      if (!pret) panne.current();
+    });
+    carte.on('load', () => {
+      pret = true;
+      nommerEnFrancais(carte);
+      cadre.current?.setAttribute('data-prete', '');
+    });
+    return () => carte.remove();
+  }, [lat, lon, couleur]);
 
   return <div ref={cadre} dir="ltr" className="size-full" />;
 }

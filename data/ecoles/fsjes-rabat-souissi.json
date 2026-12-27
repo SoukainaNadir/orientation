@@ -13,6 +13,20 @@
   "presentation": "Une faculté publique de l'Université Mohammed V de Rabat. Le droit s'y étudie en français ou en arabe. On y apprend la culture juridique, la méthode de recherche et les langues.",
   "pour_qui": "Pour toi si tu aimes lire, argumenter et comprendre les règles, et que le travail en autonomie te convient.",
   "lien_officiel": "https://www.um5.ac.ma/",
+  "adresse": {
+    "valeur": "Avenue Mohammed Ben Abdallah Regragui, Al Irfane, BP 6430, Rabat",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 67 17 19",
+    "annee": null,
+    "sources": [
+      "telephone"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.98732,
@@ -120,6 +134,20 @@
       "url": "https://www.openstreetmap.org/way/152609311",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche FSJES Souissi",
+      "url": "https://www.9rayti.com/ecole/fsjes-rabat-souissi",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "telephone",
+      "titre": "FSJES Souissi : site officiel, contact",
+      "url": "https://fsjes-souissi.um5.ac.ma/node/66",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",

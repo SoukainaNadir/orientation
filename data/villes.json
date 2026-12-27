@@ -170,6 +170,11 @@
     "region": "Marrakech-Safi"
   },
   {
+    "id": "martil",
+    "nom": "Martil",
+    "region": "Tanger-Tétouan-Al Hoceïma"
+  },
+  {
     "id": "meknes",
     "nom": "Meknès",
     "region": "Fès-Meknès"

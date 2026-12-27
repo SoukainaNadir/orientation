@@ -14,6 +14,20 @@
   "presentation": "Une faculté publique de l'Université Ibn Zohr. Elle propose une vingtaine de licences, de la science des données à l'aquaculture, en passant par les énergies renouvelables.",
   "pour_qui": "Pour toi si tu aimes comprendre comment le monde marche et que tu sais travailler en autonomie : dans une faculté, on organise soi-même une grande partie de son travail.",
   "lien_officiel": "https://www.uiz.ac.ma/faculte-des-sciences-agadir",
+  "adresse": {
+    "valeur": "Cité Dakhla, BP 8106, Agadir",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0528 22 09 57",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 30.40662,
@@ -263,6 +277,13 @@
       "titre": "OpenStreetMap : position de l'école",
       "url": "https://www.openstreetmap.org/way/381114501",
       "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "FS Agadir : site officiel, contact",
+      "url": "https://www.uiz.ac.ma/faculte-des-sciences-agadir",
+      "officielle": true,
       "consulte_le": "2026-12-26"
     }
   ],

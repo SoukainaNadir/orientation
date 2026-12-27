@@ -12,10 +12,29 @@
   "presentation": "Un institut public lié au ministère chargé du développement social. Il a formé environ 2 000 personnes, du Maroc et d'autres pays d'Afrique. Sa licence a deux filières : service social et animation sociale.",
   "pour_qui": "Pour toi si tu veux un métier utile aux autres, sur le terrain, dès la licence.",
   "lien_officiel": "https://social.gov.ma/annonces-et-concours/",
-  "coordonnees": {
-    "valeur": null,
+  "adresse": {
+    "valeur": "Rue Hariri, BP 1168, Tanger",
     "annee": null,
-    "sources": []
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0539 94 09 71",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 35.7745157,
+      "lon": -5.8055474
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
   },
   "acces": {
     "niveaux": {
@@ -55,6 +74,13 @@
       "valeur": null,
       "annee": null,
       "sources": []
+    },
+    "age": {
+      "valeur": "24 ans au plus à la date de l'écrit.",
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet-inas"
+      ]
     }
   },
   "formations": [
@@ -123,6 +149,20 @@
       "url": "https://fsjes.uca.ma/systeme-pedagogique/",
       "officielle": true,
       "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "contact",
+      "titre": "Etudiant.ma : fiche INAS",
+      "url": "https://www.etudiant.ma/etablissements/inas",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps : fiche de l'établissement",
+      "url": "https://www.google.com/maps?q=35.7745157,-5.8055474",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

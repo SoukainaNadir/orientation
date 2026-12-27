@@ -13,6 +13,13 @@
   "presentation": "L'école de la Fondation de la Mosquée Hassan II forme des maîtres artisans : plâtre, zellige, pierre, bijouterie, ferronnerie, bois, cuir, tissage et calligraphie. La moitié du temps se passe à l'atelier.",
   "pour_qui": "Pour toi si tu aimes travailler de tes mains autant que les sciences, et que le patrimoine marocain te parle. On y entre après un bac+2.",
   "lien_officiel": "https://www.aat.ac.ma/",
+  "adresse": {
+    "valeur": "Boulevard de Tiznit, 20000 Casablanca",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.60822,
@@ -61,6 +68,13 @@
       "valeur": null,
       "annee": null,
       "sources": []
+    },
+    "age": {
+      "valeur": "25 ans au plus. Calligraphie : de 18 à 30 ans.",
+      "annee": null,
+      "sources": [
+        "aat-acces"
+      ]
     }
   },
   "formations": [
@@ -123,6 +137,13 @@
       "url": "https://www.openstreetmap.org/relation/12679400",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche AAT",
+      "url": "https://www.9rayti.com/ecole/academie-des-arts-traditionnels",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",
