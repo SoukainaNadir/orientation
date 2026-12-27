@@ -175,10 +175,14 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### Instituts supérieurs des professions infirmières et techniques de santé
 
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Un bac de 2025 ou de 2026. Les bacs sciences expérimentales (sciences physiques, SVT…) ouvrent toutes les options, et les bacs sciences mathématiques toutes sauf assistant social. Le bac lettres modernes permet l'orthophonie, la psychomotricité, l'ergothérapie et l'assistance sociale. On choisit une seule option, et l'institut est fixé selon la direction provinciale où on a passé le bac.
 - [ ] [Maroc.ma : communiqué du ministère de la Santé sur le concours des ISPITS (2025)](https://www.maroc.ma/fr/actualites/concours-dacces-aux-ispits-le-ministere-de-la-sante-affirme-son-engagement-pour-lequite-et)
   - acces / niveaux : après le bac
   - acces / mode : concours
-  - acces / conditions : Un bac scientifique de 2025 ou de 2026. Trois options acceptent aussi le bac lettres : orthophonie, psychomotricité et assistant social. On choisit un seul institut, une seule filière et une seule option. L'institut possible dépend de la filière et de la direction provinciale où le bac a été obtenu.
 - [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
   - formations / diplome : Licence en sciences infirmières
 - [ ] [Ministère de la Santé : présentation des ISPITS](https://www.sante.gov.ma/Pages/Org%20sous-tutelle/ISPITS.aspx)
@@ -192,14 +196,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
   - formations / diplome : Licence professionnelle
   - formations / duree annees : 3
-- [ ] [Dreamjob : concours des ISPITS 2026-2027](https://www.dreamjob.ma/orientation/inscription-concours-ispits-2026-2027/) **(source secondaire)**
-  - acces / conditions : Un bac scientifique de 2025 ou de 2026. Trois options acceptent aussi le bac lettres : orthophonie, psychomotricité et assistant social. On choisit un seul institut, une seule filière et une seule option. L'institut possible dépend de la filière et de la direction provinciale où le bac a été obtenu.
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
-  - acces / conditions : Un bac scientifique de 2025 ou de 2026. Trois options acceptent aussi le bac lettres : orthophonie, psychomotricité et assistant social. On choisit un seul institut, une seule filière et une seule option. L'institut possible dépend de la filière et de la direction provinciale où le bac a été obtenu.
-- [ ] [Dreamjob : options et calendrier des épreuves des ISPITS 2026-2027](https://www.dreamjob.ma/orientation/resultats-preselection-concours-ispits-2026-2027/) **(source secondaire)**
-- [ ] [Orientation-Chabab : concours des ISPITS 2026-2027](https://orientation-chabab.com/actualite/inscription-concours-ispits) **(source secondaire)**
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Un bac scientifique de 2025 ou de 2026. Trois options acceptent aussi le bac lettres : orthophonie, psychomotricité et assistant social. On choisit un seul institut, une seule filière et une seule option. L'institut possible dépend de la filière et de la direction provinciale où le bac a été obtenu.
 
 ## Écoles
 
@@ -3488,8 +3484,35 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### Institut supérieur des professions infirmières et techniques de santé d'Agadir
 
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en gériatrie (25 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (20 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (25 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (20 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Préparateur en pharmacie (20 places, 2026-2027)
+  - filieres : Santé et environnement (25 places, 2026-2027)
+  - filieres : Statistiques sanitaires (25 places, 2026-2027)
+  - filieres : Orthophonie (20 places, 2026-2027)
+  - filieres : Psychomotricité (20 places, 2026-2027)
+  - filieres : Ergothérapie (20 places, 2026-2027)
+  - filieres : Kinésithérapie (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [ISPITS d'Agadir : page officielle](http://ispits.sante.gov.ma/AGADIR/Pages/default.aspx) (page pas encore ouverte)
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/437290612)
   - coordonnees : 30.43706, -9.58835
 - [ ] [9rayti : fiche ISPITS Agadir](https://www.9rayti.com/ecole/ifcs-agadir) **(source secondaire)**
@@ -3497,33 +3520,101 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### Institut supérieur des professions infirmières et techniques de santé d'Al Hoceïma
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (25 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (25 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (centre-ville, faute d'adresse)](https://www.google.com/maps?q=35.2472,-3.9322)
   - coordonnees : 35.2472, -3.9322, approximative
 
 ### Institut supérieur des professions infirmières et techniques de santé d'Errachidia
 
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (70 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (30 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (30 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (30 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (30 places, 2026-2027)
+  - filieres : Laboratoire (25 places, 2026-2027)
+  - filieres : Radiologie (25 places, 2026-2027)
+  - filieres : Santé et environnement (20 places, 2026-2027)
+  - filieres : Sage-femme (30 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [ISPITS d'Errachidia : page officielle](http://ispits.sante.gov.ma/Errachidia/Pages/Errachidia.aspx) (page pas encore ouverte)
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=31.9425361,-4.4217765)
   - coordonnees : 31.9425361, -4.4217765
 
 ### Institut supérieur des professions infirmières et techniques de santé d'Essaouira
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (25 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=31.4947578,-9.7537493)
   - coordonnees : 31.4947578, -9.7537493
 
 ### Institut supérieur des professions infirmières et techniques de santé d'Ouarzazate
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (60 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (30 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (40 places, 2026-2027)
+  - filieres : Laboratoire (30 places, 2026-2027)
+  - filieres : Radiologie (30 places, 2026-2027)
+  - filieres : Sage-femme (30 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=30.926403,-6.9175646)
   - coordonnees : 30.926403, -6.9175646
 
 ### Institut supérieur des professions infirmières et techniques de santé d'Oujda
 
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (20 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (20 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Statistiques sanitaires (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [ISPITS d'Oujda : page officielle](http://ispits.sante.gov.ma/OUJDA/Pages/default.aspx) (page pas encore ouverte)
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/2955836861)
   - coordonnees : 34.67676, -1.9144
 - [ ] [9rayti : fiche ISPITS Oujda](https://www.9rayti.com/ecole/ifcs-oujda) **(source secondaire)**
@@ -3531,13 +3622,60 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### Institut supérieur des professions infirmières et techniques de santé de Béni Mellal
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (20 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.3307948,-6.3516952)
   - coordonnees : 32.3307948, -6.3516952
 
 ### Institut supérieur des professions infirmières et techniques de santé de Casablanca
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (65 places, 2026-2027)
+  - filieres : Infirmier en néphrologie et dialyse (20 places, 2026-2027)
+  - filieres : Infirmier en gériatrie (20 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (20 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (25 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (25 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (30 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (25 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Diététique et nutrition (20 places, 2026-2027)
+  - filieres : Préparateur en pharmacie (20 places, 2026-2027)
+  - filieres : Santé et environnement (20 places, 2026-2027)
+  - filieres : Maintenance biomédicale (20 places, 2026-2027)
+  - filieres : Statistiques sanitaires (20 places, 2026-2027)
+  - filieres : Orthophonie (20 places, 2026-2027)
+  - filieres : Psychomotricité (20 places, 2026-2027)
+  - filieres : Kinésithérapie (15 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+  - filieres : Assistant social (15 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/2902579298)
   - coordonnees : 33.57617, -7.62543
 - [ ] [9rayti : fiche ISPITS Casablanca](https://www.9rayti.com/ecole/ifcs-casablanca) **(source secondaire)**
@@ -3545,14 +3683,58 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### Institut supérieur des professions infirmières et techniques de santé de Dakhla
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=23.7631875,-15.9110625)
   - coordonnees : 23.7631875, -15.9110625
 
 ### Institut supérieur des professions infirmières et techniques de santé de Fès
 
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (25 places, 2026-2027)
+  - filieres : Infirmier en néphrologie et dialyse (20 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (20 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (20 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (25 places, 2026-2027)
+  - filieres : Diététique et nutrition (20 places, 2026-2027)
+  - filieres : Préparateur en pharmacie (20 places, 2026-2027)
+  - filieres : Santé et environnement (20 places, 2026-2027)
+  - filieres : Maintenance biomédicale (20 places, 2026-2027)
+  - filieres : Statistiques sanitaires (20 places, 2026-2027)
+  - filieres : Orthophonie (15 places, 2026-2027)
+  - filieres : Psychomotricité (15 places, 2026-2027)
+  - filieres : Ergothérapie (15 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+  - filieres : Assistant social (15 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [ISPITS de Fès : page officielle](http://ispits.sante.gov.ma/F%C3%88S/Pages/default.aspx) (page pas encore ouverte)
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0448268,-4.9868191)
   - coordonnees : 34.0448268, -4.9868191
 - [ ] [9rayti : fiche ISPITS Fès](https://www.9rayti.com/ecole/ifcs-fes) **(source secondaire)**
@@ -3560,38 +3742,132 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### Institut supérieur des professions infirmières et techniques de santé de Guelmim
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en néphrologie et dialyse (20 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (20 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (20 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Santé et environnement (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=28.9883659,-10.0527498)
   - coordonnees : 28.9883659, -10.0527498
 
 ### Institut supérieur des professions infirmières et techniques de santé de Kénitra
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (70 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (40 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (40 places, 2026-2027)
+  - filieres : Sage-femme (40 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.2498289,-6.5760274)
   - coordonnees : 34.2498289, -6.5760274
 
 ### Institut supérieur des professions infirmières et techniques de santé de Khénifra
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.9658706,-5.6632664)
   - coordonnees : 32.9658706, -5.6632664
 
 ### Institut supérieur des professions infirmières et techniques de santé de Laâyoune
 
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en néphrologie et dialyse (20 places, 2026-2027)
+  - filieres : Infirmier en gériatrie (20 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (20 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Préparateur en pharmacie (20 places, 2026-2027)
+  - filieres : Maintenance biomédicale (20 places, 2026-2027)
+  - filieres : Ergothérapie (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [ISPITS de Laâyoune : page officielle](http://ispits.sante.gov.ma/La%C3%A2youne/Pages/La%C3%A2youne.aspx) (page pas encore ouverte)
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=27.1381601,-13.1721902)
   - coordonnees : 27.1381601, -13.1721902
 
 ### Institut supérieur des professions infirmières et techniques de santé de Marrakech
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (20 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (25 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Santé et environnement (20 places, 2026-2027)
+  - filieres : Statistiques sanitaires (20 places, 2026-2027)
+  - filieres : Kinésithérapie (20 places, 2026-2027)
+  - filieres : Sage-femme (25 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=31.6409167,-8.0134563)
   - coordonnees : 31.6409167, -8.0134563
 
 ### Institut supérieur des professions infirmières et techniques de santé de Meknès
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Préparateur en pharmacie (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/738914399)
   - coordonnees : 33.90274, -5.54135
 - [ ] [9rayti : fiche ISPITS Meknès](https://www.9rayti.com/ecole/ifcs-meknes) **(source secondaire)**
@@ -3599,46 +3875,146 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### Institut supérieur des professions infirmières et techniques de santé de Nador
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Assistant social (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.151535,-2.9351658)
   - coordonnees : 35.151535, -2.9351658
 
 ### Institut supérieur des professions infirmières et techniques de santé de Rabat
 
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (70 places, 2026-2027)
+  - filieres : Infirmier en néphrologie et dialyse (30 places, 2026-2027)
+  - filieres : Infirmier en gériatrie (30 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (30 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (40 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (40 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (40 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (30 places, 2026-2027)
+  - filieres : Laboratoire (40 places, 2026-2027)
+  - filieres : Radiologie (40 places, 2026-2027)
+  - filieres : Maintenance biomédicale (30 places, 2026-2027)
+  - filieres : Statistiques sanitaires (30 places, 2026-2027)
+  - filieres : Orthoptie (20 places, 2026-2027)
+  - filieres : Sage-femme (40 places, 2026-2027)
+  - filieres : Assistant social (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [ISPITS de Rabat](http://ispits.sante.gov.ma/RABAT/Pages/Rabat.aspx) (page pas encore ouverte)
 - [ ] [9rayti : fiche ISPITS Rabat](https://www.9rayti.com/ecole/ifcs-rabat) **(source secondaire)**
   - adresse : Avenue Hassan II, km 4,5, route de Casablanca, Rabat
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1207715420)
   - coordonnees : 33.99648, -6.86336
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 
 ### Institut supérieur des professions infirmières et techniques de santé de Safi
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Statistiques sanitaires (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+  - filieres : Assistant social (15 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/122266671)
   - coordonnees : 32.28642, -9.23657
 
 ### Institut supérieur des professions infirmières et techniques de santé de Settat
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (65 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (25 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.9938905,-7.6119869)
   - coordonnees : 32.9938905, -7.6119869
 
 ### Institut supérieur des professions infirmières et techniques de santé de Tanger
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (20 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Santé et environnement (20 places, 2026-2027)
+  - filieres : Psychomotricité (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.7898302,-5.817887)
   - coordonnees : 35.7898302, -5.817887
 
 ### Institut supérieur des professions infirmières et techniques de santé de Taza
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (25 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.217009,-4.0032811)
   - coordonnees : 34.217009, -4.0032811
 
 ### Institut supérieur des professions infirmières et techniques de santé de Tétouan
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (25 places, 2026-2027)
+  - filieres : Infirmier en néphrologie et dialyse (20 places, 2026-2027)
+  - filieres : Infirmier en gériatrie (20 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Statistiques sanitaires (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.5726388,-5.3552578)
   - coordonnees : 35.5726388, -5.3552578
 - [ ] [9rayti : fiche ISPITS Tétouan](https://www.9rayti.com/ecole/ifcs-tetouan) **(source secondaire)**
@@ -3646,13 +4022,30 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### Institut supérieur des professions infirmières et techniques de santé de Tiznit
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=29.7067276,-9.7415773)
   - coordonnees : 29.7067276, -9.7415773
 
 ### Institut supérieur des professions infirmières et techniques de santé de Zagora
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Sage-femme (25 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (centre-ville, faute d'adresse)](https://www.google.com/maps?q=30.3324,-5.8384)
   - coordonnees : 30.3324, -5.8384, approximative
 
@@ -3859,19 +4252,15 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### Concours d'accès aux ISPITS
 
-- [ ] [Maroc.ma : communiqué du ministère de la Santé sur le concours des ISPITS (2025)](https://www.maroc.ma/fr/actualites/concours-dacces-aux-ispits-le-ministere-de-la-sante-affirme-son-engagement-pour-lequite-et)
-  - modalites : Candidature en ligne : un seul institut, une seule filière et une seule option. Présélection sur les notes du bac (75 % examen national, 25 % examen régional), puis un écrit et un entretien. Il y a une liste d'attente.
-- [ ] [ISPITS : admission](http://ispits.sante.gov.ma/Admission/Pages/default.aspx) (page pas encore ouverte)
-- [ ] [Dreamjob : concours des ISPITS 2026-2027](https://www.dreamjob.ma/orientation/inscription-concours-ispits-2026-2027/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
   - epreuves : Une matière liée à l'option choisie (1 h 30, coefficient 2), Français (1 h, coefficient 1), Entretien devant un jury
-  - modalites : Candidature en ligne : un seul institut, une seule filière et une seule option. Présélection sur les notes du bac (75 % examen national, 25 % examen régional), puis un écrit et un entretien. Il y a une liste d'attente.
+  - modalites : Candidature en ligne sur le site des ISPITS, pour une seule option : un deuxième choix annule la candidature. Présélection sur les notes du bac (75 % examen national, 25 % examen régional), puis un écrit et un entretien. Il y a une liste d'attente.
   - sessions / etapes / debut : 2026-07-06
   - sessions / etapes / fin : 2026-07-13
   - sessions / etapes / debut : 2026-07-25
   - sessions / etapes / fin : 2026-07-26
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
-  - epreuves : Une matière liée à l'option choisie (1 h 30, coefficient 2), Français (1 h, coefficient 1), Entretien devant un jury
-  - modalites : Candidature en ligne : un seul institut, une seule filière et une seule option. Présélection sur les notes du bac (75 % examen national, 25 % examen régional), puis un écrit et un entretien. Il y a une liste d'attente.
+- [ ] [Maroc.ma : communiqué du ministère de la Santé sur le concours des ISPITS (2025)](https://www.maroc.ma/fr/actualites/concours-dacces-aux-ispits-le-ministere-de-la-sante-affirme-son-engagement-pour-lequite-et)
+- [ ] [ISPITS : admission](http://ispits.sante.gov.ma/Admission/Pages/default.aspx) (page pas encore ouverte)
 - [ ] [Dreamjob : résultats de l'écrit des ISPITS et dates du test d'aptitude 2026](https://www.dreamjob.ma/orientation/resultats-definitifs-concours-ispits-2026-2027/) **(source secondaire)**
   - sessions / etapes / debut : 2026-09-15
   - sessions / etapes / fin : 2026-09-18
@@ -5800,6 +6189,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - quotidien : Évaluer le besoin du patient, Fabriquer et adapter prothèses et orthèses, Gérer un atelier de fabrication, Apprendre au patient à vivre avec son appareil
   - debouches : Hôpitaux et services publics, ou privé : à son compte, en groupe ou comme salarié.
   - bon a savoir : Dans le privé, il faut une autorisation de l'administration, avec le diplôme demandé.
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - etudes : Licence professionnelle dans un ISPITS, filière orthoprothèse, en 3 ans.
 
 ### Parachutiste militaire
 
