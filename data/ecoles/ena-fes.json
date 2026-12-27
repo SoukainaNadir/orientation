@@ -1,0 +1,180 @@
+{
+  "id": "ena-fes",
+  "nom": "École nationale d'architecture de Fès",
+  "sigle": "ENA Fès",
+  "en_gros": "C'est l'école publique d'architecture de Fès. Les études durent six ans et se terminent par un grand projet personnel. On y entre après le bac, par un concours.",
+  "type": "ena",
+  "secteur": "public",
+  "ville": "fes",
+  "domaines": [
+    "architecture"
+  ],
+  "presentation": "Une école publique d'architecture créée en 2009. Le cursus va des bases du projet jusqu'à la ville et à la construction, avec trois stages d'un mois et un projet de fin d'études. Pour 2026-2027, l'avis du concours annonce 60 places.",
+  "pour_qui": "Pour toi si l'architecture et la ville t'attirent, et que tu veux étudier à Fès.",
+  "lien_officiel": "https://www.enafes.ma/",
+  "adresse": {
+    "valeur": "Parc Fès Shore, route Sidi Hrazem, Fès",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0535 96 38 32",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.0041839,
+      "lon": -4.9592057
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "admission"
+      ]
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "admission"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "admission"
+      ],
+      "note": "Déduit de « baccalauréat scientifique »."
+    },
+    "conditions": {
+      "valeur": "Nationalité marocaine, moins de 25 ans à la date du concours, baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional et à l'examen national. Présélection sur ces notes : 75 % pour le national, 25 % pour le régional.",
+      "annee": "2026-2027",
+      "sources": [
+        "dreamjob",
+        "tawjihnet"
+      ],
+      "note": "Le site de l'école indique moins de 22 ans : limite d'âge à confirmer dans l'avis de l'année."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "age": {
+      "valeur": "Moins de 25 ans à la date du concours.",
+      "annee": "2026-2027",
+      "sources": [
+        "dreamjob",
+        "tawjihnet"
+      ],
+      "note": "Le site de l'école indique moins de 22 ans : limite d'âge à confirmer dans l'avis de l'année."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'architecte",
+      "diplome": {
+        "valeur": "Diplôme national d'architecte",
+        "annee": null,
+        "sources": [
+          "programme"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": null,
+        "sources": [
+          "programme"
+        ],
+        "note": "Douze semestres."
+      },
+      "metiers": [
+        "architecte"
+      ],
+      "debouches": "Architecte. Les stages se font sur un chantier, en agence privée et dans une administration."
+    }
+  ],
+  "frais": {
+    "valeur": "Frais de dossier du concours : 100 DH. Frais de scolarité : à vérifier.",
+    "annee": "2026-2027",
+    "sources": [
+      "tawjihnet"
+    ]
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "admission",
+      "titre": "ENA Fès : admission",
+      "url": "https://www.enafes.ma/Admission",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "programme",
+      "titre": "ENA Fès : programme académique",
+      "url": "https://www.enafes.ma/programme",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "presentation",
+      "titre": "ENA Fès : présentation",
+      "url": "https://www.enafes.ma/presentation",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "stages",
+      "titre": "ENA Fès : stages",
+      "url": "https://www.enafes.ma/stage",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "contact",
+      "titre": "ENA Fès : contact",
+      "url": "https://www.enafes.ma/contact",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "dreamjob",
+      "titre": "Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet",
+      "titre": "Tawjihnet : concours des ENA 2026-2027 (source secondaire)",
+      "url": "https://www.tawjihnet.net/inscription-ena-architecture-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/node/8244893628",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
