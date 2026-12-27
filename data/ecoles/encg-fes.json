@@ -9,6 +9,20 @@
   "ville": "fes",
   "presentation": "Une école publique de l'Université Sidi Mohamed Ben Abdellah, route d'Immouzer. Ses filières ouvertes sont à vérifier auprès de l'école. En 2026-2027 : 430 places en première année, 130 en 3e année et 40 en 4e année.",
   "lien_officiel": "https://www.encg.usmba.ac.ma/",
+  "adresse": {
+    "valeur": "Route d'Imouzzer, BP A81, 30000 Fès",
+    "annee": null,
+    "sources": [
+      "site-fes"
+    ]
+  },
+  "telephone": {
+    "valeur": "0535 62 29 32",
+    "annee": null,
+    "sources": [
+      "site-fes"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 34.0011,

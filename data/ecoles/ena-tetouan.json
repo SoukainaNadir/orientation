@@ -1,0 +1,176 @@
+{
+  "id": "ena-tetouan",
+  "nom": "École nationale d'architecture de Tétouan",
+  "sigle": "ENA Tétouan",
+  "en_gros": "C'est l'école publique d'architecture de Tétouan, dans le Nord. En six ans, on apprend à imaginer et à dessiner des bâtiments. On y entre après le bac, par un concours.",
+  "type": "ena",
+  "secteur": "public",
+  "ville": "tetouan",
+  "domaines": [
+    "architecture"
+  ],
+  "presentation": "Une école publique d'architecture, ouverte en 2009 comme annexe de celle de Rabat, puis devenue une école à part entière en 2015. Pour 2026-2027, l'avis du concours annonce 75 places. Au 27 décembre 2026, le site de l'école (enatetouan.ma) est suspendu ; les inscriptions au concours passent par concoursena.ma.",
+  "pour_qui": "Pour toi si tu aimes dessiner et imaginer des lieux, et que tu veux étudier dans le Nord du Maroc.",
+  "lien_officiel": null,
+  "adresse": {
+    "valeur": "Avenue 9 Avril, Mhannech II, BP 2111, 93002 Tétouan",
+    "annee": "2026-2027",
+    "sources": [
+      "dreamjob",
+      "tawjihnet"
+    ]
+  },
+  "telephone": {
+    "valeur": "0539 99 88 57",
+    "annee": null,
+    "sources": [
+      "orientation-chabab"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 35.5594026,
+      "lon": -5.3666681
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "dreamjob",
+        "tawjihnet"
+      ]
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "dreamjob",
+        "tawjihnet"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "dreamjob",
+        "tawjihnet"
+      ],
+      "note": "Déduit de « baccalauréat scientifique »."
+    },
+    "conditions": {
+      "valeur": "Nationalité marocaine, moins de 25 ans à la date du concours, baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional et à l'examen national. Présélection sur ces notes : 75 % pour le national, 25 % pour le régional.",
+      "annee": "2026-2027",
+      "sources": [
+        "dreamjob",
+        "tawjihnet"
+      ],
+      "note": "D'autres ENA indiquent moins de 22 ans sur leur site : limite d'âge à confirmer dans l'avis de l'année."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "age": {
+      "valeur": "Moins de 25 ans à la date du concours.",
+      "annee": "2026-2027",
+      "sources": [
+        "dreamjob",
+        "tawjihnet"
+      ],
+      "note": "D'autres ENA indiquent moins de 22 ans sur leur site : limite d'âge à confirmer dans l'avis de l'année."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'architecte",
+      "diplome": {
+        "valeur": "Diplôme d'architecte",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "architecte"
+      ],
+      "debouches": "Architecte indépendant, salarié ou associé, ou dans le secteur public."
+    }
+  ],
+  "frais": {
+    "valeur": "Frais de dossier du concours : 100 DH. Frais de scolarité : à vérifier.",
+    "annee": "2026-2027",
+    "sources": [
+      "tawjihnet"
+    ]
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "histoire",
+      "titre": "ENA Rabat : notre histoire",
+      "url": "https://enarabat.ac.ma/ecole-nationale-darchitecture-de-rabat-ecole-nationale-darchitecture-de-rabat-maroc/notre-histoire",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "site-concours",
+      "titre": "Site des inscriptions au concours des ENA",
+      "url": "https://www.concoursena.ma",
+      "officielle": true,
+      "consulte_le": null
+    },
+    {
+      "id": "dreamjob",
+      "titre": "Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet",
+      "titre": "Tawjihnet : concours des ENA 2026-2027 (source secondaire)",
+      "url": "https://www.tawjihnet.net/inscription-ena-architecture-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "orientation-chabab",
+      "titre": "Orientation Chabab : ENA Tétouan (source secondaire)",
+      "url": "https://orientation-chabab.com/ecole/ena-tetouan",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/1456607519",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

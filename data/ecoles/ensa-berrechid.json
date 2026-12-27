@@ -13,6 +13,20 @@
   ],
   "presentation": "Une école de l'Université Hassan Premier. En 2026-2027 : 250 places en première année, et 60 places pour les entrées après un bac+2 ou un bac+3.",
   "lien_officiel": "https://ensab.ac.ma/",
+  "adresse": {
+    "valeur": "Avenue de l'Université, BP 218, Berrechid",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0522 32 47 58",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.25849,
@@ -130,6 +144,13 @@
       "url": "https://www.openstreetmap.org/way/1301400055",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "Etudiant.ma : fiche ENSA Berrechid",
+      "url": "https://www.etudiant.ma/etablissements/ensa-berrechid",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

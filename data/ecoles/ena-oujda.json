@@ -9,7 +9,7 @@
   "domaines": [
     "architecture"
   ],
-  "presentation": "Une école publique d'architecture fondée en 2019. Le cursus mêle le projet, l'histoire, la philosophie, l'ingénierie et l'infographie, avec trois stages obligatoires d'un mois.",
+  "presentation": "Une école publique d'architecture fondée en 2019. Le cursus mêle le projet, l'histoire, la philosophie, l'ingénierie et l'infographie, avec trois stages obligatoires d'un mois. Pour 2026-2027, l'avis du concours annonce 30 places.",
   "pour_qui": "Pour toi si l'architecture t'attire et que tu veux étudier dans l'Oriental, dans une école récente.",
   "lien_officiel": "https://www.enaoujda.ac.ma/",
   "adresse": {
@@ -146,6 +146,13 @@
       "id": "google-maps",
       "titre": "Google Maps (fiche de l'établissement)",
       "url": "https://www.google.com/maps?q=34.7694662,-1.9454211",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "dreamjob",
+      "titre": "Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/",
       "officielle": false,
       "consulte_le": "2026-12-27"
     }

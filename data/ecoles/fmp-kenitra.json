@@ -9,6 +9,20 @@
   "ville": "kenitra",
   "presentation": "Une faculté publique de l'Université Ibn Tofaïl. Son nom cite la pharmacie et la médecine dentaire, mais son site ne présente que la médecine.",
   "lien_officiel": "https://fmpd.uit.ac.ma/",
+  "adresse": {
+    "valeur": "BP 242, Kénitra",
+    "annee": null,
+    "sources": [
+      "uit-site"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 32 92 00",
+    "annee": null,
+    "sources": [
+      "uit-site"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 34.2541,

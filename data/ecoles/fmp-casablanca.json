@@ -10,6 +10,20 @@
   "presentation": "Une faculté publique qui forme des médecins et des pharmaciens. En 2026, elle a ouvert 352 postes avec contrat à son concours de résidanat, la porte d'entrée des spécialités.",
   "pour_qui": "Pour toi si tu aimes la biologie et le contact humain, et que des études longues ne te font pas peur.",
   "lien_officiel": "https://www.fmpc.ac.ma/",
+  "adresse": {
+    "valeur": "19, rue Tarik Ibnou Ziad, BP 9154, Casablanca",
+    "annee": null,
+    "sources": [
+      "fmpc-accueil"
+    ]
+  },
+  "telephone": {
+    "valeur": "0522 27 16 30",
+    "annee": null,
+    "sources": [
+      "fmpc-accueil"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.57432,

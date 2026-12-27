@@ -16,6 +16,20 @@
   ],
   "presentation": "Une école de l'Université Sultan Moulay Slimane. En 2026-2027 : 580 places en première année de DUT. Les bachelors ouverts restent à trouver.",
   "lien_officiel": "https://www.estk.ac.ma/",
+  "adresse": {
+    "valeur": "BP 170, 54000 Khénifra",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0535 38 45 91",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 32.9783278,
@@ -198,6 +212,13 @@
       "id": "google-maps",
       "titre": "Google Maps (fiche de l'établissement)",
       "url": "https://www.google.com/maps?q=32.9783278,-5.6518669",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "contact",
+      "titre": "Etudiant.ma : fiche EST Khénifra",
+      "url": "https://www.etudiant.ma/etablissements/est-khenifra",
       "officielle": false,
       "consulte_le": "2026-12-27"
     }
