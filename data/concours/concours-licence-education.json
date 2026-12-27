@@ -21,84 +21,14 @@
     ]
   },
   "modalites": {
-    "valeur": "La présélection compte pour 75 % du résultat : 75 % de l'examen national et 25 % de l'examen régional, multipliés par un coefficient selon le bac. L'oral compte pour 25 %, et moins de 5 sur 20 élimine. On classe 3 choix au plus dans chacun des 8 groupes de filières.",
+    "valeur": "Inscription en ligne sur cursussup.gov.ma. La présélection compte pour 75 % du résultat : 75 % de l'examen national et 25 % de l'examen régional, multipliés par un coefficient selon le bac. L'oral compte pour 25 %, et moins de 5 sur 20 élimine. On classe 3 choix au plus dans chacun des 8 groupes de filières.",
     "annee": "2026-2027",
     "sources": [
       "note-licence-education"
     ],
-    "note": "Coefficient d'un bac sciences physiques : 1,5 pour les sciences, le primaire et le sport ; 1,3 pour les sciences industrielles ; 1,2 pour les langues et les lettres."
+    "note": "Coefficient d'un bac sciences physiques : 1,5 pour les sciences, le primaire et le sport ; 1,3 pour les sciences industrielles ; 1,2 pour les langues et les lettres. Les dates changent chaque année : les regarder sur cursussup.gov.ma."
   },
-  "sessions": [
-    {
-      "annee": "2026",
-      "etapes": [
-        {
-          "type": "inscription",
-          "debut": {
-            "valeur": "2026-07-29",
-            "annee": "2026-2027",
-            "sources": [
-              "note-licence-education"
-            ]
-          },
-          "fin": {
-            "valeur": "2026-08-23",
-            "annee": "2026-2027",
-            "sources": [
-              "note-licence-education"
-            ]
-          }
-        },
-        {
-          "type": "présélection",
-          "debut": {
-            "valeur": "2026-08-31",
-            "annee": "2026-2027",
-            "sources": [
-              "note-licence-education"
-            ]
-          },
-          "fin": {
-            "valeur": null,
-            "annee": null,
-            "sources": []
-          }
-        },
-        {
-          "type": "oral",
-          "debut": {
-            "valeur": "2026-09-03",
-            "annee": "2026-2027",
-            "sources": [
-              "note-licence-education"
-            ]
-          },
-          "fin": {
-            "valeur": "2026-09-09",
-            "annee": "2026-2027",
-            "sources": [
-              "note-licence-education"
-            ]
-          }
-        },
-        {
-          "type": "résultats",
-          "debut": {
-            "valeur": "2026-09-16",
-            "annee": "2026-2027",
-            "sources": [
-              "note-licence-education"
-            ]
-          },
-          "fin": {
-            "valeur": null,
-            "annee": null,
-            "sources": []
-          }
-        }
-      ]
-    }
-  ],
+  "sessions": [],
   "sources": [
     {
       "id": "note-licence-education",
