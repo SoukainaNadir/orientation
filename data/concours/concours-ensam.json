@@ -2,24 +2,102 @@
   "id": "concours-ensam",
   "nom": "Concours commun des ENSAM",
   "en_gros": "C'est l'examen pour entrer à l'ENSAM, une école publique d'ingénieurs tournée vers les machines et l'industrie. L'école choisit d'abord des dossiers, puis elle invite au concours.",
-  "ecoles": [
-    "ensam-casablanca"
+  "ecoles": [],
+  "reseaux": [
+    "ensam"
   ],
   "lien_officiel": "https://www.cursussup.gov.ma/",
   "epreuves": {
-    "valeur": null,
-    "annee": null,
-    "sources": [],
-    "note": "Matières à confirmer dans l'avis de l'année."
-  },
-  "modalites": {
-    "valeur": "Présélection, puis concours pour les candidatures retenues.",
-    "annee": null,
+    "valeur": [
+      "Mathématiques (QCM)",
+      "Physique (QCM)"
+    ],
+    "annee": "2026-2027",
     "sources": [
-      "prepa"
+      "tawjihnet-ensam"
     ]
   },
-  "sessions": [],
+  "modalites": {
+    "valeur": "Présélection sur les notes du bac, puis un écrit de 3 h 30 : 30 questions de maths et 30 de physique. Bonne réponse : +2 points. Mauvaise réponse : -1 point. Sans réponse : 0.",
+    "annee": "2026-2027",
+    "sources": [
+      "prepa",
+      "tawjihnet-ensam"
+    ]
+  },
+  "sessions": [
+    {
+      "annee": "2026",
+      "etapes": [
+        {
+          "type": "inscription",
+          "debut": {
+            "valeur": "2026-06-19",
+            "annee": "2026-2027",
+            "sources": [
+              "dreamjob-ensam"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-07-10",
+            "annee": "2026-2027",
+            "sources": [
+              "dreamjob-ensam"
+            ]
+          }
+        },
+        {
+          "type": "présélection",
+          "debut": {
+            "valeur": "2026-07-16",
+            "annee": "2026-2027",
+            "sources": [
+              "dreamjob-ensam"
+            ]
+          },
+          "fin": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          }
+        },
+        {
+          "type": "écrit",
+          "debut": {
+            "valeur": "2026-07-24",
+            "annee": "2026-2027",
+            "sources": [
+              "tawjihnet-ensam",
+              "dreamjob-ensam"
+            ]
+          },
+          "fin": {
+            "valeur": "2026-07-24",
+            "annee": "2026-2027",
+            "sources": [
+              "tawjihnet-ensam",
+              "dreamjob-ensam"
+            ]
+          }
+        },
+        {
+          "type": "résultats",
+          "debut": {
+            "valeur": "2026-07-27",
+            "annee": "2026-2027",
+            "sources": [
+              "dreamjob-ensam"
+            ]
+          },
+          "fin": {
+            "valeur": null,
+            "annee": null,
+            "sources": []
+          }
+        }
+      ]
+    }
+  ],
   "sources": [
     {
       "id": "prepa",
@@ -27,6 +105,20 @@
       "url": "https://ensam-casa.ma/filieres/details?id=47",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "tawjihnet-ensam",
+      "titre": "Tawjihnet : présélection des ENSAM 2026-2027",
+      "url": "https://www.tawjihnet.net/preselection-ensam-meknes-casa-rabat-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "dreamjob-ensam",
+      "titre": "Dreamjob : concours des ENSAM 2026-2027, conditions et places",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ensam-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
   "image": null,

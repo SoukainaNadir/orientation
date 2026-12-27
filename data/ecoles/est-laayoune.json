@@ -1,0 +1,221 @@
+{
+  "id": "est-laayoune",
+  "nom": "École supérieure de technologie de Laâyoune",
+  "sigle": "EST Laâyoune",
+  "en_gros": "C'est une école publique avec des études courtes et concrètes. En deux ans après le bac, on prépare un DUT. Exemples ici : le génie civil, le biomédical, les médias numériques.",
+  "type": "est",
+  "reseau": "est",
+  "secteur": "public",
+  "ville": "laayoune",
+  "domaines": [
+    "informatique",
+    "commerce-gestion",
+    "ingenierie",
+    "sciences-recherche"
+  ],
+  "presentation": "Une école de l'Université Ibn Zohr. En 2026-2027 : 660 places en première année de DUT. L'école propose aussi des bachelors, dont le génie civil et la cybersécurité : leur liste complète reste à trouver.",
+  "lien_officiel": "https://w2.estl.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 27.13026,
+      "lon": -13.1382
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "formations": [
+    {
+      "nom": "DUT",
+      "diplome": {
+        "valeur": "Diplôme universitaire de technologie (DUT), bac + 2",
+        "annee": "2026-2027",
+        "sources": [
+          "note-est"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": "2026-2027",
+        "sources": [
+          "note-est"
+        ],
+        "note": "Quatre semestres."
+      },
+      "metiers": [
+        "developpeur",
+        "conseiller-commercial",
+        "conducteur-de-travaux",
+        "metreur",
+        "administrateur-systemes-reseaux"
+      ],
+      "debouches": "Un emploi de technicien supérieur, un bachelor, ou un concours pour entrer dans une école d'ingénieurs après un bac + 2."
+    }
+  ],
+  "dut": [
+    {
+      "nom": "Informatique et gestion des entreprises",
+      "specialites": [
+        "genie-informatique",
+        "gestion-management"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Conception et développement des logiciels",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Sciences des données et intelligence artificielle",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Médias et production du contenu numérique",
+      "specialites": [
+        "web-multimedia"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Marketing digital et expérience utilisateur",
+      "specialites": [
+        "commerce-marketing",
+        "web-multimedia"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Management juridique et financier",
+      "specialites": [
+        "finance-comptabilite",
+        "gestion-management"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Génie biologique",
+      "specialites": [
+        "biologie"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Génie civil",
+      "specialites": [
+        "genie-civil"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Réseaux et cybersécurité",
+      "specialites": [
+        "reseaux-telecoms",
+        "cybersecurite"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Génie biomédical et bio-informatique",
+      "specialites": [
+        "biomedical"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Intelligence d'affaires et transformation numérique",
+      "specialites": [
+        "gestion-management",
+        "data-ia"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-est",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux EST 2026-2027 (PDF, copie publiée par 9rayti)",
+      "url": "https://uploads.9rayti.com/2026/07/EST_2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "bachelor-meknes",
+      "titre": "EST Meknès : bachelor génie civil BTP et BIM",
+      "url": "https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/316771246",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

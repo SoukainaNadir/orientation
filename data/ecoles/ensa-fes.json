@@ -1,0 +1,238 @@
+{
+  "id": "ensa-fes",
+  "nom": "École nationale des sciences appliquées de Fès",
+  "sigle": "ENSA Fès",
+  "en_gros": "C'est une école publique d'ingénieurs où l'on peut entrer juste après le bac, avec un concours. On fait deux ans de bases, puis trois ans de spécialité. Exemples ici : les robots, l'informatique, l'énergie.",
+  "type": "ensa",
+  "reseau": "ensa",
+  "secteur": "public",
+  "ville": "fes",
+  "domaines": [
+    "informatique",
+    "ingenierie",
+    "eau-energie-environnement"
+  ],
+  "presentation": "Une école de l'Université Sidi Mohamed Ben Abdellah. En 2026-2027 : 360 places en première année, et 100 places pour les entrées après un bac+2 ou un bac+3.",
+  "lien_officiel": "https://ensaf.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.99641,
+      "lon": -4.99171
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "OpenStreetMap montre deux repères : celui-ci est sur l'avenue indiquée par l'école."
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur (années préparatoires comprises)",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "presentation-marrakech"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "presentation-marrakech"
+        ],
+        "note": "Deux années préparatoires, puis trois années de cycle ingénieur."
+      },
+      "metiers": [
+        "developpeur",
+        "ingenieur-cybersecurite",
+        "ingenieur-energies-renouvelables",
+        "ingenieur-industriel",
+        "ingenieur-mecanique",
+        "ingenieur-mecatronique",
+        "ingenieur-telecoms",
+        "data-scientist",
+        "ingenieur-intelligence-artificielle",
+        "ingenieur-systemes-embarques"
+      ],
+      "debouches": "Un métier d'ingénieur ou un doctorat. La liste des spécialités est plus bas."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Deux années préparatoires",
+      "specialites": [
+        "mathematiques",
+        "physique"
+      ],
+      "places": 360,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-ensa"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Génie du développement numérique et cybersécurité",
+      "specialites": [
+        "genie-informatique",
+        "cybersecurite"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Génie énergétique et systèmes intelligents",
+      "specialites": [
+        "energie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Génie industriel",
+      "specialites": [
+        "genie-industriel"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Génie mécanique",
+      "specialites": [
+        "genie-mecanique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Génie mécatronique",
+      "specialites": [
+        "mecatronique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Génie des systèmes communicants et sécurité informatique",
+      "specialites": [
+        "reseaux-telecoms",
+        "cybersecurite"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Ingénierie en science de données et intelligence artificielle",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Ingénierie des systèmes embarqués et intelligence artificielle",
+      "specialites": [
+        "systemes-embarques",
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Ingénierie informatique, intelligence artificielle et confiance numérique",
+      "specialites": [
+        "genie-informatique",
+        "data-ia",
+        "cybersecurite"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Ingénierie logicielle et intelligence artificielle",
+      "specialites": [
+        "genie-informatique",
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-ensa",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)",
+      "url": "https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "accueil",
+      "titre": "ENSA Fès : filières",
+      "url": "https://ensaf.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "presentation-marrakech",
+      "titre": "ENSA Marrakech : présentation de l'établissement",
+      "url": "https://ensa-marrakech.uca.ma/en/school/presentation-of-the-institution/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/node/14334408801",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

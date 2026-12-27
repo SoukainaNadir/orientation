@@ -1,0 +1,175 @@
+{
+  "id": "ensa-safi",
+  "nom": "École nationale des sciences appliquées de Safi",
+  "sigle": "ENSA Safi",
+  "en_gros": "C'est une école publique d'ingénieurs où l'on peut entrer juste après le bac, avec un concours. On fait deux ans de bases, puis trois ans de spécialité. Exemples ici : les avions et l'espace, les télécoms, les robots.",
+  "type": "ensa",
+  "reseau": "ensa",
+  "secteur": "public",
+  "ville": "safi",
+  "domaines": [
+    "ingenierie",
+    "informatique"
+  ],
+  "presentation": "Une école de l'Université Cadi Ayyad. En 2026-2027 : 350 places en première année, et 130 places pour les entrées après un bac+2 ou un bac+3.",
+  "lien_officiel": "https://ensas.uca.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 32.32638,
+      "lon": -9.26359
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur (années préparatoires comprises)",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "presentation-marrakech"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "presentation-marrakech"
+        ],
+        "note": "Deux années préparatoires, puis trois années de cycle ingénieur."
+      },
+      "metiers": [
+        "developpeur",
+        "data-scientist",
+        "ingenieur-intelligence-artificielle",
+        "ingenieur-telecoms",
+        "ingenieur-aeronautique",
+        "ingenieur-genie-chimique",
+        "ingenieur-industriel",
+        "ingenieur-mecatronique"
+      ],
+      "debouches": "Un métier d'ingénieur ou un doctorat. La liste des spécialités est plus bas."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Deux années préparatoires",
+      "specialites": [
+        "mathematiques",
+        "physique"
+      ],
+      "places": 350,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-ensa"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Génie informatique et intelligence artificielle",
+      "specialites": [
+        "genie-informatique",
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "formation"
+      ]
+    },
+    {
+      "nom": "Génie des télécommunications et réseaux",
+      "specialites": [
+        "reseaux-telecoms"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "formation"
+      ]
+    },
+    {
+      "nom": "Génie aéronautique et technologies de l'espace",
+      "specialites": [
+        "aeronautique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "formation"
+      ]
+    },
+    {
+      "nom": "Génie des procédés et matériaux avancés",
+      "specialites": [
+        "genie-chimique",
+        "materiaux"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "formation"
+      ]
+    },
+    {
+      "nom": "Génie industriel",
+      "specialites": [
+        "genie-industriel"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "formation"
+      ]
+    },
+    {
+      "nom": "Génie mécatronique et systèmes intelligents",
+      "specialites": [
+        "mecatronique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "formation"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-ensa",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)",
+      "url": "https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "formation",
+      "titre": "ENSA Safi : formation initiale",
+      "url": "https://ensas.uca.ma/Home/FormationInitiale",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "presentation-marrakech",
+      "titre": "ENSA Marrakech : présentation de l'établissement",
+      "url": "https://ensa-marrakech.uca.ma/en/school/presentation-of-the-institution/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/323033278",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

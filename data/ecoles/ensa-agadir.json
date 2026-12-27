@@ -1,0 +1,224 @@
+{
+  "id": "ensa-agadir",
+  "nom": "École nationale des sciences appliquées d'Agadir",
+  "sigle": "ENSA Agadir",
+  "en_gros": "C'est une école publique d'ingénieurs où l'on peut entrer juste après le bac, avec un concours. On fait deux ans de bases, puis trois ans de spécialité. Exemples ici : le génie civil, les données, la finance.",
+  "type": "ensa",
+  "reseau": "ensa",
+  "secteur": "public",
+  "ville": "agadir",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "commerce-gestion",
+    "eau-energie-environnement"
+  ],
+  "presentation": "Une école de l'Université Ibn Zohr. En 2026-2027 : 350 places en première année, et 150 places pour les entrées après un bac+2 ou un bac+3.",
+  "lien_officiel": "https://www.ensa-agadir.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 30.40606,
+      "lon": -9.52981
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "OpenStreetMap montre un deuxième repère « ENSA Agadir » en ville : à confirmer."
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur (années préparatoires comprises)",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "presentation-marrakech"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "presentation-marrakech"
+        ],
+        "note": "Deux années préparatoires, puis trois années de cycle ingénieur."
+      },
+      "metiers": [
+        "ingenieur-genie-electrique",
+        "ingenieur-mecatronique",
+        "ingenieur-industriel",
+        "ingenieur-genie-civil",
+        "ingenieur-mecanique",
+        "developpeur",
+        "ingenieur-cybersecurite",
+        "data-scientist",
+        "ingenieur-intelligence-artificielle",
+        "ingenieur-genie-chimique",
+        "ingenieur-environnement"
+      ],
+      "debouches": "Un métier d'ingénieur ou un doctorat. La liste des spécialités est plus bas."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Deux années préparatoires",
+      "specialites": [
+        "mathematiques",
+        "physique"
+      ],
+      "places": 350,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-ensa"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Génie électrique",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres"
+      ]
+    },
+    {
+      "nom": "Mécatronique et technologies automobiles",
+      "specialites": [
+        "mecatronique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres"
+      ]
+    },
+    {
+      "nom": "Génie industriel",
+      "specialites": [
+        "genie-industriel"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres"
+      ]
+    },
+    {
+      "nom": "Génie civil",
+      "specialites": [
+        "genie-civil"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres"
+      ]
+    },
+    {
+      "nom": "Génie mécanique",
+      "specialites": [
+        "genie-mecanique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres"
+      ]
+    },
+    {
+      "nom": "Finance et ingénierie décisionnelle",
+      "specialites": [
+        "finance-comptabilite"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres"
+      ]
+    },
+    {
+      "nom": "Développement logiciel et applicatif",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres"
+      ]
+    },
+    {
+      "nom": "Sécurité IT et confiance numérique",
+      "specialites": [
+        "cybersecurite"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres"
+      ]
+    },
+    {
+      "nom": "Sciences des données, big data et intelligence artificielle",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres"
+      ]
+    },
+    {
+      "nom": "Génie des procédés, eau et environnement",
+      "specialites": [
+        "genie-chimique",
+        "eau-environnement"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "filieres"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-ensa",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)",
+      "url": "https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "filieres",
+      "titre": "ENSA Agadir : cycle d'ingénieurs",
+      "url": "https://www.ensa-agadir.ac.ma/pages/filieres",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "presentation-marrakech",
+      "titre": "ENSA Marrakech : présentation de l'établissement",
+      "url": "https://ensa-marrakech.uca.ma/en/school/presentation-of-the-institution/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/387621328",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

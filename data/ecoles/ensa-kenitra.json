@@ -1,0 +1,174 @@
+{
+  "id": "ensa-kenitra",
+  "nom": "École nationale des sciences appliquées de Kénitra",
+  "sigle": "ENSA Kénitra",
+  "en_gros": "C'est une école publique d'ingénieurs où l'on peut entrer juste après le bac, avec un concours. On fait deux ans de bases, puis trois ans de spécialité. Exemples ici : les voitures, les réseaux, les bâtiments économes en énergie.",
+  "type": "ensa",
+  "reseau": "ensa",
+  "secteur": "public",
+  "ville": "kenitra",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "eau-energie-environnement"
+  ],
+  "presentation": "Une école de l'Université Ibn Tofaïl. En 2026-2027 : 400 places en première année, et 100 places pour les entrées après un bac+2 ou un bac+3.",
+  "lien_officiel": "https://ensa.uit.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.24757,
+      "lon": -6.58408
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur (années préparatoires comprises)",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "presentation-marrakech"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "presentation-marrakech"
+        ],
+        "note": "Deux années préparatoires, puis trois années de cycle ingénieur."
+      },
+      "metiers": [
+        "ingenieur-genie-electrique",
+        "ingenieur-industriel",
+        "developpeur",
+        "ingenieur-mecatronique",
+        "ingenieur-telecoms",
+        "ingenieur-energies-renouvelables",
+        "ingenieur-genie-civil"
+      ],
+      "debouches": "Un métier d'ingénieur ou un doctorat. La liste des spécialités est plus bas."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Deux années préparatoires",
+      "specialites": [
+        "mathematiques",
+        "physique"
+      ],
+      "places": 400,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-ensa"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Génie électrique",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Génie industriel",
+      "specialites": [
+        "genie-industriel"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Génie mécatronique",
+      "specialites": [
+        "mecatronique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Génie des réseaux et systèmes de télécommunication",
+      "specialites": [
+        "reseaux-telecoms"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    },
+    {
+      "nom": "Efficacité énergétique et bâtiment intelligent",
+      "specialites": [
+        "energie",
+        "genie-civil"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "accueil"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-ensa",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)",
+      "url": "https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "accueil",
+      "titre": "ENSA Kénitra : cycle ingénieur",
+      "url": "https://ensa.uit.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "presentation-marrakech",
+      "titre": "ENSA Marrakech : présentation de l'établissement",
+      "url": "https://ensa-marrakech.uca.ma/en/school/presentation-of-the-institution/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/node/6176411908",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

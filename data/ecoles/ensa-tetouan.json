@@ -1,0 +1,175 @@
+{
+  "id": "ensa-tetouan",
+  "nom": "École nationale des sciences appliquées de Tétouan",
+  "sigle": "ENSA Tétouan",
+  "en_gros": "C'est une école publique d'ingénieurs où l'on peut entrer juste après le bac, avec un concours. On fait deux ans de bases, puis trois ans de spécialité. Exemples ici : le génie civil, les robots, la logistique.",
+  "type": "ensa",
+  "reseau": "ensa",
+  "secteur": "public",
+  "ville": "tetouan",
+  "domaines": [
+    "informatique",
+    "ingenierie",
+    "transport-logistique"
+  ],
+  "presentation": "Une école de l'Université Abdelmalek Essaâdi. En 2026-2027 : 350 places en première année, et 60 places pour les entrées après un bac+2 ou un bac+3. La liste des spécialités vient d'une brochure sans date, mise en ligne en 2024.",
+  "lien_officiel": "https://ensa-tetouan.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 35.56231,
+      "lon": -5.36442
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur (années préparatoires comprises)",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "presentation-marrakech"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "presentation-marrakech"
+        ],
+        "note": "Deux années préparatoires, puis trois années de cycle ingénieur."
+      },
+      "metiers": [
+        "ingenieur-telecoms",
+        "ingenieur-cybersecurite",
+        "data-scientist",
+        "ingenieur-intelligence-artificielle",
+        "ingenieur-mecatronique",
+        "developpeur",
+        "responsable-logistique",
+        "ingenieur-genie-civil"
+      ],
+      "debouches": "Un métier d'ingénieur ou un doctorat. La liste des spécialités est plus bas."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Deux années préparatoires",
+      "specialites": [
+        "mathematiques",
+        "physique"
+      ],
+      "places": 350,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-ensa"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Génie des systèmes de télécommunications et réseaux",
+      "specialites": [
+        "reseaux-telecoms",
+        "cybersecurite"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "brochure"
+      ]
+    },
+    {
+      "nom": "Science des données, big data et intelligence artificielle",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "brochure"
+      ]
+    },
+    {
+      "nom": "Génie mécatronique",
+      "specialites": [
+        "mecatronique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "brochure"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "brochure"
+      ]
+    },
+    {
+      "nom": "Supply chain management",
+      "specialites": [
+        "logistique-transport"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "brochure"
+      ]
+    },
+    {
+      "nom": "Génie civil",
+      "specialites": [
+        "genie-civil"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "brochure"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-ensa",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)",
+      "url": "https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "brochure",
+      "titre": "ENSA Tétouan : brochure (PDF, sans date)",
+      "url": "https://ensa-tetouan.ac.ma/wp-content/uploads/2024/07/ENSA-TETOUAN-3.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "presentation-marrakech",
+      "titre": "ENSA Marrakech : présentation de l'établissement",
+      "url": "https://ensa-marrakech.uca.ma/en/school/presentation-of-the-institution/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/798304262",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

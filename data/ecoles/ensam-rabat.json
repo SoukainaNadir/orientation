@@ -1,0 +1,197 @@
+{
+  "id": "ensam-rabat",
+  "nom": "École nationale supérieure d'arts et métiers de Rabat",
+  "sigle": "ENSAM Rabat",
+  "en_gros": "C'est une école publique d'ingénieurs, accessible après le bac par concours. On fait deux ans de bases, puis trois ans de spécialité. Exemples ici : le matériel médical, les voitures et les avions, l'énergie, les données.",
+  "type": "ensam",
+  "reseau": "ensam",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "ingenierie",
+    "eau-energie-environnement",
+    "informatique"
+  ],
+  "presentation": "Une école de l'Université Mohammed V. D'après une source secondaire, 300 places en première année en 2026-2027 et 100 places pour les entrées en troisième et quatrième années.",
+  "lien_officiel": "https://ensam.um5.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.96896,
+      "lon": -6.87667
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur (années préparatoires comprises)",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "9rayti-ecole",
+          "reglement-casa"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "9rayti-ecole",
+          "reglement-casa"
+        ],
+        "note": "Deux années préparatoires, puis trois années de cycle ingénieur."
+      },
+      "metiers": [
+        "ingenieur-genie-electrique",
+        "ingenieur-biomedical",
+        "ingenieur-mecanique",
+        "ingenieur-aeronautique",
+        "data-scientist",
+        "ingenieur-intelligence-artificielle",
+        "ingenieur-energies-renouvelables",
+        "ingenieur-environnement"
+      ],
+      "debouches": "Un métier d'ingénieur ou un doctorat. La liste des spécialités est plus bas."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Deux années préparatoires",
+      "specialites": [
+        "mathematiques",
+        "physique"
+      ],
+      "places": 300,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "9rayti-ecole",
+        "dreamjob-ensam"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Génie électrique et industries numériques",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "chabab"
+      ]
+    },
+    {
+      "nom": "Génie biomédical",
+      "specialites": [
+        "biomedical"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "chabab"
+      ]
+    },
+    {
+      "nom": "Ingénierie des matériaux et qualité",
+      "specialites": [
+        "materiaux"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "chabab"
+      ]
+    },
+    {
+      "nom": "Génie mécanique",
+      "specialites": [
+        "genie-mecanique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "chabab"
+      ]
+    },
+    {
+      "nom": "Ingénierie automobile et aéronautique",
+      "specialites": [
+        "genie-mecanique",
+        "aeronautique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "chabab"
+      ]
+    },
+    {
+      "nom": "Ingénierie numérique : data science, intelligence artificielle et santé digitale",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "chabab"
+      ]
+    },
+    {
+      "nom": "Ingénierie des systèmes énergétiques et environnement",
+      "specialites": [
+        "energie",
+        "eau-environnement"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "chabab"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "chabab",
+      "titre": "Orientation-Chabab : cycle d'ingénieur de l'ENSAM Rabat 2026-2027",
+      "url": "https://orientation-chabab.com/licence-professionnelle/concours-1ere-cycle-ingenieur-ensam-rabat-2026",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "9rayti-ecole",
+      "titre": "9rayti : ENSAM Rabat",
+      "url": "https://www.9rayti.com/ecole/ensam-rabat",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "dreamjob-ensam",
+      "titre": "Dreamjob : concours des ENSAM 2026-2027, conditions et places",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ensam-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "reglement-casa",
+      "titre": "ENSAM Casablanca : règlement des études (PDF)",
+      "url": "https://ensam-casa.ma/assets/pj/R%C3%A8glement-des-Etudes-ENSAM-Casa_1760444220_68ee3f3c8dcb5.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/280121158",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

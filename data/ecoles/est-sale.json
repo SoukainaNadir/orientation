@@ -1,0 +1,245 @@
+{
+  "id": "est-sale",
+  "nom": "École supérieure de technologie de Salé",
+  "sigle": "EST Salé",
+  "en_gros": "C'est une école publique avec des études courtes et concrètes. En deux ans après le bac, on prépare un DUT. Exemples ici : le génie civil, l'eau, les événements sportifs.",
+  "type": "est",
+  "reseau": "est",
+  "secteur": "public",
+  "ville": "sale",
+  "domaines": [
+    "informatique",
+    "ingenierie",
+    "commerce-gestion",
+    "eau-energie-environnement",
+    "sciences-recherche"
+  ],
+  "presentation": "Une école de l'Université Mohammed V. En 2026-2027 : 910 places en première année de DUT. Les bachelors ouverts restent à trouver.",
+  "lien_officiel": "https://est.um5.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.04981,
+      "lon": -6.81243
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "formations": [
+    {
+      "nom": "DUT",
+      "diplome": {
+        "valeur": "Diplôme universitaire de technologie (DUT), bac + 2",
+        "annee": "2026-2027",
+        "sources": [
+          "note-est"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": "2026-2027",
+        "sources": [
+          "note-est"
+        ],
+        "note": "Quatre semestres."
+      },
+      "metiers": [
+        "conducteur-de-travaux",
+        "metreur",
+        "developpeur",
+        "conseiller-commercial",
+        "administrateur-systemes-reseaux"
+      ],
+      "debouches": "Un emploi de technicien supérieur, un bachelor, ou un concours pour entrer dans une école d'ingénieurs après un bac + 2."
+    }
+  ],
+  "dut": [
+    {
+      "nom": "Génie de l'eau et de l'environnement",
+      "specialites": [
+        "eau-environnement"
+      ],
+      "places": 66,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Construction durable et efficacité énergétique",
+      "specialites": [
+        "genie-civil",
+        "energie"
+      ],
+      "places": 68,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Génie bio-industriel",
+      "specialites": [
+        "biologie",
+        "agroalimentaire"
+      ],
+      "places": 68,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Génie civil",
+      "specialites": [
+        "genie-civil"
+      ],
+      "places": 66,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Génie électrique et informatique industrielle",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": 90,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Génie industriel",
+      "specialites": [
+        "genie-industriel"
+      ],
+      "places": 88,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": 78,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Management et événementiel durable du sport",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": 40,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Marketing digital et commercial",
+      "specialites": [
+        "commerce-marketing"
+      ],
+      "places": 120,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Systèmes embarqués industriels",
+      "specialites": [
+        "systemes-embarques"
+      ],
+      "places": 40,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Systèmes informatiques et décisionnels",
+      "specialites": [
+        "genie-informatique",
+        "data-ia"
+      ],
+      "places": 36,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Systèmes informatiques et réseaux",
+      "specialites": [
+        "genie-informatique",
+        "reseaux-telecoms"
+      ],
+      "places": 30,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    },
+    {
+      "nom": "Techniques de management",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": 120,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-est"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-est",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux EST 2026-2027 (PDF, copie publiée par 9rayti)",
+      "url": "https://uploads.9rayti.com/2026/07/EST_2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "bachelor-meknes",
+      "titre": "EST Meknès : bachelor génie civil BTP et BIM",
+      "url": "https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/384086919",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

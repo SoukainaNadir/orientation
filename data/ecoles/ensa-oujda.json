@@ -1,0 +1,211 @@
+{
+  "id": "ensa-oujda",
+  "nom": "École nationale des sciences appliquées d'Oujda",
+  "sigle": "ENSA Oujda",
+  "en_gros": "C'est une école publique d'ingénieurs où l'on peut entrer juste après le bac, avec un concours. On fait deux ans de bases, puis trois ans de spécialité. Exemples ici : le génie civil, les données, la sécurité informatique.",
+  "type": "ensa",
+  "reseau": "ensa",
+  "secteur": "public",
+  "ville": "oujda",
+  "domaines": [
+    "informatique",
+    "ingenierie",
+    "commerce-gestion"
+  ],
+  "presentation": "Une école de l'Université Mohammed Premier. En 2026-2027 : 400 places en première année, et 130 places pour les entrées après un bac+2 ou un bac+3. Le site de l'école n'a pas pu être lu : la liste des spécialités vient d'une source secondaire.",
+  "lien_officiel": "https://ensao.ump.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.6512,
+      "lon": -1.89667
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur (années préparatoires comprises)",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "presentation-marrakech"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "presentation-marrakech"
+        ],
+        "note": "Deux années préparatoires, puis trois années de cycle ingénieur."
+      },
+      "metiers": [
+        "data-scientist",
+        "ingenieur-intelligence-artificielle",
+        "developpeur",
+        "ingenieur-telecoms",
+        "ingenieur-cybersecurite",
+        "ingenieur-genie-civil",
+        "ingenieur-genie-electrique",
+        "ingenieur-industriel",
+        "ingenieur-systemes-embarques"
+      ],
+      "debouches": "Un métier d'ingénieur ou un doctorat. La liste des spécialités est plus bas."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Deux années préparatoires",
+      "specialites": [
+        "mathematiques",
+        "physique"
+      ],
+      "places": 400,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-ensa"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Ingénierie data sciences et cloud computing",
+      "specialites": [
+        "data-ia",
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "chabab"
+      ]
+    },
+    {
+      "nom": "Ingénierie des technologies de l'information et réseaux de communication",
+      "specialites": [
+        "reseaux-telecoms"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "chabab"
+      ]
+    },
+    {
+      "nom": "Sécurité informatique et cybersécurité",
+      "specialites": [
+        "cybersecurite"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "chabab"
+      ]
+    },
+    {
+      "nom": "Génie civil",
+      "specialites": [
+        "genie-civil"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "chabab"
+      ]
+    },
+    {
+      "nom": "Génie électrique",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "chabab"
+      ]
+    },
+    {
+      "nom": "Génie industriel",
+      "specialites": [
+        "genie-industriel"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "chabab"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "chabab"
+      ]
+    },
+    {
+      "nom": "Génie des systèmes électronique, informatique et réseaux",
+      "specialites": [
+        "systemes-embarques",
+        "reseaux-telecoms"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "chabab"
+      ]
+    },
+    {
+      "nom": "Management et gouvernance des systèmes d'information",
+      "specialites": [
+        "genie-informatique",
+        "gestion-management"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "chabab"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-ensa",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)",
+      "url": "https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "chabab",
+      "titre": "Orientation-Chabab : ENSA Oujda",
+      "url": "https://orientation-chabab.com/ecole/ensa-oujda",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "presentation-marrakech",
+      "titre": "ENSA Marrakech : présentation de l'établissement",
+      "url": "https://ensa-marrakech.uca.ma/en/school/presentation-of-the-institution/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/node/2965762269",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

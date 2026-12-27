@@ -1,0 +1,142 @@
+{
+  "id": "ensa-khouribga",
+  "nom": "École nationale des sciences appliquées de Khouribga",
+  "sigle": "ENSA Khouribga",
+  "en_gros": "C'est une école publique d'ingénieurs où l'on peut entrer juste après le bac, avec un concours. On fait deux ans de bases, puis trois ans de spécialité. Exemples ici : l'électricité, l'usine, l'environnement.",
+  "type": "ensa",
+  "reseau": "ensa",
+  "secteur": "public",
+  "ville": "khouribga",
+  "domaines": [
+    "ingenierie",
+    "eau-energie-environnement",
+    "informatique"
+  ],
+  "presentation": "Une école de l'Université Sultan Moulay Slimane. En 2026-2027 : 350 places en première année, et 80 places pour les entrées après un bac+2 ou un bac+3. Le site de l'école n'a pas pu être lu : la liste des spécialités vient d'une source secondaire et peut être incomplète.",
+  "lien_officiel": "http://ensak.usms.ac.ma/ensak/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 32.89718,
+      "lon": -6.91376
+    },
+    "annee": null,
+    "sources": [
+      "wikidata"
+    ]
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur (années préparatoires comprises)",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "presentation-marrakech"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": null,
+        "sources": [
+          "presentation-marrakech"
+        ],
+        "note": "Deux années préparatoires, puis trois années de cycle ingénieur."
+      },
+      "metiers": [
+        "ingenieur-genie-electrique",
+        "ingenieur-systemes-embarques",
+        "ingenieur-industriel",
+        "ingenieur-genie-chimique",
+        "ingenieur-energies-renouvelables",
+        "ingenieur-environnement"
+      ],
+      "debouches": "Un métier d'ingénieur ou un doctorat. La liste des spécialités est plus bas."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Deux années préparatoires",
+      "specialites": [
+        "mathematiques",
+        "physique"
+      ],
+      "places": 350,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-ensa"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Génie électrique : systèmes électroniques embarqués et commandes numériques",
+      "specialites": [
+        "genie-electrique",
+        "systemes-embarques"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "9rayti-ecole"
+      ]
+    },
+    {
+      "nom": "Génie industriel",
+      "specialites": [
+        "genie-industriel"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "9rayti-ecole"
+      ]
+    },
+    {
+      "nom": "Génie des procédés de l'énergie et de l'environnement",
+      "specialites": [
+        "genie-chimique",
+        "energie",
+        "eau-environnement"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "9rayti-ecole"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-ensa",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)",
+      "url": "https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "9rayti-ecole",
+      "titre": "9rayti : ENSA Khouribga",
+      "url": "https://www.9rayti.com/ecole/ensa-khouribga",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "presentation-marrakech",
+      "titre": "ENSA Marrakech : présentation de l'établissement",
+      "url": "https://ensa-marrakech.uca.ma/en/school/presentation-of-the-institution/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "wikidata",
+      "titre": "Wikidata : position de l'école",
+      "url": "https://www.wikidata.org/wiki/Q3578142",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

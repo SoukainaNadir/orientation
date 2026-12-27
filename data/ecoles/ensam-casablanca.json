@@ -4,6 +4,7 @@
   "sigle": "ENSAM Casablanca",
   "en_gros": "C'est une école publique d'ingénieurs, accessible après le bac par concours. On y apprend comment marchent les machines, les robots et les usines. Il y a deux ans de préparation, puis trois ans de spécialité.",
   "type": "ensam",
+  "reseau": "ensam",
   "secteur": "public",
   "ville": "casablanca",
   "domaines": [
@@ -34,33 +35,6 @@
         "presentation"
       ],
       "note": "Après un bac+2 : concours national commun, en troisième ou en quatrième année."
-    },
-    "mode": {
-      "valeur": "concours",
-      "annee": null,
-      "sources": [
-        "prepa"
-      ]
-    },
-    "bac_sciences_physiques": {
-      "valeur": "oui",
-      "annee": null,
-      "sources": [
-        "prepa"
-      ],
-      "note": "« Sciences physiques » figure dans la liste des bacs admis."
-    },
-    "conditions": {
-      "valeur": "Baccalauréat scientifique ou technique : sciences mathématiques A ou B, sciences physiques, SVT, sciences et technologies électriques ou mécaniques, ou bac professionnel. Présélection, puis concours.",
-      "annee": null,
-      "sources": [
-        "prepa"
-      ]
-    },
-    "seuil": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
     }
   },
   "formations": [
@@ -100,11 +74,12 @@
         "mathematiques",
         "physique"
       ],
-      "places": null,
-      "annee": null,
+      "places": 280,
+      "annee": "2026-2027",
       "acces": "après le bac",
       "sources": [
-        "prepa"
+        "prepa",
+        "dreamjob-ensam"
       ]
     }
   ],
@@ -224,6 +199,13 @@
       "url": "https://www.openstreetmap.org/node/6575655585",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "dreamjob-ensam",
+      "titre": "Dreamjob : concours des ENSAM 2026-2027, conditions et places",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ensam-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
     }
   ],
   "statut_verification": "à vérifier",
