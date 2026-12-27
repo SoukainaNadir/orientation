@@ -628,6 +628,78 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - adresse : Avenue Allal El Fassi, Cité Al Irfane, BP 6204, Rabat
   - telephone : 0537 77 49 04
 
+### École Hassania des travaux publics
+
+- [ ] [EHTP : cycle ingénieur](https://www.ehtp.ac.ma/en/ingenieur-ehtp/)
+  - adresse : Km 7, route d'El Jadida, B.P. 8108, Casablanca
+  - telephone : 0520 42 05 12
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / mode : concours
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DEUP ou une licence scientifique : au moins 14/20 de moyenne, aucun semestre sous 13/20 et aucune année redoublée. Écrits de maths et de physique, puis oral en français et en anglais.
+  - formations / diplome : Diplôme d'ingénieur d'État
+  - formations / duree annees : 3
+  - cycles ingenieur : Génie civil
+  - cycles ingenieur : Génie électrique
+  - cycles ingenieur : Ingénierie de l'hydraulique et de l'environnement
+  - cycles ingenieur : Ingénierie de la ville et de l'environnement
+  - cycles ingenieur : Météorologie
+  - cycles ingenieur : Sciences de l'information géographique
+  - cycles ingenieur : Génie informatique
+  - cycles ingenieur : Génie logistique et transports
+- [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - acces / bac sciences physiques : sous conditions
+- [ ] [Notice du concours national commun 2023 : places, filières et adresses (PDF)](https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf)
+  - adresse : Km 7, route d'El Jadida, B.P. 8108, Casablanca
+  - telephone : 0520 42 05 12
+- [ ] [Dreamjob : concours de l'EHTP 2026-2027](https://www.dreamjob.ma/orientation/inscription-concours-ehtp-casablanca-2026-2027/) **(source secondaire)**
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DEUP ou une licence scientifique : au moins 14/20 de moyenne, aucun semestre sous 13/20 et aucune année redoublée. Écrits de maths et de physique, puis oral en français et en anglais.
+  - acces / age : Avec un DEUG, un DEUST ou un DEUP : 22 ans au plus au 31 décembre 2026. Avec une licence : 23 ans au plus.
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/140654873)
+  - coordonnees : 33.548578, -7.650318
+
+### École Mohammadia d'ingénieurs
+
+- [ ] [EMI : cycle d'ingénieur](https://www.emi.ac.ma/education/cycle-d-ingenieur)
+  - adresse : Avenue Ibn Sina, B.P. 765, Agdal, Rabat
+  - telephone : 0537 77 19 05
+  - acces / mode : concours
+  - cycles ingenieur : Génie civil
+  - cycles ingenieur : Génie électrique
+  - cycles ingenieur : Génie industriel
+  - cycles ingenieur : Génie informatique
+  - cycles ingenieur : Génie mécanique
+  - cycles ingenieur : Génie minéral
+  - cycles ingenieur : Génie des procédés industriels
+  - cycles ingenieur : Modélisation et informatique scientifique
+- [ ] [EMI : présentation de l'école](https://www.emi.ac.ma/emi/presentation-de-lecole-mohammadia/)
+- [ ] [EMI : génie informatique](https://www.emi.ac.ma/genie-informatique)
+  - formations / diplome : Diplôme d'ingénieur d'État
+  - formations / duree annees : 3
+  - cycles ingenieur : Génie informatique
+- [ ] [EMI : génie minéral](https://www.emi.ac.ma/genie-mineral)
+  - formations / diplome : Diplôme d'ingénieur d'État
+  - formations / duree annees : 3
+  - cycles ingenieur : Génie minéral
+- [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / mode : concours
+  - acces / bac sciences physiques : sous conditions
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST ou une licence en maths, maths-informatique ou physique (selon le diplôme) : au moins 13/20 de moyenne, aucun semestre sous 12/20 et aucune année redoublée. Écrits de maths et de physique.
+- [ ] [Notice du concours national commun 2023 : places, filières et adresses (PDF)](https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf)
+  - adresse : Avenue Ibn Sina, B.P. 765, Agdal, Rabat
+- [ ] [9rayti : concours d'entrée à l'EMI 2026-2027](https://www.9rayti.com/actualite/emi-concours-dentree-en-1ere-annee-2026-2027) **(source secondaire)**
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST ou une licence en maths, maths-informatique ou physique (selon le diplôme) : au moins 13/20 de moyenne, aucun semestre sous 12/20 et aucune année redoublée. Écrits de maths et de physique.
+  - acces / age : Avec un DEUG ou un DEUST : moins de 22 ans à la date du concours. Avec une licence : moins de 23 ans.
+  - cycles ingenieur : Génie réseaux et télécommunications (2026-2027)
+- [ ] [Dreamjob : concours de l'EMI 2026-2027](https://www.dreamjob.ma/orientation/inscription-concours-emi-rabat-2026-2027/) **(source secondaire)**
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST ou une licence en maths, maths-informatique ou physique (selon le diplôme) : au moins 13/20 de moyenne, aucun semestre sous 12/20 et aucune année redoublée. Écrits de maths et de physique.
+  - acces / age : Avec un DEUG ou un DEUST : moins de 22 ans à la date du concours. Avec une licence : moins de 23 ans.
+  - cycles ingenieur : Génie réseaux et télécommunications (2026-2027)
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/454716405)
+  - coordonnees : 33.998944, -6.853185
+
 ### École nationale d'agriculture de Meknès
 
 - [ ] [ENA Meknès : admission avec un bac marocain](https://www.enameknes.ac.ma/admission-candidats-marocains-avec-bac-national/)
@@ -1362,6 +1434,39 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/280121158)
   - coordonnees : 33.96896, -6.87667
 
+### École nationale supérieure d'électricité et de mécanique
+
+- [ ] [ENSEM : formation initiale](https://portal.ensem.ac.ma/formations-initiales/)
+  - telephone : 0522 23 07 89
+  - acces / niveaux : après bac+2
+  - acces / mode : concours
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DEUP ou un DUT en maths, physique ou informatique : au moins 14/20 à chacun des trois premiers semestres. Écrit de maths, plus une matière de la spécialité.
+  - formations / diplome : Diplôme d'ingénieur d'État
+  - formations / duree annees : 3
+  - cycles ingenieur : Digitalisation des processus industriels
+  - cycles ingenieur : Génie électrique, systèmes embarqués et télécommunications
+  - cycles ingenieur : Génie des systèmes électriques, réseaux intelligents
+  - cycles ingenieur : Ingénierie automatique, robotique, contrôle intelligent
+  - cycles ingenieur : Conception mécanique et production intégrée
+  - cycles ingenieur : Génie plasturgie pour l'automobile et l'aéronautique
+  - cycles ingenieur : Génie des systèmes mécaniques
+  - cycles ingenieur : Qualité, maintenance et sécurité industrielle
+  - cycles ingenieur : Génie industriel et logistique
+  - cycles ingenieur : Génie logiciel et digitalisation
+- [ ] [ENSEM : concours parallèle 2026-2027](https://portal.ensem.ac.ma/2026/06/24/concours-dacces-en-1ere-annee-du-cycle-ingenieurs-detat-de-lensem-casablanca-2026-2027/)
+  - acces / niveaux : après bac+2
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DEUP ou un DUT en maths, physique ou informatique : au moins 14/20 à chacun des trois premiers semestres. Écrit de maths, plus une matière de la spécialité.
+  - acces / age : Concours de l'école : être né après le 15 septembre 2004.
+- [ ] [ENSEM : épreuves du concours parallèle 2026-2027](https://portal.ensem.ac.ma/2026/06/29/concours-parallele-dacces-en-1ere-annee-du-cycle-ingenieur-detat-de-lensem-casablanca-2026-2027-avis/)
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DEUP ou un DUT en maths, physique ou informatique : au moins 14/20 à chacun des trois premiers semestres. Écrit de maths, plus une matière de la spécialité.
+- [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - acces / bac sciences physiques : sous conditions
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DEUP ou un DUT en maths, physique ou informatique : au moins 14/20 à chacun des trois premiers semestres. Écrit de maths, plus une matière de la spécialité.
+- [ ] [Notice du concours national commun 2023 : places, filières et adresses (PDF)](https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf)
+  - adresse : Km 7, route d'El Jadida, Oasis, B.P. 8118, Casablanca
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/140654865)
+  - coordonnees : 33.539338, -7.656726
+
 ### École nationale supérieure d'informatique et d'analyse des systèmes
 
 - [ ] [ENSIAS : grande école d'ingénieurs](https://ensias.um5.ac.ma/article/grande-ecole-ding%C3%A9nieurs)
@@ -1382,6 +1487,75 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - adresse : Avenue Mohammed Ben Abdallah Regragui, Madinat Al Irfane, Rabat
   - telephone : 0537 77 85 79
 
+### École nationale supérieure de l'intelligence artificielle et sciences des données de Taroudant
+
+- [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - acces / niveaux : après le bac, après bac+2
+  - acces / mode : concours
+  - acces / conditions : Après le bac : bac de 2025 ou 2026 en sciences physiques, SVT, sciences mathématiques, ou sciences et technologies électriques ou mécaniques. Inscription en ligne du 19 juin au 15 juillet 2026, écrit le 25 juillet 2026. Après une classe préparatoire MP, PSI ou TSI : concours national commun.
+- [ ] [Tawjihnet : concours de l'ENSIASD après le bac 2026-2027](https://www.tawjihnet.net/bac-ensiasd-taroudant-cycle-preparatoire-2026-2027/) **(source secondaire)**
+  - acces / niveaux : après le bac, après bac+2
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Après le bac : bac de 2025 ou 2026 en sciences physiques, SVT, sciences mathématiques, ou sciences et technologies électriques ou mécaniques. Inscription en ligne du 19 juin au 15 juillet 2026, écrit le 25 juillet 2026. Après une classe préparatoire MP, PSI ou TSI : concours national commun.
+  - formations / duree annees : 5
+  - troncs communs : Deux années préparatoires (2026-2027)
+- [ ] [Tawjihnet : présélection de l'ENSIASD 2026-2027](https://www.tawjihnet.net/preselection-bac-ensiasd-taroudant-cycle-preparatoire-2026-2027/) **(source secondaire)**
+- [ ] [Tawjihnet : résultats de l'ENSIASD 2026-2027](https://www.tawjihnet.net/resultats-definitifs-ensiasd-taroudant-cycle-preparatoire-2026-2027/) **(source secondaire)**
+- [ ] [ENSIASD : règlement intérieur 2026-2027 (PDF, copie sur Tawjihnet)](https://www.tawjihnet.net/actualites/wp-content/uploads/2026/07/Tawjihnet-net-Reglement_interieur_ENSIASD_2026_2027.pdf) **(source secondaire)**
+  - troncs communs : Deux années préparatoires (2026-2027)
+  - cycles ingenieur : Sciences des données, big data et IA (2026-2027)
+  - cycles ingenieur : Data engineering and intelligent systems (2026-2027)
+  - cycles ingenieur : Sécurité IT et confiance numérique (2026-2027)
+  - cycles ingenieur : Ingénierie logicielle (2026-2027)
+  - cycles ingenieur : Management et gouvernance des systèmes d'information (2026-2027)
+- [ ] [9rayti : concours de l'ENSIASD 2026-2027](https://www.9rayti.com/actualite/concours-ensiasd-taroudant-2026-2027-ouverture-des-inscriptions-au-cycle-ingenieur) **(source secondaire)**
+  - acces / niveaux : après le bac, après bac+2
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Après le bac : bac de 2025 ou 2026 en sciences physiques, SVT, sciences mathématiques, ou sciences et technologies électriques ou mécaniques. Inscription en ligne du 19 juin au 15 juillet 2026, écrit le 25 juillet 2026. Après une classe préparatoire MP, PSI ou TSI : concours national commun.
+- [ ] [OpenStreetMap : centre de Taroudant](https://www.openstreetmap.org/relation/2835912)
+  - coordonnees : 30.470651, -8.877922, approximative
+
+### École nationale supérieure des mines de Rabat
+
+- [ ] [ENSMR : règlement des études 2025 (PDF)](https://www.enim.ac.ma/wp-content/uploads/2025/09/Reglement-des-etudes-2025_1er-annee.pdf)
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / mode : concours
+  - formations / diplome : Diplôme d'ingénieur d'État
+  - formations / duree annees : 3
+- [ ] [ENSMR : avis des concours parallèles 2026](https://www.enim.ac.ma/avis-de-concours-paralleles-de-lensmr-2026/)
+  - acces / niveaux : après bac+2, après bac+3
+- [ ] [ENSMR : concours 2026 après un bac+2, conditions (PDF)](https://www.enim.ac.ma/wp-content/uploads/2026/06/ConcoursParallele-26_DEUG.pdf)
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DUT, un DEUP ou une licence scientifique : au moins 13/20 de moyenne, deux mentions Assez bien et, pour les bac+2, un diplôme obtenu en quatre semestres. Écrits de maths et de physique.
+  - acces / age : Concours de l'école : 22 ans au plus à la date du concours avec un bac+2, 23 ans au plus avec une licence.
+- [ ] [ENSMR : concours 2026 après une licence, conditions (PDF)](https://www.enim.ac.ma/wp-content/uploads/2026/06/Concours-dacces-en-1e-Annee-cycle-ingenieur-de-ENSMR-2026-Licence-FS-FST.pdf)
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DUT, un DEUP ou une licence scientifique : au moins 13/20 de moyenne, deux mentions Assez bien et, pour les bac+2, un diplôme obtenu en quatre semestres. Écrits de maths et de physique.
+  - acces / age : Concours de l'école : 22 ans au plus à la date du concours avec un bac+2, 23 ans au plus avec une licence.
+- [ ] [ENSMR : admission et coordonnées](https://www.enim.ac.ma/admission/)
+  - adresse : Avenue Hadj Ahmed Cherkaoui, B.P. 753, Agdal, Rabat
+- [ ] [ENSMR : histoire de l'école](https://www.enim.ac.ma/lenim/)
+- [ ] [Notice du concours national commun 2023 : places, filières et adresses (PDF)](https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf)
+  - telephone : 0537 68 02 30
+  - cycles ingenieur : Aménagement et exploitation des sols et sous-sols (2023-2024)
+  - cycles ingenieur : Génie civil et minier (2023-2024)
+  - cycles ingenieur : Électromécanique (2023-2024)
+  - cycles ingenieur : Maintenance industrielle (2023-2024)
+  - cycles ingenieur : Génie énergétique (2023-2024)
+  - cycles ingenieur : Efficacité énergétique et intégration des énergies renouvelables (2023-2024)
+  - cycles ingenieur : Environnement et sécurité industriels (2023-2024)
+  - cycles ingenieur : Ingénierie des procédés industriels (2023-2024)
+  - cycles ingenieur : Matériaux et contrôle qualité (2023-2024)
+  - cycles ingenieur : Génie industriel (2023-2024)
+  - cycles ingenieur : Génie productique (2023-2024)
+  - cycles ingenieur : Génie informatique (2023-2024)
+- [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - adresse : Avenue Hadj Ahmed Cherkaoui, B.P. 753, Agdal, Rabat
+  - telephone : 0537 68 02 30
+  - acces / bac sciences physiques : sous conditions
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DUT, un DEUP ou une licence scientifique : au moins 13/20 de moyenne, deux mentions Assez bien et, pour les bac+2, un diplôme obtenu en quatre semestres. Écrits de maths et de physique.
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/198052509)
+  - coordonnees : 34.000077, -6.854825
+
 ### École normale supérieure de Casablanca
 
 - [ ] [ENS Casablanca : pré-inscription en licence d'éducation 2026-2027](https://www.enscasa.ac.ma/preinscription-licences/)
@@ -1395,6 +1569,37 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - coordonnees : 33.53925, -7.65897
 - [ ] [9rayti : fiche ENS Casablanca](https://www.9rayti.com/ecole/ens-casablanca) **(source secondaire)**
   - adresse : Route d'El Jadida, BP 50069, Ghandi, Casablanca
+
+### École normale supérieure de l'enseignement technique de Mohammedia
+
+- [ ] [ENSET Mohammedia : formation initiale](https://enset-media.ac.ma/formation-initiale/)
+  - formations / diplome : Diplôme d'ingénieur d'État
+  - cycles ingenieur : Ingénierie informatique, big data et cloud computing
+  - cycles ingenieur : Génie du logiciel et des systèmes informatiques distribués
+  - cycles ingenieur : Génie électrique et contrôle des systèmes industriels
+  - cycles ingenieur : Ingénierie informatique, cybersécurité et confiance numérique
+  - cycles ingenieur : Génie électrique et énergies renouvelables
+  - cycles ingenieur : Génie industriel et logistique
+  - cycles ingenieur : Génie mécanique des systèmes industriels
+- [ ] [ENSET Mohammedia : génie électrique et énergies renouvelables](https://enset-media.ac.ma/formation/geer-genie-electrique-et-energies-renouvelables/)
+  - formations / diplome : Diplôme d'ingénieur d'État
+  - formations / duree annees : 3
+- [ ] [ENSET Mohammedia : présentation](https://enset-media.ac.ma/presentation-de-lenset/)
+- [ ] [ENSET Mohammedia : inscription des admis du concours national commun 2026](https://enset-media.ac.ma/inscription-en-1ere-annee-du-cycle-ingenieur-des-etudiants-issus-du-cnc/)
+  - adresse : Boulevard Hassan II, B.P. 159, Mohammedia
+- [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / mode : concours
+  - acces / bac sciences physiques : sous conditions
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST ou un DUT obtenu en quatre semestres avec au moins 12/20 de moyenne, ou avec une licence scientifique.
+- [ ] [Notice du concours national commun 2023 : places, filières et adresses (PDF)](https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf)
+- [ ] [Orientation-Chabab : ENSET Mohammedia](https://orientation-chabab.com/ecole/enset-mohammedia) **(source secondaire)**
+  - telephone : 0523 32 22 20
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / mode : concours
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST ou un DUT obtenu en quatre semestres avec au moins 12/20 de moyenne, ou avec une licence scientifique.
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/521261490)
+  - coordonnees : 33.7053, -7.361475
 
 ### École Royale de Gendarmerie de Marrakech
 
