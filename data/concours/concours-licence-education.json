@@ -1,9 +1,10 @@
 {
   "id": "concours-licence-education",
-  "nom": "Concours des licences d'éducation (ENS, ESEF et FSE)",
+  "nom": "Concours des licences d'éducation (ENS, ESEF, FSE et ENSET)",
   "en_gros": "C'est la sélection commune aux écoles publiques qui forment les futurs professeurs. Les notes du bac comptent d'abord, puis il y a un oral. On s'inscrit une seule fois, en classant ses choix.",
   "ecoles": [
-    "fse-rabat"
+    "fse-rabat",
+    "enset-mohammedia"
   ],
   "reseaux": [
     "ens",
