@@ -14,6 +14,20 @@
   "presentation": "Un centre public de classes préparatoires, à Kénitra, avec quatre filières. Au total, 250 places en première année en 2026-2027.",
   "pour_qui": "Pour toi si tu vises une école d'ingénieurs ou une école de commerce et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : PCSI, MPSI, ECS.",
   "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+  "adresse": {
+    "valeur": "Route 405, près de l'Institut royal de police, Kénitra",
+    "annee": null,
+    "sources": [
+      "cpge-acces"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 37 99 16",
+    "annee": null,
+    "sources": [
+      "cpge-acces"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 34.2435225,

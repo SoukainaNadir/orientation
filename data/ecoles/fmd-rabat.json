@@ -10,6 +10,20 @@
   "presentation": "Une faculté publique de l'Université Mohammed V, consacrée aux dents et à la bouche. Les premières années mêlent sciences de base et travaux de précision, puis viennent les stages cliniques auprès des patients.",
   "pour_qui": "Pour toi si tu aimes la biologie, que tu es à l'aise avec le travail manuel précis et que le contact avec les patients t'attire.",
   "lien_officiel": "https://fmd.um5.ac.ma/",
+  "telephone": {
+    "valeur": "0537 77 07 97",
+    "annee": null,
+    "sources": [
+      "telephone"
+    ]
+  },
+  "adresse": {
+    "valeur": "Madinat Al Irfane, BP 6212, Rabat",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.98043,
@@ -120,6 +134,20 @@
       "url": "https://www.openstreetmap.org/way/482731506",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche FMD Rabat",
+      "url": "https://www.9rayti.com/ecole/fmd-rabat",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "telephone",
+      "titre": "Etudiant.ma : fiche FMD Rabat",
+      "url": "https://www.etudiant.ma/etablissements/fmd-rabat",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

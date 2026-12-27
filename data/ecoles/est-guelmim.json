@@ -15,6 +15,20 @@
   ],
   "presentation": "Une école de l'Université Ibn Zohr. En 2026-2027 : 570 places en première année de DUT.",
   "lien_officiel": "http://www.estg.ac.ma/",
+  "adresse": {
+    "valeur": "Avenue Abou Maachar Al Balkhi, BP 1317, Guelmim",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0528 77 02 73",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 29.0014,
@@ -241,6 +255,13 @@
       "url": "https://www.openstreetmap.org/way/190824961",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "Université Ibn Zohr : EST Guelmim",
+      "url": "https://www.uiz.ac.ma/ecole-superieure-de-technologie-guelmim",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

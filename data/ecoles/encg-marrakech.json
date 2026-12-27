@@ -9,6 +9,20 @@
   "ville": "marrakech",
   "presentation": "Une école publique de l'Université Cadi Ayyad, avenue Allal El Fassi. En 2026-2027 : 360 places en première année, 130 en 3e année et 40 en 4e année.",
   "lien_officiel": "https://encg.uca.ma/index-fr",
+  "adresse": {
+    "valeur": "Avenue Allal El Fassi, Amerchich, BP 3748, Marrakech",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0524 30 46 92",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 31.6517,
@@ -170,6 +184,13 @@
       "url": "https://www.wikidata.org/wiki/Q3578116",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "Université Cadi Ayyad : liste des établissements",
+      "url": "https://www.uca.ma/fr/etablissements",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

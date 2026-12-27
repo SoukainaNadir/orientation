@@ -9,6 +9,20 @@
   "ville": "casablanca",
   "presentation": "Une faculté publique de l'Université Hassan II, consacrée à la médecine dentaire. Elle propose aussi des spécialités et un doctorat après le diplôme de dentiste.",
   "lien_officiel": "https://www.fmd-uh2c.ac.ma/",
+  "adresse": {
+    "valeur": "Rue Abou Al Alaa Zahar, Mers Sultan, BP 9157, 21100 Casablanca",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0522 27 31 30",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.5729851,
@@ -55,6 +69,13 @@
       "titre": "Google Maps (fiche de l'établissement)",
       "url": "https://www.google.com/maps?q=33.5729851,-7.6210203",
       "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "contact",
+      "titre": "FMD Casablanca : site officiel, contact",
+      "url": "https://www.fmd-uh2c.ac.ma/?page_id=1148",
+      "officielle": true,
       "consulte_le": "2026-12-27"
     }
   ],

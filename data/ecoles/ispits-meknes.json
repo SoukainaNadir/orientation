@@ -7,8 +7,15 @@
   "reseau": "ispits",
   "secteur": "public",
   "ville": "meknes",
-  "presentation": "Un établissement public du ministère de la Santé, à Meknès. C'est une annexe de l'ISPITS de Fès. Les options ouvertes ici et leurs places sont à vérifier.",
+  "presentation": "Un établissement public du ministère de la Santé, à Meknès. C'est une annexe de l'ISPITS de Fès. En 2026 : 100 places, dans 5 options.",
   "lien_officiel": "http://ispits.sante.gov.ma/",
+  "adresse": {
+    "valeur": "Rue Omar El Farouki, BP 267, Meknès",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.90274,
@@ -19,14 +26,154 @@
       "osm"
     ]
   },
+  "formations": [
+    {
+      "nom": "Soins infirmiers",
+      "diplome": {
+        "valeur": "Licence en sciences infirmières",
+        "annee": null,
+        "sources": [
+          "ispits-soins"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "infirmier"
+      ],
+      "debouches": "Options ouvertes ici en 2026 : polyvalent, soins d'urgence et soins intensifs, santé de famille et santé communautaire."
+    },
+    {
+      "nom": "Techniques de santé",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [],
+      "debouches": "Options ouvertes ici en 2026 : préparateur en pharmacie."
+    },
+    {
+      "nom": "Sage-femme",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "sage-femme"
+      ],
+      "debouches": "Suivre les grossesses et les naissances."
+    }
+  ],
+  "filieres": [
+    {
+      "nom": "Infirmier polyvalent",
+      "specialites": [
+        "soins-infirmiers"
+      ],
+      "places": 20,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "avis-ispits"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Meknès, El Hajeb, Ifrane. Pour les autres options, la liste des provinces change : elle est dans l'avis du ministère."
+    },
+    {
+      "nom": "Infirmier en soins d'urgence et soins intensifs",
+      "specialites": [
+        "soins-infirmiers"
+      ],
+      "places": 20,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "avis-ispits"
+      ]
+    },
+    {
+      "nom": "Infirmier en santé de famille et santé communautaire",
+      "specialites": [
+        "soins-infirmiers"
+      ],
+      "places": 20,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "avis-ispits"
+      ]
+    },
+    {
+      "nom": "Préparateur en pharmacie",
+      "specialites": [
+        "techniques-sante"
+      ],
+      "places": 20,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "avis-ispits"
+      ]
+    },
+    {
+      "nom": "Sage-femme",
+      "specialites": [
+        "sage-femme"
+      ],
+      "places": 20,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "avis-ispits"
+      ]
+    }
+  ],
   "image": null,
   "sources": [
     {
-      "id": "dreamjob-instituts",
-      "titre": "Dreamjob : instituts et annexes des ISPITS 2026-2027",
-      "url": "https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/",
+      "id": "avis-ispits",
+      "titre": "Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)",
+      "url": "https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf",
       "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ispits-soins",
+      "titre": "ISPITS, ministère de la Santé : soins infirmiers",
+      "url": "http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx",
+      "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
     },
     {
       "id": "osm",
@@ -34,6 +181,13 @@
       "url": "https://www.openstreetmap.org/way/738914399",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche ISPITS Meknès",
+      "url": "https://www.9rayti.com/ecole/ifcs-meknes",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

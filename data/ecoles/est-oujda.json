@@ -16,6 +16,20 @@
   ],
   "presentation": "Une école de l'Université Mohammed Premier. En 2026-2027 : 1 000 places en première année de DUT. Les bachelors ouverts restent à trouver.",
   "lien_officiel": "http://esto.ump.ma/",
+  "adresse": {
+    "valeur": "Complexe universitaire, cité Al Qods, BP 473, Oujda",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0536 50 02 28",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 34.64915,
@@ -290,6 +304,13 @@
       "url": "https://www.openstreetmap.org/node/2965762266",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "Etudiant.ma : fiche EST Oujda",
+      "url": "https://etudiant.ma/entities/est-oujda",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

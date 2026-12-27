@@ -10,6 +10,20 @@
   "presentation": "Une faculté publique de l'Université Cadi Ayyad. Elle forme en médecine et en pharmacie, avec des stages dès l'été qui suit la première année.",
   "pour_qui": "Pour toi si tu aimes la biologie et la chimie, et que des études longues avec beaucoup de stages te conviennent.",
   "lien_officiel": "https://fmpm.uca.ma/",
+  "adresse": {
+    "valeur": "Sidi Abbad, BP 7010, 40000 Marrakech",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0524 33 98 99",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 31.64235,
@@ -177,6 +191,13 @@
       "url": "https://www.openstreetmap.org/way/328962592",
       "officielle": false,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "contact",
+      "titre": "Université Cadi Ayyad : liste des établissements",
+      "url": "https://www.uca.ma/fr/etablissements",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

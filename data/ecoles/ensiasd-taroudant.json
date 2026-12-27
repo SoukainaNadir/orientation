@@ -1,0 +1,237 @@
+{
+  "id": "ensiasd-taroudant",
+  "nom": "École nationale supérieure de l'intelligence artificielle et sciences des données de Taroudant",
+  "sigle": "ENSIASD",
+  "en_gros": "C'est une école publique pour l'intelligence artificielle, les données et la cybersécurité. On peut y entrer juste après le bac, par un concours : deux ans de préparation, puis trois ans de cycle d'ingénieur.",
+  "type": "ecole-ingenieurs",
+  "secteur": "public",
+  "ville": "taroudant",
+  "domaines": [
+    "informatique"
+  ],
+  "presentation": "Une école de l'Université Ibn Zohr, entrée dans le concours national commun en 2025. En 2026, elle a ouvert un concours pour entrer dès le bac : 7 578 personnes convoquées à l'écrit et 120 noms sur la liste principale. À vérifier : l'accréditation des années préparatoires, annoncée comme « en cours » par une source secondaire.",
+  "pour_qui": "Pour toi si l'informatique et l'intelligence artificielle t'attirent, et que tu veux entrer dans une école d'ingénieurs dès le bac.",
+  "lien_officiel": "https://ensiasd.uiz.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 30.4933123,
+      "lon": -8.866443
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac",
+        "après bac+2"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet-bac",
+        "9rayti-concours",
+        "cnc-rapport"
+      ]
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet-bac",
+        "cnc-rapport"
+      ],
+      "note": "Après le bac : présélection, puis un écrit."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet-bac",
+        "9rayti-concours"
+      ]
+    },
+    "conditions": {
+      "valeur": "Après le bac : bac de 2025 ou 2026 en sciences physiques, SVT, sciences mathématiques, ou sciences et technologies électriques ou mécaniques. Inscription en ligne du 19 juin au 15 juillet 2026, écrit le 25 juillet 2026. Après une classe préparatoire MP, PSI ou TSI : concours national commun.",
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet-bac",
+        "9rayti-concours",
+        "cnc-rapport"
+      ],
+      "note": "L'école a aussi un concours pour les titulaires d'un bac+2 : conditions à vérifier."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur (années préparatoires comprises)",
+      "diplome": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": "2026-2027",
+        "sources": [
+          "tawjihnet-bac"
+        ],
+        "note": "Deux années préparatoires, puis trois années de cycle ingénieur. Trois ans après une classe préparatoire."
+      },
+      "metiers": [
+        "data-scientist",
+        "ingenieur-intelligence-artificielle",
+        "ingenieur-cybersecurite",
+        "developpeur",
+        "ingenieur-business-intelligence",
+        "chef-de-projet-informatique"
+      ],
+      "debouches": "Les métiers suivent la filière choisie : données et intelligence artificielle, cybersécurité, logiciels ou gestion des systèmes d'information."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Deux années préparatoires",
+      "specialites": [
+        "mathematiques",
+        "physique",
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "tawjihnet-bac",
+        "reglement"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Sciences des données, big data et IA",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après bac+2",
+      "sources": [
+        "reglement"
+      ]
+    },
+    {
+      "nom": "Data engineering and intelligent systems",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après bac+2",
+      "sources": [
+        "reglement"
+      ]
+    },
+    {
+      "nom": "Sécurité IT et confiance numérique",
+      "specialites": [
+        "cybersecurite"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après bac+2",
+      "sources": [
+        "reglement"
+      ]
+    },
+    {
+      "nom": "Ingénierie logicielle",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après bac+2",
+      "sources": [
+        "reglement"
+      ]
+    },
+    {
+      "nom": "Management et gouvernance des systèmes d'information",
+      "specialites": [
+        "genie-informatique",
+        "gestion-management"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après bac+2",
+      "sources": [
+        "reglement"
+      ]
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "cnc-rapport",
+      "titre": "Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet-bac",
+      "titre": "Tawjihnet : concours de l'ENSIASD après le bac 2026-2027",
+      "url": "https://www.tawjihnet.net/bac-ensiasd-taroudant-cycle-preparatoire-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet-preselection",
+      "titre": "Tawjihnet : présélection de l'ENSIASD 2026-2027",
+      "url": "https://www.tawjihnet.net/preselection-bac-ensiasd-taroudant-cycle-preparatoire-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet-resultats",
+      "titre": "Tawjihnet : résultats de l'ENSIASD 2026-2027",
+      "url": "https://www.tawjihnet.net/resultats-definitifs-ensiasd-taroudant-cycle-preparatoire-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "reglement",
+      "titre": "ENSIASD : règlement intérieur 2026-2027 (PDF, copie sur Tawjihnet)",
+      "url": "https://www.tawjihnet.net/actualites/wp-content/uploads/2026/07/Tawjihnet-net-Reglement_interieur_ENSIASD_2026_2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "9rayti-concours",
+      "titre": "9rayti : concours de l'ENSIASD 2026-2027",
+      "url": "https://www.9rayti.com/actualite/concours-ensiasd-taroudant-2026-2027-ouverture-des-inscriptions-au-cycle-ingenieur",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=30.4933123,-8.866443",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

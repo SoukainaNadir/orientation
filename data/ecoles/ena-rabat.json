@@ -9,7 +9,7 @@
   "domaines": [
     "architecture"
   ],
-  "presentation": "L'école publique qui forme des architectes. On y apprend surtout par le projet, en atelier, avec des cours, des séminaires et trois stages d'un mois : chantier, agence et administration.",
+  "presentation": "L'école publique qui forme des architectes. On y apprend surtout par le projet, en atelier, avec des cours, des séminaires et trois stages d'un mois : chantier, agence et administration. Pour 2026-2027, l'avis du concours annonce 135 places.",
   "pour_qui": "Pour toi si tu aimes dessiner, observer les lieux et imaginer des espaces, avec une base scientifique.",
   "lien_officiel": "https://www.enarabat.ac.ma/",
   "adresse": {
@@ -162,6 +162,13 @@
       "url": "https://www.enarabat.ac.ma/",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "dreamjob",
+      "titre": "Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

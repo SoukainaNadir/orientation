@@ -16,6 +16,13 @@
   ],
   "presentation": "Une école de l'Université Mohammed Premier. En 2026-2027 : 620 places en première année de DUT. Les bachelors ouverts restent à trouver.",
   "lien_officiel": "http://estn.ump.ma/",
+  "adresse": {
+    "valeur": "BP 1458, 62000 Nador",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 35.0663826,
@@ -223,6 +230,13 @@
       "id": "google-maps",
       "titre": "Google Maps (fiche de l'établissement)",
       "url": "https://www.google.com/maps?q=35.0663826,-2.9127911",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche EST Nador",
+      "url": "https://www.9rayti.com/ecole/est-nador",
       "officielle": false,
       "consulte_le": "2026-12-27"
     }

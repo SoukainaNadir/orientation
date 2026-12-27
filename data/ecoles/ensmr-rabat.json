@@ -1,0 +1,352 @@
+{
+  "id": "ensmr-rabat",
+  "nom": "École nationale supérieure des mines de Rabat",
+  "sigle": "ENSMR",
+  "en_gros": "C'est une école publique d'ingénieurs, née autour des mines. Aujourd'hui, elle forme aussi pour l'énergie, l'industrie et l'informatique. On y entre après deux ans d'études, par un concours, pour trois ans.",
+  "type": "ecole-ingenieurs",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "ingenierie",
+    "eau-energie-environnement",
+    "informatique"
+  ],
+  "presentation": "Une école publique créée en 1972, longtemps appelée École nationale de l'industrie minérale (ENIM). On l'appelle aussi Mines de Rabat. En 2023, le concours national commun y ouvrait 300 places, dont 175 en MP et 75 en PSI.",
+  "pour_qui": "Pour toi si le sous-sol, les matériaux, l'énergie ou les usines t'intéressent.",
+  "lien_officiel": "https://www.enim.ac.ma/",
+  "adresse": {
+    "valeur": "Avenue Hadj Ahmed Cherkaoui, B.P. 753, Agdal, Rabat",
+    "annee": null,
+    "sources": [
+      "ensmr-admission",
+      "cnc-rapport"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 68 02 30",
+    "annee": null,
+    "sources": [
+      "cnc-rapport",
+      "cnc-notice"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.000077,
+      "lon": -6.854825
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après bac+2",
+        "après bac+3"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "ensmr-reglement",
+        "ensmr-avis"
+      ],
+      "note": "L'école recrute aussi en deuxième année, après un master."
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": "2025-2026",
+      "sources": [
+        "ensmr-reglement"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "sous conditions",
+      "annee": null,
+      "sources": [
+        "cnc-rapport"
+      ],
+      "note": "Pas d'entrée directe après le bac : il faut d'abord deux ans d'études, par exemple une classe préparatoire MP ou PSI."
+    },
+    "conditions": {
+      "valeur": "Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DUT, un DEUP ou une licence scientifique : au moins 13/20 de moyenne, deux mentions Assez bien et, pour les bac+2, un diplôme obtenu en quatre semestres. Écrits de maths et de physique.",
+      "annee": "2026-2027",
+      "sources": [
+        "ensmr-deug",
+        "ensmr-licence",
+        "cnc-rapport"
+      ],
+      "note": "Les candidats de ce concours représentent au plus 20 % de la promotion."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "age": {
+      "valeur": "Concours de l'école : 22 ans au plus à la date du concours avec un bac+2, 23 ans au plus avec une licence.",
+      "annee": "2026-2027",
+      "sources": [
+        "ensmr-deug",
+        "ensmr-licence"
+      ],
+      "note": "Pour les élèves de classe préparatoire, la notice 2023 du concours national commun demandait moins de 24 ans au 31 décembre."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": "2025-2026",
+        "sources": [
+          "ensmr-reglement"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "ensmr-reglement"
+        ],
+        "note": "Six semestres après un bac+2."
+      },
+      "metiers": [
+        "geologue",
+        "ingenieur-industriel",
+        "ingenieur-genie-civil",
+        "ingenieur-genie-chimique",
+        "ingenieur-energies-renouvelables",
+        "ingenieur-efficacite-energetique",
+        "ingenieur-environnement",
+        "ingenieur-qualite",
+        "developpeur"
+      ],
+      "debouches": "Les métiers suivent la filière choisie : mines et sous-sol, énergie, procédés, matériaux, maintenance, sécurité industrielle ou informatique."
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Aménagement et exploitation des sols et sous-sols",
+      "specialites": [
+        "geosciences"
+      ],
+      "places": null,
+      "annee": "2023-2024",
+      "acces": "après bac+2",
+      "sources": [
+        "cnc-notice"
+      ]
+    },
+    {
+      "nom": "Génie civil et minier",
+      "specialites": [
+        "genie-civil",
+        "geosciences"
+      ],
+      "places": null,
+      "annee": "2023-2024",
+      "acces": "après bac+2",
+      "sources": [
+        "cnc-notice"
+      ]
+    },
+    {
+      "nom": "Électromécanique",
+      "specialites": [
+        "genie-electrique",
+        "genie-mecanique"
+      ],
+      "places": null,
+      "annee": "2023-2024",
+      "acces": "après bac+2",
+      "sources": [
+        "cnc-notice"
+      ]
+    },
+    {
+      "nom": "Maintenance industrielle",
+      "specialites": [
+        "genie-industriel",
+        "genie-mecanique"
+      ],
+      "places": null,
+      "annee": "2023-2024",
+      "acces": "après bac+2",
+      "sources": [
+        "cnc-notice"
+      ]
+    },
+    {
+      "nom": "Génie énergétique",
+      "specialites": [
+        "energie"
+      ],
+      "places": null,
+      "annee": "2023-2024",
+      "acces": "après bac+2",
+      "sources": [
+        "cnc-notice"
+      ]
+    },
+    {
+      "nom": "Efficacité énergétique et intégration des énergies renouvelables",
+      "specialites": [
+        "energie"
+      ],
+      "places": null,
+      "annee": "2023-2024",
+      "acces": "après bac+2",
+      "sources": [
+        "cnc-notice"
+      ]
+    },
+    {
+      "nom": "Environnement et sécurité industriels",
+      "specialites": [
+        "eau-environnement",
+        "genie-industriel"
+      ],
+      "places": null,
+      "annee": "2023-2024",
+      "acces": "après bac+2",
+      "sources": [
+        "cnc-notice"
+      ]
+    },
+    {
+      "nom": "Ingénierie des procédés industriels",
+      "specialites": [
+        "genie-chimique"
+      ],
+      "places": null,
+      "annee": "2023-2024",
+      "acces": "après bac+2",
+      "sources": [
+        "cnc-notice"
+      ]
+    },
+    {
+      "nom": "Matériaux et contrôle qualité",
+      "specialites": [
+        "materiaux"
+      ],
+      "places": null,
+      "annee": "2023-2024",
+      "acces": "après bac+2",
+      "sources": [
+        "cnc-notice"
+      ]
+    },
+    {
+      "nom": "Génie industriel",
+      "specialites": [
+        "genie-industriel"
+      ],
+      "places": null,
+      "annee": "2023-2024",
+      "acces": "après bac+2",
+      "sources": [
+        "cnc-notice"
+      ]
+    },
+    {
+      "nom": "Génie productique",
+      "specialites": [
+        "genie-industriel",
+        "genie-mecanique"
+      ],
+      "places": null,
+      "annee": "2023-2024",
+      "acces": "après bac+2",
+      "sources": [
+        "cnc-notice"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": "2023-2024",
+      "acces": "après bac+2",
+      "sources": [
+        "cnc-notice"
+      ]
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "ensmr-reglement",
+      "titre": "ENSMR : règlement des études 2025 (PDF)",
+      "url": "https://www.enim.ac.ma/wp-content/uploads/2025/09/Reglement-des-etudes-2025_1er-annee.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ensmr-avis",
+      "titre": "ENSMR : avis des concours parallèles 2026",
+      "url": "https://www.enim.ac.ma/avis-de-concours-paralleles-de-lensmr-2026/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ensmr-deug",
+      "titre": "ENSMR : concours 2026 après un bac+2, conditions (PDF)",
+      "url": "https://www.enim.ac.ma/wp-content/uploads/2026/06/ConcoursParallele-26_DEUG.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ensmr-licence",
+      "titre": "ENSMR : concours 2026 après une licence, conditions (PDF)",
+      "url": "https://www.enim.ac.ma/wp-content/uploads/2026/06/Concours-dacces-en-1e-Annee-cycle-ingenieur-de-ENSMR-2026-Licence-FS-FST.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ensmr-admission",
+      "titre": "ENSMR : admission et coordonnées",
+      "url": "https://www.enim.ac.ma/admission/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ensmr-histoire",
+      "titre": "ENSMR : histoire de l'école",
+      "url": "https://www.enim.ac.ma/lenim/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "cnc-notice",
+      "titre": "Notice du concours national commun 2023 : places, filières et adresses (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "cnc-rapport",
+      "titre": "Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/198052509",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

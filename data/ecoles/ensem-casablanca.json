@@ -1,0 +1,305 @@
+{
+  "id": "ensem-casablanca",
+  "nom": "École nationale supérieure d'électricité et de mécanique",
+  "sigle": "ENSEM",
+  "en_gros": "C'est une école publique d'ingénieurs pour l'électricité, les machines et l'industrie, avec aussi une filière d'informatique. On y entre après deux ans d'études, par un concours. La formation dure trois ans.",
+  "type": "ecole-ingenieurs",
+  "secteur": "public",
+  "ville": "casablanca",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "transport-logistique"
+  ],
+  "presentation": "Une école de l'Université Hassan II de Casablanca. Quatre grands domaines : électricité, mécanique, industrie et logistique, maths et informatique. En 2023, le concours national commun y ouvrait 248 places, dont 95 en MP et 88 en PSI.",
+  "pour_qui": "Pour toi si tu veux comprendre ce qui fait marcher un moteur, un robot ou un réseau électrique.",
+  "lien_officiel": "https://portal.ensem.ac.ma/",
+  "adresse": {
+    "valeur": "Km 7, route d'El Jadida, Oasis, B.P. 8118, Casablanca",
+    "annee": null,
+    "sources": [
+      "cnc-notice"
+    ]
+  },
+  "telephone": {
+    "valeur": "0522 23 07 89",
+    "annee": null,
+    "sources": [
+      "ensem-formations"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.539338,
+      "lon": -7.656726
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après bac+2"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "ensem-formations",
+        "ensem-concours"
+      ],
+      "note": "Le site de l'école cite aussi des candidats de niveau bac+3."
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "ensem-formations"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "sous conditions",
+      "annee": null,
+      "sources": [
+        "cnc-rapport"
+      ],
+      "note": "Pas d'entrée directe après le bac : il faut d'abord deux ans d'études, par exemple une classe préparatoire MP ou PSI."
+    },
+    "conditions": {
+      "valeur": "Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DEUP ou un DUT en maths, physique ou informatique : au moins 14/20 à chacun des trois premiers semestres. Écrit de maths, plus une matière de la spécialité.",
+      "annee": "2026-2027",
+      "sources": [
+        "ensem-formations",
+        "ensem-concours",
+        "ensem-epreuves",
+        "cnc-rapport"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "age": {
+      "valeur": "Concours de l'école : être né après le 15 septembre 2004.",
+      "annee": "2026-2027",
+      "sources": [
+        "ensem-concours"
+      ],
+      "note": "Pour les élèves de classe préparatoire, la notice 2023 du concours national commun demandait moins de 24 ans au 31 décembre."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "ensem-formations"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "ensem-formations"
+        ],
+        "note": "Six semestres après un bac+2."
+      },
+      "metiers": [
+        "ingenieur-genie-electrique",
+        "ingenieur-mecanique",
+        "ingenieur-mecatronique",
+        "ingenieur-industriel",
+        "ingenieur-systemes-embarques",
+        "ingenieur-qualite",
+        "responsable-logistique",
+        "developpeur"
+      ],
+      "debouches": "Les métiers suivent la filière choisie : électricité, robotique, mécanique, production, qualité, logistique ou logiciels."
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Digitalisation des processus industriels",
+      "specialites": [
+        "genie-electrique",
+        "genie-industriel"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ensem-formations"
+      ]
+    },
+    {
+      "nom": "Génie électrique, systèmes embarqués et télécommunications",
+      "specialites": [
+        "genie-electrique",
+        "systemes-embarques",
+        "reseaux-telecoms"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ensem-formations"
+      ]
+    },
+    {
+      "nom": "Génie des systèmes électriques, réseaux intelligents",
+      "specialites": [
+        "genie-electrique",
+        "energie"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ensem-formations"
+      ]
+    },
+    {
+      "nom": "Ingénierie automatique, robotique, contrôle intelligent",
+      "specialites": [
+        "genie-electrique",
+        "mecatronique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ensem-formations"
+      ]
+    },
+    {
+      "nom": "Conception mécanique et production intégrée",
+      "specialites": [
+        "genie-mecanique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ensem-formations"
+      ]
+    },
+    {
+      "nom": "Génie plasturgie pour l'automobile et l'aéronautique",
+      "specialites": [
+        "genie-mecanique",
+        "materiaux"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ensem-formations"
+      ]
+    },
+    {
+      "nom": "Génie des systèmes mécaniques",
+      "specialites": [
+        "genie-mecanique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ensem-formations"
+      ]
+    },
+    {
+      "nom": "Qualité, maintenance et sécurité industrielle",
+      "specialites": [
+        "genie-industriel",
+        "genie-mecanique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ensem-formations"
+      ]
+    },
+    {
+      "nom": "Génie industriel et logistique",
+      "specialites": [
+        "genie-industriel",
+        "logistique-transport"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ensem-formations"
+      ]
+    },
+    {
+      "nom": "Génie logiciel et digitalisation",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ensem-formations"
+      ]
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "ensem-formations",
+      "titre": "ENSEM : formation initiale",
+      "url": "https://portal.ensem.ac.ma/formations-initiales/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ensem-concours",
+      "titre": "ENSEM : concours parallèle 2026-2027",
+      "url": "https://portal.ensem.ac.ma/2026/06/24/concours-dacces-en-1ere-annee-du-cycle-ingenieurs-detat-de-lensem-casablanca-2026-2027/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ensem-epreuves",
+      "titre": "ENSEM : épreuves du concours parallèle 2026-2027",
+      "url": "https://portal.ensem.ac.ma/2026/06/29/concours-parallele-dacces-en-1ere-annee-du-cycle-ingenieur-detat-de-lensem-casablanca-2026-2027-avis/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "cnc-rapport",
+      "titre": "Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "cnc-notice",
+      "titre": "Notice du concours national commun 2023 : places, filières et adresses (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/140654865",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

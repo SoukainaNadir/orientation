@@ -1,0 +1,169 @@
+{
+  "id": "ena-marrakech",
+  "nom": "École nationale d'architecture de Marrakech",
+  "sigle": "ENA Marrakech",
+  "en_gros": "C'est l'école publique d'architecture de Marrakech. En six ans, on apprend à imaginer et à dessiner des bâtiments. On y entre après le bac, par un concours.",
+  "type": "ena",
+  "secteur": "public",
+  "ville": "marrakech",
+  "domaines": [
+    "architecture"
+  ],
+  "presentation": "Une école publique d'architecture, ouverte en 2012 comme annexe de celle de Rabat, puis devenue une école à part entière en 2015. L'école annonce 85 personnes inscrites en première année pour 2026-2027.",
+  "pour_qui": "Pour toi si tu aimes dessiner et imaginer des lieux, et que tu veux étudier à Marrakech.",
+  "lien_officiel": "https://www.enamarrakech.ac.ma",
+  "adresse": {
+    "valeur": "Rue du Temple, Hivernage, BP 40020, Marrakech",
+    "annee": null,
+    "sources": [
+      "accueil"
+    ]
+  },
+  "telephone": {
+    "valeur": "0524 42 39 91",
+    "annee": null,
+    "sources": [
+      "accueil"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 31.622884,
+      "lon": -8.0012721,
+      "approximative": true
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "dreamjob",
+        "tawjihnet"
+      ]
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "dreamjob",
+        "tawjihnet"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "dreamjob",
+        "tawjihnet"
+      ],
+      "note": "Déduit de « baccalauréat scientifique »."
+    },
+    "conditions": {
+      "valeur": "Nationalité marocaine, moins de 25 ans à la date du concours, baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional et à l'examen national. Présélection sur ces notes : 75 % pour le national, 25 % pour le régional.",
+      "annee": "2026-2027",
+      "sources": [
+        "dreamjob",
+        "tawjihnet"
+      ],
+      "note": "D'autres ENA indiquent moins de 22 ans sur leur site : limite d'âge à confirmer dans l'avis de l'année."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "age": {
+      "valeur": "Moins de 25 ans à la date du concours.",
+      "annee": "2026-2027",
+      "sources": [
+        "dreamjob",
+        "tawjihnet"
+      ],
+      "note": "D'autres ENA indiquent moins de 22 ans sur leur site : limite d'âge à confirmer dans l'avis de l'année."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'architecte",
+      "diplome": {
+        "valeur": "Diplôme d'architecte",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 6,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "architecte"
+      ],
+      "debouches": "Architecte indépendant, salarié ou associé, ou dans le secteur public."
+    }
+  ],
+  "frais": {
+    "valeur": "Frais de dossier du concours : 100 DH. Frais de scolarité : à vérifier.",
+    "annee": "2026-2027",
+    "sources": [
+      "tawjihnet"
+    ]
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "accueil",
+      "titre": "ENA Marrakech : site officiel, inscriptions 2026-2027 et contact",
+      "url": "https://www.enamarrakech.ac.ma",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "histoire",
+      "titre": "ENA Rabat : notre histoire",
+      "url": "https://enarabat.ac.ma/ecole-nationale-darchitecture-de-rabat-ecole-nationale-darchitecture-de-rabat-maroc/notre-histoire",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "dreamjob",
+      "titre": "Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet",
+      "titre": "Tawjihnet : concours des ENA 2026-2027 (source secondaire)",
+      "url": "https://www.tawjihnet.net/inscription-ena-architecture-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : rue du Temple, position approximative",
+      "url": "https://www.openstreetmap.org/way/15164222",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

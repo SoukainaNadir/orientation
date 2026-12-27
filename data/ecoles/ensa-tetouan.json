@@ -14,6 +14,13 @@
   ],
   "presentation": "Une école de l'Université Abdelmalek Essaâdi. En 2026-2027 : 350 places en première année, et 60 places pour les entrées après un bac+2 ou un bac+3. La liste des spécialités vient d'une brochure sans date, mise en ligne en 2024.",
   "lien_officiel": "https://ensa-tetouan.ac.ma/",
+  "adresse": {
+    "valeur": "M'haneche II, BP 2121, Tétouan",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 35.56231,
@@ -168,6 +175,13 @@
       "url": "https://www.openstreetmap.org/way/798304262",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "contact",
+      "titre": "9rayti : fiche ENSA Tétouan",
+      "url": "https://www.9rayti.com/ecole/ensa-tetouan",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

@@ -16,6 +16,20 @@
   ],
   "presentation": "Une école de l'Université Sultan Moulay Slimane. En 2026-2027 : 910 places en première année de DUT. Les bachelors ouverts restent à trouver.",
   "lien_officiel": "https://estbm.ac.ma/",
+  "adresse": {
+    "valeur": "Campus universitaire M'ghila, BP 591, 23000 Béni Mellal",
+    "annee": null,
+    "sources": [
+      "adresse"
+    ]
+  },
+  "telephone": {
+    "valeur": "0523 48 41 68",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 32.3756615,
@@ -196,6 +210,20 @@
       "id": "google-maps",
       "titre": "Google Maps (fiche de l'établissement)",
       "url": "https://www.google.com/maps?q=32.3756615,-6.31674",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "contact",
+      "titre": "EST Béni Mellal : site officiel, contact",
+      "url": "https://estbm.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "adresse",
+      "titre": "9rayti : fiche EST Béni Mellal",
+      "url": "https://www.9rayti.com/ecole/est-beni-mellal",
       "officielle": false,
       "consulte_le": "2026-12-27"
     }

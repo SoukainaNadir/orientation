@@ -28,6 +28,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - **Positions relevées sur OpenStreetMap :** le repère de la FST Guelmim et celui de la faculté des langues d'Aït Melloul ont été posés par des contributeurs, sans contour du bâtiment.
 - **Positions relevées sur Wikidata :** AIAC, École des beaux-arts de Casablanca, EST Agadir, FST Fès et faculté des lettres Dhar El Mehraz. Celle de l'EST Agadir est approximative.
 - **Adresses et téléphones :** quand le site de l'école n'a pas pu être lu, ils viennent de 9rayti ou d'Etudiant.ma et portent la mention « Source secondaire ». Certaines de ces pages sont anciennes : appeler avant de se déplacer.
+- **ISPITS, adresses :** elles viennent de 9rayti, qui cite encore l'ancien nom (IFCS). Celle de Marrakech n'est pas reprise : 9rayti la place dans la médina, alors que Google Maps montre l'hôpital Ibn Tofaïl. Aucun téléphone n'a été trouvé.
+- **Adresses anciennes écartées :** ENCG Béni Mellal (l'école a un nouveau siège au campus M'ghila) et le téléphone de l'ENSA Fès, donné avec une ancienne adresse.
 - **Faculté de droit et d'économie de Marrakech (FSJES) :** le site de l'université liste maintenant deux facultés, « Sciences juridiques et politiques » et « Économie et gestion ». La fiche reste à séparer en deux.
 - **ESEF Agadir :** le site donne deux lieux, Aït Melloul et le nouveau complexe universitaire d'Agadir.
 - **Positions relevées sur Google Maps :** quatre sont à confirmer en premier. EST Ouarzazate : la fiche n'a pas de site officiel. EST Taounate : le repère montre l'Agence nationale des plantes médicinales. ISPITS Tanger : deux sites existent, le repère montre celui de la ville. ISPITS Guelmim : fiche presque vide. Celle de l'ESMAB est le campus de l'Université privée de Fès, et celle de la FMP Errachidia montre ses locaux provisoires à la FST.
@@ -173,10 +175,14 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### Instituts supérieurs des professions infirmières et techniques de santé
 
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Un bac de 2025 ou de 2026. Les bacs sciences expérimentales (sciences physiques, SVT…) ouvrent toutes les options, et les bacs sciences mathématiques toutes sauf assistant social. Le bac lettres modernes permet l'orthophonie, la psychomotricité, l'ergothérapie et l'assistance sociale. On choisit une seule option, et l'institut est fixé selon la direction provinciale où on a passé le bac.
 - [ ] [Maroc.ma : communiqué du ministère de la Santé sur le concours des ISPITS (2025)](https://www.maroc.ma/fr/actualites/concours-dacces-aux-ispits-le-ministere-de-la-sante-affirme-son-engagement-pour-lequite-et)
   - acces / niveaux : après le bac
   - acces / mode : concours
-  - acces / conditions : Un bac scientifique de 2025 ou de 2026. Trois options acceptent aussi le bac lettres : orthophonie, psychomotricité et assistant social. On choisit un seul institut, une seule filière et une seule option. L'institut possible dépend de la filière et de la direction provinciale où le bac a été obtenu.
 - [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
   - formations / diplome : Licence en sciences infirmières
 - [ ] [Ministère de la Santé : présentation des ISPITS](https://www.sante.gov.ma/Pages/Org%20sous-tutelle/ISPITS.aspx)
@@ -190,14 +196,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
   - formations / diplome : Licence professionnelle
   - formations / duree annees : 3
-- [ ] [Dreamjob : concours des ISPITS 2026-2027](https://www.dreamjob.ma/orientation/inscription-concours-ispits-2026-2027/) **(source secondaire)**
-  - acces / conditions : Un bac scientifique de 2025 ou de 2026. Trois options acceptent aussi le bac lettres : orthophonie, psychomotricité et assistant social. On choisit un seul institut, une seule filière et une seule option. L'institut possible dépend de la filière et de la direction provinciale où le bac a été obtenu.
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
-  - acces / conditions : Un bac scientifique de 2025 ou de 2026. Trois options acceptent aussi le bac lettres : orthophonie, psychomotricité et assistant social. On choisit un seul institut, une seule filière et une seule option. L'institut possible dépend de la filière et de la direction provinciale où le bac a été obtenu.
-- [ ] [Dreamjob : options et calendrier des épreuves des ISPITS 2026-2027](https://www.dreamjob.ma/orientation/resultats-preselection-concours-ispits-2026-2027/) **(source secondaire)**
-- [ ] [Orientation-Chabab : concours des ISPITS 2026-2027](https://orientation-chabab.com/actualite/inscription-concours-ispits) **(source secondaire)**
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Un bac scientifique de 2025 ou de 2026. Trois options acceptent aussi le bac lettres : orthophonie, psychomotricité et assistant social. On choisit un seul institut, une seule filière et une seule option. L'institut possible dépend de la filière et de la direction provinciale où le bac a été obtenu.
 
 ## Écoles
 
@@ -266,6 +264,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (72 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Quartier Mohammed VI, Ihchach, BP 1301, 80030 Agadir
+  - telephone : 0528 22 91 15
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=30.4240666,-9.5791604)
+  - coordonnees : 30.4240666, -9.5791604
 
 ### CPGE d'El Jadida, lycée Errazi
 
@@ -275,8 +277,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (72 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/?mlat=33.23905&mlon=-8.49978#map=18/33.23905/-8.49978)
-  - coordonnees : 33.23905, -8.49978
+  - telephone : 0523 34 32 87
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.2376508,-8.5004133)
+  - coordonnees : 33.2376508, -8.5004133
 
 ### CPGE d'Errachidia, lycée Moulay Ali Chérif
 
@@ -284,6 +287,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (128 places, 2026-2027)
   - filieres : Technologie et sciences industrielles (TSI) (30 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=31.920657,-4.425885)
+  - coordonnees : 31.920657, -4.425885
 
 ### CPGE d'Oujda, lycée Omar Ibn Abdelaziz
 
@@ -291,8 +296,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (93 places, 2026-2027)
   - filieres : Technologie et sciences industrielles (TSI) (64 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/293798141)
-  - coordonnees : 34.67755, -1.92053
+  - adresse : Boulevard Allal Ben Abdellah, Sidi Ziane, Oujda
+  - telephone : 0536 68 31 89
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.6776383,-1.9200516)
+  - coordonnees : 34.6776383, -1.9200516
 
 ### CPGE de Benguerir, lycée Mohammed VI d'excellence
 
@@ -307,6 +314,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI) (2026)
   - filieres : Technologie et sciences industrielles (TSI) (2026)
   - frais : Bourse complète (cours, logement, repas) pour les admissions par le classement national. Pour les admissions sur tests ou entretien : participation selon les revenus, avec des bourses partielles.
+- [ ] [OpenStreetMap : centre de Benguerir, faute d'adresse](https://www.openstreetmap.org/relation/5175806)
+  - coordonnees : 32.23274, -7.9465, approximative
 
 ### CPGE de Béni Mellal, lycée Mohammed V
 
@@ -314,8 +323,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (64 places, 2026-2027)
   - filieres : Technologie et sciences industrielles (TSI) (64 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/node/11187355969)
-  - coordonnees : 32.34954, -6.34373
+  - adresse : Boulevard du 20 Août, Aïn Asserdoun, 23002 Béni Mellal
+  - telephone : 0523 48 32 43
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.3498256,-6.3452151)
+  - coordonnees : 32.3498256, -6.3452151
 
 ### CPGE de Casablanca, lycée Al Khansaa
 
@@ -324,6 +335,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (36 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : 15, rue Riad, Sidi Belyout, Casablanca
+  - telephone : 0522 22 33 07
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.5852257,-7.617004)
+  - coordonnees : 33.5852257, -7.617004
 
 ### CPGE de Casablanca, lycée d'excellence Mohammed VI
 
@@ -342,14 +357,19 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (175 places, 2026-2027)
   - filieres : Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI) (70 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/214267811)
-  - coordonnees : 33.57748, -7.61374
+  - adresse : Boulevard du 2 Mars, Derb Soltan, 20000 Casablanca
+  - telephone : 0522 28 60 01
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.5779418,-7.6121595)
+  - coordonnees : 33.5779418, -7.6121595
 
 ### CPGE de Dakhla, centre Okba Ibn Nafea
 
 - [ ] [Annexes de la note 055x26 : places par centre, parts par bac et calendrier 2026 (PDF en arabe)](https://www.cpge.ac.ma/documents/Selection/2026/CPGE_NoteSelection_Annexes.pdf)
   - filieres : Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - telephone : 0528 93 16 34
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=23.7124333,-15.9476567)
+  - coordonnees : 23.7124333, -15.9476567
 
 ### CPGE de Fès, lycée Moulay Idriss
 
@@ -358,8 +378,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI) (68 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/317530083)
-  - coordonnees : 34.06022, -4.98599
+  - adresse : Bab Jiaf, Al Batha, Fès
+  - telephone : 0535 63 31 60
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0539393,-4.9859777)
+  - coordonnees : 34.0539393, -4.9859777
 
 ### CPGE de Guelmim, lycée Bab Essahra
 
@@ -368,8 +390,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI) (60 places, 2026-2027)
   - filieres : Économique et commerciale, voie scientifique (ECS) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/node/5247477223)
-  - coordonnees : 28.99498, -10.05118
+  - telephone : 0528 87 21 09
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=28.9947362,-10.0508273)
+  - coordonnees : 28.9947362, -10.0508273
 
 ### CPGE de Kénitra, lycée Mohammed VI
 
@@ -379,16 +402,20 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (36 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/node/11519279939)
-  - coordonnees : 34.24366, -6.57486
+  - adresse : Route 405, près de l'Institut royal de police, Kénitra
+  - telephone : 0537 37 99 16
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.2435225,-6.573019)
+  - coordonnees : 34.2435225, -6.573019
 
 ### CPGE de Khouribga, lycée Ibn Abdoun
 
 - [ ] [Annexes de la note 055x26 : places par centre, parts par bac et calendrier 2026 (PDF en arabe)](https://www.cpge.ac.ma/documents/Selection/2026/CPGE_NoteSelection_Annexes.pdf)
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (70 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/530082232)
-  - coordonnees : 32.88678, -6.91847
+  - adresse : Boulevard Ibrahim Erroudani, Khouribga
+  - telephone : 0523 49 74 58
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.8872051,-6.9193202)
+  - coordonnees : 32.8872051, -6.9193202
 
 ### CPGE de Laâyoune, lycée Lissane Eddine Ibn Al-Khatib
 
@@ -396,6 +423,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (60 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (30 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - telephone : 0528 89 23 38
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=27.1506357,-13.2057692)
+  - coordonnees : 27.1506357, -13.2057692
 
 ### CPGE de Marrakech, lycée Ibn Timiya
 
@@ -404,14 +434,22 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI) (105 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Hay Hassani, BP 851, 40000 Marrakech
+  - telephone : 0524 34 15 49
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=31.6296148,-8.0505967)
+  - coordonnees : 31.6296148, -8.0505967
 
 ### CPGE de Martil, Lycée Méditerranéen (LYMED)
 
 - [ ] [Portail des CPGE : actualités et liste des centres](https://www.cpge.ac.ma/)
 - [ ] [Portail des CPGE : rapport de rentrée 2025-2026 (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
 - [ ] [Lycée Méditerranéen : site officiel](https://lymed.ma/)
+  - adresse : Tétouan Shore, route de Cabo Negro, Martil
+  - telephone : 0539 97 83 07
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP)
   - frais : Bourse complète (cours, logement, repas) pour les élèves les mieux classés, bourse partielle selon les revenus de la famille.
+- [ ] [OpenStreetMap : centre de Martil, faute de repère plus précis](https://www.openstreetmap.org/relation/2464645)
+  - coordonnees : 35.61744, -5.27415, approximative
 
 ### CPGE de Meknès, lycée Moulay Ismail
 
@@ -419,8 +457,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (108 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/308236948)
-  - coordonnees : 33.90433, -5.54554
+  - telephone : 0535 52 02 17
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.9047346,-5.5451778)
+  - coordonnees : 33.9047346, -5.5451778
 
 ### CPGE de Meknès, lycée Omar Ibn Al-Khattab
 
@@ -428,8 +467,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (124 places, 2026-2027)
   - filieres : Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI) (64 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/1214627130)
-  - coordonnees : 33.88062, -5.56956
+  - adresse : Boulevard Abdelkrim El Khattabi, Sebata, Meknès
+  - telephone : 0535 53 67 90
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.8808864,-5.5694228)
+  - coordonnees : 33.8808864, -5.5694228
 
 ### CPGE de Mohammedia, lycée technique
 
@@ -437,8 +478,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (64 places, 2026-2027)
   - filieres : Technologie et sciences industrielles (TSI) (96 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/422884241)
-  - coordonnees : 33.70484, -7.36392
+  - adresse : Boulevard Hassan II, Mohammedia
+  - telephone : 0523 32 29 52
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.7058141,-7.3638078)
+  - coordonnees : 33.7058141, -7.3638078
 
 ### CPGE de Nador, lycée Abdelkarim Al Khattabi
 
@@ -446,8 +489,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (36 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/225661898)
-  - coordonnees : 35.17148, -2.92332
+  - adresse : BP 133, Nador
+  - telephone : 0536 33 16 37
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.1720809,-2.9230975)
+  - coordonnees : 35.1720809, -2.9230975
 
 ### CPGE de Ouarzazate, lycée Prince Moulay Al Hassan
 
@@ -456,6 +501,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (36 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=30.9228343,-6.9179371)
+  - coordonnees : 30.9228343, -6.9179371
 
 ### CPGE de Rabat, lycée Al-Zahrawi
 
@@ -473,8 +520,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (137 places, 2026-2027)
   - filieres : Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI) (68 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/987232937)
-  - coordonnees : 34.01252, -6.83425
+  - adresse : Avenue Mohammed V, Rabat
+  - telephone : 0537 70 74 60
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0130159,-6.8341137)
+  - coordonnees : 34.0130159, -6.8341137
 
 ### CPGE de Rabat, lycée Omar Al-Khayyam
 
@@ -482,8 +531,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (72 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/330101118)
-  - coordonnees : 34.01588, -6.84292
+  - adresse : Avenue Abdelouahed El Marrakchi, Agdal Riyad, Rabat
+  - telephone : 0537 72 63 92
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0164642,-6.8430018)
+  - coordonnees : 34.0164642, -6.8430018
 
 ### CPGE de Safi, lycée Moulay Abdellah
 
@@ -492,6 +543,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Technologie et sciences industrielles (TSI) (96 places, 2026-2027)
   - filieres : Économique et commerciale, voie scientifique (ECS) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Quartier Sidi Abdelkarim, BP 275, Safi
+  - telephone : 0524 66 94 45
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.3086843,-9.2250993)
+  - coordonnees : 32.3086843, -9.2250993
 
 ### CPGE de Salé, lycée Salmane Al Farissi
 
@@ -499,8 +554,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (105 places, 2026-2027)
   - filieres : Technologie et sciences industrielles (TSI) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/542241660)
-  - coordonnees : 34.03389, -6.79518
+  - adresse : Boulevard de la Marche Verte, Bettana, Salé
+  - telephone : 0579 79 86 88
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0340816,-6.7952484)
+  - coordonnees : 34.0340816, -6.7952484
 
 ### CPGE de Settat, lycée technique
 
@@ -509,8 +566,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (36 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/way/457969356)
-  - coordonnees : 32.99151, -7.61116
+  - adresse : BP 576, Settat
+  - telephone : 0523 72 09 71
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.990375,-7.6094313)
+  - coordonnees : 32.990375, -7.6094313
 
 ### CPGE de Tanger, lycée Moulay Al Hassan
 
@@ -520,8 +579,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Économique et commerciale, voie scientifique (ECS) (36 places, 2026-2027)
   - filieres : Économique et commerciale, voie technologique (ECT) (72 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/node/14015549527)
-  - coordonnees : 35.78234, -5.82393
+  - adresse : Alochar, BP 12044, Tanger
+  - telephone : 0539 93 50 98
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.7823397,-5.8239355)
+  - coordonnees : 35.7823397, -5.8239355
 
 ### CPGE de Taza, lycée Charif Al Idrissi
 
@@ -529,6 +590,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (64 places, 2026-2027)
   - filieres : Économique et commerciale, voie scientifique (ECS) (70 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Hay Mssilla, Taza Haut, 35010 Taza
+  - telephone : 0535 27 09 10
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.2038965,-4.0201908)
+  - coordonnees : 34.2038965, -4.0201908
 
 ### CPGE de Tétouan
 
@@ -536,8 +601,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP) (70 places, 2026-2027)
   - filieres : Technologie et sciences industrielles (TSI) (36 places, 2026-2027)
 - [ ] [Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-- [ ] [OpenStreetMap : position du lycée](https://www.openstreetmap.org/node/14015225700)
-  - coordonnees : 35.5853, -5.33867
+  - adresse : Avenue El Joulane, quartier administratif, Tétouan
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.5853006,-5.3386654)
+  - coordonnees : 35.5853006, -5.3386654
 
 ### École des sciences de l'information
 
@@ -561,6 +627,78 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ESI : site officiel, contact](https://esi.ac.ma/en/)
   - adresse : Avenue Allal El Fassi, Cité Al Irfane, BP 6204, Rabat
   - telephone : 0537 77 49 04
+
+### École Hassania des travaux publics
+
+- [ ] [EHTP : cycle ingénieur](https://www.ehtp.ac.ma/en/ingenieur-ehtp/)
+  - adresse : Km 7, route d'El Jadida, B.P. 8108, Casablanca
+  - telephone : 0520 42 05 12
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / mode : concours
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DEUP ou une licence scientifique : au moins 14/20 de moyenne, aucun semestre sous 13/20 et aucune année redoublée. Écrits de maths et de physique, puis oral en français et en anglais.
+  - formations / diplome : Diplôme d'ingénieur d'État
+  - formations / duree annees : 3
+  - cycles ingenieur : Génie civil
+  - cycles ingenieur : Génie électrique
+  - cycles ingenieur : Ingénierie de l'hydraulique et de l'environnement
+  - cycles ingenieur : Ingénierie de la ville et de l'environnement
+  - cycles ingenieur : Météorologie
+  - cycles ingenieur : Sciences de l'information géographique
+  - cycles ingenieur : Génie informatique
+  - cycles ingenieur : Génie logistique et transports
+- [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - acces / bac sciences physiques : sous conditions
+- [ ] [Notice du concours national commun 2023 : places, filières et adresses (PDF)](https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf)
+  - adresse : Km 7, route d'El Jadida, B.P. 8108, Casablanca
+  - telephone : 0520 42 05 12
+- [ ] [Dreamjob : concours de l'EHTP 2026-2027](https://www.dreamjob.ma/orientation/inscription-concours-ehtp-casablanca-2026-2027/) **(source secondaire)**
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DEUP ou une licence scientifique : au moins 14/20 de moyenne, aucun semestre sous 13/20 et aucune année redoublée. Écrits de maths et de physique, puis oral en français et en anglais.
+  - acces / age : Avec un DEUG, un DEUST ou un DEUP : 22 ans au plus au 31 décembre 2026. Avec une licence : 23 ans au plus.
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/140654873)
+  - coordonnees : 33.548578, -7.650318
+
+### École Mohammadia d'ingénieurs
+
+- [ ] [EMI : cycle d'ingénieur](https://www.emi.ac.ma/education/cycle-d-ingenieur)
+  - adresse : Avenue Ibn Sina, B.P. 765, Agdal, Rabat
+  - telephone : 0537 77 19 05
+  - acces / mode : concours
+  - cycles ingenieur : Génie civil
+  - cycles ingenieur : Génie électrique
+  - cycles ingenieur : Génie industriel
+  - cycles ingenieur : Génie informatique
+  - cycles ingenieur : Génie mécanique
+  - cycles ingenieur : Génie minéral
+  - cycles ingenieur : Génie des procédés industriels
+  - cycles ingenieur : Modélisation et informatique scientifique
+- [ ] [EMI : présentation de l'école](https://www.emi.ac.ma/emi/presentation-de-lecole-mohammadia/)
+- [ ] [EMI : génie informatique](https://www.emi.ac.ma/genie-informatique)
+  - formations / diplome : Diplôme d'ingénieur d'État
+  - formations / duree annees : 3
+  - cycles ingenieur : Génie informatique
+- [ ] [EMI : génie minéral](https://www.emi.ac.ma/genie-mineral)
+  - formations / diplome : Diplôme d'ingénieur d'État
+  - formations / duree annees : 3
+  - cycles ingenieur : Génie minéral
+- [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / mode : concours
+  - acces / bac sciences physiques : sous conditions
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST ou une licence en maths, maths-informatique ou physique (selon le diplôme) : au moins 13/20 de moyenne, aucun semestre sous 12/20 et aucune année redoublée. Écrits de maths et de physique.
+- [ ] [Notice du concours national commun 2023 : places, filières et adresses (PDF)](https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf)
+  - adresse : Avenue Ibn Sina, B.P. 765, Agdal, Rabat
+- [ ] [9rayti : concours d'entrée à l'EMI 2026-2027](https://www.9rayti.com/actualite/emi-concours-dentree-en-1ere-annee-2026-2027) **(source secondaire)**
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST ou une licence en maths, maths-informatique ou physique (selon le diplôme) : au moins 13/20 de moyenne, aucun semestre sous 12/20 et aucune année redoublée. Écrits de maths et de physique.
+  - acces / age : Avec un DEUG ou un DEUST : moins de 22 ans à la date du concours. Avec une licence : moins de 23 ans.
+  - cycles ingenieur : Génie réseaux et télécommunications (2026-2027)
+- [ ] [Dreamjob : concours de l'EMI 2026-2027](https://www.dreamjob.ma/orientation/inscription-concours-emi-rabat-2026-2027/) **(source secondaire)**
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST ou une licence en maths, maths-informatique ou physique (selon le diplôme) : au moins 13/20 de moyenne, aucun semestre sous 12/20 et aucune année redoublée. Écrits de maths et de physique.
+  - acces / age : Avec un DEUG ou un DEUST : moins de 22 ans à la date du concours. Avec une licence : moins de 23 ans.
+  - cycles ingenieur : Génie réseaux et télécommunications (2026-2027)
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/454716405)
+  - coordonnees : 33.998944, -6.853185
 
 ### École nationale d'agriculture de Meknès
 
@@ -601,6 +739,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - telephone : 0528 22 50 41
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=30.4104456,-9.5433195)
   - coordonnees : 30.4104456, -9.5433195
+- [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
 
 ### École nationale d'architecture d'Oujda
 
@@ -620,6 +759,56 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - adresse : Campus du Savoir, Technopole, route nationale N2, BP 432, 60000 Oujda
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.7694662,-1.9454211)
   - coordonnees : 34.7694662, -1.9454211
+- [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
+
+### École nationale d'architecture de Fès
+
+- [ ] [ENA Fès : admission](https://www.enafes.ma/Admission)
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+- [ ] [ENA Fès : programme académique](https://www.enafes.ma/programme)
+  - formations / diplome : Diplôme national d'architecte
+  - formations / duree annees : 6
+- [ ] [ENA Fès : présentation](https://www.enafes.ma/presentation)
+- [ ] [ENA Fès : stages](https://www.enafes.ma/stage)
+- [ ] [ENA Fès : contact](https://www.enafes.ma/contact)
+  - adresse : Parc Fès Shore, route Sidi Hrazem, Fès
+  - telephone : 0535 96 38 32
+- [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
+  - acces / conditions : Nationalité marocaine, moins de 25 ans à la date du concours, baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional et à l'examen national. Présélection sur ces notes : 75 % pour le national, 25 % pour le régional.
+  - acces / age : Moins de 25 ans à la date du concours.
+- [ ] [Tawjihnet : concours des ENA 2026-2027 (source secondaire)](https://www.tawjihnet.net/inscription-ena-architecture-2026-2027/) **(source secondaire)**
+  - acces / conditions : Nationalité marocaine, moins de 25 ans à la date du concours, baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional et à l'examen national. Présélection sur ces notes : 75 % pour le national, 25 % pour le régional.
+  - acces / age : Moins de 25 ans à la date du concours.
+  - frais : Frais de dossier du concours : 100 DH. Frais de scolarité : à vérifier.
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/8244893628)
+  - coordonnees : 34.0041839, -4.9592057
+
+### École nationale d'architecture de Marrakech
+
+- [ ] [ENA Marrakech : site officiel, inscriptions 2026-2027 et contact](https://www.enamarrakech.ac.ma)
+  - adresse : Rue du Temple, Hivernage, BP 40020, Marrakech
+  - telephone : 0524 42 39 91
+- [ ] [ENA Rabat : notre histoire](https://enarabat.ac.ma/ecole-nationale-darchitecture-de-rabat-ecole-nationale-darchitecture-de-rabat-maroc/notre-histoire)
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / diplome : Diplôme d'architecte
+  - formations / duree annees : 6
+- [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Nationalité marocaine, moins de 25 ans à la date du concours, baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional et à l'examen national. Présélection sur ces notes : 75 % pour le national, 25 % pour le régional.
+  - acces / age : Moins de 25 ans à la date du concours.
+- [ ] [Tawjihnet : concours des ENA 2026-2027 (source secondaire)](https://www.tawjihnet.net/inscription-ena-architecture-2026-2027/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Nationalité marocaine, moins de 25 ans à la date du concours, baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional et à l'examen national. Présélection sur ces notes : 75 % pour le national, 25 % pour le régional.
+  - acces / age : Moins de 25 ans à la date du concours.
+  - frais : Frais de dossier du concours : 100 DH. Frais de scolarité : à vérifier.
+- [ ] [OpenStreetMap : rue du Temple, position approximative](https://www.openstreetmap.org/way/15164222)
+  - coordonnees : 31.622884, -8.0012721, approximative
 
 ### École nationale d'architecture de Rabat
 
@@ -642,6 +831,34 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ENA Rabat : site officiel, contact](https://www.enarabat.ac.ma/)
   - adresse : Avenue Allal El Fassi, Madinat Al Irfane, Rabat
   - telephone : 0537 67 84 51
+- [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
+
+### École nationale d'architecture de Tétouan
+
+- [ ] [ENA Rabat : notre histoire](https://enarabat.ac.ma/ecole-nationale-darchitecture-de-rabat-ecole-nationale-darchitecture-de-rabat-maroc/notre-histoire)
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / diplome : Diplôme d'architecte
+  - formations / duree annees : 6
+- [ ] [Site des inscriptions au concours des ENA](https://www.concoursena.ma) (page pas encore ouverte)
+- [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
+  - adresse : Avenue 9 Avril, Mhannech II, BP 2111, 93002 Tétouan
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Nationalité marocaine, moins de 25 ans à la date du concours, baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional et à l'examen national. Présélection sur ces notes : 75 % pour le national, 25 % pour le régional.
+  - acces / age : Moins de 25 ans à la date du concours.
+- [ ] [Tawjihnet : concours des ENA 2026-2027 (source secondaire)](https://www.tawjihnet.net/inscription-ena-architecture-2026-2027/) **(source secondaire)**
+  - adresse : Avenue 9 Avril, Mhannech II, BP 2111, 93002 Tétouan
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Nationalité marocaine, moins de 25 ans à la date du concours, baccalauréat scientifique, technique ou économique, avec au moins 12/20 à l'examen régional et à l'examen national. Présélection sur ces notes : 75 % pour le national, 25 % pour le régional.
+  - acces / age : Moins de 25 ans à la date du concours.
+  - frais : Frais de dossier du concours : 100 DH. Frais de scolarité : à vérifier.
+- [ ] [Orientation Chabab : ENA Tétouan (source secondaire)](https://orientation-chabab.com/ecole/ena-tetouan) **(source secondaire)**
+  - telephone : 0539 99 88 57
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1456607519)
+  - coordonnees : 35.5594026, -5.3666681
 
 ### École nationale de commerce et de gestion d'Agadir
 
@@ -658,6 +875,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Marketing digital (2024-2025)
   - filieres : Commerce international (2024-2025)
 - [ ] [ENCG Agadir : présentation](https://encga.uiz.ac.ma/)
+  - adresse : Rue Hachtouka, Hay Salam, BP 37/S, Agadir
+  - telephone : 0528 22 57 48
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/381332272)
   - coordonnees : 30.40263, -9.55512
 
@@ -677,6 +896,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [9rayti : ENCG El Jadida](https://www.9rayti.com/ecole/encg-el-jadida) **(source secondaire)**
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/320947331)
   - coordonnees : 33.24882, -8.51302
+- [ ] [Etudiant.ma : fiche ENCG El Jadida](https://www.etudiant.ma/etablissements/encg-el-jadida/contacter) **(source secondaire)**
+  - adresse : Angle avenue Ahmed Chaouki et rue de Fès, BP 122, 24000 El Jadida
+  - telephone : 0523 39 44 35
 
 ### École nationale de commerce et de gestion d'Oujda
 
@@ -686,6 +908,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [9rayti : ENCG Oujda](https://www.9rayti.com/ecole/encg-oujda) **(source secondaire)**
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/326451350)
   - coordonnees : 34.65195, -1.89779
+- [ ] [Etudiant.ma : fiche ENCG Oujda](https://www.etudiant.ma/etablissements/encg-oujda/contacter) **(source secondaire)**
+  - adresse : Complexe universitaire, BP 658, 60000 Oujda
+  - telephone : 0536 50 69 89
 
 ### École nationale de commerce et de gestion de Béni Mellal
 
@@ -704,6 +929,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ENCG Béni Mellal : présentation](https://encgbm.usms.ac.ma/)
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.3715114,-6.3150881)
   - coordonnees : 32.3715114, -6.3150881
+- [ ] [ENCG Béni Mellal : site officiel, contact](https://encgbm.usms.ac.ma/contact/)
+  - telephone : 0523 42 84 44
 
 ### École nationale de commerce et de gestion de Casablanca
 
@@ -717,6 +944,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Marketing et action commerciale (2026-2027)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/422448530)
   - coordonnees : 33.59293, -7.53269
+- [ ] [ENCG Casablanca : site officiel, contact](https://www.encgcasa.ma/)
+  - adresse : BP 2725, Aïn Sebaâ, Casablanca
+  - telephone : 0522 66 08 52
 
 ### École nationale de commerce et de gestion de Dakhla
 
@@ -725,12 +955,17 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [9rayti : ENCG Dakhla](https://www.9rayti.com/ecole/encg-dakhla) **(source secondaire)**
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=23.7610094,-15.9142945)
   - coordonnees : 23.7610094, -15.9142945
+- [ ] [Université Ibn Zohr : ENCG Dakhla](https://www.uiz.ac.ma/ecole-nationale-de-commerce-et-de-gestion-dakhla)
+  - adresse : BP 386, Dakhla
+  - telephone : 0528 93 58 53
 
 ### École nationale de commerce et de gestion de Fès
 
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux ENCG 2026-2027 (PDF en arabe, sur le site de l'ENCG Béni Mellal)](https://encgbm.usms.ac.ma/wp-content/uploads/2026/07/Note-ENCG_2026_2027.pdf)
   - troncs communs : Années préparatoires (430 places, 2026-2027)
 - [ ] [ENCG Fès : présentation](https://www.encg.usmba.ac.ma/)
+  - adresse : Route d'Imouzzer, BP A81, 30000 Fès
+  - telephone : 0535 62 29 32
 - [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q3578114)
   - coordonnees : 34.0011, -4.9915
 
@@ -752,6 +987,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Notice du concours CNAEM 2024 : adresses des ENCG (PDF, sur le site de l'ENCG Casablanca)](https://encgcasa.ma/documents/346/notice_cnaem_2024.pdf)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/6176287049)
   - coordonnees : 34.24756, -6.58473
+- [ ] [Etudiant.ma : fiche ENCG Kénitra](https://www.etudiant.ma/etablissements/encg-kenitra) **(source secondaire)**
+  - adresse : Campus universitaire, BP 1420, 14000 Kénitra
+  - telephone : 0537 32 94 21
 
 ### École nationale de commerce et de gestion de Marrakech
 
@@ -771,6 +1009,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Notice du concours CNAEM 2024 : adresses des ENCG (PDF, sur le site de l'ENCG Casablanca)](https://encgcasa.ma/documents/346/notice_cnaem_2024.pdf)
 - [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q3578116)
   - coordonnees : 31.6517, -8.00172
+- [ ] [Université Cadi Ayyad : liste des établissements](https://www.uca.ma/fr/etablissements)
+  - adresse : Avenue Allal El Fassi, Amerchich, BP 3748, Marrakech
+  - telephone : 0524 30 46 92
 
 ### École nationale de commerce et de gestion de Meknès
 
@@ -782,6 +1023,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Commerce international
   - filieres : Marketing digital
 - [ ] [ENCG Meknès : présentation](https://www.encg.umi.ac.ma/)
+  - adresse : BP 3102, Toulal, Meknès
+  - telephone : 0535 45 20 92
 - [ ] [Notice du concours CNAEM 2024 : adresses des ENCG (PDF, sur le site de l'ENCG Casablanca)](https://encgcasa.ma/documents/346/notice_cnaem_2024.pdf)
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.8841608,-5.5845084)
   - coordonnees : 33.8841608, -5.5845084
@@ -803,6 +1046,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Université Hassan Ier : ENCG de Settat](https://www.uh1.ac.ma/composantes/sciences-juridiques-politiques-economiques-et-de-gestion/ecole-nationale-de-commerce-et-de-gestion-de-settat/)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/292378419)
   - coordonnees : 33.03358, -7.61659
+- [ ] [Etudiant.ma : fiche ENCG Settat](https://www.etudiant.ma/etablissements/encg-settat) **(source secondaire)**
+  - adresse : Km 3, route de Casablanca, BP 658, Settat
+  - telephone : 0523 40 12 02
 
 ### École nationale de commerce et de gestion de Tanger
 
@@ -811,6 +1057,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ENCG Tanger : diplôme de l'ENCG et accès](https://encgt.ma/diplome-de-lencg/)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1593718372)
   - coordonnees : 35.75578, -5.8437
+- [ ] [ENCG Tanger : site officiel, contact](https://encgt.ma/)
+  - adresse : Route de l'Aéroport, BP 1255, 90000 Tanger
+  - telephone : 0539 31 34 87
 
 ### École nationale des sciences appliquées d'Agadir
 
@@ -832,12 +1081,17 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/387621328)
   - coordonnees : 30.40606, -9.52981
+- [ ] [ENSA Agadir : site officiel, contact](https://www.ensa-agadir.ac.ma/)
+  - adresse : Avenue Tamsoult, 80000 Agadir
+  - telephone : 0528 22 83 13
 
 ### École nationale des sciences appliquées d'Al Hoceïma
 
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)](https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf)
   - troncs communs : Deux années préparatoires (350 places, 2026-2027)
 - [ ] [ENSA Al Hoceïma : formations](https://ensah.ma/)
+  - adresse : Ajdir, BP 03, Al Hoceïma
+  - telephone : 0539 80 57 12
   - cycles ingenieur : Génie civil
   - cycles ingenieur : Génie informatique
   - cycles ingenieur : Ingénierie des données
@@ -869,6 +1123,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/414813392)
   - coordonnees : 33.25083, -8.43471
+- [ ] [ENSA El Jadida : site officiel, contact](https://www.ensaj.ucd.ac.ma/)
+  - adresse : Route d'Azemmour, El Haouzia, BP 5096, 24002 El Jadida
+  - telephone : 0523 34 48 22
 
 ### École nationale des sciences appliquées d'Oujda
 
@@ -889,6 +1146,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/2965762269)
   - coordonnees : 34.6512, -1.89667
+- [ ] [9rayti : fiche ENSA Oujda](https://www.9rayti.com/ecole/ensa-oujda) **(source secondaire)**
+  - adresse : Complexe universitaire, Hay Al Qods, BP 669, 60000 Oujda
 
 ### École nationale des sciences appliquées de Béni Mellal
 
@@ -904,6 +1163,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q124908420)
   - coordonnees : 32.37501, -6.31634
+- [ ] [ENSA Béni Mellal : site officiel, contact](https://ensabm.usms.ac.ma/contact-us/)
+  - adresse : Campus universitaire M'ghila, BP 591, 23000 Béni Mellal
 
 ### École nationale des sciences appliquées de Berrechid
 
@@ -918,12 +1179,16 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1301400055)
   - coordonnees : 33.25849, -7.58379
+- [ ] [Etudiant.ma : fiche ENSA Berrechid](https://www.etudiant.ma/etablissements/ensa-berrechid) **(source secondaire)**
+  - adresse : Avenue de l'Université, BP 218, Berrechid
+  - telephone : 0522 32 47 58
 
 ### École nationale des sciences appliquées de Fès
 
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)](https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf)
   - troncs communs : Deux années préparatoires (360 places, 2026-2027)
 - [ ] [ENSA Fès : filières](https://ensaf.ac.ma/)
+  - adresse : Avenue Moulay Abdallah, km 5, route d'Imouzzer, Fès
   - cycles ingenieur : Génie du développement numérique et cybersécurité
   - cycles ingenieur : Génie énergétique et systèmes intelligents
   - cycles ingenieur : Génie industriel
@@ -957,12 +1222,16 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/6176411908)
   - coordonnees : 34.24757, -6.58408
+- [ ] [ENSA Kénitra : site officiel, contact](https://ensa.uit.ac.ma/contact/)
+  - adresse : Avenue de l'Université, BP 241, 14000 Kénitra
+  - telephone : 0530 21 45 79
 
 ### École nationale des sciences appliquées de Khouribga
 
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)](https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf)
   - troncs communs : Deux années préparatoires (350 places, 2026-2027)
 - [ ] [9rayti : ENSA Khouribga](https://www.9rayti.com/ecole/ensa-khouribga) **(source secondaire)**
+  - adresse : Boulevard Béni Amir, BP 77, Khouribga
   - cycles ingenieur : Génie électrique : systèmes électroniques embarqués et commandes numériques
   - cycles ingenieur : Génie industriel
   - cycles ingenieur : Génie des procédés de l'énergie et de l'environnement
@@ -971,6 +1240,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q3578142)
   - coordonnees : 32.89718, -6.91376
+- [ ] [ENSA Khouribga : site officiel, contact](http://ensak.usms.ac.ma/ensak/)
+  - telephone : 0523 49 23 35
 
 ### École nationale des sciences appliquées de Marrakech
 
@@ -994,6 +1265,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - cycles ingenieur : Génie biomédical et hospitalier
   - cycles ingenieur : Ingénierie financière innovante
   - cycles ingenieur : Ingénierie mécatronique
+- [ ] [Université Cadi Ayyad : liste des établissements](https://www.uca.ma/fr/etablissements)
+  - adresse : Boulevard Abdelkrim El Khattabi, Guéliz, BP 575, 40000 Marrakech
+  - telephone : 0524 43 47 45
 
 ### École nationale des sciences appliquées de Safi
 
@@ -1011,6 +1285,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/323033278)
   - coordonnees : 32.32638, -9.26359
+- [ ] [Université Cadi Ayyad : liste des établissements](https://www.uca.ma/fr/etablissements)
+  - adresse : Route Sidi Bouzid, BP 63, 46000 Safi
+  - telephone : 0656 20 00 07
 
 ### École nationale des sciences appliquées de Tanger
 
@@ -1028,6 +1305,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/274100247)
   - coordonnees : 35.73702, -5.89514
+- [ ] [ENSA Tanger : site officiel, contact](https://ensat.ac.ma/Portail/contact/)
+  - telephone : 0667 31 21 85
+- [ ] [9rayti : fiche ENSA Tanger](https://www.9rayti.com/ecole/ensa-tanger) **(source secondaire)**
+  - adresse : Route Achakar, BP 1818, Tanger
 
 ### École nationale des sciences appliquées de Tétouan
 
@@ -1045,6 +1326,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/798304262)
   - coordonnees : 35.56231, -5.36442
+- [ ] [9rayti : fiche ENSA Tétouan](https://www.9rayti.com/ecole/ensa-tetouan) **(source secondaire)**
+  - adresse : M'haneche II, BP 2121, Tétouan
 
 ### École nationale forestière d'ingénieurs
 
@@ -1094,6 +1377,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - coordonnees : 33.5594, -7.56616
 - [ ] [Dreamjob : concours des ENSAM 2026-2027, conditions et places](https://www.dreamjob.ma/orientation/inscription-concours-ensam-2026-2027/) **(source secondaire)**
   - troncs communs : Deux années préparatoires intégrées (280 places, 2026-2027)
+- [ ] [ENSAM Casablanca : site officiel, contact](https://www.ensam-casa.ma/)
+  - adresse : 50, avenue Nil, Sidi Othmane, 20670 Casablanca
+  - telephone : 0522 56 42 22
 
 ### École nationale supérieure d'arts et métiers de Meknès
 
@@ -1121,6 +1407,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / diplome : Diplôme d'ingénieur d'État
 - [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q3578197)
   - coordonnees : 33.8571, -5.57162
+- [ ] [ENSAM Meknès : site officiel, contact](https://www.ensam-umi.ac.ma/contact)
+  - adresse : Marjane 2, Al Mansour, BP 15290, 50500 Meknès
+  - telephone : 0535 46 71 60
 
 ### École nationale supérieure d'arts et métiers de Rabat
 
@@ -1133,6 +1422,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - cycles ingenieur : Ingénierie numérique : data science, intelligence artificielle et santé digitale
   - cycles ingenieur : Ingénierie des systèmes énergétiques et environnement
 - [ ] [9rayti : ENSAM Rabat](https://www.9rayti.com/ecole/ensam-rabat) **(source secondaire)**
+  - adresse : Avenue de l'Armée Royale, Madinat Al Irfane, BP 6207, Rabat
   - formations / diplome : Diplôme d'ingénieur d'État
   - formations / duree annees : 5
   - troncs communs : Deux années préparatoires (300 places, 2026-2027)
@@ -1143,6 +1433,39 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 5
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/280121158)
   - coordonnees : 33.96896, -6.87667
+
+### École nationale supérieure d'électricité et de mécanique
+
+- [ ] [ENSEM : formation initiale](https://portal.ensem.ac.ma/formations-initiales/)
+  - telephone : 0522 23 07 89
+  - acces / niveaux : après bac+2
+  - acces / mode : concours
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DEUP ou un DUT en maths, physique ou informatique : au moins 14/20 à chacun des trois premiers semestres. Écrit de maths, plus une matière de la spécialité.
+  - formations / diplome : Diplôme d'ingénieur d'État
+  - formations / duree annees : 3
+  - cycles ingenieur : Digitalisation des processus industriels
+  - cycles ingenieur : Génie électrique, systèmes embarqués et télécommunications
+  - cycles ingenieur : Génie des systèmes électriques, réseaux intelligents
+  - cycles ingenieur : Ingénierie automatique, robotique, contrôle intelligent
+  - cycles ingenieur : Conception mécanique et production intégrée
+  - cycles ingenieur : Génie plasturgie pour l'automobile et l'aéronautique
+  - cycles ingenieur : Génie des systèmes mécaniques
+  - cycles ingenieur : Qualité, maintenance et sécurité industrielle
+  - cycles ingenieur : Génie industriel et logistique
+  - cycles ingenieur : Génie logiciel et digitalisation
+- [ ] [ENSEM : concours parallèle 2026-2027](https://portal.ensem.ac.ma/2026/06/24/concours-dacces-en-1ere-annee-du-cycle-ingenieurs-detat-de-lensem-casablanca-2026-2027/)
+  - acces / niveaux : après bac+2
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DEUP ou un DUT en maths, physique ou informatique : au moins 14/20 à chacun des trois premiers semestres. Écrit de maths, plus une matière de la spécialité.
+  - acces / age : Concours de l'école : être né après le 15 septembre 2004.
+- [ ] [ENSEM : épreuves du concours parallèle 2026-2027](https://portal.ensem.ac.ma/2026/06/29/concours-parallele-dacces-en-1ere-annee-du-cycle-ingenieur-detat-de-lensem-casablanca-2026-2027-avis/)
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DEUP ou un DUT en maths, physique ou informatique : au moins 14/20 à chacun des trois premiers semestres. Écrit de maths, plus une matière de la spécialité.
+- [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - acces / bac sciences physiques : sous conditions
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DEUP ou un DUT en maths, physique ou informatique : au moins 14/20 à chacun des trois premiers semestres. Écrit de maths, plus une matière de la spécialité.
+- [ ] [Notice du concours national commun 2023 : places, filières et adresses (PDF)](https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf)
+  - adresse : Km 7, route d'El Jadida, Oasis, B.P. 8118, Casablanca
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/140654865)
+  - coordonnees : 33.539338, -7.656726
 
 ### École nationale supérieure d'informatique et d'analyse des systèmes
 
@@ -1164,6 +1487,75 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - adresse : Avenue Mohammed Ben Abdallah Regragui, Madinat Al Irfane, Rabat
   - telephone : 0537 77 85 79
 
+### École nationale supérieure de l'intelligence artificielle et sciences des données de Taroudant
+
+- [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - acces / niveaux : après le bac, après bac+2
+  - acces / mode : concours
+  - acces / conditions : Après le bac : bac de 2025 ou 2026 en sciences physiques, SVT, sciences mathématiques, ou sciences et technologies électriques ou mécaniques. Inscription en ligne du 19 juin au 15 juillet 2026, écrit le 25 juillet 2026. Après une classe préparatoire MP, PSI ou TSI : concours national commun.
+- [ ] [Tawjihnet : concours de l'ENSIASD après le bac 2026-2027](https://www.tawjihnet.net/bac-ensiasd-taroudant-cycle-preparatoire-2026-2027/) **(source secondaire)**
+  - acces / niveaux : après le bac, après bac+2
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Après le bac : bac de 2025 ou 2026 en sciences physiques, SVT, sciences mathématiques, ou sciences et technologies électriques ou mécaniques. Inscription en ligne du 19 juin au 15 juillet 2026, écrit le 25 juillet 2026. Après une classe préparatoire MP, PSI ou TSI : concours national commun.
+  - formations / duree annees : 5
+  - troncs communs : Deux années préparatoires (2026-2027)
+- [ ] [Tawjihnet : présélection de l'ENSIASD 2026-2027](https://www.tawjihnet.net/preselection-bac-ensiasd-taroudant-cycle-preparatoire-2026-2027/) **(source secondaire)**
+- [ ] [Tawjihnet : résultats de l'ENSIASD 2026-2027](https://www.tawjihnet.net/resultats-definitifs-ensiasd-taroudant-cycle-preparatoire-2026-2027/) **(source secondaire)**
+- [ ] [ENSIASD : règlement intérieur 2026-2027 (PDF, copie sur Tawjihnet)](https://www.tawjihnet.net/actualites/wp-content/uploads/2026/07/Tawjihnet-net-Reglement_interieur_ENSIASD_2026_2027.pdf) **(source secondaire)**
+  - troncs communs : Deux années préparatoires (2026-2027)
+  - cycles ingenieur : Sciences des données, big data et IA (2026-2027)
+  - cycles ingenieur : Data engineering and intelligent systems (2026-2027)
+  - cycles ingenieur : Sécurité IT et confiance numérique (2026-2027)
+  - cycles ingenieur : Ingénierie logicielle (2026-2027)
+  - cycles ingenieur : Management et gouvernance des systèmes d'information (2026-2027)
+- [ ] [9rayti : concours de l'ENSIASD 2026-2027](https://www.9rayti.com/actualite/concours-ensiasd-taroudant-2026-2027-ouverture-des-inscriptions-au-cycle-ingenieur) **(source secondaire)**
+  - acces / niveaux : après le bac, après bac+2
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Après le bac : bac de 2025 ou 2026 en sciences physiques, SVT, sciences mathématiques, ou sciences et technologies électriques ou mécaniques. Inscription en ligne du 19 juin au 15 juillet 2026, écrit le 25 juillet 2026. Après une classe préparatoire MP, PSI ou TSI : concours national commun.
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=30.4933123,-8.866443)
+  - coordonnees : 30.4933123, -8.866443
+
+### École nationale supérieure des mines de Rabat
+
+- [ ] [ENSMR : règlement des études 2025 (PDF)](https://www.enim.ac.ma/wp-content/uploads/2025/09/Reglement-des-etudes-2025_1er-annee.pdf)
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / mode : concours
+  - formations / diplome : Diplôme d'ingénieur d'État
+  - formations / duree annees : 3
+- [ ] [ENSMR : avis des concours parallèles 2026](https://www.enim.ac.ma/avis-de-concours-paralleles-de-lensmr-2026/)
+  - acces / niveaux : après bac+2, après bac+3
+- [ ] [ENSMR : concours 2026 après un bac+2, conditions (PDF)](https://www.enim.ac.ma/wp-content/uploads/2026/06/ConcoursParallele-26_DEUG.pdf)
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DUT, un DEUP ou une licence scientifique : au moins 13/20 de moyenne, deux mentions Assez bien et, pour les bac+2, un diplôme obtenu en quatre semestres. Écrits de maths et de physique.
+  - acces / age : Concours de l'école : 22 ans au plus à la date du concours avec un bac+2, 23 ans au plus avec une licence.
+- [ ] [ENSMR : concours 2026 après une licence, conditions (PDF)](https://www.enim.ac.ma/wp-content/uploads/2026/06/Concours-dacces-en-1e-Annee-cycle-ingenieur-de-ENSMR-2026-Licence-FS-FST.pdf)
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DUT, un DEUP ou une licence scientifique : au moins 13/20 de moyenne, deux mentions Assez bien et, pour les bac+2, un diplôme obtenu en quatre semestres. Écrits de maths et de physique.
+  - acces / age : Concours de l'école : 22 ans au plus à la date du concours avec un bac+2, 23 ans au plus avec une licence.
+- [ ] [ENSMR : admission et coordonnées](https://www.enim.ac.ma/admission/)
+  - adresse : Avenue Hadj Ahmed Cherkaoui, B.P. 753, Agdal, Rabat
+- [ ] [ENSMR : histoire de l'école](https://www.enim.ac.ma/lenim/)
+- [ ] [Notice du concours national commun 2023 : places, filières et adresses (PDF)](https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf)
+  - telephone : 0537 68 02 30
+  - cycles ingenieur : Aménagement et exploitation des sols et sous-sols (2023-2024)
+  - cycles ingenieur : Génie civil et minier (2023-2024)
+  - cycles ingenieur : Électromécanique (2023-2024)
+  - cycles ingenieur : Maintenance industrielle (2023-2024)
+  - cycles ingenieur : Génie énergétique (2023-2024)
+  - cycles ingenieur : Efficacité énergétique et intégration des énergies renouvelables (2023-2024)
+  - cycles ingenieur : Environnement et sécurité industriels (2023-2024)
+  - cycles ingenieur : Ingénierie des procédés industriels (2023-2024)
+  - cycles ingenieur : Matériaux et contrôle qualité (2023-2024)
+  - cycles ingenieur : Génie industriel (2023-2024)
+  - cycles ingenieur : Génie productique (2023-2024)
+  - cycles ingenieur : Génie informatique (2023-2024)
+- [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - adresse : Avenue Hadj Ahmed Cherkaoui, B.P. 753, Agdal, Rabat
+  - telephone : 0537 68 02 30
+  - acces / bac sciences physiques : sous conditions
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DUT, un DEUP ou une licence scientifique : au moins 13/20 de moyenne, deux mentions Assez bien et, pour les bac+2, un diplôme obtenu en quatre semestres. Écrits de maths et de physique.
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/198052509)
+  - coordonnees : 34.000077, -6.854825
+
 ### École normale supérieure de Casablanca
 
 - [ ] [ENS Casablanca : pré-inscription en licence d'éducation 2026-2027](https://www.enscasa.ac.ma/preinscription-licences/)
@@ -1177,6 +1569,37 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - coordonnees : 33.53925, -7.65897
 - [ ] [9rayti : fiche ENS Casablanca](https://www.9rayti.com/ecole/ens-casablanca) **(source secondaire)**
   - adresse : Route d'El Jadida, BP 50069, Ghandi, Casablanca
+
+### École normale supérieure de l'enseignement technique de Mohammedia
+
+- [ ] [ENSET Mohammedia : formation initiale](https://enset-media.ac.ma/formation-initiale/)
+  - formations / diplome : Diplôme d'ingénieur d'État
+  - cycles ingenieur : Ingénierie informatique, big data et cloud computing
+  - cycles ingenieur : Génie du logiciel et des systèmes informatiques distribués
+  - cycles ingenieur : Génie électrique et contrôle des systèmes industriels
+  - cycles ingenieur : Ingénierie informatique, cybersécurité et confiance numérique
+  - cycles ingenieur : Génie électrique et énergies renouvelables
+  - cycles ingenieur : Génie industriel et logistique
+  - cycles ingenieur : Génie mécanique des systèmes industriels
+- [ ] [ENSET Mohammedia : génie électrique et énergies renouvelables](https://enset-media.ac.ma/formation/geer-genie-electrique-et-energies-renouvelables/)
+  - formations / diplome : Diplôme d'ingénieur d'État
+  - formations / duree annees : 3
+- [ ] [ENSET Mohammedia : présentation](https://enset-media.ac.ma/presentation-de-lenset/)
+- [ ] [ENSET Mohammedia : inscription des admis du concours national commun 2026](https://enset-media.ac.ma/inscription-en-1ere-annee-du-cycle-ingenieur-des-etudiants-issus-du-cnc/)
+  - adresse : Boulevard Hassan II, B.P. 159, Mohammedia
+- [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / mode : concours
+  - acces / bac sciences physiques : sous conditions
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST ou un DUT obtenu en quatre semestres avec au moins 12/20 de moyenne, ou avec une licence scientifique.
+- [ ] [Notice du concours national commun 2023 : places, filières et adresses (PDF)](https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf)
+- [ ] [Orientation-Chabab : ENSET Mohammedia](https://orientation-chabab.com/ecole/enset-mohammedia) **(source secondaire)**
+  - telephone : 0523 32 22 20
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / mode : concours
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST ou un DUT obtenu en quatre semestres avec au moins 12/20 de moyenne, ou avec une licence scientifique.
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/521261490)
+  - coordonnees : 33.7053, -7.361475
 
 ### École Royale de Gendarmerie de Marrakech
 
@@ -1219,6 +1642,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Forces Armées Royales : portail de recrutement](https://recrutement.far.ma/Concours?categorieId=3) (page pas encore ouverte)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/591899001)
   - coordonnees : 33.6056, -7.62517
+- [ ] [Portail des CPGE : établissements publics, adresses et téléphones](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
+  - adresse : Boulevard Sour Jdid, Casablanca
+  - telephone : 0522 27 84 51
 
 ### École supérieure de l'éducation et de la formation d'Agadir
 
@@ -1298,6 +1724,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - bachelors : Audit et contrôle de gestion
 - [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q3578466)
   - coordonnees : 30.4066, -9.57953
+- [ ] [9rayti : fiche EST Agadir](https://www.9rayti.com/ecole/est-agadir) **(source secondaire)**
+  - adresse : Boulevard Abderrahim Bouabid, cité Riad Salam, BP 33/S, Agadir
+- [ ] [Université Ibn Zohr : EST Agadir](https://www.uiz.ac.ma/ecole-superieure-de-technologie-agadir)
+  - telephone : 0528 23 25 83
 
 ### École supérieure de technologie d'Al Hoceïma
 
@@ -1333,6 +1763,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 1
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/1187021184)
   - coordonnees : 31.5074, -9.76044
+- [ ] [Université Cadi Ayyad : liste des établissements](https://www.uca.ma/fr/etablissements)
+  - adresse : Km 9, route d'Agadir, Essaouira Al Jadida, BP 383, Essaouira
+  - telephone : 0524 79 20 64
 
 ### École supérieure de technologie d'Oujda
 
@@ -1359,6 +1792,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [EST Meknès : bachelor génie civil BTP et BIM](https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/2965762266)
   - coordonnees : 34.64915, -1.89776
+- [ ] [Etudiant.ma : fiche EST Oujda](https://etudiant.ma/entities/est-oujda) **(source secondaire)**
+  - adresse : Complexe universitaire, cité Al Qods, BP 473, Oujda
+  - telephone : 0536 50 02 28
 
 ### École supérieure de technologie de Béni Mellal
 
@@ -1378,6 +1814,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [EST Meknès : bachelor génie civil BTP et BIM](https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/)
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.3756615,-6.31674)
   - coordonnees : 32.3756615, -6.31674
+- [ ] [EST Béni Mellal : site officiel, contact](https://estbm.ac.ma/)
+  - telephone : 0523 48 41 68
+- [ ] [9rayti : fiche EST Béni Mellal](https://www.9rayti.com/ecole/est-beni-mellal) **(source secondaire)**
+  - adresse : Campus universitaire M'ghila, BP 591, 23000 Béni Mellal
 
 ### École supérieure de technologie de Casablanca
 
@@ -1408,6 +1848,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - bachelors : E-commerce et marketing digital
   - bachelors : Comptabilité, finance et audit
   - bachelors : Entrepreneuriat digital
+- [ ] [EST Casablanca : site officiel, contact](https://www.est-uh2c.ac.ma/contact/)
+  - adresse : Km 7, route d'El Jadida, Casablanca
+  - telephone : 0522 25 22 45
 
 ### École supérieure de technologie de Dakhla
 
@@ -1462,6 +1905,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 1
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.9886619,-5.0024372)
   - coordonnees : 33.9886619, -5.0024372
+- [ ] [EST Fès : site officiel, contact](https://www.est-usmba.ac.ma/)
+  - adresse : Route d'Imouzzer, BP 2427, 30000 Fès
+  - telephone : 0666 21 46 30
 
 ### École supérieure de technologie de Fquih Ben Salah
 
@@ -1480,6 +1926,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - dut : Industries agroalimentaires (80 places, 2026-2027)
   - dut : Informatique décisionnelle et statistiques (130 places, 2026-2027)
 - [ ] [EST Fquih Ben Salah : formations](https://estfbs.usms.ac.ma/)
+  - adresse : Route de Oued Zem, BP 399, Fquih Ben Salah
+  - telephone : 0523 43 49 99
   - bachelors : Génie civil
   - bachelors : Infrastructures, traitement et analyse de données massives
   - bachelors : Sciences agronomiques
@@ -1513,6 +1961,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 1
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/190824961)
   - coordonnees : 29.0014, -10.0828
+- [ ] [Université Ibn Zohr : EST Guelmim](https://www.uiz.ac.ma/ecole-superieure-de-technologie-guelmim)
+  - adresse : Avenue Abou Maachar Al Balkhi, BP 1317, Guelmim
+  - telephone : 0528 77 02 73
 
 ### École supérieure de technologie de Kénitra
 
@@ -1558,6 +2009,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [EST Meknès : bachelor génie civil BTP et BIM](https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/)
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.9783278,-5.6518669)
   - coordonnees : 32.9783278, -5.6518669
+- [ ] [Etudiant.ma : fiche EST Khénifra](https://www.etudiant.ma/etablissements/est-khenifra) **(source secondaire)**
+  - adresse : BP 170, 54000 Khénifra
+  - telephone : 0535 38 45 91
 
 ### École supérieure de technologie de Laâyoune
 
@@ -1578,6 +2032,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [EST Meknès : bachelor génie civil BTP et BIM](https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/316771246)
   - coordonnees : 27.13026, -13.1382
+- [ ] [EST Laâyoune : site officiel, contact](https://w2.estl.ac.ma/)
+  - adresse : Quartier 25 Mars, BP 3007, Laâyoune
+- [ ] [Université Ibn Zohr : EST Laâyoune](https://www.uiz.ac.ma/ecole-superieure-de-technologie-laayoune)
+  - telephone : 0658 56 60 33
 
 ### École supérieure de technologie de Meknès
 
@@ -1615,6 +2073,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - bachelors : Ingénierie et innovation financière
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/307417838)
   - coordonnees : 33.85698, -5.57994
+- [ ] [9rayti : fiche EST Meknès](https://www.9rayti.com/ecole/est-meknes) **(source secondaire)**
+  - adresse : Km 5, route d'Agouray, Toulal, BP 3103, 50040 Meknès
+- [ ] [Etudiant.ma : fiche EST Meknès](https://etudiant.ma/etablissements/est-meknes/contacter) **(source secondaire)**
+  - telephone : 0535 46 70 86
 
 ### École supérieure de technologie de Nador
 
@@ -1636,6 +2098,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [EST Meknès : bachelor génie civil BTP et BIM](https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/)
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.0663826,-2.9127911)
   - coordonnees : 35.0663826, -2.9127911
+- [ ] [9rayti : fiche EST Nador](https://www.9rayti.com/ecole/est-nador) **(source secondaire)**
+  - adresse : BP 1458, 62000 Nador
 
 ### École supérieure de technologie de Ouarzazate
 
@@ -1672,6 +2136,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 1
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.3078107,-9.2165602)
   - coordonnees : 32.3078107, -9.2165602
+- [ ] [Université Cadi Ayyad : liste des établissements](https://www.uca.ma/fr/etablissements)
+  - adresse : Route Dar Si Aïssa, BP 89, 46000 Safi
+  - telephone : 0524 62 50 53
 
 ### École supérieure de technologie de Salé
 
@@ -1694,6 +2161,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [EST Meknès : bachelor génie civil BTP et BIM](https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/384086919)
   - coordonnees : 34.04981, -6.81243
+- [ ] [9rayti : fiche EST Salé](https://www.9rayti.com/ecole/est-sale-bis) **(source secondaire)**
+  - adresse : Avenue Prince Héritier Sidi Mohammed, BP 227, Salé Médina
+- [ ] [Etudiant.ma : fiche EST Salé](https://www.etudiant.ma/etablissements/est-sale) **(source secondaire)**
+  - telephone : 0537 88 15 62
 
 ### École supérieure de technologie de Sidi Bennour
 
@@ -1708,6 +2179,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [EST Meknès : bachelor génie civil BTP et BIM](https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/)
 - [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q98182325)
   - coordonnees : 32.64861, -8.42369
+- [ ] [EST Sidi Bennour : site officiel, contact](https://www.estsb.ucd.ac.ma/contact/)
+  - adresse : Avenue des FAR, BP 180, 24350 Sidi Bennour
 
 ### École supérieure de technologie de Taounate
 
@@ -1747,6 +2220,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [EST Meknès : bachelor génie civil BTP et BIM](https://www.est.umi.ac.ma/formations/genie-civil-btp-bim/)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1190283389)
   - coordonnees : 32.06279, -7.37554
+- [ ] [Université Cadi Ayyad : liste des établissements](https://www.uca.ma/fr/etablissements)
+  - adresse : Km 8, route de Béni Mellal, BP 104, El Kelaa des Sraghna
+  - telephone : 0524 41 65 86
 
 ### École supérieure des beaux-arts de Casablanca
 
@@ -1803,6 +2279,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Médecine dentaire (190 places, 2026-2027)
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.5729851,-7.6210203)
   - coordonnees : 33.5729851, -7.6210203
+- [ ] [FMD Casablanca : site officiel, contact](https://www.fmd-uh2c.ac.ma/?page_id=1148)
+  - adresse : Rue Abou Al Alaa Zahar, Mers Sultan, BP 9157, 21100 Casablanca
+  - telephone : 0522 27 31 30
 
 ### Faculté de médecine dentaire de Rabat
 
@@ -1819,10 +2298,16 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Médecine dentaire (170 places, 2026-2027)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/482731506)
   - coordonnees : 33.98043, -6.87046
+- [ ] [9rayti : fiche FMD Rabat](https://www.9rayti.com/ecole/fmd-rabat) **(source secondaire)**
+  - adresse : Madinat Al Irfane, BP 6212, Rabat
+- [ ] [Etudiant.ma : fiche FMD Rabat](https://www.etudiant.ma/etablissements/fmd-rabat) **(source secondaire)**
+  - telephone : 0537 77 07 97
 
 ### Faculté de médecine et de pharmacie d'Agadir
 
 - [ ] [FMP Agadir : site de la faculté](https://fmpa.uiz.ac.ma/)
+  - adresse : Quartier Tilila, BP 7519, 80060 Agadir
+  - telephone : 0528 22 71 70
 - [ ] [Université Ibn Zohr : doctorat en médecine, Agadir](https://www.uiz.ac.ma/node/812)
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)](https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf)
   - filieres : Médecine (450 places, 2026-2027)
@@ -1833,6 +2318,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Faculté de médecine et de pharmacie d'Errachidia
 
 - [ ] [FMP Errachidia : site de la faculté](https://www.fmpe.umi.ac.ma/)
+  - adresse : Faculté des sciences et techniques et complexe culturel Ouled Lahaj (locaux provisoires), Errachidia
+  - telephone : 0535 57 44 97
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)](https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf)
   - formations / diplome : Docteur en médecine
   - formations / duree annees : 6
@@ -1848,6 +2335,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Pharmacie (90 places, 2026-2027)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/251532785)
   - coordonnees : 34.65856, -1.91089
+- [ ] [9rayti : fiche FMP Oujda](https://www.9rayti.com/ecole/fmp-oujda) **(source secondaire)**
+  - adresse : BP 4867, 60049 Oujda
 
 ### Faculté de médecine et de pharmacie de Béni Mellal
 
@@ -1867,6 +2356,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / diplome : Doctorat en pharmacie
 - [ ] [FMP Casablanca : concours de résidanat 2026, spécialités ouvertes (PDF)](https://www.fmpc.ac.ma/wp-content/uploads/2026/06/Concours-R%C3%A9sidanat-2026.pdf)
 - [ ] [FMP Casablanca : site de la faculté](https://www.fmpc.ac.ma/)
+  - adresse : 19, rue Tarik Ibnou Ziad, BP 9154, Casablanca
+  - telephone : 0522 27 16 30
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)](https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf)
   - formations / duree annees : 6
   - formations / duree annees : 6
@@ -1898,6 +2389,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Pharmacie (50 places, 2026-2027)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1463668305)
   - coordonnees : 27.12934, -13.13633
+- [ ] [9rayti : fiche FMP Laâyoune](https://www.9rayti.com/ecole/fmp-laayoune) **(source secondaire)**
+  - adresse : Quartier 25 Mars, 70000 Laâyoune
 
 ### Faculté de médecine et de pharmacie de Marrakech
 
@@ -1919,6 +2412,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Pharmacie (150 places, 2026-2027)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/328962592)
   - coordonnees : 31.64235, -8.013
+- [ ] [Université Cadi Ayyad : liste des établissements](https://www.uca.ma/fr/etablissements)
+  - adresse : Sidi Abbad, BP 7010, 40000 Marrakech
+  - telephone : 0524 33 98 99
 
 ### Faculté de médecine et de pharmacie de Rabat
 
@@ -1936,6 +2432,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Pharmacie (240 places, 2026-2027)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/152610309)
   - coordonnees : 33.98423, -6.85704
+- [ ] [9rayti : fiche FMP Rabat](https://www.9rayti.com/ecole/fmp-rabat) **(source secondaire)**
+  - adresse : Avenue Mohamed Belarbi El Alaoui, BP 6203, Rabat
 
 ### Faculté de médecine et de pharmacie de Settat
 
@@ -1957,6 +2455,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Pharmacie (100 places, 2026-2027)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1185138225)
   - coordonnees : 35.6859, -5.92249
+- [ ] [FMP Tanger : site officiel, contact](http://www.fmpt.ac.ma/)
+  - telephone : 0539 40 38 04
 
 ### Faculté de médecine, de pharmacie et de médecine dentaire de Fès
 
@@ -1973,10 +2473,14 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - filieres : Médecine dentaire (90 places, 2026-2027)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/72852389)
   - coordonnees : 34.00632, -4.96383
+- [ ] [9rayti : fiche FMP Fès](https://www.9rayti.com/ecole/fmp-fes) **(source secondaire)**
+  - adresse : Km 2,2, route de Sidi Harazem, BP 1893, 30000 Fès
 
 ### Faculté de médecine, de pharmacie et de médecine dentaire de Kénitra
 
 - [ ] [FMP Kénitra : site de la faculté](https://fmpd.uit.ac.ma/)
+  - adresse : BP 242, Kénitra
+  - telephone : 0537 32 92 00
 - [ ] [Université Ibn Tofaïl : concours d'accès à la faculté de médecine de Kénitra 2026-2027 (PDF)](https://www.uit.ac.ma/wp-content/uploads/2026/06/Concours-dacces-aux-Facultes-de-Medecine-de-KENITRA-vf.pdf)
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)](https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf)
   - formations / diplome : Docteur en médecine
@@ -2011,6 +2515,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - coordonnees : 30.40665, -9.54668
 - [ ] [9rayti : fiche FLSH Agadir](https://www.9rayti.com/ecole/flsh-agadir) **(source secondaire)**
   - adresse : Cité Dakhla, BP 29/S, Agadir
+- [ ] [Université Ibn Zohr : FLSH Agadir](https://www.uiz.ac.ma/faculte-des-lettres-et-des-sciences-humaines-agadir)
+  - telephone : 0528 22 08 78
 
 ### Faculté des lettres et des sciences humaines de Marrakech
 
@@ -3183,157 +3689,568 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### Institut supérieur des professions infirmières et techniques de santé d'Agadir
 
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en gériatrie (25 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (20 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (25 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (20 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Préparateur en pharmacie (20 places, 2026-2027)
+  - filieres : Santé et environnement (25 places, 2026-2027)
+  - filieres : Statistiques sanitaires (25 places, 2026-2027)
+  - filieres : Orthophonie (20 places, 2026-2027)
+  - filieres : Psychomotricité (20 places, 2026-2027)
+  - filieres : Ergothérapie (20 places, 2026-2027)
+  - filieres : Kinésithérapie (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [ISPITS d'Agadir : page officielle](http://ispits.sante.gov.ma/AGADIR/Pages/default.aspx) (page pas encore ouverte)
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/437290612)
   - coordonnees : 30.43706, -9.58835
+- [ ] [9rayti : fiche ISPITS Agadir](https://www.9rayti.com/ecole/ifcs-agadir) **(source secondaire)**
+  - adresse : Hôpital Hassan II, Agadir
 
 ### Institut supérieur des professions infirmières et techniques de santé d'Al Hoceïma
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (25 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (25 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (centre-ville, faute d'adresse)](https://www.google.com/maps?q=35.2472,-3.9322)
   - coordonnees : 35.2472, -3.9322, approximative
 
 ### Institut supérieur des professions infirmières et techniques de santé d'Errachidia
 
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (70 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (30 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (30 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (30 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (30 places, 2026-2027)
+  - filieres : Laboratoire (25 places, 2026-2027)
+  - filieres : Radiologie (25 places, 2026-2027)
+  - filieres : Santé et environnement (20 places, 2026-2027)
+  - filieres : Sage-femme (30 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [ISPITS d'Errachidia : page officielle](http://ispits.sante.gov.ma/Errachidia/Pages/Errachidia.aspx) (page pas encore ouverte)
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=31.9425361,-4.4217765)
   - coordonnees : 31.9425361, -4.4217765
 
 ### Institut supérieur des professions infirmières et techniques de santé d'Essaouira
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (25 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=31.4947578,-9.7537493)
   - coordonnees : 31.4947578, -9.7537493
 
 ### Institut supérieur des professions infirmières et techniques de santé d'Ouarzazate
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (60 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (30 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (40 places, 2026-2027)
+  - filieres : Laboratoire (30 places, 2026-2027)
+  - filieres : Radiologie (30 places, 2026-2027)
+  - filieres : Sage-femme (30 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=30.926403,-6.9175646)
   - coordonnees : 30.926403, -6.9175646
 
 ### Institut supérieur des professions infirmières et techniques de santé d'Oujda
 
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (20 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (20 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Statistiques sanitaires (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [ISPITS d'Oujda : page officielle](http://ispits.sante.gov.ma/OUJDA/Pages/default.aspx) (page pas encore ouverte)
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/2955836861)
   - coordonnees : 34.67676, -1.9144
+- [ ] [9rayti : fiche ISPITS Oujda](https://www.9rayti.com/ecole/ifcs-oujda) **(source secondaire)**
+  - adresse : Boulevard El Maghreb El Arabi, Oujda
 
 ### Institut supérieur des professions infirmières et techniques de santé de Béni Mellal
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (20 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.3307948,-6.3516952)
   - coordonnees : 32.3307948, -6.3516952
 
 ### Institut supérieur des professions infirmières et techniques de santé de Casablanca
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (65 places, 2026-2027)
+  - filieres : Infirmier en néphrologie et dialyse (20 places, 2026-2027)
+  - filieres : Infirmier en gériatrie (20 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (20 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (25 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (25 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (30 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (25 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Diététique et nutrition (20 places, 2026-2027)
+  - filieres : Préparateur en pharmacie (20 places, 2026-2027)
+  - filieres : Santé et environnement (20 places, 2026-2027)
+  - filieres : Maintenance biomédicale (20 places, 2026-2027)
+  - filieres : Statistiques sanitaires (20 places, 2026-2027)
+  - filieres : Orthophonie (20 places, 2026-2027)
+  - filieres : Psychomotricité (20 places, 2026-2027)
+  - filieres : Kinésithérapie (15 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+  - filieres : Assistant social (15 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/2902579298)
   - coordonnees : 33.57617, -7.62543
+- [ ] [9rayti : fiche ISPITS Casablanca](https://www.9rayti.com/ecole/ifcs-casablanca) **(source secondaire)**
+  - adresse : Rue Mohamed El Faidouzi (ex-rue Jenner), Casablanca
 
 ### Institut supérieur des professions infirmières et techniques de santé de Dakhla
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=23.7631875,-15.9110625)
   - coordonnees : 23.7631875, -15.9110625
 
 ### Institut supérieur des professions infirmières et techniques de santé de Fès
 
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (25 places, 2026-2027)
+  - filieres : Infirmier en néphrologie et dialyse (20 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (20 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (20 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (25 places, 2026-2027)
+  - filieres : Diététique et nutrition (20 places, 2026-2027)
+  - filieres : Préparateur en pharmacie (20 places, 2026-2027)
+  - filieres : Santé et environnement (20 places, 2026-2027)
+  - filieres : Maintenance biomédicale (20 places, 2026-2027)
+  - filieres : Statistiques sanitaires (20 places, 2026-2027)
+  - filieres : Orthophonie (15 places, 2026-2027)
+  - filieres : Psychomotricité (15 places, 2026-2027)
+  - filieres : Ergothérapie (15 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+  - filieres : Assistant social (15 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [ISPITS de Fès : page officielle](http://ispits.sante.gov.ma/F%C3%88S/Pages/default.aspx) (page pas encore ouverte)
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0448268,-4.9868191)
   - coordonnees : 34.0448268, -4.9868191
+- [ ] [9rayti : fiche ISPITS Fès](https://www.9rayti.com/ecole/ifcs-fes) **(source secondaire)**
+  - adresse : Hôpital Ibn Al Khatib, Fès
 
 ### Institut supérieur des professions infirmières et techniques de santé de Guelmim
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en néphrologie et dialyse (20 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (20 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (20 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Santé et environnement (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=28.9883659,-10.0527498)
   - coordonnees : 28.9883659, -10.0527498
 
 ### Institut supérieur des professions infirmières et techniques de santé de Kénitra
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (70 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (40 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (40 places, 2026-2027)
+  - filieres : Sage-femme (40 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.2498289,-6.5760274)
   - coordonnees : 34.2498289, -6.5760274
 
 ### Institut supérieur des professions infirmières et techniques de santé de Khénifra
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.9658706,-5.6632664)
   - coordonnees : 32.9658706, -5.6632664
 
 ### Institut supérieur des professions infirmières et techniques de santé de Laâyoune
 
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en néphrologie et dialyse (20 places, 2026-2027)
+  - filieres : Infirmier en gériatrie (20 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (20 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Préparateur en pharmacie (20 places, 2026-2027)
+  - filieres : Maintenance biomédicale (20 places, 2026-2027)
+  - filieres : Ergothérapie (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [ISPITS de Laâyoune : page officielle](http://ispits.sante.gov.ma/La%C3%A2youne/Pages/La%C3%A2youne.aspx) (page pas encore ouverte)
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=27.1381601,-13.1721902)
   - coordonnees : 27.1381601, -13.1721902
 
 ### Institut supérieur des professions infirmières et techniques de santé de Marrakech
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (20 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (25 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Santé et environnement (20 places, 2026-2027)
+  - filieres : Statistiques sanitaires (20 places, 2026-2027)
+  - filieres : Kinésithérapie (20 places, 2026-2027)
+  - filieres : Sage-femme (25 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=31.6409167,-8.0134563)
   - coordonnees : 31.6409167, -8.0134563
 
 ### Institut supérieur des professions infirmières et techniques de santé de Meknès
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Préparateur en pharmacie (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/738914399)
   - coordonnees : 33.90274, -5.54135
+- [ ] [9rayti : fiche ISPITS Meknès](https://www.9rayti.com/ecole/ifcs-meknes) **(source secondaire)**
+  - adresse : Rue Omar El Farouki, BP 267, Meknès
 
 ### Institut supérieur des professions infirmières et techniques de santé de Nador
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Assistant social (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.151535,-2.9351658)
   - coordonnees : 35.151535, -2.9351658
 
 ### Institut supérieur des professions infirmières et techniques de santé de Rabat
 
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (70 places, 2026-2027)
+  - filieres : Infirmier en néphrologie et dialyse (30 places, 2026-2027)
+  - filieres : Infirmier en gériatrie (30 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (30 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (40 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (40 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (40 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (30 places, 2026-2027)
+  - filieres : Laboratoire (40 places, 2026-2027)
+  - filieres : Radiologie (40 places, 2026-2027)
+  - filieres : Maintenance biomédicale (30 places, 2026-2027)
+  - filieres : Statistiques sanitaires (30 places, 2026-2027)
+  - filieres : Orthoptie (20 places, 2026-2027)
+  - filieres : Sage-femme (40 places, 2026-2027)
+  - filieres : Assistant social (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [ISPITS de Rabat](http://ispits.sante.gov.ma/RABAT/Pages/Rabat.aspx) (page pas encore ouverte)
+- [ ] [9rayti : fiche ISPITS Rabat](https://www.9rayti.com/ecole/ifcs-rabat) **(source secondaire)**
+  - adresse : Avenue Hassan II, km 4,5, route de Casablanca, Rabat
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1207715420)
   - coordonnees : 33.99648, -6.86336
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
 
 ### Institut supérieur des professions infirmières et techniques de santé de Safi
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Statistiques sanitaires (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+  - filieres : Assistant social (15 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/122266671)
   - coordonnees : 32.28642, -9.23657
 
 ### Institut supérieur des professions infirmières et techniques de santé de Settat
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (65 places, 2026-2027)
+  - filieres : Infirmier en bloc opératoire (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (25 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.9938905,-7.6119869)
   - coordonnees : 32.9938905, -7.6119869
 
 ### Institut supérieur des professions infirmières et techniques de santé de Tanger
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Infirmier en néonatologie et pédiatrie (20 places, 2026-2027)
+  - filieres : Laboratoire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Santé et environnement (20 places, 2026-2027)
+  - filieres : Psychomotricité (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.7898302,-5.817887)
   - coordonnees : 35.7898302, -5.817887
 
 ### Institut supérieur des professions infirmières et techniques de santé de Taza
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (25 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.217009,-4.0032811)
   - coordonnees : 34.217009, -4.0032811
 
 ### Institut supérieur des professions infirmières et techniques de santé de Tétouan
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (25 places, 2026-2027)
+  - filieres : Infirmier en néphrologie et dialyse (20 places, 2026-2027)
+  - filieres : Infirmier en gériatrie (20 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+  - filieres : Radiologie (20 places, 2026-2027)
+  - filieres : Statistiques sanitaires (20 places, 2026-2027)
+  - filieres : Sage-femme (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.5726388,-5.3552578)
   - coordonnees : 35.5726388, -5.3552578
+- [ ] [9rayti : fiche ISPITS Tétouan](https://www.9rayti.com/ecole/ifcs-tetouan) **(source secondaire)**
+  - adresse : Hôpital civil, Tétouan
 
 ### Institut supérieur des professions infirmières et techniques de santé de Tiznit
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Infirmier en anesthésie et réanimation (20 places, 2026-2027)
+  - filieres : Infirmier en santé mentale (20 places, 2026-2027)
+  - filieres : Infirmier en soins d'urgence et soins intensifs (20 places, 2026-2027)
+  - filieres : Infirmier en santé de famille et santé communautaire (20 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=29.7067276,-9.7415773)
   - coordonnees : 29.7067276, -9.7415773
 
 ### Institut supérieur des professions infirmières et techniques de santé de Zagora
 
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - filieres : Infirmier polyvalent (30 places, 2026-2027)
+  - filieres : Sage-femme (25 places, 2026-2027)
+- [ ] [ISPITS, ministère de la Santé : soins infirmiers](http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx)
+  - formations / diplome : Licence en sciences infirmières
+- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
+  - formations / duree annees : 3
+  - formations / diplome : Licence professionnelle
+  - formations / duree annees : 3
 - [ ] [Google Maps (centre-ville, faute d'adresse)](https://www.google.com/maps?q=30.3324,-5.8384)
   - coordonnees : 30.3324, -5.8384, approximative
 
@@ -3540,19 +4457,15 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### Concours d'accès aux ISPITS
 
-- [ ] [Maroc.ma : communiqué du ministère de la Santé sur le concours des ISPITS (2025)](https://www.maroc.ma/fr/actualites/concours-dacces-aux-ispits-le-ministere-de-la-sante-affirme-son-engagement-pour-lequite-et)
-  - modalites : Candidature en ligne : un seul institut, une seule filière et une seule option. Présélection sur les notes du bac (75 % examen national, 25 % examen régional), puis un écrit et un entretien. Il y a une liste d'attente.
-- [ ] [ISPITS : admission](http://ispits.sante.gov.ma/Admission/Pages/default.aspx) (page pas encore ouverte)
-- [ ] [Dreamjob : concours des ISPITS 2026-2027](https://www.dreamjob.ma/orientation/inscription-concours-ispits-2026-2027/) **(source secondaire)**
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
   - epreuves : Une matière liée à l'option choisie (1 h 30, coefficient 2), Français (1 h, coefficient 1), Entretien devant un jury
-  - modalites : Candidature en ligne : un seul institut, une seule filière et une seule option. Présélection sur les notes du bac (75 % examen national, 25 % examen régional), puis un écrit et un entretien. Il y a une liste d'attente.
+  - modalites : Candidature en ligne sur le site des ISPITS, pour une seule option : un deuxième choix annule la candidature. Présélection sur les notes du bac (75 % examen national, 25 % examen régional), puis un écrit et un entretien. Il y a une liste d'attente.
   - sessions / etapes / debut : 2026-07-06
   - sessions / etapes / fin : 2026-07-13
   - sessions / etapes / debut : 2026-07-25
   - sessions / etapes / fin : 2026-07-26
-- [ ] [Dreamjob : instituts et annexes des ISPITS 2026-2027](https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/) **(source secondaire)**
-  - epreuves : Une matière liée à l'option choisie (1 h 30, coefficient 2), Français (1 h, coefficient 1), Entretien devant un jury
-  - modalites : Candidature en ligne : un seul institut, une seule filière et une seule option. Présélection sur les notes du bac (75 % examen national, 25 % examen régional), puis un écrit et un entretien. Il y a une liste d'attente.
+- [ ] [Maroc.ma : communiqué du ministère de la Santé sur le concours des ISPITS (2025)](https://www.maroc.ma/fr/actualites/concours-dacces-aux-ispits-le-ministere-de-la-sante-affirme-son-engagement-pour-lequite-et)
+- [ ] [ISPITS : admission](http://ispits.sante.gov.ma/Admission/Pages/default.aspx) (page pas encore ouverte)
 - [ ] [Dreamjob : résultats de l'écrit des ISPITS et dates du test d'aptitude 2026](https://www.dreamjob.ma/orientation/resultats-definitifs-concours-ispits-2026-2027/) **(source secondaire)**
   - sessions / etapes / debut : 2026-09-15
   - sessions / etapes / fin : 2026-09-18
@@ -3586,6 +4499,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - modalites : Présélection sur les notes de l'examen régional et du baccalauréat, puis épreuves pour les candidatures présélectionnées.
 - [ ] [ENA Agadir : clôture des pré-inscriptions 2026-2027](https://enaagadir.ac.ma/2026/07/13/cloture-des-pre-inscriptions-en-ligne-2026-2027/)
   - sessions / etapes / fin : 2026-07-13
+- [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
+  - modalites : Présélection sur les notes de l'examen régional et du baccalauréat, puis épreuves pour les candidatures présélectionnées.
 
 ### Concours des licences d'éducation (ESEF)
 
@@ -5479,6 +6394,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - quotidien : Évaluer le besoin du patient, Fabriquer et adapter prothèses et orthèses, Gérer un atelier de fabrication, Apprendre au patient à vivre avec son appareil
   - debouches : Hôpitaux et services publics, ou privé : à son compte, en groupe ou comme salarié.
   - bon a savoir : Dans le privé, il faut une autorisation de l'administration, avec le diplôme demandé.
+- [ ] [Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)](https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf) **(source secondaire)**
+  - etudes : Licence professionnelle dans un ISPITS, filière orthoprothèse, en 3 ans.
 
 ### Parachutiste militaire
 

@@ -7,7 +7,7 @@
   "reseau": "ispits",
   "secteur": "public",
   "ville": "zagora",
-  "presentation": "Un établissement public du ministère de la Santé, à Zagora. C'est une annexe de l'ISPITS d'Errachidia. Les options ouvertes ici et leurs places sont à vérifier.",
+  "presentation": "Un établissement public du ministère de la Santé, à Zagora. C'est une annexe de l'ISPITS d'Errachidia. En 2026 : 55 places, dans 2 options.",
   "lien_officiel": "http://ispits.sante.gov.ma/",
   "coordonnees": {
     "valeur": {
@@ -20,14 +20,99 @@
       "google-maps"
     ]
   },
+  "formations": [
+    {
+      "nom": "Soins infirmiers",
+      "diplome": {
+        "valeur": "Licence en sciences infirmières",
+        "annee": null,
+        "sources": [
+          "ispits-soins"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "infirmier"
+      ],
+      "debouches": "Options ouvertes ici en 2026 : polyvalent."
+    },
+    {
+      "nom": "Sage-femme",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "sage-femme"
+      ],
+      "debouches": "Suivre les grossesses et les naissances."
+    }
+  ],
+  "filieres": [
+    {
+      "nom": "Infirmier polyvalent",
+      "specialites": [
+        "soins-infirmiers"
+      ],
+      "places": 30,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "avis-ispits"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Zagora. Pour les autres options, la liste des provinces change : elle est dans l'avis du ministère."
+    },
+    {
+      "nom": "Sage-femme",
+      "specialites": [
+        "sage-femme"
+      ],
+      "places": 25,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "avis-ispits"
+      ]
+    }
+  ],
   "image": null,
   "sources": [
     {
-      "id": "dreamjob-instituts",
-      "titre": "Dreamjob : instituts et annexes des ISPITS 2026-2027",
-      "url": "https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/",
+      "id": "avis-ispits",
+      "titre": "Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)",
+      "url": "https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf",
       "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ispits-soins",
+      "titre": "ISPITS, ministère de la Santé : soins infirmiers",
+      "url": "http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx",
+      "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
     },
     {
       "id": "google-maps",

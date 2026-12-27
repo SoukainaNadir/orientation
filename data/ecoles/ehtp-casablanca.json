@@ -1,0 +1,269 @@
+{
+  "id": "ehtp-casablanca",
+  "nom": "École Hassania des travaux publics",
+  "sigle": "EHTP",
+  "en_gros": "C'est une école publique d'ingénieurs connue pour les routes, les ponts et les bâtiments. On y entre après deux ans d'études, par un concours. La formation dure ensuite trois ans.",
+  "type": "ecole-ingenieurs",
+  "secteur": "public",
+  "ville": "casablanca",
+  "domaines": [
+    "ingenierie",
+    "eau-energie-environnement",
+    "informatique",
+    "transport-logistique"
+  ],
+  "presentation": "Une école publique à Casablanca. Elle forme pour la construction, l'eau, la ville, l'électricité, l'informatique, les cartes numériques, la logistique et la météo. En 2023, le concours national commun y ouvrait 300 places, dont 254 en MP et 33 en PSI.",
+  "pour_qui": "Pour toi si tu veux construire des ouvrages utiles à tous, ou si l'eau, la météo et les cartes t'intriguent.",
+  "lien_officiel": "https://www.ehtp.ac.ma/",
+  "adresse": {
+    "valeur": "Km 7, route d'El Jadida, B.P. 8108, Casablanca",
+    "annee": null,
+    "sources": [
+      "ehtp-cycle",
+      "cnc-notice"
+    ]
+  },
+  "telephone": {
+    "valeur": "0520 42 05 12",
+    "annee": null,
+    "sources": [
+      "ehtp-cycle",
+      "cnc-notice"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.548578,
+      "lon": -7.650318
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après bac+2",
+        "après bac+3"
+      ],
+      "annee": null,
+      "sources": [
+        "ehtp-cycle"
+      ]
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "ehtp-cycle"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "sous conditions",
+      "annee": null,
+      "sources": [
+        "cnc-rapport"
+      ],
+      "note": "Pas d'entrée directe après le bac : il faut d'abord deux ans d'études, par exemple une classe préparatoire MP ou PSI."
+    },
+    "conditions": {
+      "valeur": "Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST, un DEUP ou une licence scientifique : au moins 14/20 de moyenne, aucun semestre sous 13/20 et aucune année redoublée. Écrits de maths et de physique, puis oral en français et en anglais.",
+      "annee": "2026-2027",
+      "sources": [
+        "ehtp-cycle",
+        "dreamjob"
+      ],
+      "note": "Les moyennes et les épreuves viennent d'une source secondaire."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "age": {
+      "valeur": "Avec un DEUG, un DEUST ou un DEUP : 22 ans au plus au 31 décembre 2026. Avec une licence : 23 ans au plus.",
+      "annee": "2026-2027",
+      "sources": [
+        "dreamjob"
+      ],
+      "note": "Pour les élèves de classe préparatoire, la notice 2023 du concours national commun demandait moins de 24 ans au 31 décembre."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "ehtp-cycle"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "ehtp-cycle"
+        ],
+        "note": "Six semestres après un bac+2. Le dernier est réservé au projet de fin d'études."
+      },
+      "metiers": [
+        "ingenieur-genie-civil",
+        "conducteur-de-travaux",
+        "ingenieur-genie-electrique",
+        "ingenieur-traitement-de-l-eau",
+        "ingenieur-environnement",
+        "developpeur",
+        "geomaticien",
+        "responsable-logistique",
+        "meteorologue"
+      ],
+      "debouches": "Les métiers suivent la filière choisie : chantiers et ouvrages, eau, ville, électricité, informatique, cartes numériques, logistique ou météorologie."
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Génie civil",
+      "specialites": [
+        "genie-civil"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ehtp-cycle"
+      ]
+    },
+    {
+      "nom": "Génie électrique",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ehtp-cycle"
+      ]
+    },
+    {
+      "nom": "Ingénierie de l'hydraulique et de l'environnement",
+      "specialites": [
+        "eau-environnement"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ehtp-cycle"
+      ]
+    },
+    {
+      "nom": "Ingénierie de la ville et de l'environnement",
+      "specialites": [
+        "eau-environnement",
+        "genie-civil"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ehtp-cycle"
+      ]
+    },
+    {
+      "nom": "Météorologie",
+      "specialites": [
+        "physique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ehtp-cycle"
+      ]
+    },
+    {
+      "nom": "Sciences de l'information géographique",
+      "specialites": [
+        "geomatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ehtp-cycle"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ehtp-cycle"
+      ]
+    },
+    {
+      "nom": "Génie logistique et transports",
+      "specialites": [
+        "logistique-transport"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "ehtp-cycle"
+      ]
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "ehtp-cycle",
+      "titre": "EHTP : cycle ingénieur",
+      "url": "https://www.ehtp.ac.ma/en/ingenieur-ehtp/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "cnc-rapport",
+      "titre": "Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "cnc-notice",
+      "titre": "Notice du concours national commun 2023 : places, filières et adresses (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "dreamjob",
+      "titre": "Dreamjob : concours de l'EHTP 2026-2027",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ehtp-casablanca-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/140654873",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
