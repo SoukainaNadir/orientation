@@ -15,14 +15,13 @@
   "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
   "coordonnees": {
     "valeur": {
-      "lat": 32.34954,
-      "lon": -6.34373
+      "lat": 32.3498256,
+      "lon": -6.3452151
     },
     "annee": null,
     "sources": [
-      "osm"
-    ],
-    "note": "Le lycée est noté « Lycée technique Mohammed V » sur la carte, avenue du 20 Août, comme l'adresse officielle."
+      "google-maps"
+    ]
   },
   "filieres": [
     {
@@ -69,11 +68,11 @@
       "consulte_le": "2026-12-26"
     },
     {
-      "id": "osm",
-      "titre": "OpenStreetMap : position du lycée",
-      "url": "https://www.openstreetmap.org/node/11187355969",
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=32.3498256,-6.3452151",
       "officielle": false,
-      "consulte_le": "2026-12-26"
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

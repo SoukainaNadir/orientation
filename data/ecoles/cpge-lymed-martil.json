@@ -14,10 +14,16 @@
   "pour_qui": "Pour toi si tu vises une école d'ingénieurs et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : MPSI.",
   "lien_officiel": "https://lymed.ma/",
   "coordonnees": {
-    "valeur": null,
+    "valeur": {
+      "lat": 35.61744,
+      "lon": -5.27415,
+      "approximative": true
+    },
     "annee": null,
-    "sources": [],
-    "note": "Position à placer : le lycée n'a pas été trouvé sur OpenStreetMap. Adresse officielle : Tetouan Shore, route de Cabo Negro, Martil."
+    "sources": [
+      "osm"
+    ],
+    "note": "Point placé au centre de Martil. Le lycée se trouve route de Cabo Negro."
   },
   "filieres": [
     {
@@ -63,6 +69,13 @@
       "url": "https://lymed.ma/",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : centre de Martil, faute de repère plus précis",
+      "url": "https://www.openstreetmap.org/relation/2464645",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",

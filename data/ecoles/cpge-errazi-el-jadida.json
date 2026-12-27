@@ -16,14 +16,13 @@
   "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
   "coordonnees": {
     "valeur": {
-      "lat": 33.23905,
-      "lon": -8.49978
+      "lat": 33.2376508,
+      "lon": -8.5004133
     },
     "annee": null,
     "sources": [
-      "osm"
-    ],
-    "note": "Le lycée est noté « Lycée technique Er Razzi » sur la carte."
+      "google-maps"
+    ]
   },
   "filieres": [
     {
@@ -96,11 +95,11 @@
       "consulte_le": "2026-12-26"
     },
     {
-      "id": "osm",
-      "titre": "OpenStreetMap : position du lycée",
-      "url": "https://www.openstreetmap.org/?mlat=33.23905&mlon=-8.49978#map=18/33.23905/-8.49978",
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=33.2376508,-8.5004133",
       "officielle": false,
-      "consulte_le": "2026-12-26"
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",
