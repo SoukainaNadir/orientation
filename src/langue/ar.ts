@@ -121,6 +121,8 @@ export const ar = {
   "La carte n'est pas disponible pour le moment.": 'الخريطة غير متاحة حاليًا.',
   "La position exacte de l'école reste à vérifier.": 'الموقع الدقيق للمؤسسة يجب التحقق منه.',
   'Position à vérifier avant de se déplacer.': 'يجب التحقق من الموقع قبل التنقل.',
+  'Position approximative : le repère est au centre-ville. Adresse exacte à confirmer.': 'موقع تقريبي: العلامة في وسط المدينة. العنوان الدقيق يحتاج إلى تأكيد.',
+  'Position approximative, adresse exacte à confirmer.': 'موقع تقريبي، والعنوان الدقيق يحتاج إلى تأكيد.',
   'Ouvrir dans Google Maps': 'فتح في Google Maps',
   'Chercher dans Google Maps': 'البحث في Google Maps',
   'Voir sur la carte des écoles': 'عرض على خريطة المؤسسات',

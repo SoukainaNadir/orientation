@@ -253,8 +253,9 @@ function OuCEst({ ecole }: { ecole: Ecole }) {
     return () => guetteur.disconnect();
   }, [disponible]);
 
-  // Sans position, Google Maps cherche l'école par son nom.
-  const recherche = position ? `${position.lat},${position.lon}` : `${ecole.nom_fr ?? ecole.nom}, ${villes.get(ecole.ville)?.nom}, Maroc`;
+  // Sans position exacte, Google Maps cherche l'école par son nom.
+  const exacte = position && !position.approximative;
+  const recherche = exacte ? `${position.lat},${position.lon}` : `${ecole.nom_fr ?? ecole.nom}, ${villes.get(ecole.ville)?.nom}, Maroc`;
   const sansCarte = (
     <p className="flex items-center gap-3 rounded-2xl bg-white p-4 text-doux">
       <WifiOff aria-hidden className="size-5 shrink-0" /> {t("La carte n'est pas disponible pour le moment.")}
@@ -272,20 +273,23 @@ function OuCEst({ ecole }: { ecole: Ecole }) {
           <div ref={cadre} role="region" aria-label={t("Carte de l'école")} className="relative z-0 h-60 overflow-hidden rounded-2xl bg-trait">
             {proche && (
               <Suspense fallback={null}>
-                <MiniCarte lat={position.lat} lon={position.lon} couleur={types.get(ecole.type)?.couleur ?? '#3338a8'} enPanne={() => setPanne(true)} />
+                <MiniCarte lat={position.lat} lon={position.lon} approximative={position.approximative} couleur={types.get(ecole.type)?.couleur ?? '#3338a8'} enPanne={() => setPanne(true)} />
               </Suspense>
             )}
           </div>
         </Secours>
       )}
-      {position && <p className="mt-2 text-sm text-doux">{ecole.coordonnees.note ?? t('Position à vérifier avant de se déplacer.')}</p>}
+      {position?.approximative && (
+        <p className="mt-2 text-sm font-medium text-safran-fonce">{t('Position approximative : le repère est au centre-ville. Adresse exacte à confirmer.')}</p>
+      )}
+      {exacte && <p className="mt-2 text-sm text-doux">{ecole.coordonnees.note ?? t('Position à vérifier avant de se déplacer.')}</p>}
       <a
         href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(recherche)}`}
         target="_blank"
         rel="noreferrer"
         className="mt-3 flex min-h-12 items-center justify-center gap-2 rounded-full bg-majorelle px-5 font-semibold text-white"
       >
-        <Navigation aria-hidden className="size-5" /> {position ? t('Ouvrir dans Google Maps') : t('Chercher dans Google Maps')}
+        <Navigation aria-hidden className="size-5" /> {exacte ? t('Ouvrir dans Google Maps') : t('Chercher dans Google Maps')}
       </a>
       {position && (
         <Link to={`/carte?ecole=${ecole.id}`} className="mt-1 flex min-h-11 items-center justify-center gap-2 font-medium text-majorelle">

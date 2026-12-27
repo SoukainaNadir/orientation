@@ -245,7 +245,7 @@ function valeursPour(noeud: unknown, idSource: string, chemin: string[] = []): s
   if ('valeur' in noeud) {
     const { valeur, sources } = noeud as s.Info<unknown>;
     if (valeur === null || !sources.includes(idSource)) return [];
-    const texte = Array.isArray(valeur) ? valeur.join(', ') : typeof valeur === 'object' ? Object.values(valeur).join(', ') : String(valeur);
+    const texte = Array.isArray(valeur) ? valeur.join(', ') : typeof valeur === 'object' ? Object.entries(valeur).map(([c, v]) => (v === true ? c : v)).join(', ') : String(valeur);
     const nom = chemin.filter((c) => !/^\d+$/.test(c)).join(' / ').replaceAll('_', ' ');
     return [`${nom} : ${texte}`];
   }

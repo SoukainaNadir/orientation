@@ -93,6 +93,7 @@ function MiniFiche({ ecole, specialite, fermer }: { ecole: Ecole; specialite: st
       <p className="mt-1 text-sm text-doux">
         {types.get(ecole.type)?.nom_complet}{virgule}{villes.get(ecole.ville)?.nom}{virgule}{t(ecole.secteur)}
       </p>
+      {ecole.coordonnees.valeur?.approximative && <p className="mt-1 text-sm font-medium text-safran-fonce">{t('Position approximative, adresse exacte à confirmer.')}</p>}
       {listes.length > 0 && (
         <div tabIndex={0} role="region" aria-label={t('Filières')} className="mt-3 min-h-0 overflow-y-auto border-y border-trait">
           {listes.map(({ liste, filieres }) => {
