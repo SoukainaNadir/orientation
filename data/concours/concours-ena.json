@@ -5,7 +5,10 @@
   "ecoles": [
     "ena-rabat",
     "ena-agadir",
-    "ena-oujda"
+    "ena-oujda",
+    "ena-tetouan",
+    "ena-fes",
+    "ena-marrakech"
   ],
   "lien_officiel": "https://www.concoursena.ma",
   "epreuves": {
