@@ -7,7 +7,7 @@
   "reseau": "ispits",
   "secteur": "public",
   "ville": "errachidia",
-  "presentation": "Un institut public du ministère de la Santé, à Errachidia. Les options ouvertes ici et leurs places sont à vérifier.",
+  "presentation": "Un institut public du ministère de la Santé, à Errachidia. En 2026 : 290 places, dans 9 options.",
   "lien_officiel": "http://ispits.sante.gov.ma/Errachidia/Pages/Errachidia.aspx",
   "coordonnees": {
     "valeur": {
@@ -19,21 +19,212 @@
       "google-maps"
     ]
   },
+  "formations": [
+    {
+      "nom": "Soins infirmiers",
+      "diplome": {
+        "valeur": "Licence en sciences infirmières",
+        "annee": null,
+        "sources": [
+          "ispits-soins"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "infirmier"
+      ],
+      "debouches": "Options ouvertes ici en 2026 : polyvalent, anesthésie et réanimation, santé mentale, santé de famille et santé communautaire, néonatologie et pédiatrie."
+    },
+    {
+      "nom": "Techniques de santé",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "technicien-de-laboratoire",
+        "manipulateur-radiologie"
+      ],
+      "debouches": "Options ouvertes ici en 2026 : laboratoire, radiologie, santé et environnement."
+    },
+    {
+      "nom": "Sage-femme",
+      "diplome": {
+        "valeur": "Licence professionnelle",
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2025-2026",
+        "sources": [
+          "amci"
+        ]
+      },
+      "metiers": [
+        "sage-femme"
+      ],
+      "debouches": "Suivre les grossesses et les naissances."
+    }
+  ],
+  "filieres": [
+    {
+      "nom": "Infirmier polyvalent",
+      "specialites": [
+        "soins-infirmiers"
+      ],
+      "places": 70,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "avis-ispits"
+      ],
+      "note": "Pour les bacs passés dans ces provinces : Errachidia, Midelt. Pour les autres options, la liste des provinces change : elle est dans l'avis du ministère."
+    },
+    {
+      "nom": "Infirmier en anesthésie et réanimation",
+      "specialites": [
+        "soins-infirmiers"
+      ],
+      "places": 30,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "avis-ispits"
+      ]
+    },
+    {
+      "nom": "Infirmier en santé mentale",
+      "specialites": [
+        "soins-infirmiers"
+      ],
+      "places": 30,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "avis-ispits"
+      ]
+    },
+    {
+      "nom": "Infirmier en santé de famille et santé communautaire",
+      "specialites": [
+        "soins-infirmiers"
+      ],
+      "places": 30,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "avis-ispits"
+      ]
+    },
+    {
+      "nom": "Infirmier en néonatologie et pédiatrie",
+      "specialites": [
+        "soins-infirmiers"
+      ],
+      "places": 30,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "avis-ispits"
+      ]
+    },
+    {
+      "nom": "Laboratoire",
+      "specialites": [
+        "techniques-sante"
+      ],
+      "places": 25,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "avis-ispits"
+      ]
+    },
+    {
+      "nom": "Radiologie",
+      "specialites": [
+        "techniques-sante"
+      ],
+      "places": 25,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "avis-ispits"
+      ]
+    },
+    {
+      "nom": "Santé et environnement",
+      "specialites": [
+        "techniques-sante"
+      ],
+      "places": 20,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "avis-ispits"
+      ]
+    },
+    {
+      "nom": "Sage-femme",
+      "specialites": [
+        "sage-femme"
+      ],
+      "places": 30,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "avis-ispits"
+      ]
+    }
+  ],
   "image": null,
   "sources": [
+    {
+      "id": "avis-ispits",
+      "titre": "Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)",
+      "url": "https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ispits-soins",
+      "titre": "ISPITS, ministère de la Santé : soins infirmiers",
+      "url": "http://ispits.sante.gov.ma/Pages/Soins-infirmiers.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "amci",
+      "titre": "AMCI : répertoire des établissements 2025-2026",
+      "url": "https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
     {
       "id": "page",
       "titre": "ISPITS d'Errachidia : page officielle",
       "url": "http://ispits.sante.gov.ma/Errachidia/Pages/Errachidia.aspx",
       "officielle": true,
       "consulte_le": null
-    },
-    {
-      "id": "dreamjob-instituts",
-      "titre": "Dreamjob : instituts et annexes des ISPITS 2026-2027",
-      "url": "https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/",
-      "officielle": false,
-      "consulte_le": "2026-12-26"
     },
     {
       "id": "google-maps",

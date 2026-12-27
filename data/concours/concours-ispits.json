@@ -15,20 +15,17 @@
     ],
     "annee": "2026-2027",
     "sources": [
-      "dreamjob",
-      "dreamjob-instituts"
+      "avis-ispits"
     ],
-    "note": "Matière selon l'option : SVT, physique-chimie, mathématiques, philosophie ou sociologie. Une note en dessous de 5/20 élimine."
+    "note": "La première matière est la SVT pour les soins infirmiers, sage-femme et la plupart des options. C'est la chimie pour le laboratoire et la préparation en pharmacie, la physique pour la radiologie, la maintenance biomédicale et l'orthoptie, les maths pour les statistiques sanitaires, la philosophie et la sociologie pour assistant social. Une note en dessous de 5/20 élimine."
   },
   "modalites": {
-    "valeur": "Candidature en ligne : un seul institut, une seule filière et une seule option. Présélection sur les notes du bac (75 % examen national, 25 % examen régional), puis un écrit et un entretien. Il y a une liste d'attente.",
+    "valeur": "Candidature en ligne sur le site des ISPITS, pour une seule option : un deuxième choix annule la candidature. Présélection sur les notes du bac (75 % examen national, 25 % examen régional), puis un écrit et un entretien. Il y a une liste d'attente.",
     "annee": "2026-2027",
     "sources": [
-      "ispits-communique",
-      "dreamjob",
-      "dreamjob-instituts"
+      "avis-ispits"
     ],
-    "note": "4 985 places en 2026 pour tout le réseau. Source secondaire : Dreamjob. À vérifier chaque année."
+    "note": "4 985 places en 2026 pour tout le réseau. L'institut est fixé tout seul, selon l'option et la direction provinciale où on a passé le bac. À vérifier chaque année."
   },
   "sessions": [
     {
@@ -40,14 +37,14 @@
             "valeur": "2026-07-06",
             "annee": "2026-2027",
             "sources": [
-              "dreamjob"
+              "avis-ispits"
             ]
           },
           "fin": {
             "valeur": "2026-07-13",
             "annee": "2026-2027",
             "sources": [
-              "dreamjob"
+              "avis-ispits"
             ]
           }
         },
@@ -57,14 +54,14 @@
             "valeur": "2026-07-25",
             "annee": "2026-2027",
             "sources": [
-              "dreamjob"
+              "avis-ispits"
             ]
           },
           "fin": {
             "valeur": "2026-07-26",
             "annee": "2026-2027",
             "sources": [
-              "dreamjob"
+              "avis-ispits"
             ]
           }
         },
@@ -90,6 +87,13 @@
   ],
   "sources": [
     {
+      "id": "avis-ispits",
+      "titre": "Ministère de la Santé : avis du concours des ISPITS 2026-2027 (PDF en arabe, copie chez Dreamjob)",
+      "url": "https://www.dreamjob.ma/wp-content/uploads/2025/09/avis-concours-ispits-2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
       "id": "ispits-communique",
       "titre": "Maroc.ma : communiqué du ministère de la Santé sur le concours des ISPITS (2025)",
       "url": "https://www.maroc.ma/fr/actualites/concours-dacces-aux-ispits-le-ministere-de-la-sante-affirme-son-engagement-pour-lequite-et",
@@ -102,20 +106,6 @@
       "url": "http://ispits.sante.gov.ma/Admission/Pages/default.aspx",
       "officielle": true,
       "consulte_le": null
-    },
-    {
-      "id": "dreamjob",
-      "titre": "Dreamjob : concours des ISPITS 2026-2027",
-      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ispits-2026-2027/",
-      "officielle": false,
-      "consulte_le": "2026-12-26"
-    },
-    {
-      "id": "dreamjob-instituts",
-      "titre": "Dreamjob : instituts et annexes des ISPITS 2026-2027",
-      "url": "https://www.dreamjob.ma/etudiants/ispits-sante-gov-ma/",
-      "officielle": false,
-      "consulte_le": "2026-12-26"
     },
     {
       "id": "dreamjob-oral",
