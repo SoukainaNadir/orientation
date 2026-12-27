@@ -1,0 +1,160 @@
+{
+  "id": "fp-errachidia",
+  "nom": "Faculté polydisciplinaire d'Errachidia",
+  "sigle": "FPE",
+  "en_gros": "C'est une faculté publique qui réunit plusieurs disciplines au même endroit. Cette fiche ne montre que ses licences de sciences. Une licence dure trois ans après le bac. On peut ensuite continuer en master.",
+  "type": "faculte-polydisciplinaire",
+  "secteur": "public",
+  "ville": "errachidia",
+  "domaines": [
+    "informatique"
+  ],
+  "presentation": "Une faculté publique de l'Université Moulay Ismaïl. En 2026-2027, elle est en train d'être séparée en plusieurs facultés : son nom et ses licences de sciences sont à confirmer. Pour les sciences, voir aussi la faculté des sciences et techniques de la même ville.",
+  "pour_qui": "Pour toi si tu veux étudier les sciences près de chez toi, dans une faculté qui réunit plusieurs disciplines, et que tu sais travailler en autonomie.",
+  "lien_officiel": "http://www.fpe.umi.ac.ma",
+  "adresse": {
+    "valeur": "BP 512, Boutalamine, 52000 Errachidia",
+    "annee": null,
+    "sources": [
+      "chabab"
+    ]
+  },
+  "telephone": {
+    "valeur": "0535 57 00 24",
+    "annee": null,
+    "sources": [
+      "chabab"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 31.92909,
+      "lon": -4.43408,
+      "approximative": true
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "Point placé au centre-ville : adresse exacte à confirmer."
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": null,
+      "sources": [
+        "umi"
+      ]
+    },
+    "mode": {
+      "valeur": "inscription directe",
+      "annee": null,
+      "sources": [
+        "umi"
+      ],
+      "note": "L'université classe la faculté dans les établissements à accès ouvert. La licence en informatique est sélective."
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Les bacs acceptés ne figurent pas sur les pages lues."
+    },
+    "conditions": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "À vérifier : la seule licence de sciences trouvée est annoncée en troisième année, sur sélection."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licences d'informatique",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "tawjihnet"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    }
+  ],
+  "licences": [
+    {
+      "nom": "Informatique appliquée, spécialité digitalisation",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet"
+      ],
+      "note": "Annoncée pour les semestres 5 et 6, sur sélection."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "umi",
+      "titre": "Université Moulay Ismaïl : liste des établissements",
+      "url": "https://formations.umi.ac.ma/formation/FILIEREZ4G2A3AWDQDLCJG6HGW1BLD8EY0FX551Y4H6KUNCH4HZ6KUSS7",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet",
+      "titre": "Tawjihnet : inscription en licence, Université Moulay Ismaïl, 2026-2027",
+      "url": "https://www.tawjihnet.net/inscription-licence-universite-umi-meknes-2026-2027/amp/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "chabab",
+      "titre": "Orientation-Chabab : fiche FP Errachidia",
+      "url": "https://orientation-chabab.com/ecole/fp-errachidia",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : centre-ville, faute d'adresse localisée",
+      "url": "https://www.openstreetmap.org/relation/2827224",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

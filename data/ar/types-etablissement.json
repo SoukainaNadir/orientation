@@ -79,6 +79,10 @@
     "nom": "كلية العلوم",
     "nom_complet": "كلية العلوم"
   },
+  "faculte-polydisciplinaire": {
+    "nom": "كلية متعددة التخصصات",
+    "nom_complet": "الكلية المتعددة التخصصات"
+  },
   "cpge": {
     "nom": "CPGE",
     "nom_complet": "الأقسام التحضيرية للمدارس العليا"

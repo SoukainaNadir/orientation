@@ -1,0 +1,373 @@
+{
+  "id": "fp-taroudant",
+  "nom": "Faculté polydisciplinaire de Taroudant",
+  "sigle": "FPT",
+  "en_gros": "C'est une faculté publique qui réunit plusieurs disciplines au même endroit. Cette fiche ne montre que ses licences de sciences. Une licence dure trois ans après le bac. On peut ensuite continuer en master.",
+  "type": "faculte-polydisciplinaire",
+  "secteur": "public",
+  "ville": "taroudant",
+  "domaines": [
+    "sciences-recherche",
+    "eau-energie-environnement",
+    "informatique"
+  ],
+  "presentation": "Une faculté publique de l'Université Ibn Zohr, ouverte en 2010. Côté sciences, elle propose sept licences, de l'informatique à l'eau et aux ressources de la mer.",
+  "pour_qui": "Pour toi si tu veux étudier les sciences près de chez toi, dans une faculté qui réunit plusieurs disciplines, et que tu sais travailler en autonomie.",
+  "lien_officiel": "https://www.uiz.ac.ma/faculte-polydisciplinaire-taroudant",
+  "adresse": {
+    "valeur": "Hay El Mohammadi (Lastah), BP 271, Taroudant",
+    "annee": null,
+    "sources": [
+      "fpt"
+    ]
+  },
+  "telephone": {
+    "valeur": "0528 55 10 10",
+    "annee": null,
+    "sources": [
+      "fpt"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 30.49618,
+      "lon": -8.86924
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet"
+      ]
+    },
+    "mode": {
+      "valeur": "inscription directe",
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet"
+      ],
+      "note": "Accès ouvert pour les licences à tronc commun, selon le lieu où tu as passé le bac. Les licences sans tronc commun sont sélectives."
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Les bacs acceptés ne figurent pas sur les pages lues."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat de l'année ou de l'année d'avant. Préinscription jusqu'au 31 août en 2026, puis inscription à la faculté en septembre.",
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licences de mathématiques",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "uiz-4"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "mathematicien"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences d'informatique",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "uiz-3"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de physique et d'énergie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "uiz-2"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "physicien"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de chimie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "uiz-1"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "chimiste"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de biologie et biotechnologie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "uiz-1"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "biologiste",
+        "biotechnologiste"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de sciences de l'eau",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "uiz-5"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "hydrogeologue"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    }
+  ],
+  "licences": [
+    {
+      "nom": "Biosciences, biotechnologie et environnement",
+      "specialites": [
+        "biologie",
+        "eau-environnement"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "uiz-1"
+      ]
+    },
+    {
+      "nom": "Chimie analytique et contrôle qualité",
+      "specialites": [
+        "chimie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "uiz-1"
+      ]
+    },
+    {
+      "nom": "Efficacité énergétique industrielle et agricole",
+      "specialites": [
+        "energie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "uiz-2"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "uiz-3"
+      ]
+    },
+    {
+      "nom": "Mathématiques et applications aux sciences de l'ingénieur",
+      "specialites": [
+        "mathematiques"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "uiz-4"
+      ]
+    },
+    {
+      "nom": "Sciences et ingénierie de l'eau",
+      "specialites": [
+        "eau-environnement"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "uiz-5"
+      ]
+    },
+    {
+      "nom": "Valorisation des ressources halieutiques et développement durable",
+      "specialites": [
+        "aquaculture"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "uiz-6"
+      ]
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "fpt",
+      "titre": "Université Ibn Zohr : FP Taroudant, présentation et contact",
+      "url": "https://www.uiz.ac.ma/faculte-polydisciplinaire-taroudant",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "uiz-1",
+      "titre": "Université Ibn Zohr : formations en sciences et techniques (page 1)",
+      "url": "https://www.uiz.ac.ma/formation/discipline/st",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "uiz-2",
+      "titre": "Université Ibn Zohr : formations en sciences et techniques (page 2)",
+      "url": "https://www.uiz.ac.ma/formation/discipline/st?page=1",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "uiz-3",
+      "titre": "Université Ibn Zohr : formations en sciences et techniques (page 3)",
+      "url": "https://www.uiz.ac.ma/formation/discipline/st?page=2",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "uiz-4",
+      "titre": "Université Ibn Zohr : formations en sciences et techniques (page 4)",
+      "url": "https://www.uiz.ac.ma/formation/discipline/st?page=3",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "uiz-5",
+      "titre": "Université Ibn Zohr : formations en sciences et techniques (page 5)",
+      "url": "https://www.uiz.ac.ma/formation/discipline/st?page=4",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "uiz-6",
+      "titre": "Université Ibn Zohr : formations en sciences et techniques (page 6)",
+      "url": "https://www.uiz.ac.ma/formation/discipline/st?page=5",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet",
+      "titre": "Tawjihnet : inscription en licence, Université Ibn Zohr, 2026-2027",
+      "url": "https://www.tawjihnet.net/inscription-licence-universite-ibn-zohr-agadir-2026-2027/amp/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/461517056",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

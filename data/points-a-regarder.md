@@ -18,9 +18,10 @@
 - **École militaire de santé (ERSSM) :** l'âge, la taille et le seuil viennent de 9rayti : à confirmer sur recrutement.far.ma.
 - **ISEM :** l'ouverture de l'architecture navale et de la licence en hydrographie n'est pas confirmée.
 - **Facultés des sciences :** la brochure de Tétouan date de 2023-2024. L'accès à Marrakech reste à trouver.
+- **Facultés polydisciplinaires :** plusieurs sont en train d'être séparées. Béni Mellal, Safi, Taza et Nador ont déjà une faculté des sciences appliquées, Khouribga et Errachidia doivent suivre. Leurs licences viennent en partie de listes publiées sous l'ancien nom.
 - **FST, licences et cycles d'ingénieur :** les places des troncs communs viennent de la note du ministère. Les listes de licences et de cycles d'ingénieur viennent des sites des facultés, souvent sans année. À Fès, le guide 2025 et la page « Formation initiale » ne donnent pas la même liste : la fiche suit le guide.
 - **FST Taourirt et Guelmim :** la liste des licences reste à trouver, comme celle des cycles d'ingénieur de Taourirt.
-- **Positions relevées sur OpenStreetMap :** le repère de la FST Guelmim et celui de la faculté des langues d'Aït Melloul ont été posés par des contributeurs, sans contour du bâtiment.
+- **Positions relevées sur OpenStreetMap :** le repère de la FST Guelmim a été posé par des contributeurs, sans contour du bâtiment.
 - **Positions relevées sur Wikidata :** AIAC, École des beaux-arts de Casablanca, EST Agadir, FST Fès et faculté des lettres Dhar El Mehraz. Celle de l'EST Agadir est approximative.
 - **Adresses et téléphones :** quand le site de l'école n'a pas pu être lu, ils viennent de 9rayti ou d'Etudiant.ma et portent la mention « Source secondaire ». Certaines de ces pages sont anciennes : appeler avant de se déplacer.
 - **Faculté de droit et d'économie de Marrakech (FSJES) :** le site de l'université liste maintenant deux facultés, « Sciences juridiques et politiques » et « Économie et gestion ». La fiche reste à séparer en deux.

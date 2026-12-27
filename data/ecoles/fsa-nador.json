@@ -1,0 +1,301 @@
+{
+  "id": "fsa-nador",
+  "nom": "Faculté des sciences appliquées de Nador",
+  "sigle": "FSAN",
+  "en_gros": "C'est une faculté publique de sciences. On y entre après le bac et une licence dure trois ans. Elle est toute récente : elle reprend la partie sciences de l'ancienne faculté polydisciplinaire.",
+  "type": "faculte-sciences",
+  "secteur": "public",
+  "ville": "nador",
+  "domaines": [
+    "sciences-recherche",
+    "informatique"
+  ],
+  "presentation": "Une faculté publique de l'Université Mohammed Premier, à Selouane, près de Nador. L'ancienne faculté pluridisciplinaire a été séparée en quatre : celle-ci garde les sciences, avec cinq licences et une licence d'excellence.",
+  "pour_qui": "Pour toi si tu aimes comprendre comment le monde marche et que tu sais travailler en autonomie : dans une faculté, on organise soi-même une grande partie de son travail.",
+  "lien_officiel": "https://fsan.ump.ma/",
+  "adresse": {
+    "valeur": "BP 300, Selouane, 62700 Nador",
+    "annee": null,
+    "sources": [
+      "fsan"
+    ]
+  },
+  "telephone": {
+    "valeur": "0536 35 89 41",
+    "annee": null,
+    "sources": [
+      "fsan"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 35.07284,
+      "lon": -2.94172,
+      "approximative": true
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "Point placé au centre de Selouane : adresse exacte à confirmer."
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet"
+      ]
+    },
+    "mode": {
+      "valeur": "inscription directe",
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet"
+      ],
+      "note": "Préinscription en ligne obligatoire, puis dépôt du dossier à la faculté."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "sous conditions",
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet"
+      ],
+      "note": "Pour maths, informatique et physique (MIP), le bac sciences physiques demande au moins 15/20 en maths et 12/20 en physique à l'examen national. Les autres filières ne sont pas précisées."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat. Préinscription en ligne jusqu'au 6 septembre en 2026, puis dépôt du dossier.",
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licences de mathématiques",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "ump"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "mathematicien"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences d'informatique",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "ump"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de physique et d'énergie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "ump"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "physicien"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de chimie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "ump"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "chimiste"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de biologie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "ump"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "biologiste"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    }
+  ],
+  "licences": [
+    {
+      "nom": "Sciences mathématiques et informatique",
+      "specialites": [
+        "mathematiques",
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "ump"
+      ],
+      "note": "Liste publiée sous l'ancien nom, faculté pluridisciplinaire : à confirmer."
+    },
+    {
+      "nom": "Sciences mathématiques et applications",
+      "specialites": [
+        "mathematiques"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "ump"
+      ],
+      "note": "Liste publiée sous l'ancien nom, faculté pluridisciplinaire : à confirmer."
+    },
+    {
+      "nom": "Sciences de la matière physique",
+      "specialites": [
+        "physique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "ump"
+      ],
+      "note": "Liste publiée sous l'ancien nom, faculté pluridisciplinaire : à confirmer."
+    },
+    {
+      "nom": "Sciences de la matière chimie",
+      "specialites": [
+        "chimie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "ump"
+      ],
+      "note": "Liste publiée sous l'ancien nom, faculté pluridisciplinaire : à confirmer."
+    },
+    {
+      "nom": "Sciences de la vie",
+      "specialites": [
+        "biologie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "ump"
+      ],
+      "note": "Liste publiée sous l'ancien nom, faculté pluridisciplinaire : à confirmer."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "fsan",
+      "titre": "FSA Nador : site officiel",
+      "url": "https://fsan.ump.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ump",
+      "titre": "Université Mohammed Premier : licences d'études fondamentales",
+      "url": "https://www.ump.ma/fr/licence-detude-fondamentale-lef",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet",
+      "titre": "Tawjihnet : inscription dans les facultés de l'Université Mohammed Premier, 2026-2027",
+      "url": "https://www.tawjihnet.net/inscription-universite-facultes-ump-oujda-2026-2027/amp/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : centre-ville, faute d'adresse localisée",
+      "url": "https://www.openstreetmap.org/relation/2457863",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,360 @@
+{
+  "id": "fs-fes-dhar-el-mahraz",
+  "nom": "Faculté des sciences Dhar El Mahraz de Fès",
+  "sigle": "FSDM",
+  "en_gros": "C'est une faculté publique pour étudier les sciences après le bac : maths, physique, chimie, biologie, géologie ou informatique. Une licence dure trois ans. On peut ensuite continuer en master, puis en doctorat.",
+  "type": "faculte-sciences",
+  "secteur": "public",
+  "ville": "fes",
+  "domaines": [
+    "sciences-recherche",
+    "eau-energie-environnement",
+    "informatique"
+  ],
+  "presentation": "Une faculté publique de l'Université Sidi Mohamed Ben Abdellah. Elle ouvre aussi deux licences d'excellence sélectives en 2026-2027 : génie biomédical, et biotechnologie et sécurité des aliments.",
+  "pour_qui": "Pour toi si tu aimes comprendre comment le monde marche et que tu sais travailler en autonomie : dans une faculté, on organise soi-même une grande partie de son travail.",
+  "lien_officiel": "https://www.fsdm.usmba.ac.ma/",
+  "adresse": {
+    "valeur": "Dhar El Mehraz, BP 1796 Atlas, 30000 Fès",
+    "annee": null,
+    "sources": [
+      "9rayti"
+    ]
+  },
+  "telephone": {
+    "valeur": "0535 64 23 89",
+    "annee": null,
+    "sources": [
+      "chabab"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.03465,
+      "lon": -5.01619,
+      "approximative": true
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "Point placé au centre-ville : adresse exacte à confirmer."
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet"
+      ]
+    },
+    "mode": {
+      "valeur": "inscription directe",
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet"
+      ],
+      "note": "Préinscription en ligne obligatoire, puis dépôt du dossier à la faculté."
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Les bacs acceptés ne figurent pas sur les pages lues."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat de l'année ou des deux années d'avant. Les bacs plus anciens ont un choix limité. Préinscription du 17 août au 12 septembre en 2026.",
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licences de mathématiques",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "9rayti"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "mathematicien"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences d'informatique",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "9rayti"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de physique et d'énergie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "9rayti"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "physicien"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de chimie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "9rayti"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "chimiste"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de biologie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "9rayti"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "biologiste"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de géologie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "9rayti"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "geologue"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    }
+  ],
+  "licences": [
+    {
+      "nom": "Sciences mathématiques et applications",
+      "specialites": [
+        "mathematiques"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "9rayti"
+      ]
+    },
+    {
+      "nom": "Sciences mathématiques et informatique",
+      "specialites": [
+        "mathematiques",
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "9rayti"
+      ]
+    },
+    {
+      "nom": "Sciences de la matière physique",
+      "specialites": [
+        "physique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "9rayti"
+      ]
+    },
+    {
+      "nom": "Sciences de la matière chimie",
+      "specialites": [
+        "chimie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "9rayti"
+      ]
+    },
+    {
+      "nom": "Sciences de la vie",
+      "specialites": [
+        "biologie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "9rayti"
+      ]
+    },
+    {
+      "nom": "Sciences de la Terre et de l'Univers",
+      "specialites": [
+        "geosciences"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "9rayti"
+      ]
+    },
+    {
+      "nom": "Génie biomédical et technologie digitale",
+      "specialites": [
+        "biomedical"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "excellence"
+      ],
+      "note": "Licence d'excellence, sur sélection."
+    },
+    {
+      "nom": "Biotechnologie, agroalimentaire et sécurité sanitaire des aliments",
+      "specialites": [
+        "biologie",
+        "agroalimentaire"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "excellence"
+      ],
+      "note": "Licence d'excellence, sur sélection."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "9rayti",
+      "titre": "9rayti : fiche FS Fès Dhar El Mehraz",
+      "url": "https://www.9rayti.com/ecole/fs-fes-dhar-el-mehraz",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "excellence",
+      "titre": "Orientation-Chabab : licences d'excellence de la FS Fès 2026-2027",
+      "url": "https://orientation-chabab.com/licence-d-excellence/concours-fs-fes-2026",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet",
+      "titre": "Tawjihnet : inscription en licence, Université Sidi Mohamed Ben Abdellah, 2026-2027",
+      "url": "https://www.tawjihnet.net/?p=83243",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "chabab",
+      "titre": "Orientation-Chabab : fiche FS Fès",
+      "url": "https://orientation-chabab.com/ecole/fs-fes",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : centre-ville, faute d'adresse localisée",
+      "url": "https://www.openstreetmap.org/relation/2799557",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
