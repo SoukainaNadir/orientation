@@ -1,0 +1,321 @@
+{
+  "id": "emi-rabat",
+  "nom": "École Mohammadia d'ingénieurs",
+  "sigle": "EMI",
+  "en_gros": "C'est une grande école publique d'ingénieurs à Rabat. On n'y entre pas juste après le bac : il faut d'abord deux ans d'études, puis un concours. Ensuite, la formation dure trois ans.",
+  "type": "ecole-ingenieurs",
+  "secteur": "public",
+  "ville": "rabat",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "eau-energie-environnement"
+  ],
+  "presentation": "Une école de l'Université Mohammed V, dont la première promotion est sortie en 1964. Les spécialités vont du génie civil à l'informatique. Particularité : les élèves suivent aussi une instruction militaire et sortent sous-lieutenants de réserve. En 2023, le concours national commun y ouvrait 548 places, dont 406 en MP et 72 en PSI.",
+  "pour_qui": "Pour toi si tu aimes les maths et la physique, que tu veux choisir ta spécialité plus tard et que l'instruction militaire ne te gêne pas.",
+  "lien_officiel": "https://www.emi.ac.ma/",
+  "adresse": {
+    "valeur": "Avenue Ibn Sina, B.P. 765, Agdal, Rabat",
+    "annee": null,
+    "sources": [
+      "emi-cycle",
+      "cnc-notice"
+    ]
+  },
+  "telephone": {
+    "valeur": "0537 77 19 05",
+    "annee": null,
+    "sources": [
+      "emi-cycle"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.998944,
+      "lon": -6.853185
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après bac+2",
+        "après bac+3"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "cnc-rapport",
+        "9rayti-concours",
+        "dreamjob"
+      ]
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "emi-cycle",
+        "cnc-rapport"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "sous conditions",
+      "annee": null,
+      "sources": [
+        "cnc-rapport"
+      ],
+      "note": "Pas d'entrée directe après le bac : il faut d'abord deux ans d'études, par exemple une classe préparatoire MP ou PSI."
+    },
+    "conditions": {
+      "valeur": "Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST ou une licence en maths, maths-informatique ou physique (selon le diplôme) : au moins 13/20 de moyenne, aucun semestre sous 12/20 et aucune année redoublée. Écrits de maths et de physique.",
+      "annee": "2026-2027",
+      "sources": [
+        "cnc-rapport",
+        "9rayti-concours",
+        "dreamjob"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "age": {
+      "valeur": "Avec un DEUG ou un DEUST : moins de 22 ans à la date du concours. Avec une licence : moins de 23 ans.",
+      "annee": "2026-2027",
+      "sources": [
+        "9rayti-concours",
+        "dreamjob"
+      ],
+      "note": "Pour les élèves de classe préparatoire, la notice 2023 du concours national commun demandait moins de 24 ans au 31 décembre."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "emi-info",
+          "emi-mineral"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "emi-info",
+          "emi-mineral"
+        ],
+        "note": "Trois ans après un bac+2."
+      },
+      "metiers": [
+        "ingenieur-genie-civil",
+        "ingenieur-genie-electrique",
+        "ingenieur-industriel",
+        "ingenieur-mecanique",
+        "ingenieur-genie-chimique",
+        "developpeur",
+        "data-scientist",
+        "ingenieur-intelligence-artificielle",
+        "ingenieur-cybersecurite",
+        "geologue",
+        "hydrogeologue"
+      ],
+      "debouches": "Exemples cités par l'école : ingénieur en intelligence artificielle ou en cybersécurité, data scientist, hydrogéologue, géotechnicien, exploitation des mines et carrières."
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Génie civil",
+      "specialites": [
+        "genie-civil"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "emi-cycle"
+      ]
+    },
+    {
+      "nom": "Génie électrique",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "emi-cycle"
+      ]
+    },
+    {
+      "nom": "Génie industriel",
+      "specialites": [
+        "genie-industriel"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "emi-cycle"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique",
+        "data-ia",
+        "cybersecurite"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "emi-cycle",
+        "emi-info"
+      ]
+    },
+    {
+      "nom": "Génie mécanique",
+      "specialites": [
+        "genie-mecanique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "emi-cycle"
+      ]
+    },
+    {
+      "nom": "Génie minéral",
+      "specialites": [
+        "geosciences"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "emi-cycle",
+        "emi-mineral"
+      ]
+    },
+    {
+      "nom": "Génie des procédés industriels",
+      "specialites": [
+        "genie-chimique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "emi-cycle"
+      ]
+    },
+    {
+      "nom": "Modélisation et informatique scientifique",
+      "specialites": [
+        "mathematiques",
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "emi-cycle"
+      ]
+    },
+    {
+      "nom": "Génie réseaux et télécommunications",
+      "specialites": [
+        "reseaux-telecoms"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après bac+2",
+      "sources": [
+        "9rayti-concours",
+        "dreamjob"
+      ],
+      "note": "Annoncée au concours 2026, mais absente de la liste du site de l'école."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "emi-cycle",
+      "titre": "EMI : cycle d'ingénieur",
+      "url": "https://www.emi.ac.ma/education/cycle-d-ingenieur",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "emi-presentation",
+      "titre": "EMI : présentation de l'école",
+      "url": "https://www.emi.ac.ma/emi/presentation-de-lecole-mohammadia/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "emi-info",
+      "titre": "EMI : génie informatique",
+      "url": "https://www.emi.ac.ma/genie-informatique",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "emi-mineral",
+      "titre": "EMI : génie minéral",
+      "url": "https://www.emi.ac.ma/genie-mineral",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "cnc-rapport",
+      "titre": "Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "cnc-notice",
+      "titre": "Notice du concours national commun 2023 : places, filières et adresses (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "9rayti-concours",
+      "titre": "9rayti : concours d'entrée à l'EMI 2026-2027",
+      "url": "https://www.9rayti.com/actualite/emi-concours-dentree-en-1ere-annee-2026-2027",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "dreamjob",
+      "titre": "Dreamjob : concours de l'EMI 2026-2027",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-emi-rabat-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/454716405",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

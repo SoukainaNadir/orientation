@@ -1,0 +1,247 @@
+{
+  "id": "enset-mohammedia",
+  "nom": "École normale supérieure de l'enseignement technique de Mohammedia",
+  "sigle": "ENSET Mohammedia",
+  "en_gros": "Malgré son nom, cette école publique ne forme pas seulement des professeurs. Elle forme aussi des ingénieurs en informatique, en électricité et en mécanique. On entre dans le cycle d'ingénieur après deux ans d'études, par un concours.",
+  "type": "ecole-ingenieurs",
+  "secteur": "public",
+  "ville": "mohammedia",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "eau-energie-environnement"
+  ],
+  "presentation": "Une école de l'Université Hassan II de Casablanca, avec six filières d'ingénieur. Elle recrute par le concours national commun, dans le même groupe que les ENSA et les ENSAM. Elle propose aussi deux DUT en gestion : leur accès est à vérifier.",
+  "pour_qui": "Pour toi si l'informatique, l'électricité ou la mécanique t'attirent, avec un côté pratique.",
+  "lien_officiel": "https://www.enset-media.ac.ma/",
+  "adresse": {
+    "valeur": "Boulevard Hassan II, B.P. 159, Mohammedia",
+    "annee": null,
+    "sources": [
+      "enset-cnc"
+    ]
+  },
+  "telephone": {
+    "valeur": "0523 32 22 20",
+    "annee": null,
+    "sources": [
+      "chabab"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.7053,
+      "lon": -7.361475
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ]
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après bac+2",
+        "après bac+3"
+      ],
+      "annee": null,
+      "sources": [
+        "cnc-rapport",
+        "chabab"
+      ]
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": null,
+      "sources": [
+        "cnc-rapport",
+        "chabab"
+      ]
+    },
+    "bac_sciences_physiques": {
+      "valeur": "sous conditions",
+      "annee": null,
+      "sources": [
+        "cnc-rapport"
+      ],
+      "note": "Pas d'entrée directe après le bac : il faut d'abord deux ans d'études, par exemple une classe préparatoire MP ou PSI."
+    },
+    "conditions": {
+      "valeur": "Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST ou un DUT obtenu en quatre semestres avec au moins 12/20 de moyenne, ou avec une licence scientifique.",
+      "annee": null,
+      "sources": [
+        "cnc-rapport",
+        "chabab"
+      ],
+      "note": "La moyenne vient d'une source secondaire sans date : à confirmer dans l'avis de l'école."
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    },
+    "age": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Pour les élèves de classe préparatoire, la notice 2023 du concours national commun demandait moins de 24 ans au 31 décembre."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": null,
+        "sources": [
+          "chabab"
+        ]
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "metiers": [
+        "developpeur",
+        "data-scientist",
+        "ingenieur-cloud",
+        "ingenieur-genie-electrique",
+        "ingenieur-energies-renouvelables",
+        "ingenieur-mecanique",
+        "ingenieur-industriel",
+        "responsable-logistique"
+      ],
+      "debouches": "Les métiers suivent la filière choisie : logiciels, données et cloud, électricité, énergies renouvelables, mécanique ou logistique."
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Ingénierie informatique, big data et cloud computing",
+      "specialites": [
+        "genie-informatique",
+        "data-ia"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "enset-filieres"
+      ]
+    },
+    {
+      "nom": "Génie du logiciel et des systèmes informatiques distribués",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "enset-filieres"
+      ]
+    },
+    {
+      "nom": "Génie électrique et contrôle des systèmes industriels",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "enset-filieres"
+      ]
+    },
+    {
+      "nom": "Génie électrique, systèmes électriques et énergies renouvelables",
+      "specialites": [
+        "genie-electrique",
+        "energie"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "enset-filieres"
+      ]
+    },
+    {
+      "nom": "Génie industriel et logistique",
+      "specialites": [
+        "genie-industriel",
+        "logistique-transport"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "enset-filieres"
+      ]
+    },
+    {
+      "nom": "Génie mécanique des systèmes industriels",
+      "specialites": [
+        "genie-mecanique"
+      ],
+      "places": null,
+      "annee": null,
+      "acces": "après bac+2",
+      "sources": [
+        "enset-filieres"
+      ]
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "enset-filieres",
+      "titre": "ENSET Mohammedia : filières",
+      "url": "https://www.enset-media.ac.ma/inscription/filieres",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "enset-cnc",
+      "titre": "ENSET Mohammedia : inscription des admis du concours national commun 2026",
+      "url": "https://enset-media.ac.ma/inscription-en-1ere-annee-du-cycle-ingenieur-des-etudiants-issus-du-cnc/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "cnc-rapport",
+      "titre": "Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "cnc-notice",
+      "titre": "Notice du concours national commun 2023 : places, filières et adresses (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "chabab",
+      "titre": "Orientation-Chabab : ENSET Mohammedia",
+      "url": "https://orientation-chabab.com/ecole/enset-mohammedia",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/521261490",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
