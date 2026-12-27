@@ -29,14 +29,13 @@
   },
   "coordonnees": {
     "valeur": {
-      "lat": 33.88062,
-      "lon": -5.56956
+      "lat": 33.8808864,
+      "lon": -5.5694228
     },
     "annee": null,
     "sources": [
-      "osm"
-    ],
-    "note": "Position approximative."
+      "google-maps"
+    ]
   },
   "filieres": [
     {
@@ -83,11 +82,11 @@
       "consulte_le": "2026-12-26"
     },
     {
-      "id": "osm",
-      "titre": "OpenStreetMap : position du lycée",
-      "url": "https://www.openstreetmap.org/way/1214627130",
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=33.8808864,-5.5694228",
       "officielle": false,
-      "consulte_le": "2026-12-26"
+      "consulte_le": "2026-12-27"
     }
   ],
   "statut_verification": "à vérifier",
