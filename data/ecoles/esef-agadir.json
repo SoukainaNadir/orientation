@@ -2,14 +2,15 @@
   "id": "esef-agadir",
   "nom": "École supérieure de l'éducation et de la formation d'Agadir",
   "sigle": "ESEF Agadir",
-  "en_gros": "C'est une école publique pour apprendre à enseigner. En trois ans, on étudie une matière et la façon de l'expliquer à des élèves. L'école regarde d'abord le dossier, puis fait passer un concours.",
+  "en_gros": "C'est une école publique pour apprendre à enseigner. En trois ans, on étudie une matière et la façon de l'expliquer à des élèves. L'école regarde d'abord les notes du bac, puis fait passer un oral.",
   "type": "esef",
+  "reseau": "esef",
   "secteur": "public",
   "ville": "agadir",
   "domaines": [
     "enseignement"
   ],
-  "presentation": "Une école publique de l'Université Ibn Zohr qui prépare aux métiers de l'enseignement. Chaque semestre mêle la matière à enseigner, la pédagogie et l'action éducative. Huit licences sont proposées, dont physique-chimie et primaire.",
+  "presentation": "Une école publique de l'Université Ibn Zohr qui prépare aux métiers de l'enseignement. Chaque semestre mêle la matière à enseigner, la pédagogie et l'action éducative. En 2026-2027 : 1 153 places en première année, dont 111 en mathématiques et 65 en physique-chimie.",
   "pour_qui": "Pour toi si tu aimes expliquer, que tu as de la patience et envie de transmettre une matière.",
   "lien_officiel": "https://esef.uiz.ac.ma/",
   "adresse": {
@@ -20,6 +21,13 @@
     ],
     "note": "Le site cite aussi le « Nouveau complexe universitaire d'Agadir »."
   },
+  "telephone": {
+    "valeur": "0528 22 71 25",
+    "annee": "2026-2027",
+    "sources": [
+      "note-licence-education"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 30.41115,
@@ -29,53 +37,6 @@
     "sources": [
       "osm"
     ]
-  },
-  "acces": {
-    "niveaux": {
-      "valeur": [
-        "après le bac"
-      ],
-      "annee": null,
-      "sources": [
-        "physique-chimie",
-        "primaire"
-      ]
-    },
-    "mode": {
-      "valeur": "concours",
-      "annee": null,
-      "sources": [
-        "physique-chimie",
-        "primaire"
-      ]
-    },
-    "bac_sciences_physiques": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "La page demande un baccalauréat, sans citer les séries acceptées."
-    },
-    "conditions": {
-      "valeur": "Baccalauréat ou diplôme équivalent, 21 ans au maximum. Étude du dossier, puis concours d'entrée.",
-      "annee": null,
-      "sources": [
-        "physique-chimie",
-        "primaire"
-      ]
-    },
-    "seuil": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
-    },
-    "age": {
-      "valeur": "21 ans au plus.",
-      "annee": null,
-      "sources": [
-        "physique-chimie",
-        "primaire"
-      ]
-    }
   },
   "formations": [
     {
@@ -147,13 +108,118 @@
       "debouches": "Enseignement public ou privé, autres concours de l'éducation, master ou agrégation."
     }
   ],
-  "frais": {
-    "valeur": null,
-    "annee": null,
-    "sources": []
-  },
+  "licences": [
+    {
+      "nom": "Enseignement primaire, bilingue",
+      "specialites": [
+        "enseignement-primaire"
+      ],
+      "places": 561,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement primaire, langue amazighe",
+      "specialites": [
+        "enseignement-primaire"
+      ],
+      "places": 140,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, mathématiques",
+      "specialites": [
+        "enseignement-secondaire",
+        "mathematiques"
+      ],
+      "places": 111,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, sciences physiques et chimiques",
+      "specialites": [
+        "enseignement-secondaire",
+        "physique",
+        "chimie"
+      ],
+      "places": 65,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, sciences de la vie et de la Terre",
+      "specialites": [
+        "enseignement-secondaire",
+        "biologie",
+        "geosciences"
+      ],
+      "places": 71,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, langue française",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 57,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, langue anglaise",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 97,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, langue arabe",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 51,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    }
+  ],
   "image": null,
   "sources": [
+    {
+      "id": "note-licence-education",
+      "titre": "Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)",
+      "url": "https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
     {
       "id": "physique-chimie",
       "titre": "ESEF Agadir : licence d'éducation, physique et chimie",

@@ -42,6 +42,12 @@
     "couleur": "#46b08a"
   },
   {
+    "id": "fse",
+    "nom": "FSE",
+    "nom_complet": "Faculté des sciences de l'éducation",
+    "couleur": "#6b2d4f"
+  },
+  {
     "id": "ens",
     "nom": "ENS",
     "nom_complet": "École normale supérieure",

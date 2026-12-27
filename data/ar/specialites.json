@@ -113,6 +113,12 @@
   "cpge-economie": {
     "nom": "أقسام تحضيرية اقتصادية وتجارية"
   },
+  "enseignement-primaire": {
+    "nom": "التعليم الابتدائي"
+  },
+  "enseignement-secondaire": {
+    "nom": "التعليم الثانوي"
+  },
   "medecine": {
     "nom": "الطب"
   },

@@ -50,6 +50,16 @@
     "domaine": "commerce-gestion"
   },
   {
+    "id": "enseignement-primaire",
+    "nom": "Enseignement au primaire",
+    "domaine": "enseignement"
+  },
+  {
+    "id": "enseignement-secondaire",
+    "nom": "Enseignement au collège et au lycée",
+    "domaine": "enseignement"
+  },
+  {
     "id": "eau-environnement",
     "nom": "Eau et environnement",
     "domaine": "eau-energie-environnement"

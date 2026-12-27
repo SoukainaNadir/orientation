@@ -1,0 +1,225 @@
+{
+  "id": "ens-fes",
+  "nom": "École normale supérieure de Fès",
+  "sigle": "ENS Fès",
+  "en_gros": "C'est une école publique pour devenir professeur, à Bensouda, près de Fès. On y prépare le primaire ou une matière du collège et du lycée : maths, physique-chimie, SVT, langues, philosophie. La licence dure trois ans.",
+  "type": "ens",
+  "reseau": "ens",
+  "secteur": "public",
+  "ville": "fes",
+  "presentation": "Une école publique de l'Université Sidi Mohamed Ben Abdellah, créée en 1978. En 2026-2027 : 1 164 places en première année, dont 127 en mathématiques et 74 en physique-chimie.",
+  "pour_qui": "Pour toi si tu aimes les maths ou les sciences et que tu veux les enseigner.",
+  "lien_officiel": "https://ens.usmba.ac.ma/",
+  "adresse": {
+    "valeur": "BP 5206, Bensouda, Fès",
+    "annee": "2026-2027",
+    "sources": [
+      "note-licence-education"
+    ]
+  },
+  "telephone": {
+    "valeur": "0535 65 58 61",
+    "annee": "2026-2027",
+    "sources": [
+      "note-licence-education"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 34.01622,
+      "lon": -5.04991
+    },
+    "annee": null,
+    "sources": [
+      "carte"
+    ],
+    "note": "Centre de la carte affichée sur le site de l'école : le bâtiment peut être un peu à côté."
+  },
+  "formations": [
+    {
+      "nom": "Licence d'éducation, enseignement primaire",
+      "diplome": {
+        "valeur": "Licence d'éducation, avec la spécialité",
+        "annee": "2026-2027",
+        "sources": [
+          "note-licence-education"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2026-2027",
+        "sources": [
+          "note-licence-education"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "professeur-du-primaire"
+      ],
+      "debouches": "Enseigner au primaire, après un concours de recrutement."
+    },
+    {
+      "nom": "Licence d'éducation, enseignement secondaire",
+      "diplome": {
+        "valeur": "Licence d'éducation, avec la spécialité",
+        "annee": "2026-2027",
+        "sources": [
+          "note-licence-education"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2026-2027",
+        "sources": [
+          "note-licence-education"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "professeur-du-secondaire"
+      ],
+      "debouches": "Enseigner sa matière au collège ou au lycée, après un concours de recrutement. Les matières et leurs places sont plus bas."
+    }
+  ],
+  "licences": [
+    {
+      "nom": "Enseignement primaire, bilingue",
+      "specialites": [
+        "enseignement-primaire"
+      ],
+      "places": 416,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, mathématiques",
+      "specialites": [
+        "enseignement-secondaire",
+        "mathematiques"
+      ],
+      "places": 127,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, sciences physiques et chimiques",
+      "specialites": [
+        "enseignement-secondaire",
+        "physique",
+        "chimie"
+      ],
+      "places": 74,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, sciences de la vie et de la Terre",
+      "specialites": [
+        "enseignement-secondaire",
+        "biologie",
+        "geosciences"
+      ],
+      "places": 67,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, langue française",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 148,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, langue anglaise",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 61,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, langue arabe",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 56,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, études islamiques",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 159,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, philosophie",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 56,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-licence-education",
+      "titre": "Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)",
+      "url": "https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "site",
+      "titre": "ENS Fès : site officiel",
+      "url": "https://ens.usmba.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "carte",
+      "titre": "Google Maps : carte affichée sur le site de l'ENS Fès",
+      "url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4060.6430765576374!2d-5.049914923716265!3d34.01622451963027!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd9f8a902f7f6547%3A0x969eef4186176f44!2s%C3%89cole%20Normale%20Sup%C3%A9rieure%20de%20F%C3%A8s!5e1!3m2!1sfr!2sma!4v1741175403822!5m2!1sfr!2sma",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

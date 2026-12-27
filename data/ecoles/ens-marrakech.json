@@ -1,0 +1,228 @@
+{
+  "id": "ens-marrakech",
+  "nom": "École normale supérieure de Marrakech",
+  "sigle": "ENS Marrakech",
+  "en_gros": "C'est une école publique pour devenir professeur, à Marrakech. On y prépare le primaire, le sport ou une matière comme les maths, la physique-chimie ou l'informatique. La licence dure trois ans.",
+  "type": "ens",
+  "reseau": "ens",
+  "secteur": "public",
+  "ville": "marrakech",
+  "presentation": "Une école publique créée en 1979, rattachée à l'Université Cadi Ayyad depuis 2010. En 2026-2027 : 1 197 places en première année, dont 162 en mathématiques et 74 en physique-chimie.",
+  "pour_qui": "Pour toi si tu veux enseigner une matière scientifique et étudier à Marrakech.",
+  "lien_officiel": "https://ens.uca.ma/",
+  "adresse": {
+    "valeur": "Route d'Essaouira, Hay Hassani, BP 2400, Marrakech",
+    "annee": "2026-2027",
+    "sources": [
+      "note-licence-education"
+    ]
+  },
+  "telephone": {
+    "valeur": "0524 34 01 25",
+    "annee": "2026-2027",
+    "sources": [
+      "note-licence-education"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 31.6308,
+      "lon": -8.04472,
+      "approximative": true
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "Point du quartier Hay Hassani, pas de l'école."
+  },
+  "formations": [
+    {
+      "nom": "Licence d'éducation, enseignement primaire",
+      "diplome": {
+        "valeur": "Licence d'éducation, avec la spécialité",
+        "annee": "2026-2027",
+        "sources": [
+          "note-licence-education"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2026-2027",
+        "sources": [
+          "note-licence-education"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "professeur-du-primaire"
+      ],
+      "debouches": "Enseigner au primaire, après un concours de recrutement."
+    },
+    {
+      "nom": "Licence d'éducation, enseignement secondaire",
+      "diplome": {
+        "valeur": "Licence d'éducation, avec la spécialité",
+        "annee": "2026-2027",
+        "sources": [
+          "note-licence-education"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2026-2027",
+        "sources": [
+          "note-licence-education"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "professeur-du-secondaire",
+        "enseignant-eps"
+      ],
+      "debouches": "Enseigner sa matière au collège ou au lycée, après un concours de recrutement. Les matières et leurs places sont plus bas."
+    }
+  ],
+  "licences": [
+    {
+      "nom": "Enseignement primaire, bilingue",
+      "specialites": [
+        "enseignement-primaire"
+      ],
+      "places": 518,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, mathématiques",
+      "specialites": [
+        "enseignement-secondaire",
+        "mathematiques"
+      ],
+      "places": 162,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, sciences physiques et chimiques",
+      "specialites": [
+        "enseignement-secondaire",
+        "physique",
+        "chimie"
+      ],
+      "places": 74,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, sciences de la vie et de la Terre",
+      "specialites": [
+        "enseignement-secondaire",
+        "biologie",
+        "geosciences"
+      ],
+      "places": 92,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, informatique",
+      "specialites": [
+        "enseignement-secondaire",
+        "genie-informatique"
+      ],
+      "places": 37,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, éducation physique et sportive",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 86,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, langue française",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 81,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, langue anglaise",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 69,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, langue arabe",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 78,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-licence-education",
+      "titre": "Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)",
+      "url": "https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "site",
+      "titre": "ENS Marrakech : site officiel",
+      "url": "https://ens.uca.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : quartier Hay Hassani, faute de repère de l'école",
+      "url": "https://www.openstreetmap.org/node/2255736185",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
