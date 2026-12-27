@@ -1,0 +1,134 @@
+{
+  "id": "cpge",
+  "nom": "Classes préparatoires aux grandes écoles",
+  "sigle": "CPGE",
+  "en_gros": "Ce sont deux années de cours intenses, dans un lycée, juste après le bac. Elles préparent à un concours : celui des écoles d'ingénieurs, ou celui des écoles de commerce. On n'y apprend pas encore un métier.",
+  "type": "cpge",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "commerce-gestion"
+  ],
+  "presentation": "Le ministère de l'Éducation nationale gère des centres publics dans tout le pays, avec 4 979 places en première année pour 2026-2027. Quatre autres lycées fonctionnent en partenariat avec une fondation. La candidature se fait au même endroit pour les centres publics. Ce qui change d'une ville à l'autre : les filières ouvertes.",
+  "pour_qui": "Pour toi si tu aimes les maths et la physique, ou l'économie, et si tu acceptes un rythme soutenu pendant deux ans avant de choisir ton école.",
+  "lien_officiel": "https://www.cpge.ac.ma/",
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "cpge-acces"
+      ]
+    },
+    "mode": {
+      "valeur": "sélection sur dossier",
+      "annee": "2026-2027",
+      "sources": [
+        "cpge-note-2026",
+        "cpge-guide-2026"
+      ],
+      "note": "Pas d'épreuve : les dossiers sont classés. Coefficients des matières les plus fortes : maths 4 et physique-chimie 3 en MPSI ; physique-chimie 4 et maths 3 en PCSI ; maths 4, français 2 et deuxième langue 2 en ECS."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "cpge-annexes-2026"
+      ],
+      "note": "Part des places prévue pour ce bac : 40 % en PCSI et 10 % en MPSI. En ECS, la moitié des places va aux bacs de sciences expérimentales. La TSI est réservée aux bacs technologiques, l'ECT aux bacs d'économie et de gestion."
+    },
+    "conditions": {
+      "valeur": "Bac marocain de l'année avec au moins la mention Assez bien, et 21 ans au plus au 31 décembre. La mention n'est pas demandée pour les bacs Sciences mathématiques et Sciences et technologies. Candidature en ligne sur le portail des CPGE avec le code Massar. On classe trois filières au maximum : dès qu'un choix est obtenu, les suivants sont annulés. Chaque centre recrute dans certaines régions.",
+      "annee": "2026-2027",
+      "sources": [
+        "cpge-acces",
+        "cpge-note-2026",
+        "cpge-guide-2026"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Aucun seuil publié : le classement change chaque année, selon la filière et le centre."
+    }
+  },
+  "formations": [
+    {
+      "nom": "Deux ans de classe préparatoire",
+      "diplome": {
+        "valeur": null,
+        "annee": null,
+        "sources": [],
+        "note": "Le rapport officiel parle de deux années équivalentes au premier cycle universitaire. L'attestation remise à la fin reste à vérifier."
+      },
+      "duree_annees": {
+        "valeur": 2,
+        "annee": "2025-2026",
+        "sources": [
+          "cpge-rapport"
+        ],
+        "note": "Le passage en deuxième année dépend du conseil de classe."
+      },
+      "metiers": [],
+      "debouches": "Après une filière scientifique (MP, PSI, TSI) : le concours national commun (CNC), vers des écoles comme l'EMI, l'EHTP, l'INPT, l'INSEA, l'ENSIAS ou l'IAV, et aussi des ENSA, des ENSAM et des FST. Après une filière économique (ECS, ECT) : le concours des écoles de management (CNAEM)."
+    }
+  ],
+  "frais": {
+    "valeur": "Contribution de 8 DH par jour dans les centres publics : 6 DH pour les repas et 2 DH pour l'entretien des locaux, à payer chaque trimestre.",
+    "annee": null,
+    "sources": [
+      "cpge-presentation"
+    ],
+    "note": "La page n'indique pas d'année. L'internat est prévu dans tous les centres publics. D'éventuels frais d'inscription restent à vérifier."
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "cpge-acces",
+      "titre": "Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027",
+      "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cpge-note-2026",
+      "titre": "Ministère de l'Éducation nationale : note 055x26 sur l'accès aux CPGE 2026-2027 (PDF en arabe)",
+      "url": "https://www.cpge.ac.ma/documents/Selection/2026/CPGE_NoteSelection.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cpge-annexes-2026",
+      "titre": "Annexes de la note 055x26 : places par centre, parts par bac et calendrier 2026 (PDF en arabe)",
+      "url": "https://www.cpge.ac.ma/documents/Selection/2026/CPGE_NoteSelection_Annexes.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cpge-guide-2026",
+      "titre": "Guide de la candidature aux CPGE 2026-2027 (PDF en arabe)",
+      "url": "https://www.cpge.ac.ma/documents/Selection/2026/CPGE_Guide.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cpge-rapport",
+      "titre": "Portail des CPGE : rapport de rentrée 2025-2026 (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cpge-presentation",
+      "titre": "Portail des CPGE : présentation, internat et contribution des élèves",
+      "url": "https://www.cpge.ac.ma/CPGEPages/Cont/PresentationCPGE.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,108 @@
+{
+  "id": "cpge-errazi-el-jadida",
+  "nom": "CPGE d'El Jadida, lycée Errazi",
+  "sigle": "CPGE El Jadida",
+  "type": "cpge",
+  "reseau": "cpge",
+  "secteur": "public",
+  "ville": "el-jadida",
+  "domaines": [
+    "ingenierie",
+    "informatique",
+    "commerce-gestion"
+  ],
+  "presentation": "Un centre public de classes préparatoires, à El Jadida, avec quatre filières. Au total, 284 places en première année en 2026-2027.",
+  "pour_qui": "Pour toi si tu vises une école d'ingénieurs ou une école de commerce et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : PCSI, MPSI, ECS.",
+  "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.23905,
+      "lon": -8.49978
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "Le lycée est noté « Lycée technique Er Razzi » sur la carte."
+  },
+  "filieres": [
+    {
+      "nom": "Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP)",
+      "specialites": [
+        "cpge-mpsi"
+      ],
+      "places": 108,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "cpge-annexes-2026"
+      ],
+      "note": "Recrute dans : Casablanca-Settat."
+    },
+    {
+      "nom": "Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI)",
+      "specialites": [
+        "cpge-pcsi"
+      ],
+      "places": 68,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "cpge-annexes-2026"
+      ],
+      "note": "Recrute dans : Casablanca-Settat."
+    },
+    {
+      "nom": "Économique et commerciale, voie scientifique (ECS)",
+      "specialites": [
+        "cpge-economie"
+      ],
+      "places": 72,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "cpge-annexes-2026"
+      ],
+      "note": "Recrute dans : Casablanca-Settat. La filière ne s'ouvre pas dans ce centre si 20 personnes ou moins s'y inscrivent."
+    },
+    {
+      "nom": "Économique et commerciale, voie technologique (ECT)",
+      "specialites": [
+        "cpge-economie"
+      ],
+      "places": 36,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "cpge-annexes-2026"
+      ],
+      "note": "Recrute dans : Casablanca-Settat. La filière ne s'ouvre pas dans ce centre si 20 personnes ou moins s'y inscrivent."
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "cpge-annexes-2026",
+      "titre": "Annexes de la note 055x26 : places par centre, parts par bac et calendrier 2026 (PDF en arabe)",
+      "url": "https://www.cpge.ac.ma/documents/Selection/2026/CPGE_NoteSelection_Annexes.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cpge-acces",
+      "titre": "Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027",
+      "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position du lycée",
+      "url": "https://www.openstreetmap.org/?mlat=33.23905&mlon=-8.49978#map=18/33.23905/-8.49978",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

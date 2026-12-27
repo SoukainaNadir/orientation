@@ -1,0 +1,81 @@
+{
+  "id": "cpge-mohammed-v-casablanca",
+  "nom": "CPGE de Casablanca, lycée Mohammed V",
+  "sigle": "CPGE Mohammed V Casablanca",
+  "type": "cpge",
+  "reseau": "cpge",
+  "secteur": "public",
+  "ville": "casablanca",
+  "domaines": [
+    "ingenierie",
+    "informatique"
+  ],
+  "presentation": "Un centre public de classes préparatoires, à Casablanca, avec deux filières. Au total, 245 places en première année en 2026-2027.",
+  "pour_qui": "Pour toi si tu vises une école d'ingénieurs et que tu acceptes deux ans de travail soutenu. Avec un bac Sciences physiques, regarde ici : PCSI, MPSI.",
+  "lien_officiel": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.57748,
+      "lon": -7.61374
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "Position approximative."
+  },
+  "filieres": [
+    {
+      "nom": "Mathématiques, physique et sciences de l'ingénieur (MPSI, puis MP)",
+      "specialites": [
+        "cpge-mpsi"
+      ],
+      "places": 175,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "cpge-annexes-2026"
+      ],
+      "note": "Recrute dans : Casablanca-Settat."
+    },
+    {
+      "nom": "Physique, chimie et sciences de l'ingénieur (PCSI, puis PSI)",
+      "specialites": [
+        "cpge-pcsi"
+      ],
+      "places": 70,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "cpge-annexes-2026"
+      ],
+      "note": "Recrute dans : Casablanca-Settat."
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "cpge-annexes-2026",
+      "titre": "Annexes de la note 055x26 : places par centre, parts par bac et calendrier 2026 (PDF en arabe)",
+      "url": "https://www.cpge.ac.ma/documents/Selection/2026/CPGE_NoteSelection_Annexes.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "cpge-acces",
+      "titre": "Portail des CPGE : accès aux établissements publics, avec la liste des centres et des filières 2026-2027",
+      "url": "https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position du lycée",
+      "url": "https://www.openstreetmap.org/way/214267811",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
