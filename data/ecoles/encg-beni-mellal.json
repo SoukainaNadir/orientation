@@ -1,0 +1,168 @@
+{
+  "id": "encg-beni-mellal",
+  "nom": "École nationale de commerce et de gestion de Béni Mellal",
+  "sigle": "ENCG Béni Mellal",
+  "en_gros": "C'est une école publique de commerce et de gestion, en cinq ans après le bac. Elle propose neuf spécialités, dont une enseignée en anglais, Business Administration.",
+  "type": "encg",
+  "reseau": "encg",
+  "secteur": "public",
+  "ville": "beni-mellal",
+  "presentation": "Une école publique de l'Université Sultan Moulay Slimane, créée en 2019, avec un nouveau siège au campus M'ghila. En 2026-2027 : 400 places en première année, 120 en 3e année et 40 en 4e année.",
+  "lien_officiel": "https://encgbm.usms.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Position à placer : école introuvable sur OpenStreetMap et Wikidata. Elle est au campus M'ghila."
+  },
+  "troncs_communs": [
+    {
+      "nom": "Années préparatoires",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": 400,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-encg"
+      ]
+    }
+  ],
+  "filieres": [
+    {
+      "nom": "Finance",
+      "specialites": [
+        "finance-comptabilite"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "choix-filieres"
+      ],
+      "note": "Ouverture selon les filières accréditées dans l'année."
+    },
+    {
+      "nom": "Contrôle, audit et conseil",
+      "specialites": [
+        "audit-controle"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "choix-filieres"
+      ],
+      "note": "Ouverture selon les filières accréditées dans l'année."
+    },
+    {
+      "nom": "Achats et supply chain (en anglais : Purchasing & Supply Chain Management)",
+      "specialites": [
+        "logistique-transport"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "choix-filieres"
+      ],
+      "note": "Ouverture selon les filières accréditées dans l'année."
+    },
+    {
+      "nom": "Management des ressources humaines",
+      "specialites": [
+        "ressources-humaines"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "choix-filieres"
+      ],
+      "note": "Ouverture selon les filières accréditées dans l'année."
+    },
+    {
+      "nom": "Management de projet",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "choix-filieres"
+      ],
+      "note": "Ouverture selon les filières accréditées dans l'année."
+    },
+    {
+      "nom": "Business Administration (en anglais)",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "choix-filieres"
+      ],
+      "note": "Ouverture selon les filières accréditées dans l'année."
+    },
+    {
+      "nom": "Marketing et action commerciale",
+      "specialites": [
+        "commerce-marketing"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "choix-filieres"
+      ],
+      "note": "Ouverture selon les filières accréditées dans l'année."
+    },
+    {
+      "nom": "Marketing digital",
+      "specialites": [
+        "commerce-marketing"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "choix-filieres"
+      ],
+      "note": "Ouverture selon les filières accréditées dans l'année."
+    },
+    {
+      "nom": "Commerce international",
+      "specialites": [
+        "commerce-international"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "choix-filieres"
+      ],
+      "note": "Ouverture selon les filières accréditées dans l'année."
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-encg",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENCG 2026-2027 (PDF en arabe, sur le site de l'ENCG Béni Mellal)",
+      "url": "https://encgbm.usms.ac.ma/wp-content/uploads/2026/07/Note-ENCG_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "choix-filieres",
+      "titre": "ENCG Béni Mellal : choix de filières 2026-2027 (PDF)",
+      "url": "https://encgbm.usms.ac.ma/wp-content/uploads/2026/08/Choix-de-filieres-2A-AP-et-CNAEM-2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "site-beni-mellal",
+      "titre": "ENCG Béni Mellal : présentation",
+      "url": "https://encgbm.usms.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

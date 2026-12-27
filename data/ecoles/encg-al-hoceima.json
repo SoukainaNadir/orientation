@@ -1,0 +1,51 @@
+{
+  "id": "encg-al-hoceima",
+  "nom": "École nationale de commerce et de gestion d'Al Hoceïma",
+  "sigle": "ENCG Al Hoceïma",
+  "en_gros": "C'est la plus récente des écoles publiques de commerce et de gestion : elle a ouvert en septembre 2026. Les études y durent cinq ans après le bac, et les promotions sont petites.",
+  "type": "encg",
+  "reseau": "encg",
+  "secteur": "public",
+  "ville": "al-hoceima",
+  "presentation": "Selon la presse, les cours ont lieu pour l'instant dans les locaux de l'ENSA et de la FST, en attendant le campus d'Aït Kamra. Ses filières ouvertes sont à vérifier auprès de l'école. En 2026-2027 : 140 places, en première année seulement.",
+  "lien_officiel": "https://www.uae.ac.ma/",
+  "coordonnees": {
+    "valeur": null,
+    "annee": null,
+    "sources": [],
+    "note": "Position à placer : l'école est récente et installée dans des locaux provisoires."
+  },
+  "troncs_communs": [
+    {
+      "nom": "Années préparatoires",
+      "specialites": [
+        "gestion-management"
+      ],
+      "places": 140,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-encg"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-encg",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENCG 2026-2027 (PDF en arabe, sur le site de l'ENCG Béni Mellal)",
+      "url": "https://encgbm.usms.ac.ma/wp-content/uploads/2026/07/Note-ENCG_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "lematin",
+      "titre": "Le Matin : trois nouveaux établissements à Al Hoceïma (septembre 2026)",
+      "url": "https://lematin.ma/regions/al-hoceima-se-dote-de-3-nouveaux-etablissements-denseignement-superieur/365488",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
