@@ -28,8 +28,10 @@
     "annee": null,
     "sources": [
       "agadir",
-      "oujda"
-    ]
+      "oujda",
+      "dreamjob"
+    ],
+    "note": "On choisit une seule école, et ce choix est définitif. Places en 2026-2027, selon l'avis du concours : Rabat 135, Marrakech 85, Tétouan 75, Fès 60, Agadir 30, Oujda 30."
   },
   "sessions": [
     {
@@ -89,6 +91,13 @@
       "url": "https://enaagadir.ac.ma/2026/07/13/cloture-des-pre-inscriptions-en-ligne-2026-2027/",
       "officielle": true,
       "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "dreamjob",
+      "titre": "Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "image": null,
