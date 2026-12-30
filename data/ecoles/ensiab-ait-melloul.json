@@ -1,0 +1,146 @@
+{
+  "id": "ensiab-ait-melloul",
+  "nom": "École nationale supérieure d'industrie alimentaire et biotechnologies d'Aït Melloul",
+  "sigle": "ENSIAB",
+  "en_gros": "C'est une école publique pour l'agroalimentaire et les biotechnologies, près d'Agadir. On y entre après le bac, par un concours : deux ans de préparation, puis le cycle d'ingénieur.",
+  "type": "ecole-ingenieurs",
+  "secteur": "public",
+  "ville": "ait-melloul",
+  "domaines": [
+    "ingenierie",
+    "agronomie-veterinaire",
+    "sciences-recherche"
+  ],
+  "presentation": "Une école de l'Université Ibn Zohr. Elle relie la biologie et l'usine : aliments, qualité, biotechnologies. La liste de ses filières d'ingénieur n'a pas été trouvée.",
+  "pour_qui": "Pour toi si tu aimes la biologie et la chimie, et que la fabrication des aliments t'intéresse.",
+  "lien_officiel": "https://www.uiz.ac.ma/",
+  "coordonnees": {
+    "valeur": {
+      "lat": 30.3529659,
+      "lon": -9.4715772,
+      "approximative": true
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ],
+    "note": "Le repère montre la faculté des sciences appliquées, sur le campus d'Aït Melloul."
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "dreamjob",
+        "tawjihnet"
+      ]
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "uiz-consignes"
+      ],
+      "note": "Présélection, puis un QCM de maths, de physique-chimie et de sciences de la vie, en 4 h 30."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "dreamjob",
+        "tawjihnet"
+      ]
+    },
+    "conditions": {
+      "valeur": "Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques, SVT, sciences agronomiques, sciences et technologies électriques ou mécaniques, ou bac professionnel de sciences et techniques. Inscription en ligne sur preinscription.uiz.ac.ma.",
+      "annee": "2026-2027",
+      "sources": [
+        "dreamjob",
+        "tawjihnet"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur (années préparatoires comprises)",
+      "diplome": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "duree_annees": {
+        "valeur": null,
+        "annee": null,
+        "sources": []
+      },
+      "metiers": [
+        "ingenieur-agroalimentaire",
+        "biotechnologiste",
+        "ingenieur-qualite"
+      ],
+      "debouches": "Industrie alimentaire et biotechnologies."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Deux années préparatoires",
+      "specialites": [
+        "agroalimentaire",
+        "biologie",
+        "chimie"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "dreamjob",
+        "tawjihnet"
+      ]
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "uiz-consignes",
+      "titre": "Université Ibn Zohr : consignes du concours de l'ENSIAB 2026-2027 (PDF)",
+      "url": "https://www.uiz.ac.ma/sites/default/files/2026/CONSIGNES%20ENSIAB.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "dreamjob",
+      "titre": "Dreamjob : concours de l'ENSIAB 2026-2027",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ensiab-ait-melloul-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet",
+      "titre": "Tawjihnet : concours de l'ENSIAB 2026-2027",
+      "url": "https://www.tawjihnet.net/concours-ensiab-ait-melloul-agadir-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (point provisoire, faute d'adresse)",
+      "url": "https://www.google.com/maps?q=30.3529659,-9.4715772",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -280,7 +280,11 @@ function OuCEst({ ecole }: { ecole: Ecole }) {
         </Secours>
       )}
       {position?.approximative && (
-        <p className="mt-2 text-sm font-medium text-safran-fonce">{t('Position approximative : le repère est au centre-ville. Adresse exacte à confirmer.')}</p>
+        <p className="mt-2 text-sm font-medium text-safran-fonce">
+          {ecole.coordonnees.note
+            ? `${t('Position approximative, adresse exacte à confirmer.')} ${ecole.coordonnees.note}`
+            : t('Position approximative : le repère est au centre-ville. Adresse exacte à confirmer.')}
+        </p>
       )}
       {exacte && <p className="mt-2 text-sm text-doux">{ecole.coordonnees.note ?? t('Position à vérifier avant de se déplacer.')}</p>}
       <a

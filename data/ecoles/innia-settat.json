@@ -1,0 +1,185 @@
+{
+  "id": "innia-settat",
+  "nom": "Institut national du numérique et d'intelligence artificielle de Settat",
+  "sigle": "INNIA",
+  "en_gros": "C'est un institut public d'ingénieurs pour l'intelligence artificielle et la cybersécurité. On y entre après le bac, par un concours. Deux ans de préparation, puis trois ans de cycle d'ingénieur.",
+  "type": "ecole-ingenieurs",
+  "secteur": "public",
+  "ville": "settat",
+  "domaines": [
+    "informatique"
+  ],
+  "presentation": "Un institut de l'Université Hassan Ier. Les années préparatoires sont tournées vers l'intelligence artificielle, les données, la cybersécurité et le cloud, avec des projets. Deux spécialités sont annoncées pour le cycle d'ingénieur.",
+  "pour_qui": "Pour toi si le numérique t'attire et que tu aimes apprendre par projets.",
+  "lien_officiel": "https://www.uh1.ac.ma/",
+  "adresse": {
+    "valeur": "Complexe universitaire, route de Casablanca, Settat",
+    "annee": null,
+    "sources": [
+      "innia-avis"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.03087,
+      "lon": -7.61624,
+      "approximative": true
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ],
+    "note": "Le repère montre la FST Settat, où les inscriptions de 2026 se sont faites."
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac",
+        "après bac+2",
+        "après bac+3"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "innia-concours"
+      ]
+    },
+    "mode": {
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "innia-concours"
+      ],
+      "note": "Présélection avec la moyenne du bac, puis un écrit de maths, de physique-chimie, de français et d'anglais."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "innia-concours",
+        "innia-avis"
+      ]
+    },
+    "conditions": {
+      "valeur": "Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques, SVT, sciences agronomiques, sciences et technologies électriques ou mécaniques. Inscription en ligne sur le site de l'université. Pour le cycle d'ingénieur : dossier et écrit, avec un bac+2 ou une licence en maths, informatique ou physique.",
+      "annee": "2026-2027",
+      "sources": [
+        "innia-concours",
+        "innia-avis"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Cycle d'ingénieur (années préparatoires comprises)",
+      "diplome": {
+        "valeur": "Diplôme d'ingénieur d'État",
+        "annee": "2026-2027",
+        "sources": [
+          "innia-avis"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 5,
+        "annee": "2026-2027",
+        "sources": [
+          "tawjihnet"
+        ],
+        "note": "Deux années préparatoires, puis trois années de cycle ingénieur."
+      },
+      "metiers": [
+        "ingenieur-intelligence-artificielle",
+        "data-scientist",
+        "ingenieur-cybersecurite",
+        "ingenieur-cloud",
+        "developpeur"
+      ],
+      "debouches": "Les métiers suivent la filière choisie : intelligence artificielle ou cybersécurité."
+    }
+  ],
+  "troncs_communs": [
+    {
+      "nom": "Deux années préparatoires",
+      "specialites": [
+        "mathematiques",
+        "physique",
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "innia-concours"
+      ]
+    }
+  ],
+  "cycles_ingenieur": [
+    {
+      "nom": "Génie de l'intelligence artificielle et machine learning",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après bac+2",
+      "sources": [
+        "innia-concours"
+      ]
+    },
+    {
+      "nom": "Génie de la cybersécurité et IA de confiance",
+      "specialites": [
+        "cybersecurite",
+        "data-ia"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après bac+2",
+      "sources": [
+        "innia-concours"
+      ]
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "innia-concours",
+      "titre": "Université Hassan Ier : concours d'accès à l'INNIA 2026-2027",
+      "url": "https://www.uh1.ac.ma/concours-dacces-a-linnia-annee-universitaire-2026-2027/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "innia-avis",
+      "titre": "INNIA : avis du concours 2026-2027 (PDF)",
+      "url": "https://preinscription.uh1.ac.ma/preinscription/Document/Avis_Concours_INNIA_Settat_2026-2027-2.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet",
+      "titre": "Tawjihnet : présélection de l'INNIA 2026-2027",
+      "url": "https://www.tawjihnet.net/preselection-innia-settat-bac-cycle-preparatoire-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (point provisoire, faute d'adresse)",
+      "url": "https://www.google.com/maps?q=33.03087,-7.61624",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}
