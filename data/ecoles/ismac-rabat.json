@@ -4,6 +4,7 @@
   "sigle": "ISMAC",
   "en_gros": "C'est l'école publique du cinéma et de la télévision. On y apprend à filmer, à enregistrer le son, à réaliser ou à produire. Les conditions d'entrée sont à vérifier auprès de l'institut.",
   "type": "institut-specialise",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "rabat",
   "domaines": [

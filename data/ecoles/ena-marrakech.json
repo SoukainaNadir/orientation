@@ -4,6 +4,7 @@
   "sigle": "ENA Marrakech",
   "en_gros": "C'est l'école publique d'architecture de Marrakech. En six ans, on apprend à imaginer et à dessiner des bâtiments. On y entre après le bac, par un concours.",
   "type": "ena",
+  "voie": "prepa-grandes-ecoles",
   "secteur": "public",
   "ville": "marrakech",
   "domaines": [

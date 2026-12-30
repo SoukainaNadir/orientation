@@ -4,6 +4,7 @@
   "sigle": "ESMAB",
   "en_gros": "C'est une école privée de Fès où l'on apprend à aménager l'intérieur des maisons, des magasins et des bureaux. Elle accepte tous les bacs. Comme elle est privée, il faut se renseigner sur le prix avant tout.",
   "type": "institut-specialise",
+  "voie": "universite",
   "secteur": "privé",
   "ville": "fes",
   "domaines": [

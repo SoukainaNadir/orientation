@@ -4,6 +4,7 @@
   "sigle": "ENS",
   "en_gros": "Les ENS sont des écoles publiques qui préparent à devenir professeur. On y entre après le bac : l'école regarde les notes, puis fait passer un oral. La licence d'éducation dure trois ans.",
   "type": "ens",
+  "voie": "concours-apres-bac",
   "domaines": [
     "enseignement"
   ],

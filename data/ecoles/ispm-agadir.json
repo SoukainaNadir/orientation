@@ -4,6 +4,7 @@
   "sigle": "ISPM",
   "en_gros": "C'est l'école publique des métiers de la pêche. On y entre juste après un bac scientifique ou technique, par un concours, pour une licence en trois ans. On peut y dormir : il y a un internat.",
   "type": "institut-specialise",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "agadir",
   "domaines": [

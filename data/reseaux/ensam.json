@@ -4,6 +4,7 @@
   "sigle": "ENSAM",
   "en_gros": "Les ENSAM sont des écoles publiques d'ingénieurs tournées vers les machines, l'industrie et l'énergie. On y entre après le bac avec un concours commun. Deux ans de préparation, puis trois ans de spécialité.",
   "type": "ensam",
+  "voie": "prepa-grandes-ecoles",
   "domaines": [
     "ingenierie",
     "informatique"

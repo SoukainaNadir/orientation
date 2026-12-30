@@ -4,6 +4,7 @@
   "sigle": "ENSIAB",
   "en_gros": "C'est une école publique pour l'agroalimentaire et les biotechnologies, près d'Agadir. On y entre après le bac, par un concours : deux ans de préparation, puis le cycle d'ingénieur.",
   "type": "ecole-ingenieurs",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "ait-melloul",
   "domaines": [

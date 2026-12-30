@@ -4,6 +4,7 @@
   "sigle": "ESEF",
   "en_gros": "Les ESEF sont des écoles publiques où l'on apprend à enseigner, au primaire, au collège ou au lycée. On y entre après le bac, avec ses notes puis un oral. La licence d'éducation dure trois ans.",
   "type": "esef",
+  "voie": "concours-apres-bac",
   "domaines": [
     "enseignement"
   ],

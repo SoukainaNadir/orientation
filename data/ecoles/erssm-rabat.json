@@ -4,6 +4,7 @@
   "sigle": "ERSSM",
   "en_gros": "C'est l'école des soignants de l'armée : médecins, pharmaciens, dentistes et vétérinaires. On fait des études de santé et on est militaire en même temps.",
   "type": "ecole-militaire",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "temara",
   "domaines": [

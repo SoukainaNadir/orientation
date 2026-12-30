@@ -7443,6 +7443,33 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - debouches : Responsable d'entrepôt, approvisionnement, chef de projet logistique. En mer : officier mécanicien, puis des postes à terre dans les ports, les chantiers maritimes ou les assurances.
   - idee recue : Travailler dans le maritime ne veut pas dire rester en mer toute sa vie : il existe aussi des postes à terre, dans les ports ou les bureaux d'études.
 
+## Voies d'études
+
+### Les trois voies
+
+- [ ] [Portail des CPGE : rapport de rentrée 2025-2026 (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - voies / ouvre : Après une prépa scientifique, le concours national commun mène à des écoles comme l'EMI, l'EHTP, l'INPT, l'INSEA ou l'ENSIAS.
+- [ ] [EHTP : double diplôme (en anglais)](https://www.ehtp.ac.ma/en/double-graduation/)
+  - voies / ouvre : À l'EHTP, une partie des élèves finit ses études dans une école partenaire en France et reçoit les deux diplômes.
+- [ ] [INPT : mobilité et doubles diplômes](https://www.inpt.ac.ma/fr/Mobilit%C3%A9)
+  - voies / ouvre : À l'INPT, un double diplôme ou un master est possible dans un établissement partenaire à l'étranger.
+- [ ] [École Centrale Casablanca : reconnaissance du diplôme (en anglais)](https://centrale-casablanca.ma/en/the-school/institutional/diploma-recognition/)
+  - voies / ouvre : À l'École Centrale Casablanca, le diplôme d'ingénieur a l'accréditation CTI et le label européen EUR-ACE.
+- [ ] [Groupe ISCAE : licence fondamentale en gestion](https://www.groupeiscae.ma/formations-academiqueslicence-fondamentale-en-gestion/)
+  - voies / ouvre : À l'ISCAE, la licence prévoit des séjours d'échange et des stages.
+- [ ] [ENSA Marrakech : présentation de l'établissement](https://ensa-marrakech.uca.ma/en/school/presentation-of-the-institution/)
+  - voies / ouvre : Dans les ENSA : un diplôme d'ingénieur d'État en 5 ans, années préparatoires comprises.
+- [ ] [Ministère de l'Enseignement supérieur : note d'accès aux ENCG 2026-2027 (PDF en arabe, sur le site de l'ENCG Béni Mellal)](https://encgbm.usms.ac.ma/wp-content/uploads/2026/07/Note-ENCG_2026_2027.pdf)
+  - voies / ouvre : Dans les ENCG : un diplôme de commerce et de gestion de niveau bac+5.
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - voies / ouvre : Dans les ENS et les ESEF : une licence d'éducation, pour préparer les métiers de l'enseignement.
+- [ ] [Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)](https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf)
+  - voies / ouvre : Dans les FST : une licence en sciences et techniques, et des cycles d'ingénieur ouverts sur concours après un bac+2.
+- [ ] [Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)](https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf)
+  - voies / ouvre : Les ENSA recrutent aussi après un bac+2 et un bac+3. C'est une vraie voie vers les mêmes écoles, plus tard.
+- [ ] [Ministère de l'Enseignement supérieur : note d'accès aux EST 2026-2027 (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/EST_2026-2027.pdf) **(source secondaire)**
+  - voies / ouvre : Dans les EST : un DUT en 2 ans, puis un emploi, un bachelor ou un concours d'école d'ingénieurs.
+
 ## Après le bac
 
 ### Comment ça marche après le bac au Maroc

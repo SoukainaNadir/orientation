@@ -4,6 +4,7 @@
   "sigle": "FSSM",
   "en_gros": "C'est une faculté publique pour étudier les sciences après le bac : maths, informatique, physique, chimie, biologie ou géologie. On commence par une base commune, puis on choisit sa spécialité. Une licence dure trois ans.",
   "type": "faculte-sciences",
+  "voie": "universite",
   "secteur": "public",
   "ville": "marrakech",
   "domaines": [

@@ -4,6 +4,7 @@
   "sigle": "EST",
   "en_gros": "Les EST sont des écoles publiques avec des études courtes et concrètes. En deux ans après le bac, on prépare un DUT, un diplôme de technicien. Ensuite, on peut travailler, ou continuer un an en bachelor.",
   "type": "est",
+  "voie": "universite",
   "domaines": [
     "ingenierie",
     "informatique",

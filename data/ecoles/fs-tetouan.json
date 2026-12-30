@@ -4,6 +4,7 @@
   "sigle": "FS Tétouan",
   "en_gros": "C'est une faculté publique pour étudier les sciences après le bac : maths, physique, chimie, biologie, géologie ou informatique. Une licence dure trois ans. Ensuite, on peut continuer en master ou tenter une école d'ingénieurs.",
   "type": "faculte-sciences",
+  "voie": "universite",
   "secteur": "public",
   "ville": "tetouan",
   "domaines": [

@@ -4,6 +4,7 @@
   "sigle": "EHTP",
   "en_gros": "C'est une école publique d'ingénieurs connue pour les routes, les ponts et les bâtiments. On y entre après deux ans d'études, par un concours. La formation dure ensuite trois ans.",
   "type": "ecole-ingenieurs",
+  "voie": "prepa-grandes-ecoles",
   "secteur": "public",
   "ville": "casablanca",
   "domaines": [

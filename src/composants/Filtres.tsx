@@ -69,6 +69,12 @@ export function Filtres({ resultats }: { resultats: number }) {
           );
         })}
       </div>
+      <div className="mt-3">
+        <Choix nom={t('Voie')} valeur={p.get('voie') ?? ''} changer={poser('voie')}>
+          <option value="">{t('Toutes')}</option>
+          {catalogue.voies.voies.map((v) => <option key={v.id} value={v.id}>{v.nom}</option>)}
+        </Choix>
+      </div>
       <div className="mt-3 grid grid-cols-2 gap-3">
         <Choix nom={t('Spécialité')} valeur={p.get('specialite') ?? ''} changer={poser('specialite')}>
           <option value="">{t('Toutes')}</option>

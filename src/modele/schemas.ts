@@ -61,6 +61,9 @@ const commun = {
 /** Moments d'entrée dans une école. */
 export const NIVEAUX = ['après le bac', 'après bac+2', 'après bac+3'] as const;
 
+/** Les trois façons d'arriver dans une école, dans l'ordre du parcours. Les textes sont dans data/voies.json. */
+export const VOIES = ['prepa-grandes-ecoles', 'concours-apres-bac', 'universite'] as const;
+
 /** Listes de filières d'une école, dans l'ordre des études. */
 export const LISTES = ['troncs_communs', 'dut', 'filieres', 'licences', 'bachelors', 'cycles_ingenieur'] as const;
 
@@ -189,6 +192,9 @@ const champsEcole = {
   ...commun,
   sigle: z.string().nullable(),
   type: identifiant,
+  /** Selon la façon d'y entrer, jamais selon une opinion sur l'école. */
+  voie: z.enum(VOIES),
+  voie_secondaire: z.enum(VOIES).optional(),
   /** Réseau dont la fiche reprend les informations communes. */
   reseau: identifiant.optional(),
   secteur: z.enum(['public', 'privé']),
@@ -217,6 +223,7 @@ export const ecole = controler(z.strictObject(champsEcole));
 export const ecoleEcrite = controler(
   z.strictObject({
     ...champsEcole,
+    voie: champsEcole.voie.optional(),
     domaines: champsEcole.domaines.optional(),
     pour_qui: champsEcole.pour_qui.optional(),
     acces: acces.partial().optional(),
@@ -230,6 +237,7 @@ export const reseau = controler(
     ...commun,
     sigle: z.string().nullable(),
     type: identifiant,
+    voie: champsEcole.voie,
     domaines: champsEcole.domaines,
     presentation: z.string(),
     pour_qui: z.string(),
@@ -274,6 +282,21 @@ export const typeEtablissement = z.strictObject({
 export const specialite = z.strictObject({ id: identifiant, nom: z.string().min(1), domaine: identifiant });
 
 export const ville = z.strictObject({ id: identifiant, nom: z.string(), region: z.string() });
+
+export const voies = controler(
+  z.strictObject({
+    voies: z.array(
+      z.strictObject({
+        id: z.enum(VOIES),
+        nom: z.string().min(1),
+        critere: z.string().min(1),
+        demande: z.string().min(1),
+        ouvre: z.array(info(z.string())).min(1),
+      }),
+    ),
+    ...verification,
+  }),
+);
 
 export const checklist = controler(
   z.strictObject({
@@ -360,6 +383,7 @@ export type Filiere = z.infer<typeof filiere> & { secondaire?: boolean };
 export type EcoleEcrite = z.infer<typeof ecoleEcrite>;
 export type Reseau = z.infer<typeof reseau> & Localise;
 export type Concours = z.infer<typeof concours> & Localise;
+export type Voies = z.infer<typeof voies>;
 export type Checklist = z.infer<typeof checklist>;
 export type Questionnaire = z.infer<typeof questionnaire>;
 export type Glossaire = z.infer<typeof glossaire>;
@@ -382,6 +406,7 @@ export type Catalogue = {
   specialites: z.infer<typeof specialite>[];
   types: z.infer<typeof typeEtablissement>[];
   villes: z.infer<typeof ville>[];
+  voies: Voies;
   checklist: Checklist;
   questionnaire: Questionnaire;
   glossaire: Glossaire;

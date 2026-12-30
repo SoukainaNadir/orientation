@@ -4,6 +4,7 @@
   "sigle": "FMD",
   "en_gros": "Ce sont les facultés publiques pour devenir dentiste. On y entre après le bac, par le même concours que la médecine. Les études durent 6 ans et mêlent biologie, gestes précis et soins aux patients.",
   "type": "fmd",
+  "voie": "prepa-grandes-ecoles",
   "domaines": [
     "sante"
   ],

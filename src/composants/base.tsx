@@ -2,7 +2,7 @@ import { ArrowLeft, ChevronDown, ChevronRight, ExternalLink } from 'lucide-react
 import type { ReactNode } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router';
 import { annees as enAnnees, compter, enDate, enArabe, t, virgule } from '../langue/langue.ts';
-import { domaines, types, villes } from '../modele/catalogue.ts';
+import { domaines, nomCourt, parVoie, types, villes, voies } from '../modele/catalogue.ts';
 import type { Domaine, Ecole, Filiere as FiliereEcole, Info, LISTES, Localise, Metier, Reseau, Source } from '../modele/schemas.ts';
 import { natureDe } from '../modele/sources.ts';
 import { useSuivi } from '../suivi/suivi.ts';
@@ -69,8 +69,8 @@ export const Haut = () => <div className="bg-majorelle px-5 py-1 text-white"><Re
 
 type FicheImagee = { image: { fichier: string; alt: string; auteur: string; licence: string; url_source: string } | null } & Localise;
 
-export function Bandeau({ fiche, domaine, surtitre, titre, sous, action }: {
-  fiche: FicheImagee; domaine?: Domaine; surtitre?: string; titre: string; sous?: string; action?: ReactNode;
+export function Bandeau({ fiche, domaine, surtitre, titre, sous, voies: siennes, action }: {
+  fiche: FicheImagee; domaine?: Domaine; surtitre?: string; titre: string; sous?: string; voies?: Ecole['voie'][]; action?: ReactNode;
 }) {
   const couleur = domaine?.couleur ?? '#3338a8';
   return (
@@ -83,6 +83,15 @@ export function Bandeau({ fiche, domaine, surtitre, titre, sous, action }: {
           {surtitre && <p className="mt-4 font-medium">{surtitre}</p>}
           <h1 className="mt-1 text-3xl leading-tight font-bold tracking-tight">{titre}</h1>
           {sous && <p className="mt-2">{sous}</p>}
+          {siennes && (
+            <p className="mt-3 flex flex-wrap gap-2">
+              {siennes.map((v) => (
+                <Link key={v} to={`/ecoles?voie=${v}`} className="inline-flex min-h-9 items-center rounded-full border border-white/60 px-3 text-sm font-medium">
+                  {voies.get(v)?.nom}
+                </Link>
+              ))}
+            </p>
+          )}
           {action && <div className="mt-5">{action}</div>}
         </div>
       </div>
@@ -239,13 +248,25 @@ export function LigneEcole({ ecole }: { ecole: Ecole }) {
   return (
     <LigneFiche
       vers={`/ecoles/${ecole.id}`}
-      titre={ecole.sigle ?? ecole.nom}
+      titre={nomCourt(ecole)}
       sous={`${types.get(ecole.type)?.nom_complet}${virgule}${villes.get(ecole.ville)?.nom}`}
       domaine={domaines.get(ecole.domaines[0]!)}
       apres={suivie && <Etoile className="size-4 shrink-0 text-safran" />}
     />
   );
 }
+
+/** Écoles regroupées par voie, puis par ordre alphabétique. */
+export const EcolesParVoie = ({ ecoles }: { ecoles: Ecole[] }) => (
+  <div className="grid gap-6">
+    {parVoie(ecoles).map((g) => (
+      <section key={g.voie.id}>
+        <h3 className="mb-2 font-semibold">{g.voie.nom}</h3>
+        <Pile>{g.ecoles.map((e) => <LigneEcole key={e.id} ecole={e} />)}</Pile>
+      </section>
+    ))}
+  </div>
+);
 
 export const LigneMetier = ({ metier }: { metier: Metier }) => (
   <LigneFiche vers={`/metiers/${metier.id}`} titre={metier.nom} sous={metier.resume} domaine={domaines.get(metier.domaines[0]!)} />

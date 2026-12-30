@@ -4,6 +4,7 @@
   "sigle": "ENCG",
   "en_gros": "Les ENCG sont des écoles publiques où l'on apprend à vendre, compter et diriger une équipe ou un projet. Les études durent cinq ans après le bac. On y entre par un concours commun, le TAFEM.",
   "type": "encg",
+  "voie": "concours-apres-bac",
   "domaines": [
     "commerce-gestion"
   ],

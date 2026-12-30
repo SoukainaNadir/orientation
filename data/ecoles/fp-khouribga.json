@@ -4,6 +4,7 @@
   "sigle": "FPK",
   "en_gros": "C'est une faculté publique qui réunit plusieurs disciplines au même endroit. Cette fiche ne montre que ses licences de sciences. Une licence dure trois ans après le bac. On peut ensuite continuer en master.",
   "type": "faculte-polydisciplinaire",
+  "voie": "universite",
   "secteur": "public",
   "ville": "khouribga",
   "domaines": [

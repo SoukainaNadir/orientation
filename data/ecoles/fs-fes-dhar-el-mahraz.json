@@ -4,6 +4,7 @@
   "sigle": "FSDM",
   "en_gros": "C'est une faculté publique pour étudier les sciences après le bac : maths, physique, chimie, biologie, géologie ou informatique. Une licence dure trois ans. On peut ensuite continuer en master, puis en doctorat.",
   "type": "faculte-sciences",
+  "voie": "universite",
   "secteur": "public",
   "ville": "fes",
   "domaines": [

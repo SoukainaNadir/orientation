@@ -4,6 +4,7 @@
   "sigle": "FST",
   "en_gros": "Les FST sont des facultés publiques de sciences où l'on entre sur dossier après le bac. On commence par deux ans de bases, puis on continue en licence, ou on tente d'entrer en cycle d'ingénieur.",
   "type": "fst",
+  "voie": "universite",
   "domaines": [
     "ingenierie",
     "informatique",

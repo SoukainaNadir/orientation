@@ -4,6 +4,7 @@
   "sigle": "ENA Fès",
   "en_gros": "C'est l'école publique d'architecture de Fès. Les études durent six ans et se terminent par un grand projet personnel. On y entre après le bac, par un concours.",
   "type": "ena",
+  "voie": "prepa-grandes-ecoles",
   "secteur": "public",
   "ville": "fes",
   "domaines": [

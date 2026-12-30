@@ -4,6 +4,7 @@
   "sigle": "INSEA",
   "en_gros": "C'est une école publique d'ingénieurs pour qui aime les maths et les chiffres. On n'y entre pas juste après le bac. Le chemin le plus courant : deux ans de classe préparatoire (CPGE), puis le concours national commun. L'école dure ensuite trois ans.",
   "type": "ecole-ingenieurs",
+  "voie": "prepa-grandes-ecoles",
   "secteur": "public",
   "ville": "rabat",
   "domaines": [

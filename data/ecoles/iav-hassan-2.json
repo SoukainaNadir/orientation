@@ -4,6 +4,7 @@
   "sigle": "IAV Hassan II",
   "en_gros": "C'est la grande école publique de l'agriculture et des animaux, à Rabat. On y devient vétérinaire ou ingénieur. Tout le monde commence par la même année, l'APESA, puis on choisit sa voie selon son classement.",
   "type": "institut-specialise",
+  "voie": "prepa-grandes-ecoles",
   "secteur": "public",
   "ville": "rabat",
   "domaines": [

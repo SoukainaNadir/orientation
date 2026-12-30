@@ -4,6 +4,7 @@
   "sigle": "ISPITS",
   "en_gros": "Ce sont des écoles publiques de santé, plus courtes que la médecine : on y prépare une licence en 3 ans. On y apprend un métier précis, comme infirmier, sage-femme, kinésithérapeute ou technicien de laboratoire.",
   "type": "ispits",
+  "voie": "concours-apres-bac",
   "domaines": [
     "sante"
   ],

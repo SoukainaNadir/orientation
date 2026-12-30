@@ -4,6 +4,7 @@
   "sigle": "ECC",
   "en_gros": "C'est une école d'ingénieurs généralistes : on y apprend un peu de tout avant de choisir un métier. On n'y entre pas juste après le bac : il faut d'abord une classe préparatoire ou des études de maths ou de physique.",
   "type": "ecole-ingenieurs",
+  "voie": "prepa-grandes-ecoles",
   "secteur": "public",
   "ville": "casablanca",
   "domaines": [

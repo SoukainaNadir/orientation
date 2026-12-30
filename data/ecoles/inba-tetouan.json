@@ -4,6 +4,7 @@
   "sigle": "INBA",
   "en_gros": "C'est une école publique d'art. On y apprend à dessiner, peindre, créer des objets ou raconter en images. On y entre après le bac, avec un concours qui juge surtout tes aptitudes artistiques.",
   "type": "ecole-art",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "tetouan",
   "domaines": [

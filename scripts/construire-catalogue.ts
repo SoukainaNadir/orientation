@@ -43,6 +43,7 @@ const concours = lireDossier('concours', s.concours);
 const specialites = lire('data/specialites.json', z.array(s.specialite)) ?? [];
 const types = lire('data/types-etablissement.json', z.array(s.typeEtablissement)) ?? [];
 const villes = lire('data/villes.json', z.array(s.ville)) ?? [];
+const voies = lire('data/voies.json', s.voies);
 const checklist = lire('data/checklist.json', s.checklist);
 const questionnaire = lire('data/questionnaire.json', s.questionnaire);
 const glossaire = lire('data/glossaire.json', s.glossaire);
@@ -77,6 +78,7 @@ function heriter(e: s.EcoleEcrite, reseau: s.Reseau | undefined): s.EcoleEcrite 
   const age = e.acces?.age ?? (acces.age && reprendre(acces.age));
   return {
     ...e,
+    voie: e.voie ?? reseau.voie,
     domaines: e.domaines ?? reseau.domaines,
     pour_qui: e.pour_qui ?? reseau.pour_qui,
     acces: {
@@ -102,6 +104,9 @@ const ecoles = ecolesEcrites.flatMap((e) => {
   for (const i of complete.error.issues) erreurs.push(`école ${e.id} : ${i.path.join('.') || 'fiche'} : ${i.message}`);
   return [];
 });
+
+if (voies && voies.voies.map((v) => v.id).join() !== s.VOIES.join()) erreurs.push(`data/voies.json : il faut les voies ${s.VOIES.join(', ')}, dans cet ordre`);
+for (const e of ecoles) if (e.voie_secondaire === e.voie) erreurs.push(`école ${e.id} : voie_secondaire répète voie`);
 
 for (const x of specialites) relier(`spécialité ${x.id}`, 'domaine', [x.domaine], domaines);
 for (const r of reseaux) {
@@ -164,7 +169,7 @@ function signaler(noeud: unknown, sources: s.Source[]) {
   }
   for (const v of Object.values(noeud)) signaler(v, sources);
 }
-if (erreurs.length === 0) for (const f of [...domaines, ...metiers, ...reseaux, ...ecolesEcrites, ...ecoles, ...concours, ...(apresBac ? [apresBac] : [])]) signaler(f, f.sources);
+if (erreurs.length === 0) for (const f of [...domaines, ...metiers, ...reseaux, ...ecolesEcrites, ...ecoles, ...concours, ...(voies ? [voies] : []), ...(apresBac ? [apresBac] : [])]) signaler(f, f.sources);
 
 // --- Traductions arabes : un fichier par fiche dans data/ar/, tous facultatifs.
 
@@ -207,6 +212,7 @@ const arabe = {
   concours: traduireDossier('concours', concours),
   types: traduire('types', 'data/ar/types-etablissement.json', types).fiche,
   villes: traduire('villes', 'data/ar/villes.json', villes).fiche,
+  voies: traduire('voies', 'data/ar/voies.json', voies).fiche,
   checklist: traduire('checklist', 'data/ar/checklist.json', checklist).fiche,
   questionnaire: traduire('questionnaire', 'data/ar/questionnaire.json', questionnaire).fiche,
   apresBac: traduire('apresBac', 'data/ar/apres-bac.json', apresBac).fiche,
@@ -219,12 +225,12 @@ if (arabe.glossaire) {
   arabe.glossaire.termes = arabe.glossaire.termes.map((m) => ({ ...m, formes: [...m.formes, ...(formesArabes[m.id] ?? [])] }));
 }
 
-if (erreurs.length > 0 || !checklist || !questionnaire || !glossaire || !apresBac) {
+if (erreurs.length > 0 || !voies || !checklist || !questionnaire || !glossaire || !apresBac) {
   console.error(`${erreurs.length} erreur(s) dans les fiches :\n- ${erreurs.join('\n- ')}`);
   process.exit(1);
 }
 
-const catalogue: s.Catalogue = { domaines, metiers, ecoles, reseaux, concours, specialites, types, villes, checklist, questionnaire, glossaire, apresBac };
+const catalogue: s.Catalogue = { domaines, metiers, ecoles, reseaux, concours, specialites, types, villes, voies, checklist, questionnaire, glossaire, apresBac };
 mkdirSync('src/genere', { recursive: true });
 // Espaces insécables avant « : ; ? ! % » et dans les guillemets, pour éviter une ponctuation seule en début de ligne.
 const ecrire = (fichier: string, contenu: unknown) =>
@@ -260,6 +266,7 @@ for (const [titre, fiches] of [
   ['Concours', concours],
   ['Métiers', metiers],
   ['Domaines', domaines],
+  ["Voies d'études", [{ nom: 'Les trois voies', ...voies }]],
   ['Après le bac', [{ nom: 'Comment ça marche après le bac au Maroc', ...apresBac }]],
   [
     'Glossaire',
