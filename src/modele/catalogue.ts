@@ -114,17 +114,3 @@ export function prochainesEcheances(jour = aujourdhui()): Echeance[] {
     )
     .sort((a, b) => a.date.localeCompare(b.date));
 }
-
-/** Une fiche par semaine, en passant d'un domaine à l'autre. */
-export function ficheDeLaSemaine(d = new Date()) {
-  const fiches = catalogue.domaines.flatMap((dom) => [
-    ...catalogue.metiers.filter((m) => m.domaines[0] === dom.id).map((m) => ({ genre: 'metier' as const, fiche: m })),
-    ...catalogue.ecoles.filter((e) => e.domaines[0] === dom.id).map((e) => ({ genre: 'ecole' as const, fiche: e })),
-  ]);
-  const rang = (f: (typeof fiches)[number]) =>
-    fiches.filter((g) => g.fiche.domaines[0] === f.fiche.domaines[0]).indexOf(f);
-  const ordre = [...fiches].sort((a, b) => rang(a) - rang(b));
-  // Le 5 janvier 1970 est un lundi : la fiche change donc le lundi.
-  const lundi = Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5 - 4) / 7);
-  return ordre[lundi % ordre.length];
-}
