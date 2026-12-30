@@ -4,6 +4,7 @@
   "sigle": "I2S",
   "en_gros": "C'est un institut public pour étudier le sport : entraîner, analyser des performances, aider des malades à bouger ou gérer un club. On y entre après un bac scientifique, avec un dossier et des épreuves.",
   "type": "institut-sport",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "settat",
   "domaines": [

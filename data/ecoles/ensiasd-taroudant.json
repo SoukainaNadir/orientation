@@ -4,6 +4,7 @@
   "sigle": "ENSIASD",
   "en_gros": "C'est une école publique pour l'intelligence artificielle, les données et la cybersécurité. On peut y entrer juste après le bac, par un concours : deux ans de préparation, puis trois ans de cycle d'ingénieur.",
   "type": "ecole-ingenieurs",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "taroudant",
   "domaines": [

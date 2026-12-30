@@ -4,6 +4,7 @@
   "sigle": null,
   "en_gros": "C'est l'école où l'on devient gendarme, en 2 ans. On y apprend la vie militaire, mais aussi à accueillir et protéger la population.",
   "type": "ecole-militaire",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "marrakech",
   "domaines": [

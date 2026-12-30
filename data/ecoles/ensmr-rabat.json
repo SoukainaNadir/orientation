@@ -4,6 +4,7 @@
   "sigle": "ENSMR",
   "en_gros": "C'est une école publique d'ingénieurs, née autour des mines. Aujourd'hui, elle forme aussi pour l'énergie, l'industrie et l'informatique. On y entre après deux ans d'études, par un concours, pour trois ans.",
   "type": "ecole-ingenieurs",
+  "voie": "prepa-grandes-ecoles",
   "secteur": "public",
   "ville": "rabat",
   "domaines": [

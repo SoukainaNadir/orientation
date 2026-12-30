@@ -43,6 +43,7 @@ export const modeles = {
   types: { parId: { nom: T, nom_complet: T } },
   specialites: { parId: { nom: T } },
   villes: { parId: { nom: T, region: T } },
+  voies: { champs: { voies: { parId: { nom: T, critere: T, demande: T, ouvre: { liste: info(T) } } } } },
   checklist: { champs: { groupes: { parId: { titre: T, note: T, elements: { parId: { texte: T } } } } } },
   questionnaire: { champs: { questions: { parId: { texte: T, options: { parId: { texte: T, raison: T } } } } } },
   glossaire: { champs: { termes: { parId: { terme: T, definition: T } } } },

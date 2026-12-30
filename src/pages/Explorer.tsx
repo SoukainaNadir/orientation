@@ -1,6 +1,6 @@
 import { Search } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router';
-import { Bientot, LigneEcole, LigneFiche, LigneMetier, LigneReseau, Pile, Section, Titre } from '../composants/base.tsx';
+import { Bientot, EcolesParVoie, LigneFiche, LigneMetier, LigneReseau, Pile, Section, Titre } from '../composants/base.tsx';
 import { IconeDomaine } from '../composants/icones.tsx';
 import { compter, t } from '../langue/langue.ts';
 import { catalogue, rechercher } from '../modele/catalogue.ts';
@@ -40,7 +40,12 @@ export function Explorer() {
         <Section titre={t('Métiers')}><Pile>{resultats.metiers.map((m) => <LigneMetier key={m.id} metier={m} />)}</Pile></Section>
       )}
       {resultats && resultats.ecoles.length + resultats.reseaux.length > 0 && (
-        <Section titre={t('Écoles')}><Pile>{resultats.reseaux.map((r) => <LigneReseau key={r.id} reseau={r} />)}{resultats.ecoles.map((e) => <LigneEcole key={e.id} ecole={e} />)}</Pile></Section>
+        <Section titre={t('Écoles')}>
+          <div className="grid gap-6">
+            {resultats.reseaux.length > 0 && <Pile>{resultats.reseaux.map((r) => <LigneReseau key={r.id} reseau={r} />)}</Pile>}
+            <EcolesParVoie ecoles={resultats.ecoles} />
+          </div>
+        </Section>
       )}
 
       {!resultats && (
@@ -59,6 +64,9 @@ export function Explorer() {
               </li>
             ))}
           </ul>
+          <Section titre={t("Les écoles, selon la façon d'y entrer")}>
+            <Pile>{catalogue.voies.voies.map((v) => <LigneFiche key={v.id} vers={`/ecoles?voie=${v.id}`} titre={v.nom} sous={v.critere} />)}</Pile>
+          </Section>
           <Section titre={t('Autres entrées')}>
             <Pile>
               <LigneFiche vers="/apres-le-bac" titre={t('Comment ça marche après le bac au Maroc')} sous={t("Les grandes voies et les étapes pour s'inscrire")} />

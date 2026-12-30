@@ -1,0 +1,189 @@
+{
+  "voies": [
+    {
+      "id": "prepa-grandes-ecoles",
+      "nom": "Prépas et grandes écoles",
+      "critere": "On y entre après une classe préparatoire (CPGE), par un concours national. Ou juste après le bac, par un concours national avec très peu de places.",
+      "demande": "Un très bon dossier. Pour la voie des prépas : deux ans de travail intensif, puis les concours. Pour les écoles juste après le bac : un concours où peu de candidatures sont retenues.",
+      "ouvre": [
+        {
+          "valeur": "Après une prépa scientifique, le concours national commun mène à des écoles comme l'EMI, l'EHTP, l'INPT, l'INSEA ou l'ENSIAS.",
+          "annee": "2025-2026",
+          "sources": [
+            "cpge-rapport"
+          ]
+        },
+        {
+          "valeur": "À l'EHTP, une partie des élèves finit ses études dans une école partenaire en France et reçoit les deux diplômes.",
+          "annee": null,
+          "sources": [
+            "ehtp-double"
+          ],
+          "note": "Page non datée : à confirmer auprès de l'école."
+        },
+        {
+          "valeur": "À l'INPT, un double diplôme ou un master est possible dans un établissement partenaire à l'étranger.",
+          "annee": null,
+          "sources": [
+            "inpt-mobilite"
+          ],
+          "note": "La durée et les conditions dépendent de chaque convention."
+        },
+        {
+          "valeur": "À l'École Centrale Casablanca, le diplôme d'ingénieur a l'accréditation CTI et le label européen EUR-ACE.",
+          "annee": null,
+          "sources": [
+            "centrale-diplome"
+          ],
+          "note": "Accréditation annoncée jusqu'en 2026-2027 : la suite est à vérifier."
+        },
+        {
+          "valeur": "À l'ISCAE, la licence prévoit des séjours d'échange et des stages.",
+          "annee": null,
+          "sources": [
+            "iscae-licence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "concours-apres-bac",
+      "nom": "Écoles à concours après le bac",
+      "critere": "On y entre juste après le bac, avec un concours ou une présélection sur les notes. La formation commence tout de suite dans l'école.",
+      "demande": "De bonnes notes au bac pour passer la présélection, puis des épreuves écrites ou un oral selon l'école. Les inscriptions sont rapprochées, souvent en juin et en juillet.",
+      "ouvre": [
+        {
+          "valeur": "Dans les ENSA : un diplôme d'ingénieur d'État en 5 ans, années préparatoires comprises.",
+          "annee": null,
+          "sources": [
+            "ensa-presentation"
+          ]
+        },
+        {
+          "valeur": "Dans les ENCG : un diplôme de commerce et de gestion de niveau bac+5.",
+          "annee": "2026-2027",
+          "sources": [
+            "encg-note"
+          ]
+        },
+        {
+          "valeur": "Dans les ENS et les ESEF : une licence d'éducation, pour préparer les métiers de l'enseignement.",
+          "annee": "2026-2027",
+          "sources": [
+            "licence-education"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "universite",
+      "nom": "Universités et formations courtes",
+      "critere": "L'accès est ouvert à toutes les personnes qui ont le bon bac, ou régulé selon les notes. Il n'y a pas de concours écrit.",
+      "demande": "De la régularité et de l'autonomie : les groupes sont souvent plus grands qu'au lycée. Dans les FST et les EST, les places dépendent des notes du bac.",
+      "ouvre": [
+        {
+          "valeur": "Dans les FST : une licence en sciences et techniques, et des cycles d'ingénieur ouverts sur concours après un bac+2.",
+          "annee": "2026-2027",
+          "sources": [
+            "fst-note"
+          ]
+        },
+        {
+          "valeur": "Les ENSA recrutent aussi après un bac+2 et un bac+3. C'est une vraie voie vers les mêmes écoles, plus tard.",
+          "annee": "2026-2027",
+          "sources": [
+            "ensa-note"
+          ]
+        },
+        {
+          "valeur": "Dans les EST : un DUT en 2 ans, puis un emploi, un bachelor ou un concours d'école d'ingénieurs.",
+          "annee": "2026-2027",
+          "sources": [
+            "est-note"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cpge-rapport",
+      "titre": "Portail des CPGE : rapport de rentrée 2025-2026 (PDF)",
+      "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ehtp-double",
+      "titre": "EHTP : double diplôme (en anglais)",
+      "url": "https://www.ehtp.ac.ma/en/double-graduation/",
+      "officielle": true,
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "id": "inpt-mobilite",
+      "titre": "INPT : mobilité et doubles diplômes",
+      "url": "https://www.inpt.ac.ma/fr/Mobilit%C3%A9",
+      "officielle": true,
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "id": "centrale-diplome",
+      "titre": "École Centrale Casablanca : reconnaissance du diplôme (en anglais)",
+      "url": "https://centrale-casablanca.ma/en/the-school/institutional/diploma-recognition/",
+      "officielle": true,
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "id": "iscae-licence",
+      "titre": "Groupe ISCAE : licence fondamentale en gestion",
+      "url": "https://www.groupeiscae.ma/formations-academiqueslicence-fondamentale-en-gestion/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "ensa-presentation",
+      "titre": "ENSA Marrakech : présentation de l'établissement",
+      "url": "https://ensa-marrakech.uca.ma/en/school/presentation-of-the-institution/",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "encg-note",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENCG 2026-2027 (PDF en arabe, sur le site de l'ENCG Béni Mellal)",
+      "url": "https://encgbm.usms.ac.ma/wp-content/uploads/2026/07/Note-ENCG_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "licence-education",
+      "titre": "Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)",
+      "url": "https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "fst-note",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux FST 2026-2027 (PDF, sur le site de la FST Mohammedia)",
+      "url": "https://www.fstm.ac.ma/formation_initiale/files/tc/2026-2027/FST_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "ensa-note",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)",
+      "url": "https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "est-note",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux EST 2026-2027 (PDF, copie publiée par 9rayti)",
+      "url": "https://uploads.9rayti.com/2026/07/EST_2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,5 +1,5 @@
 import { useParams } from 'react-router';
-import { Bandeau, Bientot, EnGros, LigneEcole, LigneMetier, Pile, Section, Sources, Texte } from '../composants/base.tsx';
+import { Bandeau, Bientot, EcolesParVoie, EnGros, LigneMetier, Pile, Section, Sources, Texte } from '../composants/base.tsx';
 import { Mots } from '../composants/Mots.tsx';
 import { t, virgule } from '../langue/langue.ts';
 import { domaines, ecolesDuDomaine, metiersDuDomaine } from '../modele/catalogue.ts';
@@ -22,7 +22,7 @@ export function FicheDomaine() {
         {metiers.length ? <Pile>{metiers.map((m) => <LigneMetier key={m.id} metier={m} />)}</Pile> : <Bientot>{t('Les premières fiches métiers arrivent bientôt.')}</Bientot>}
       </Section>
       <Section titre={t('Écoles')}>
-        {ecoles.length ? <Pile>{ecoles.map((e) => <LigneEcole key={e.id} ecole={e} />)}</Pile> : <Bientot>{t('Les premières fiches écoles arrivent bientôt.')}</Bientot>}
+        {ecoles.length ? <EcolesParVoie ecoles={ecoles} /> : <Bientot>{t('Les premières fiches écoles arrivent bientôt.')}</Bientot>}
       </Section>
       <Sources fiche={domaine} />
     </>

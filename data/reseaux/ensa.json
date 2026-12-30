@@ -4,6 +4,7 @@
   "sigle": "ENSA",
   "en_gros": "Les ENSA sont des écoles publiques d'ingénieurs où l'on peut entrer juste après le bac, avec un concours commun. Deux ans de bases en maths et en physique, puis trois ans de spécialité. Le même concours sert pour les treize écoles.",
   "type": "ensa",
+  "voie": "concours-apres-bac",
   "domaines": [
     "ingenierie",
     "informatique"

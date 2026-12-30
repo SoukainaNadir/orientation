@@ -39,6 +39,7 @@ export function FicheEcole() {
         surtitre={ecole.sigle ?? types.get(ecole.type)?.nom}
         titre={ecole.nom}
         sous={`${villes.get(ecole.ville)?.nom}${virgule}${t(`établissement ${ecole.secteur}`)}`}
+        voies={[ecole.voie, ...(ecole.voie_secondaire ? [ecole.voie_secondaire] : [])]}
         action={
           <button
             type="button"

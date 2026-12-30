@@ -4,6 +4,8 @@
   "sigle": "ENSET Mohammedia",
   "en_gros": "Malgré son nom, cette école publique ne forme pas seulement des professeurs. Elle forme aussi des ingénieurs en informatique, en électricité et en mécanique. On entre dans le cycle d'ingénieur après deux ans d'études, par un concours. Une licence d'éducation est ouverte après le bac.",
   "type": "ecole-ingenieurs",
+  "voie": "prepa-grandes-ecoles",
+  "voie_secondaire": "concours-apres-bac",
   "secteur": "public",
   "ville": "mohammedia",
   "domaines": [

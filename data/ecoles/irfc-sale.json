@@ -4,6 +4,7 @@
   "sigle": "IRFC",
   "en_gros": "C'est un institut public installé dans un grand centre sportif. On y apprend à entraîner des sportifs, en trois ans. Les conditions d'entrée sont à vérifier auprès de l'institut.",
   "type": "institut-sport",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "sale",
   "domaines": [

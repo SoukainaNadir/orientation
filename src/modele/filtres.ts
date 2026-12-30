@@ -3,7 +3,7 @@ import { catalogue, concoursDeLEcole, specialitesDeLEcole, villes } from './cata
 import type { Ecole } from './schemas.ts';
 
 /** Les filtres vivent dans l'adresse de la page : le bouton retour les conserve. */
-export const CLES = ['type', 'specialite', 'niveau', 'domaine', 'lieu', 'secteur', 'concours', 'liste'] as const;
+export const CLES = ['voie', 'type', 'specialite', 'niveau', 'domaine', 'lieu', 'secteur', 'concours', 'liste'] as const;
 
 /** null quand l'information n'est pas encore connue. */
 export function avecConcours(ecole: Ecole) {
@@ -13,6 +13,7 @@ export function avecConcours(ecole: Ecole) {
 }
 
 export function filtrer(p: URLSearchParams, suivi: Suivi) {
+  const voie = p.get('voie');
   const types = p.getAll('type');
   const specialite = p.get('specialite');
   const niveau = p.get('niveau');
@@ -23,6 +24,7 @@ export function filtrer(p: URLSearchParams, suivi: Suivi) {
   return catalogue.ecoles.filter((e) => {
     const ville = villes.get(e.ville);
     return (
+      (!voie || e.voie === voie || e.voie_secondaire === voie) &&
       (types.length === 0 || types.includes(e.type)) &&
       (!specialite || specialitesDeLEcole(e).has(specialite)) &&
       (!niveau || Boolean(e.acces.niveaux.valeur?.some((n) => n === niveau))) &&

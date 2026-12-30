@@ -4,6 +4,7 @@
   "sigle": "ISADAC",
   "en_gros": "C'est l'école publique du théâtre. On y apprend à jouer, à créer des décors ou à organiser la vie culturelle. On y entre après le bac, sur concours.",
   "type": "ecole-art",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "rabat",
   "domaines": [

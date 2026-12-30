@@ -4,6 +4,7 @@
   "sigle": "CPGE",
   "en_gros": "Ce sont deux années de cours intenses, dans un lycée, juste après le bac. Elles préparent à un concours : celui des écoles d'ingénieurs, ou celui des écoles de commerce. On n'y apprend pas encore un métier.",
   "type": "cpge",
+  "voie": "prepa-grandes-ecoles",
   "domaines": [
     "ingenierie",
     "informatique",

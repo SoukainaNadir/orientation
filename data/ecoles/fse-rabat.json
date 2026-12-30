@@ -4,6 +4,7 @@
   "sigle": "FSE Rabat",
   "en_gros": "C'est une faculté publique consacrée à l'éducation. On y prépare une licence pour enseigner au primaire, le sport, une langue ou les sciences humaines. Pas de licence de maths ou de physique-chimie ici.",
   "type": "fse",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "rabat",
   "domaines": [

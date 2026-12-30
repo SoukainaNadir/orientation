@@ -4,6 +4,7 @@
   "sigle": "ESBA",
   "en_gros": "C'est l'école d'art de la ville de Casablanca. On y apprend les arts plastiques, l'aménagement d'intérieur ou la création publicitaire. On y entre après le bac, sur concours.",
   "type": "ecole-art",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "casablanca",
   "domaines": [

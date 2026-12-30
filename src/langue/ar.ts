@@ -262,6 +262,13 @@ export const ar = {
   "Cycles d'ingénieur": 'أسلاك المهندسين',
   'Liste pour {annee}, à vérifier.': 'لائحة {annee}، يجب التحقق منها.',
   "Liste relevée sur le site de l'école, sans année indiquée. À vérifier.": 'لائحة مأخوذة من موقع المؤسسة من دون ذكر السنة. يجب التحقق منها.',
+  // Voies
+  Voie: 'المسار',
+  "Les écoles, selon la façon d'y entrer": 'المؤسسات حسب طريقة الولوج',
+  "Trois façons d'arriver dans une école. Dans chacune, les écoles sont par ordre alphabétique.":
+    'ثلاث طرق لولوج المؤسسات. وفي كل منها، المؤسسات مرتبة أبجديًا.',
+  'Ce que ça demande': 'ما يتطلبه هذا المسار',
+  'Ce que ça ouvre': 'ما يتيحه هذا المسار',
   // Réseaux
   'Son réseau': 'شبكة المؤسسة',
   "Réseaux d'écoles": 'شبكات المؤسسات',
@@ -287,7 +294,7 @@ export const ar = {
   Suivante: 'التالي',
   Passer: 'تجاوز',
   'Mes pistes': 'اقتراحاتي',
-  'Par ordre alphabétique. Ce sont des idées à explorer, pas un classement.': 'حسب الترتيب الأبجدي. إنها أفكار للاستكشاف وليست ترتيبًا.',
+  'Par ordre alphabétique. Ce sont des idées à explorer.': 'حسب الترتيب الأبجدي. إنها أفكار للاستكشاف.',
   "Tu n'as pas encore choisi de réponse qui t'attire. Reviens aux questions quand tu veux.":
     'لم يتم بعد اختيار أي إجابة تعجبك. يمكنك الرجوع إلى الأسئلة في أي وقت.',
   'Les autres domaines': 'المجالات الأخرى',

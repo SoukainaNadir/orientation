@@ -4,6 +4,7 @@
   "sigle": "FSA Taza",
   "en_gros": "C'est une faculté publique de sciences. On y entre après le bac et une licence dure trois ans. Elle est toute récente : elle reprend la partie sciences de l'ancienne faculté polydisciplinaire.",
   "type": "faculte-sciences",
+  "voie": "universite",
   "secteur": "public",
   "ville": "taza",
   "domaines": [

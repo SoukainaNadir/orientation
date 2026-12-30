@@ -4,6 +4,7 @@
   "sigle": "ENIAD Berkane",
   "en_gros": "C'est une école publique d'ingénieurs pour l'intelligence artificielle et l'informatique. On y entre après le bac, par un concours. Deux ans de préparation, puis trois ans de cycle d'ingénieur.",
   "type": "ecole-ingenieurs",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "berkane",
   "domaines": [

@@ -17,7 +17,7 @@ export function FicheReseau() {
 
   return (
     <>
-      <Bandeau fiche={reseau} domaine={domaine} surtitre={t("Réseau d'écoles")} titre={reseau.nom} />
+      <Bandeau fiche={reseau} domaine={domaine} surtitre={t("Réseau d'écoles")} titre={reseau.nom} voies={[reseau.voie]} />
       <EnGros texte={reseau.en_gros} />
       <Section titre={t("Ce qu'il faut savoir")}><p><Mots>{reseau.presentation}</Mots></p></Section>
       <Section titre={t("Pour qui c'est fait")}><p><Mots>{reseau.pour_qui}</Mots></p></Section>

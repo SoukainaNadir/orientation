@@ -44,6 +44,12 @@ Le réseau (`data/reseaux/fst.json` sert de modèle) porte les informations comm
 
 Les sources citées par une information commune sont ajoutées toutes seules à la fiche de l'école. Un concours commun à tout un réseau s'écrit une fois, avec `"reseaux": ["ensa"]` dans la fiche concours : chaque nouvelle école du réseau y est reliée sans modifier ce fichier.
 
+### La voie d'une école
+
+`voie` est obligatoire (dans la fiche du réseau, ou dans celle d'une école sans réseau) : `prepa-grandes-ecoles`, `concours-apres-bac` ou `universite`. Elle décrit comment on entre dans l'école, jamais une opinion sur sa qualité. `voie_secondaire` est facultatif, pour une école qui a deux entrées (ISCAE). Les textes des voies sont dans `data/voies.json`, avec une source pour chaque phrase de « Ce que ça ouvre ».
+
+L'ordre des voies est celui du parcours. Dans une voie, les écoles sont par ordre alphabétique. Ne jamais afficher de rang, d'étoiles de notation, ni les mots « top » ou « meilleures écoles ».
+
 ### Ce qu'affiche la fiche école
 
 Dans l'ordre : l'en-tête, l'encadré « En bref », les sections à ouvrir, la mini-carte, puis les sources (officielles d'abord). Trois informations facultatives complètent l'encadré et les conditions ; absentes, elles s'affichent « À vérifier » :

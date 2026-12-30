@@ -4,6 +4,7 @@
   "sigle": "EMI",
   "en_gros": "C'est une grande école publique d'ingénieurs à Rabat. On n'y entre pas juste après le bac : il faut d'abord deux ans d'études, puis un concours. Ensuite, la formation dure trois ans.",
   "type": "ecole-ingenieurs",
+  "voie": "prepa-grandes-ecoles",
   "secteur": "public",
   "ville": "rabat",
   "domaines": [

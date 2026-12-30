@@ -4,6 +4,7 @@
   "sigle": "AIAC",
   "en_gros": "C'est l'école publique des métiers des aéroports et de la navigation aérienne. Elle forme notamment les contrôleurs aériens. On y entre après les classes préparatoires, ou avec une licence scientifique pour le master.",
   "type": "ecole-ingenieurs",
+  "voie": "prepa-grandes-ecoles",
   "secteur": "public",
   "ville": "casablanca",
   "domaines": [

@@ -4,6 +4,7 @@
   "sigle": "ENSEM",
   "en_gros": "C'est une école publique d'ingénieurs pour l'électricité, les machines et l'industrie, avec aussi une filière d'informatique. On y entre après deux ans d'études, par un concours. La formation dure trois ans.",
   "type": "ecole-ingenieurs",
+  "voie": "prepa-grandes-ecoles",
   "secteur": "public",
   "ville": "casablanca",
   "domaines": [

@@ -4,6 +4,7 @@
   "sigle": "ENTA Laâyoune",
   "en_gros": "C'est une nouvelle école publique pour les technologies. On y entre après le bac, par un concours. On commence par deux années préparatoires au cycle d'ingénieur.",
   "type": "ecole-ingenieurs",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "laayoune",
   "domaines": [

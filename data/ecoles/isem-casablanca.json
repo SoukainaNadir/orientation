@@ -4,6 +4,7 @@
   "sigle": "ISEM",
   "en_gros": "C'est l'école publique des officiers de la marine marchande, ceux qui conduisent les grands navires de commerce. On y entre surtout après deux ans de classes préparatoires, pour trois ans d'école.",
   "type": "institut-specialise",
+  "voie": "prepa-grandes-ecoles",
   "secteur": "public",
   "ville": "casablanca",
   "domaines": [

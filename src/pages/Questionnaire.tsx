@@ -87,7 +87,7 @@ function Pistes() {
   return (
     <>
       <Haut />
-      <Titre sous={t('Par ordre alphabétique. Ce sont des idées à explorer, pas un classement.')}>{t('Mes pistes')}</Titre>
+      <Titre sous={t('Par ordre alphabétique. Ce sont des idées à explorer.')}>{t('Mes pistes')}</Titre>
       <div className="px-5 pb-2">
         {proches.length ? (
           <Pile>{proches.map((p) => <CartePiste key={p.domaine.id} piste={p} />)}</Pile>

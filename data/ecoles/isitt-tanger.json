@@ -4,6 +4,7 @@
   "sigle": "ISITT",
   "en_gros": "C'est l'école publique du tourisme et de l'hôtellerie. En trois ans, on apprend à gérer un hôtel, un restaurant ou une agence de voyages. On y entre après le bac, sur concours.",
   "type": "institut-tourisme",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "tanger",
   "domaines": [

@@ -4,6 +4,7 @@
   "sigle": "ENFI",
   "en_gros": "C'est l'école publique qui forme aux métiers de la forêt. On n'y entre pas juste après le bac. Il faut d'abord réussir deux années de préparation à l'IAV Hassan II (APESA) ou à l'ENA de Meknès, puis une sélection. En tout : environ 6 ans après le bac.",
   "type": "institut-specialise",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "sale",
   "domaines": [

@@ -4,6 +4,7 @@
   "sigle": "INNIA",
   "en_gros": "C'est un institut public d'ingénieurs pour l'intelligence artificielle et la cybersécurité. On y entre après le bac, par un concours. Deux ans de préparation, puis trois ans de cycle d'ingénieur.",
   "type": "ecole-ingenieurs",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "settat",
   "domaines": [

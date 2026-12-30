@@ -4,6 +4,7 @@
   "sigle": "INAU",
   "en_gros": "C'est l'école publique où l'on apprend à penser les villes : où mettre les logements, les parcs, les routes, les écoles. Les études durent cinq ans après le bac. L'entrée se fait par concours.",
   "type": "institut-specialise",
+  "voie": "concours-apres-bac",
   "secteur": "public",
   "ville": "rabat",
   "domaines": [

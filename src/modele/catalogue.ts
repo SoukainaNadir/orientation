@@ -1,5 +1,5 @@
-import { enArabe } from '../langue/langue.ts';
-import { LISTES, type Catalogue, type Concours, type Ecole, type Filiere } from './schemas.ts';
+import { comparer, enArabe } from '../langue/langue.ts';
+import { LISTES, VOIES, type Catalogue, type Concours, type Ecole, type Filiere } from './schemas.ts';
 
 // Seule la langue choisie est chargée ; les deux sont gardées hors ligne.
 const { default: brut } = enArabe ? await import('../genere/catalogue.ar.json') : await import('../genere/catalogue.json');
@@ -17,8 +17,19 @@ export const specialites = parId(catalogue.specialites);
 export const concours = parId(catalogue.concours);
 export const types = parId(catalogue.types);
 export const villes = parId(catalogue.villes);
+export const voies = parId(catalogue.voies.voies);
 
 export const trouver = <T>(table: Map<string, T>, ids: string[]) => ids.flatMap((id) => table.get(id) ?? []);
+
+/** Nom court d'une école, tel qu'il s'affiche dans les listes. */
+export const nomCourt = (e: { sigle: string | null; nom: string }) => e.sigle ?? e.nom;
+
+/** Écoles rangées par voie, dans l'ordre du parcours, puis par ordre alphabétique. Une école à deux voies figure dans les deux. */
+export const parVoie = (liste: Ecole[]) =>
+  VOIES.map((id) => ({
+    voie: voies.get(id)!,
+    ecoles: liste.filter((e) => e.voie === id || e.voie_secondaire === id).sort((a, b) => comparer(nomCourt(a), nomCourt(b))),
+  })).filter((g) => g.ecoles.length > 0);
 
 export const metiersDuDomaine = (id: string) => catalogue.metiers.filter((m) => m.domaines.includes(id));
 export const ecolesDuDomaine = (id: string) => catalogue.ecoles.filter((e) => e.domaines.includes(id));

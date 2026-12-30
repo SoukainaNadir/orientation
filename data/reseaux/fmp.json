@@ -4,6 +4,7 @@
   "sigle": "FMP",
   "en_gros": "Ce sont les facultés publiques pour devenir médecin ou pharmacien. On y entre après le bac, par un concours commun à tout le pays. Les études durent 6 ans, avec des stages à l'hôpital.",
   "type": "fmp",
+  "voie": "prepa-grandes-ecoles",
   "domaines": [
     "sante"
   ],
