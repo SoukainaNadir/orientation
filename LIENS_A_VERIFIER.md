@@ -23,9 +23,12 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - **École militaire de santé (ERSSM) :** l'âge, la taille et le seuil viennent de 9rayti : à confirmer sur recrutement.far.ma.
 - **ISEM :** l'ouverture de l'architecture navale et de la licence en hydrographie n'est pas confirmée.
 - **Facultés des sciences :** la brochure de Tétouan date de 2023-2024. L'accès à Marrakech reste à trouver.
+- **Facultés polydisciplinaires :** plusieurs sont en train d'être séparées. Béni Mellal, Safi, Taza et Nador ont déjà une faculté des sciences appliquées, Khouribga et Errachidia doivent suivre. Leurs licences viennent en partie de listes publiées sous l'ancien nom.
+- **FSA Safi et FSA Nador, position :** les fiches Google portent encore le nom de l'ancienne faculté polydisciplinaire. À confirmer que la nouvelle faculté est au même endroit.
+- **FP Sidi Bennour, position :** le point est au centre de Sidi Bennour. La seule fiche Google est à El Jadida (33.2269559,-8.4876556), faculté peut-être hébergée là-bas pour l'instant, à vérifier sur fpsb.ucd.ac.ma.
 - **FST, licences et cycles d'ingénieur :** les places des troncs communs viennent de la note du ministère. Les listes de licences et de cycles d'ingénieur viennent des sites des facultés, souvent sans année. À Fès, le guide 2025 et la page « Formation initiale » ne donnent pas la même liste : la fiche suit le guide.
 - **FST Taourirt et Guelmim :** la liste des licences reste à trouver, comme celle des cycles d'ingénieur de Taourirt.
-- **Positions relevées sur OpenStreetMap :** le repère de la FST Guelmim et celui de la faculté des langues d'Aït Melloul ont été posés par des contributeurs, sans contour du bâtiment.
+- **Positions relevées sur OpenStreetMap :** le repère de la FST Guelmim a été posé par des contributeurs, sans contour du bâtiment.
 - **Positions relevées sur Wikidata :** AIAC, École des beaux-arts de Casablanca, EST Agadir, FST Fès et faculté des lettres Dhar El Mehraz. Celle de l'EST Agadir est approximative.
 - **Adresses et téléphones :** quand le site de l'école n'a pas pu être lu, ils viennent de 9rayti ou d'Etudiant.ma et portent la mention « Source secondaire ». Certaines de ces pages sont anciennes : appeler avant de se déplacer.
 - **ISPITS, adresses :** elles viennent de 9rayti, qui cite encore l'ancien nom (IFCS). Celle de Marrakech n'est pas reprise : 9rayti la place dans la médina, alors que Google Maps montre l'hôpital Ibn Tofaïl. Aucun téléphone n'a été trouvé.
@@ -106,6 +109,34 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Inscription en ligne sur CursusSup : du 19 juin au 10 juillet en 2026. La présélection compte 75 % de l'examen national et 25 % de l'examen régional.
 - [ ] [Tawjihnet : présélection des ENSAM 2026-2027](https://www.tawjihnet.net/preselection-ensam-meknes-casa-rabat-2026-2027/) **(source secondaire)**
   - acces / seuil : Présélection 2026 : 12 en sciences mathématiques et en bac technique, 16 en sciences physiques, en SVT et en bac professionnel.
+
+### Écoles normales supérieures
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant. Un bac sciences expérimentales, option sciences physiques (PC), donne accès à toutes les filières. Sélection : 75 % sur les notes du bac et 25 % sur un oral ; une note d'oral de moins de 5 sur 20 élimine. Inscription en ligne sur cursussup.gov.ma, avec 3 choix au plus par groupe de filières.
+  - acces / age : 21 ans au plus au 31 décembre de l'année du bac.
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+- [ ] [9rayti : concours du cycle de licence d'éducation 2026-2027](https://www.9rayti.com/actualite/concours-cycle-licence-education-cle-2026-2027) **(source secondaire)**
+
+### Écoles supérieures de l'éducation et de la formation
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant. Un bac sciences expérimentales, option sciences physiques (PC), donne accès à toutes les filières. Sélection : 75 % sur les notes du bac et 25 % sur un oral ; une note d'oral de moins de 5 sur 20 élimine. Inscription en ligne sur cursussup.gov.ma, avec 3 choix au plus par groupe de filières.
+  - acces / age : 21 ans au plus au 31 décembre de l'année du bac.
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+- [ ] [9rayti : concours du cycle de licence d'éducation 2026-2027](https://www.9rayti.com/actualite/concours-cycle-licence-education-cle-2026-2027) **(source secondaire)**
 
 ### Écoles supérieures de technologie
 
@@ -605,6 +636,38 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.5853006,-5.3386654)
   - coordonnees : 35.5853006, -5.3386654
 
+### École Centrale Casablanca
+
+- [ ] [École Centrale Casablanca : notice du concours ECC-CNC 2027 (PDF)](https://centrale-casablanca.ma/wp-content/uploads/2026/11/Notice-Concours-ECC-CNC-Session-2027.pdf)
+  - adresse : Ville Verte, côté latéral est, Bouskoura
+  - telephone : 0522 49 35 00
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / mode : concours
+  - acces / bac sciences physiques : sous conditions
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI : écrits du concours national commun, puis un oral propre à l'école. Ou par un concours pour les étudiants en maths ou en physique, en deuxième ou troisième année de licence : écrits de maths et de physique, puis entretien.
+  - frais : Jusqu'à 50 000 DH par an, selon les revenus de la famille : la scolarité peut être gratuite. S'ajoutent 1 600 DH d'inscription par an.
+- [ ] [École Centrale Casablanca : frais de scolarité](https://centrale-casablanca.ma/formations-initiales/frais-de-scolarite/)
+  - frais : Jusqu'à 50 000 DH par an, selon les revenus de la famille : la scolarité peut être gratuite. S'ajoutent 1 600 DH d'inscription par an.
+- [ ] [École Centrale Casablanca : cursus](https://centrale-casablanca.ma/en/initial-training-programs/centralien-engineering-program/the-curriculum-2/)
+  - telephone : 0522 49 35 00
+  - formations / diplome : Diplôme d'ingénieur, diplôme d'État marocain
+  - formations / duree annees : 3
+  - cycles ingenieur : Ingénieur généraliste
+- [ ] [École Centrale Casablanca : reconnaissance du diplôme](https://centrale-casablanca.ma/en/the-school/institutional/diploma-recognition/)
+  - formations / diplome : Diplôme d'ingénieur, diplôme d'État marocain
+- [ ] [École Centrale Casablanca : gouvernance](https://centrale-casablanca.ma/en/the-school/institutional/school-governance-and-organization/)
+- [ ] [École Centrale Casablanca : admission sur licence 2024 (PDF)](https://centrale-casablanca.ma/wp-content/uploads/2024/05/Notice-admission-sur-licence-Maroc-Edition-2024.pdf)
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / mode : concours
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI : écrits du concours national commun, puis un oral propre à l'école. Ou par un concours pour les étudiants en maths ou en physique, en deuxième ou troisième année de licence : écrits de maths et de physique, puis entretien.
+  - acces / age : Avec une licence : moins de 23 ans à la date du concours.
+- [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - adresse : Ville Verte, côté latéral est, Bouskoura
+  - acces / bac sciences physiques : sous conditions
+- [ ] [Notice du concours national commun 2023 : places, filières et adresses (PDF)](https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf)
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.4800758,-7.6204414)
+  - coordonnees : 33.4800758, -7.6204414
+
 ### École des sciences de l'information
 
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/808448053)
@@ -1061,6 +1124,30 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - adresse : Route de l'Aéroport, BP 1255, 90000 Tanger
   - telephone : 0539 31 34 87
 
+### École nationale de l'intelligence artificielle et du digital de Berkane
+
+- [ ] [ENIAD Berkane : admission](https://eniad.ump.ma/fr/admission)
+  - acces / niveaux : après le bac, après bac+2, après bac+3
+  - acces / mode : concours
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques, sciences et technologies électriques ou mécaniques. Inscription en ligne. Pour le cycle d'ingénieur : concours national commun après une classe préparatoire, ou concours de l'école avec un DUT, un DEUG, un DEUST, un DEUP ou une licence.
+  - formations / duree annees : 5
+  - troncs communs : Deux années préparatoires (2026-2027)
+  - cycles ingenieur : Génie informatique
+  - cycles ingenieur : Intelligence artificielle
+  - cycles ingenieur : Robotique et objets connectés
+  - cycles ingenieur : Réseaux et sécurité informatique
+  - cycles ingenieur : Sciences et ingénierie des données
+- [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques, sciences et technologies électriques ou mécaniques. Inscription en ligne. Pour le cycle d'ingénieur : concours national commun après une classe préparatoire, ou concours de l'école avec un DUT, un DEUG, un DEUST, un DEUP ou une licence.
+- [ ] [Tawjihnet : concours de l'ENIAD Berkane 2026-2027](https://www.tawjihnet.net/bac-eniad-berkane-concours-cycle-preparatoire-2026-2027/) **(source secondaire)**
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques, sciences et technologies électriques ou mécaniques. Inscription en ligne. Pour le cycle d'ingénieur : concours national commun après une classe préparatoire, ou concours de l'école avec un DUT, un DEUG, un DEUST, un DEUP ou une licence.
+  - formations / duree annees : 5
+- [ ] [9rayti : ENIAD Berkane](https://www.9rayti.com/ecole/eniad-berkane) **(source secondaire)**
+  - formations / diplome : Diplôme d'ingénieur d'État
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.9178009,-2.361781)
+  - coordonnees : 34.9178009, -2.361781
+
 ### École nationale des sciences appliquées d'Agadir
 
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)](https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf)
@@ -1329,6 +1416,30 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [9rayti : fiche ENSA Tétouan](https://www.9rayti.com/ecole/ensa-tetouan) **(source secondaire)**
   - adresse : M'haneche II, BP 2121, Tétouan
 
+### École nationale des technologies avancées de Dakhla
+
+- [ ] [Université Ibn Zohr : concours d'accès aux ENTA de Laâyoune et de Dakhla 2026-2027](https://www.uiz.ac.ma/concours-dacces-lecole-nationale-des-technologies-avancees-enta-de-laayoune-et-de-dakhla)
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / conditions : Inscription en ligne sur preinscription.uiz.ac.ma, puis présélection et concours.
+  - troncs communs : Deux années préparatoires (2026-2027)
+- [ ] [Université Ibn Zohr : consignes du concours des ENTA 2026-2027 (PDF)](https://www.uiz.ac.ma/sites/default/files/2026/CONSIGNES%20ENTA.pdf)
+  - acces / mode : concours
+- [ ] [Google Maps (point provisoire, faute d'adresse)](https://www.google.com/maps?q=23.6848,-15.958)
+  - coordonnees : 23.6848, -15.958, approximative
+
+### École nationale des technologies avancées de Laâyoune
+
+- [ ] [Université Ibn Zohr : concours d'accès aux ENTA de Laâyoune et de Dakhla 2026-2027](https://www.uiz.ac.ma/concours-dacces-lecole-nationale-des-technologies-avancees-enta-de-laayoune-et-de-dakhla)
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / conditions : Inscription en ligne sur preinscription.uiz.ac.ma, puis présélection et concours.
+  - troncs communs : Deux années préparatoires (2026-2027)
+- [ ] [Université Ibn Zohr : consignes du concours des ENTA 2026-2027 (PDF)](https://www.uiz.ac.ma/sites/default/files/2026/CONSIGNES%20ENTA.pdf)
+  - acces / mode : concours
+- [ ] [Google Maps (point provisoire, faute d'adresse)](https://www.google.com/maps?q=27.1536,-13.2033)
+  - coordonnees : 27.1536, -13.2033, approximative
+
 ### École nationale forestière d'ingénieurs
 
 - [ ] [ENFI : formation](https://enfi.ac.ma/formation/)
@@ -1467,6 +1578,23 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/140654865)
   - coordonnees : 33.539338, -7.656726
 
+### École nationale supérieure d'industrie alimentaire et biotechnologies d'Aït Melloul
+
+- [ ] [Université Ibn Zohr : consignes du concours de l'ENSIAB 2026-2027 (PDF)](https://www.uiz.ac.ma/sites/default/files/2026/CONSIGNES%20ENSIAB.pdf)
+  - acces / mode : concours
+- [ ] [Dreamjob : concours de l'ENSIAB 2026-2027](https://www.dreamjob.ma/orientation/inscription-concours-ensiab-ait-melloul-2026-2027/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques, SVT, sciences agronomiques, sciences et technologies électriques ou mécaniques, ou bac professionnel de sciences et techniques. Inscription en ligne sur preinscription.uiz.ac.ma.
+  - troncs communs : Deux années préparatoires (2026-2027)
+- [ ] [Tawjihnet : concours de l'ENSIAB 2026-2027](https://www.tawjihnet.net/concours-ensiab-ait-melloul-agadir-2026-2027/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques, SVT, sciences agronomiques, sciences et technologies électriques ou mécaniques, ou bac professionnel de sciences et techniques. Inscription en ligne sur preinscription.uiz.ac.ma.
+  - troncs communs : Deux années préparatoires (2026-2027)
+- [ ] [Google Maps (point provisoire, faute d'adresse)](https://www.google.com/maps?q=30.3529659,-9.4715772)
+  - coordonnees : 30.3529659, -9.4715772, approximative
+
 ### École nationale supérieure d'informatique et d'analyse des systèmes
 
 - [ ] [ENSIAS : grande école d'ingénieurs](https://ensias.um5.ac.ma/article/grande-ecole-ding%C3%A9nieurs)
@@ -1486,6 +1614,38 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Etudiant.ma : fiche ENSIAS](https://www.etudiant.ma/etablissements/ensias) **(source secondaire)**
   - adresse : Avenue Mohammed Ben Abdallah Regragui, Madinat Al Irfane, Rabat
   - telephone : 0537 77 85 79
+
+### École nationale supérieure de chimie de Kénitra
+
+- [ ] [ENSC Kénitra : site officiel](https://ensc.uit.ac.ma/)
+  - adresse : Campus universitaire, B.P. 242, Kénitra
+  - telephone : 0537 32 94 48
+- [ ] [ENSC Kénitra : modalités d'admission](https://ensc.uit.ac.ma/modalites-dadmission/)
+  - acces / niveaux : après le bac, après bac+2, après bac+3
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques ou SVT. Inscription en ligne sur le site de l'école. Pour le cycle d'ingénieur : concours national commun après une classe préparatoire, ou dossier et entretien avec un DEUG, un DUT ou une licence de maths, physique ou chimie.
+  - formations / duree annees : 5
+  - troncs communs : Deux années préparatoires (2026-2027)
+- [ ] [ENSC Kénitra : architecture pédagogique](https://ensc.uit.ac.ma/architecture-pedagogique/)
+  - formations / diplome : Diplôme d'ingénieur de l'ENSC
+  - formations / duree annees : 5
+  - cycles ingenieur : Chimie des matériaux et procédés
+  - cycles ingenieur : Chimie et ingénierie de formulation
+  - cycles ingenieur : Technologie de l'eau et de l'énergie
+- [ ] [Dreamjob : concours de l'ENSC Kénitra 2026-2027](https://www.dreamjob.ma/etudiants/inscription-concours-ensc-kenitra-2026-2027/) **(source secondaire)**
+  - acces / niveaux : après le bac, après bac+2, après bac+3
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques ou SVT. Inscription en ligne sur le site de l'école. Pour le cycle d'ingénieur : concours national commun après une classe préparatoire, ou dossier et entretien avec un DEUG, un DUT ou une licence de maths, physique ou chimie.
+- [ ] [9rayti : concours de l'ENSC Kénitra 2026-2027](https://www.9rayti.com/concoursa/ensc-kenitra-concours-dacces-au-cycle-preparatoire-integre-cpi-2026-2027) **(source secondaire)**
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques ou SVT. Inscription en ligne sur le site de l'école. Pour le cycle d'ingénieur : concours national commun après une classe préparatoire, ou dossier et entretien avec un DEUG, un DUT ou une licence de maths, physique ou chimie.
+- [ ] [Tawjihnet : seuils de l'ENSC Kénitra 2026-2027](https://www.tawjihnet.net/preselection-seuil-ensc-kenitra-ensck-2026-2027/) **(source secondaire)**
+  - acces / mode : concours
+  - acces / seuil : Présélection 2026 : 14,00 en sciences mathématiques, 15,90 en sciences physiques et 17,00 en SVT.
+- [ ] [Tawjihnet : seuils de l'ENSC Kénitra 2025-2026](https://www.tawjihnet.net/preselction-seuil-ensc-kenitra-ensck-2025-2026/) **(source secondaire)**
+  - acces / seuil : Présélection 2026 : 14,00 en sciences mathématiques, 15,90 en sciences physiques et 17,00 en SVT.
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.2473801,-6.5875401)
+  - coordonnees : 34.2473801, -6.5875401
 
 ### École nationale supérieure de l'intelligence artificielle et sciences des données de Taroudant
 
@@ -1558,20 +1718,58 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### École normale supérieure de Casablanca
 
-- [ ] [ENS Casablanca : pré-inscription en licence d'éducation 2026-2027](https://www.enscasa.ac.ma/preinscription-licences/)
-  - acces / mode : concours
-  - acces / conditions : Pour l'entrée en deuxième année : Bac+1 dans la matière choisie (toutes filières pour le primaire et le sport) et 22 ans au maximum au 31 décembre 2026.
-  - acces / age : 22 ans au plus au 31 décembre 2026, pour l'entrée en deuxième année.
-  - formations / diplome : Licence d'éducation
-- [ ] [Université Cadi Ayyad : brochure du cycle de licence en éducation 2022-2023 (PDF)](https://www.uca.ma/public/files/docs/site-163-3987ccc1deb9bd7262436ca6923e6b61-371313667.pdf)
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - telephone : 0522 25 38 97
+  - formations / diplome : Licence d'éducation, avec la spécialité
   - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (389 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (98 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (91 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (117 places, 2026-2027)
+  - licences : Enseignement secondaire, éducation physique et sportive (422 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (93 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (66 places, 2026-2027)
+- [ ] [ENS Casablanca : pré-inscription en licence d'éducation 2026-2027](https://www.enscasa.ac.ma/preinscription-licences/)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/140654867)
   - coordonnees : 33.53925, -7.65897
 - [ ] [9rayti : fiche ENS Casablanca](https://www.9rayti.com/ecole/ens-casablanca) **(source secondaire)**
   - adresse : Route d'El Jadida, BP 50069, Ghandi, Casablanca
 
+### École normale supérieure de Fès
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : BP 5206, Bensouda, Fès
+  - telephone : 0535 65 58 61
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (416 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (127 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (74 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (67 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (148 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (61 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (56 places, 2026-2027)
+  - licences : Enseignement secondaire, études islamiques (159 places, 2026-2027)
+  - licences : Enseignement secondaire, philosophie (56 places, 2026-2027)
+- [ ] [ENS Fès : site officiel](https://ens.usmba.ac.ma/)
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0162201,-5.04734)
+  - coordonnees : 34.0162201, -5.04734
+
 ### École normale supérieure de l'enseignement technique de Mohammedia
 
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence d'éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - acces / niveaux : après le bac, après bac+2, après bac+3
+  - acces / mode : concours
+  - acces / bac sciences physiques : sous conditions
+  - acces / conditions : Licence d'éducation, après le bac : inscription sur cursussup.gov.ma. Sélection : 75 % sur les notes du bac et 25 % sur un oral ; une note d'oral de moins de 5 sur 20 élimine. Cycle d'ingénieur : après une classe préparatoire MP, PSI ou TSI, par le concours national commun, ou par un concours de l'école, avec un DEUG, un DEUST ou un DUT obtenu en quatre semestres avec au moins 12/20 de moyenne, ou avec une licence scientifique.
+  - acces / age : Licence d'éducation : 21 ans au plus au 31 décembre de l'année du bac (de l'année du concours avec un bac de l'année d'avant).
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement secondaire, sciences économiques et gestion (58 places, 2026-2027)
 - [ ] [ENSET Mohammedia : formation initiale](https://enset-media.ac.ma/formation-initiale/)
   - formations / diplome : Diplôme d'ingénieur d'État
   - cycles ingenieur : Ingénierie informatique, big data et cloud computing
@@ -1588,18 +1786,105 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ENSET Mohammedia : inscription des admis du concours national commun 2026](https://enset-media.ac.ma/inscription-en-1ere-annee-du-cycle-ingenieur-des-etudiants-issus-du-cnc/)
   - adresse : Boulevard Hassan II, B.P. 159, Mohammedia
 - [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
-  - acces / niveaux : après bac+2, après bac+3
+  - acces / niveaux : après le bac, après bac+2, après bac+3
   - acces / mode : concours
   - acces / bac sciences physiques : sous conditions
-  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST ou un DUT obtenu en quatre semestres avec au moins 12/20 de moyenne, ou avec une licence scientifique.
+  - acces / conditions : Licence d'éducation, après le bac : inscription sur cursussup.gov.ma. Sélection : 75 % sur les notes du bac et 25 % sur un oral ; une note d'oral de moins de 5 sur 20 élimine. Cycle d'ingénieur : après une classe préparatoire MP, PSI ou TSI, par le concours national commun, ou par un concours de l'école, avec un DEUG, un DEUST ou un DUT obtenu en quatre semestres avec au moins 12/20 de moyenne, ou avec une licence scientifique.
 - [ ] [Notice du concours national commun 2023 : places, filières et adresses (PDF)](https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf)
 - [ ] [Orientation-Chabab : ENSET Mohammedia](https://orientation-chabab.com/ecole/enset-mohammedia) **(source secondaire)**
   - telephone : 0523 32 22 20
-  - acces / niveaux : après bac+2, après bac+3
+  - acces / niveaux : après le bac, après bac+2, après bac+3
   - acces / mode : concours
-  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST ou un DUT obtenu en quatre semestres avec au moins 12/20 de moyenne, ou avec une licence scientifique.
+  - acces / conditions : Licence d'éducation, après le bac : inscription sur cursussup.gov.ma. Sélection : 75 % sur les notes du bac et 25 % sur un oral ; une note d'oral de moins de 5 sur 20 élimine. Cycle d'ingénieur : après une classe préparatoire MP, PSI ou TSI, par le concours national commun, ou par un concours de l'école, avec un DEUG, un DEUST ou un DUT obtenu en quatre semestres avec au moins 12/20 de moyenne, ou avec une licence scientifique.
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/521261490)
   - coordonnees : 33.7053, -7.361475
+
+### École normale supérieure de Marrakech
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : Route d'Essaouira, Hay Hassani, BP 2400, Marrakech
+  - telephone : 0524 34 01 25
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (518 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (162 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (74 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (92 places, 2026-2027)
+  - licences : Enseignement secondaire, informatique (37 places, 2026-2027)
+  - licences : Enseignement secondaire, éducation physique et sportive (86 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (81 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (69 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (78 places, 2026-2027)
+- [ ] [ENS Marrakech : site officiel](https://ens.uca.ma/)
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=31.628627,-8.0497976)
+  - coordonnees : 31.628627, -8.0497976
+
+### École normale supérieure de Meknès
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : BP 3104, Toulal, Meknès
+  - telephone : 0535 53 38 85
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (561 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (166 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (70 places, 2026-2027)
+  - licences : Enseignement secondaire, informatique (77 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (140 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (187 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (149 places, 2026-2027)
+  - licences : Enseignement secondaire, philosophie (80 places, 2026-2027)
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/292597797)
+  - coordonnees : 33.88854, -5.59738
+
+### École normale supérieure de Rabat
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : Avenue Mohamed Bel Hassan El Ouazzani, BP 5118, Takaddoum, Rabat
+  - telephone : 0537 75 80 96
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (496 places, 2026-2027)
+  - licences : Enseignement primaire, langue amazighe (154 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (30 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (50 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (21 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (65 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (155 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (92 places, 2026-2027)
+  - licences : Enseignement secondaire, histoire et géographie (103 places, 2026-2027)
+  - licences : Enseignement secondaire, études islamiques (161 places, 2026-2027)
+  - licences : Enseignement secondaire, philosophie (44 places, 2026-2027)
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/988699626)
+  - coordonnees : 33.97925, -6.82676
+
+### École normale supérieure de Tétouan
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : Avenue Hassan II, BP 209, Martil
+  - telephone : 0539 97 91 75
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (603 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (161 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (139 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (122 places, 2026-2027)
+  - licences : Enseignement secondaire, éducation physique et sportive (292 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (162 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (79 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (121 places, 2026-2027)
+  - licences : Enseignement secondaire, histoire et géographie (120 places, 2026-2027)
+  - licences : Enseignement secondaire, études islamiques (163 places, 2026-2027)
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/4913871421)
+  - coordonnees : 35.61835, -5.27512
 
 ### École Royale de Gendarmerie de Marrakech
 
@@ -1626,40 +1911,22 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - acces / seuil : Mention Assez bien au moins.
   - acces / age : De 18 à 22 ans au 31 décembre.
 
-### École Royale Navale de Casablanca
-
-- [ ] [Agence MAP : l'École Royale Navale de Casablanca](https://www.mapexpress.ma/actualite/societe-et-regions/lecole-royale-navale-casablanca-femmes-barre/)
-  - acces / niveaux : après le bac
-  - acces / conditions : Après le baccalauréat.
-  - formations / diplome : Ingénieur d'État
-  - formations / duree annees : 5
-  - formations / diplome : Licence
-  - formations / duree annees : 4
-- [ ] [Agence MAP : Marine Royale, la formation des officiers (2020)](https://www.mapexpress.ma/actualite/opinions-et-debats/marine-royale-les-femmes-manoeuvre/)
-  - formations / diplome : Ingénieur d'État
-  - formations / diplome : Licence
-- [ ] [Maroc.ma : allocution royale aux lauréats des écoles militaires](https://maroc.ma/fr/discours-messages-royaux/lallocution-de-sm-le-roi-mohammed-vi-lors-de-la-ceremonie-de-prestation-de-serment-par-les-officiers)
-- [ ] [Forces Armées Royales : portail de recrutement](https://recrutement.far.ma/Concours?categorieId=3) (page pas encore ouverte)
-- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/591899001)
-  - coordonnees : 33.6056, -7.62517
-- [ ] [Portail des CPGE : établissements publics, adresses et téléphones](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-  - adresse : Boulevard Sour Jdid, Casablanca
-  - telephone : 0522 27 84 51
-
 ### École supérieure de l'éducation et de la formation d'Agadir
 
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - telephone : 0528 22 71 25
+  - licences : Enseignement primaire, bilingue (561 places, 2026-2027)
+  - licences : Enseignement primaire, langue amazighe (140 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (111 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (65 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (71 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (57 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (97 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (51 places, 2026-2027)
 - [ ] [ESEF Agadir : licence d'éducation, physique et chimie](https://esef.uiz.ac.ma/en/education-license-secondary-teaching-physics-and-chemistry/)
-  - acces / niveaux : après le bac
-  - acces / mode : concours
-  - acces / conditions : Baccalauréat ou diplôme équivalent, 21 ans au maximum. Étude du dossier, puis concours d'entrée.
-  - acces / age : 21 ans au plus.
   - formations / diplome : Licence d'éducation
   - formations / duree annees : 3
 - [ ] [ESEF Agadir : licence d'éducation, enseignement primaire](https://esef.uiz.ac.ma/en/education-license-primary-teaching-primary-education/)
-  - acces / niveaux : après le bac
-  - acces / mode : concours
-  - acces / conditions : Baccalauréat ou diplôme équivalent, 21 ans au maximum. Étude du dossier, puis concours d'entrée.
-  - acces / age : 21 ans au plus.
   - formations / diplome : Licence d'éducation
 - [ ] [Université Cadi Ayyad : brochure du cycle de licence en éducation 2022-2023 (PDF)](https://www.uca.ma/public/files/docs/site-163-3987ccc1deb9bd7262436ca6923e6b61-371313667.pdf)
   - formations / duree annees : 3
@@ -1673,26 +1940,120 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ESEF Agadir : site officiel, contact](https://esef.uiz.ac.ma/contactez-nous)
   - adresse : Pôle universitaire, Aït Melloul
 
+### École supérieure de l'éducation et de la formation d'El Jadida
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : Route nationale n° 1, El Haouzia, El Jadida
+  - telephone : 0523 35 09 18
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (663 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (136 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (66 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (63 places, 2026-2027)
+  - licences : Enseignement secondaire, informatique (13 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences industrielles pour l'ingénieur (63 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (104 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (91 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (56 places, 2026-2027)
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.2514983,-8.4344371)
+  - coordonnees : 33.2514983, -8.4344371
+
+### École supérieure de l'éducation et de la formation d'Oujda
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - telephone : 0536 50 06 12
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (650 places, 2026-2027)
+  - licences : Enseignement primaire, langue amazighe (700 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (100 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (80 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (90 places, 2026-2027)
+  - licences : Enseignement secondaire, informatique (36 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences industrielles pour l'ingénieur (55 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (110 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (180 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (100 places, 2026-2027)
+  - licences : Enseignement secondaire, histoire et géographie (100 places, 2026-2027)
+  - licences : Enseignement secondaire, philosophie (100 places, 2026-2027)
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.6514358,-1.9016651)
+  - coordonnees : 34.6514358, -1.9016651
+
+### École supérieure de l'éducation et de la formation de Béni Mellal
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : Avenue Mohammed V, BP 591, Béni Mellal
+  - telephone : 0523 48 02 18
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (624 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (126 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (57 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (85 places, 2026-2027)
+  - licences : Enseignement secondaire, éducation physique et sportive (34 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (136 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (202 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (114 places, 2026-2027)
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.3666337,-6.3155367)
+  - coordonnees : 32.3666337, -6.3155367
+
 ### École supérieure de l'éducation et de la formation de Berrechid
 
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : BP 218, Berrechid
+  - telephone : 0523 72 12 75
+  - licences : Enseignement primaire, bilingue (420 places, 2026-2027)
+  - licences : Enseignement primaire, langue amazighe (100 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (80 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (65 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (70 places, 2026-2027)
+  - licences : Enseignement secondaire, informatique (35 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (85 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (60 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (59 places, 2026-2027)
+  - licences : Enseignement secondaire, histoire et géographie (80 places, 2026-2027)
 - [ ] [ESEF Berrechid : enseignement primaire](https://www-esef.uh1.ac.ma/?p=717)
-  - acces / mode : concours
   - formations / diplome : Licence d'éducation
 - [ ] [ESEF Berrechid : présentation](https://www-esef.uh1.ac.ma/?page_id=692)
-  - acces / niveaux : après le bac
-  - acces / mode : concours
-  - acces / conditions : Baccalauréat ou diplôme équivalent, et baccalauréat scientifique pour la physique-chimie. Sélection sur dossier, puis entretien.
   - formations / diplome : Licence d'éducation
   - formations / duree annees : 3
   - formations / diplome : Licence d'éducation
   - formations / duree annees : 3
 - [ ] [ESEF Berrechid : enseignement secondaire, sciences physiques et chimiques](https://www-esef.uh1.ac.ma/?p=757)
-  - acces / niveaux : après le bac
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Baccalauréat ou diplôme équivalent, et baccalauréat scientifique pour la physique-chimie. Sélection sur dossier, puis entretien.
   - formations / diplome : Licence d'éducation
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1301400037)
   - coordonnees : 33.25852, -7.58576
+
+### École supérieure de l'éducation et de la formation de Kénitra
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : Avenue de l'Université, BP 242, Kénitra
+  - telephone : 0537 32 92 00
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (372 places, 2026-2027)
+  - licences : Enseignement primaire, langue amazighe (31 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (102 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (39 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (86 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (114 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (58 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (87 places, 2026-2027)
+  - licences : Enseignement secondaire, histoire et géographie (102 places, 2026-2027)
+  - licences : Enseignement secondaire, études islamiques (145 places, 2026-2027)
+  - licences : Enseignement secondaire, philosophie (60 places, 2026-2027)
+- [ ] [ESEF Kénitra : site officiel](https://esef.uit.ac.ma/)
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1117448001)
+  - coordonnees : 34.24339, -6.5916
 
 ### École supérieure de technologie d'Agadir
 
@@ -2489,16 +2850,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Google Maps (centre-ville, faute d'adresse)](https://www.google.com/maps?q=34.2541,-6.5890)
   - coordonnees : 34.2541, -6.589, approximative
 
-### Faculté des langues, arts et sciences humaines d'Aït Melloul
-
-- [ ] [Université Ibn Zohr, Agadir : métiers de la culture et travail social](https://www.uiz.ac.ma/node/936)
-  - formations / diplome : Licence professionnelle
-  - formations / duree annees : 3
-- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/14055349407)
-  - coordonnees : 30.35338, -9.47262
-- [ ] [9rayti : fiche FLASH Aït Melloul](https://www.9rayti.com/ecole/flash-ait-melloul) **(source secondaire)**
-  - adresse : Campus universitaire, cité Azrou, route de Taroudant, Aït Melloul
-
 ### Faculté des lettres et des sciences humaines d'Agadir
 
 - [ ] [Université Ibn Zohr, Agadir : licence accompagnement social](https://www.uiz.ac.ma/node/174)
@@ -2580,6 +2931,196 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - adresse : Dhar El Mehraz, BP 50, 30000 Fès
   - telephone : 0535 64 08 43
 
+### Faculté des sciences Aïn Chock de Casablanca
+
+- [ ] [Université Hassan II de Casablanca : préinscription en licence, filières en accès ouvert](https://preins2.univh2c.ma/etabs/liste/o)
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat. La faculté dépend de la province où tu as passé le bac : la plateforme de l'université affiche la liste. Préinscriptions du 4 août au 2 septembre en 2026.
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Mathématiques
+  - licences : Informatique
+  - licences : Physique
+  - licences : Chimie
+  - licences : Biologie
+  - licences : Géologie
+- [ ] [Tawjihnet : inscription en licence, Université Hassan II, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-uh2-casablanca-2026-2027/amp/) **(source secondaire)**
+  - acces / conditions : Baccalauréat. La faculté dépend de la province où tu as passé le bac : la plateforme de l'université affiche la liste. Préinscriptions du 4 août au 2 septembre en 2026.
+- [ ] [Orientation-Chabab : fiche FS Aïn Chock](https://orientation-chabab.com/ecole/fs-ainchock) **(source secondaire)**
+  - adresse : Km 8, route d'El Jadida, BP 5366 Maârif, 20100 Casablanca
+  - telephone : 0522 23 06 80
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/8756483702)
+  - coordonnees : 33.5454, -7.65656
+
+### Faculté des sciences appliquées de Béni Mellal
+
+- [ ] [Université Sultan Moulay Slimane : guide de préinscription 2026-2027 (PDF)](https://www.fpbm.ma/new/files/1786103609865_Doc1_merged.pdf)
+  - acces / niveaux : après le bac
+  - acces / conditions : Baccalauréat marocain ou diplôme équivalent. Préinscription du 6 août au 6 septembre en 2026. Les conditions de chaque filière sont sur la plateforme de l'université.
+- [ ] [Le Matin : deux nouvelles facultés à Béni Mellal](https://lematin.ma/regions/deux-nouvelles-facultes-voient-le-jour-a-beni-mellal/365762/amp) **(source secondaire)**
+  - acces / mode : inscription directe
+- [ ] [FP Béni Mellal : licence en sciences biomédicales appliquées 2023-2024 (PDF)](https://www.fpbm.ma/new/files/1692445822097_SBA_FPBM_2023-2024.pdf)
+  - formations / diplome : Licence
+  - licences : Sciences biomédicales appliquées (2023-2024)
+- [ ] [FP Béni Mellal : licence en matériaux et physique moderne 2023-2024 (PDF)](https://www.fpbm.ma/new/files/1692445888032_MPM_FPBM_2023-2024.pdf)
+  - formations / diplome : Licence
+  - licences : Matériaux et physique moderne (2023-2024)
+- [ ] [Orientation-Chabab : fiche FP Béni Mellal](https://orientation-chabab.com/ecole/fp-benimellal) **(source secondaire)**
+  - adresse : BP 592, Béni Mellal
+  - telephone : 0523 42 46 85
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/7899796026)
+  - coordonnees : 32.37526, -6.31976
+
+### Faculté des sciences appliquées de Nador
+
+- [ ] [FSA Nador : site officiel](https://fsan.ump.ma/)
+  - adresse : BP 300, Selouane, 62700 Nador
+  - telephone : 0536 35 89 41
+- [ ] [Université Mohammed Premier : licences d'études fondamentales](https://www.ump.ma/fr/licence-detude-fondamentale-lef)
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Sciences mathématiques et informatique
+  - licences : Sciences mathématiques et applications
+  - licences : Sciences de la matière physique
+  - licences : Sciences de la matière chimie
+  - licences : Sciences de la vie
+- [ ] [Tawjihnet : inscription dans les facultés de l'Université Mohammed Premier, 2026-2027](https://www.tawjihnet.net/inscription-universite-facultes-ump-oujda-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / bac sciences physiques : sous conditions
+  - acces / conditions : Baccalauréat. Préinscription en ligne jusqu'au 6 septembre en 2026, puis dépôt du dossier.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.0653598,-2.9119402)
+  - coordonnees : 35.0653598, -2.9119402
+
+### Faculté des sciences appliquées de Safi
+
+- [ ] [FSA Safi : licences et contact](https://fsas.uca.ma/licences/)
+  - adresse : Sidi Bouzid, BP 4162, 46000 Safi
+  - telephone : 0524 66 93 57
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Science de données
+  - licences : Ingénierie informatique et applications
+  - licences : Sciences mathématiques générales et applications
+  - licences : Physique et chimie : matériaux et énergie
+  - licences : Chimie analytique et moléculaire
+  - licences : Chimie et développement durable
+  - licences : Biotechnologie et environnement
+  - licences : Géosciences de l'environnement littoral
+- [ ] [Tawjihnet : inscription en licence, Université Cadi Ayyad, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-uca-marrakech-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat. L'accès tient compte des choix, de la série du bac et des notes dans les matières liées. Préinscription jusqu'au 31 août en 2026.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.3286092,-9.267827)
+  - coordonnees : 32.3286092, -9.267827
+
+### Faculté des sciences appliquées de Taza
+
+- [ ] [Tawjihnet : inscription en licence, Université Sidi Mohamed Ben Abdellah, 2026-2027](https://www.tawjihnet.net/?p=83243) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat de l'année ou des deux années d'avant. Les bacs plus anciens ont un choix limité. Préinscription du 17 août au 12 septembre en 2026.
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Biologie (2026-2027)
+  - licences : Géologie (2026-2027)
+  - licences : Chimie (2026-2027)
+- [ ] [FP Taza : licence en sciences mathématiques et applications (PDF)](https://fpt.usmba.ac.ma/new/wp-content/uploads/2025/04/Brochure-MA-MF.pdf)
+  - formations / diplome : Licence
+  - licences : Sciences mathématiques et applications
+- [ ] [Orientation-Chabab : fiche FP Taza](https://orientation-chabab.com/ecole/fp-taza) **(source secondaire)**
+  - adresse : Route d'Oujda, BP 1223, Taza
+  - telephone : 0535 21 19 76
+  - formations / diplome : Licence
+  - licences : Sciences de la matière physique
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/477599906)
+  - coordonnees : 34.22845, -3.99719
+
+### Faculté des sciences Ben M'Sik de Casablanca
+
+- [ ] [Université Hassan II de Casablanca : préinscription en licence, filières en accès ouvert](https://preins2.univh2c.ma/etabs/liste/o)
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat. La faculté dépend de la province où tu as passé le bac : la plateforme de l'université affiche la liste. Dépôt du dossier du 31 août au 11 septembre en 2026.
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Mathématiques
+  - licences : Informatique
+  - licences : Physique
+  - licences : Chimie
+  - licences : Biologie
+  - licences : Géologie
+- [ ] [Tawjihnet : inscription en licence, Université Hassan II, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-uh2-casablanca-2026-2027/amp/) **(source secondaire)**
+  - acces / conditions : Baccalauréat. La faculté dépend de la province où tu as passé le bac : la plateforme de l'université affiche la liste. Dépôt du dossier du 31 août au 11 septembre en 2026.
+- [ ] [Orientation-Chabab : fiche FS Ben M'Sik](https://orientation-chabab.com/ecole/fs-benmsick) **(source secondaire)**
+  - adresse : BP 7955, Sidi Othmane, Casablanca
+  - telephone : 0522 70 46 71
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/269570440)
+  - coordonnees : 33.56598, -7.54087
+
 ### Faculté des sciences d'Agadir
 
 - [ ] [Université Ibn Zohr : formations de la Faculté des sciences d'Agadir](https://www.uiz.ac.ma/formation/etablissement?field_formation_etablissement_target_id=16)
@@ -2626,6 +3167,236 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - adresse : Cité Dakhla, BP 8106, Agadir
   - telephone : 0528 22 09 57
 
+### Faculté des sciences d'El Jadida
+
+- [ ] [FS El Jadida : présentation](https://www.fs.ucd.ac.ma/presentation-de-lfsj/)
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Baccalauréat scientifique ou technique. Le site publie les prérequis de chaque licence dans un PDF à consulter avant de choisir. Préinscription du 5 au 31 août en 2026.
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Mathématiques
+  - licences : Informatique
+  - licences : Physique
+  - licences : Chimie
+  - licences : Biologie
+  - licences : Géologie
+- [ ] [FS El Jadida : cycle licence](https://www.fs.ucd.ac.ma/cycle-licence-accreditation/)
+  - acces / conditions : Baccalauréat scientifique ou technique. Le site publie les prérequis de chaque licence dans un PDF à consulter avant de choisir. Préinscription du 5 au 31 août en 2026.
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Mathématiques
+  - licences : Informatique
+  - licences : Physique
+  - licences : Chimie
+  - licences : Biologie
+  - licences : Géologie
+- [ ] [FS El Jadida : contact](https://www.fs.ucd.ac.ma/contact/)
+  - adresse : Route Ben Maachou, 24000 El Jadida
+  - telephone : 0523 34 23 25
+- [ ] [Tawjihnet : inscription en licence, Université Chouaïb Doukkali, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-ucd-fac-el-jadida-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat scientifique ou technique. Le site publie les prérequis de chaque licence dans un PDF à consulter avant de choisir. Préinscription du 5 au 31 août en 2026.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/166332497)
+  - coordonnees : 33.22667, -8.48772
+
+### Faculté des sciences d'Oujda
+
+- [ ] [Tawjihnet : inscription dans les facultés de l'Université Mohammed Premier, 2026-2027](https://www.tawjihnet.net/inscription-universite-facultes-ump-oujda-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat. En 2026, les nouveaux bacheliers s'inscrivaient à la faculté du 7 au 12 septembre, après une préinscription en ligne.
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Biologie (2026-2027)
+  - licences : Géologie (2026-2027)
+  - licences : Informatique appliquée (2026-2027)
+  - licences : Mathématiques et informatique (2026-2027)
+  - licences : Mathématiques (2026-2027)
+  - licences : Chimie (2026-2027)
+  - licences : Physique (2026-2027)
+- [ ] [Université Mohammed Premier : licences d'études fondamentales](https://www.ump.ma/fr/licence-detude-fondamentale-lef)
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+- [ ] [9rayti : fiche FS Oujda](https://www.9rayti.com/ecole/fso) **(source secondaire)**
+  - adresse : Boulevard Mohammed VI, BP 717, 60000 Oujda
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/2965762263)
+  - coordonnees : 34.65293, -1.89944
+
+### Faculté des sciences de Kénitra
+
+- [ ] [FS Kénitra : licences nouvelle génération](https://fs.uit.ac.ma/licence-nouvelle-generation/)
+  - adresse : Campus universitaire, BP 133, Kénitra
+  - telephone : 0537 32 94 00
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Intelligence artificielle
+  - licences : Informatique fondamentale
+  - licences : Mathématiques et applications
+  - licences : Mathématiques et informatique pour la décision
+  - licences : Ingénierie électronique et traitement de l'information
+  - licences : Physique fondamentale et applications
+  - licences : Ingénierie des énergies renouvelables
+  - licences : Radioprotection et dosimétrie médicale
+  - licences : Génie des matériaux
+  - licences : Génie des procédés industriels
+  - licences : Chimie et applications
+  - licences : Analyse et qualité
+  - licences : Sciences biomédicales et santé
+  - licences : Biotechnologie et productions végétales
+  - licences : Biosciences
+  - licences : Sciences et techniques de l'eau en agriculture
+  - licences : Génie civil et géosciences de l'environnement
+  - licences : Géoressources
+- [ ] [Tawjihnet : inscription en licence, Université Ibn Tofaïl, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-uit-ibn-tofail-kenitra-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat. Le choix de la licence tient compte de la série du bac et des notes dans les matières liées. Préinscription du 7 au 31 août en 2026.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/6176247306)
+  - coordonnees : 34.2469, -6.58744
+
+### Faculté des sciences de l'éducation de Rabat
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : Avenue Mohamed Ben Abdellah Regragui, BP 6211, Madinat Al Irfane, Rabat
+  - telephone : 0537 77 42 78
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant. Un bac sciences expérimentales, option sciences physiques (PC), donne accès à toutes les filières. Sélection : 75 % sur les notes du bac et 25 % sur un oral ; une note d'oral de moins de 5 sur 20 élimine. Inscription en ligne sur cursussup.gov.ma, avec 3 choix au plus par groupe de filières.
+  - acces / age : 21 ans au plus au 31 décembre de l'année du bac.
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (577 places, 2026-2027)
+  - licences : Enseignement secondaire, éducation physique et sportive (75 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (137 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (178 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (111 places, 2026-2027)
+  - licences : Enseignement secondaire, histoire et géographie (192 places, 2026-2027)
+  - licences : Enseignement secondaire, philosophie (43 places, 2026-2027)
+- [ ] [OpenStreetMap : position de la faculté](https://www.openstreetmap.org/way/152609309)
+  - coordonnees : 33.99036, -6.86196
+
+### Faculté des sciences de Meknès
+
+- [ ] [FS Meknès : licences accréditées](https://www.fs-umi.ac.ma/index.php/licence/)
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Biologie cellulaire et physiologie humaine
+  - licences : Chimie organique et bioorganique
+  - licences : Chimie physique appliquée et environnement
+  - licences : Digitalisation
+  - licences : Électronique et systèmes
+  - licences : Génie informatique
+  - licences : Géosciences et géologie de l'ingénieur
+  - licences : Hydrologie et hydrogéologie
+  - licences : Matériaux et énergétique
+  - licences : Mathématiques et applications
+- [ ] [Université Moulay Ismaïl : licence en génie informatique et liste des établissements](https://formations.umi.ac.ma/formation/FILIEREZ4G2A3AWDQDLCJG6HGW1BLD8EY0FX551Y4H6KUNCH4HZ6KUSS7)
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Pour le génie informatique : bac sciences maths, sciences physiques, sciences et technologies, ou bac professionnel technique. Préinscription jusqu'au 15 septembre en 2026.
+- [ ] [FS Meknès : avis de candidature aux parcours d'excellence 2026-2027 (PDF)](https://www.fs-umi.ac.ma/wp-content/uploads/2026/08/Avis_Candidature_PE_FSM.pdf)
+  - licences : Intelligence et sécurité des objets connectés (2026-2027)
+  - licences : Systèmes intelligents et recherche opérationnelle (2026-2027)
+  - licences : Sciences des données et intelligence artificielle (2026-2027)
+  - licences : Chimie des matériaux et des procédés industriels (2026-2027)
+- [ ] [FS Meknès : site officiel, contact](https://www.fs-umi.ac.ma)
+  - adresse : BP 11201, Zitoune, Meknès
+  - telephone : 0535 53 73 21
+- [ ] [Tawjihnet : inscription en licence, Université Moulay Ismaïl, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-umi-meknes-2026-2027/amp/) **(source secondaire)**
+  - acces / conditions : Pour le génie informatique : bac sciences maths, sciences physiques, sciences et technologies, ou bac professionnel technique. Préinscription jusqu'au 15 septembre en 2026.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/798322321)
+  - coordonnees : 33.86975, -5.5419
+
+### Faculté des sciences de Rabat
+
+- [ ] [Tawjihnet : inscription en licence, Université Mohammed V de Rabat, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-um5-rabat-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat. Préinscription en ligne jusqu'au 1er septembre en 2026. Le choix de la licence tient compte de la série du bac et des notes dans les matières liées.
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Biosciences (2026-2027)
+  - licences : Chimie (2026-2027)
+  - licences : Géosciences (2026-2027)
+  - licences : Sciences des données et intelligence artificielle (2026-2027)
+  - licences : Cybersécurité (2026-2027)
+  - licences : Sciences du logiciel (2026-2027)
+  - licences : Mathématiques et applications (2026-2027)
+  - licences : Physique (2026-2027)
+  - licences : Électronique, informatique et robotique (2026-2027)
+- [ ] [9rayti : fiche FS Rabat](https://www.9rayti.com/ecole/fsr-rabat) **(source secondaire)**
+  - adresse : 4, avenue Ibn Battouta, BP 1014 RP, Rabat
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/395368649)
+  - coordonnees : 34.00734, -6.83805
+
 ### Faculté des sciences de Tétouan
 
 - [ ] [Faculté des sciences de Tétouan : offre de formation 2023-2024 (PDF)](https://www.fst.ac.ma/site/sites/default/files/Brochure%20Facult%C3%A9%20des%20Sciences%20de%20T%C3%A9touan%20%202023-2024-act.pdf)
@@ -2656,6 +3427,41 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - coordonnees : 35.56143, -5.36241
 - [ ] [9rayti : fiche FS Tétouan](https://www.9rayti.com/ecole/fst-tetouan) **(source secondaire)**
   - adresse : M'hannech II, BP 2121, Tétouan
+
+### Faculté des sciences Dhar El Mahraz de Fès
+
+- [ ] [9rayti : fiche FS Fès Dhar El Mehraz](https://www.9rayti.com/ecole/fs-fes-dhar-el-mehraz) **(source secondaire)**
+  - adresse : Dhar El Mehraz, BP 1796 Atlas, 30000 Fès
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Sciences mathématiques et applications
+  - licences : Sciences mathématiques et informatique
+  - licences : Sciences de la matière physique
+  - licences : Sciences de la matière chimie
+  - licences : Sciences de la vie
+  - licences : Sciences de la Terre et de l'Univers
+- [ ] [Orientation-Chabab : licences d'excellence de la FS Fès 2026-2027](https://orientation-chabab.com/licence-d-excellence/concours-fs-fes-2026) **(source secondaire)**
+  - licences : Génie biomédical et technologie digitale (2026-2027)
+  - licences : Biotechnologie, agroalimentaire et sécurité sanitaire des aliments (2026-2027)
+- [ ] [Tawjihnet : inscription en licence, Université Sidi Mohamed Ben Abdellah, 2026-2027](https://www.tawjihnet.net/?p=83243) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat de l'année ou des deux années d'avant. Les bacs plus anciens ont un choix limité. Préinscription du 17 août au 12 septembre en 2026.
+- [ ] [Orientation-Chabab : fiche FS Fès](https://orientation-chabab.com/ecole/fs-fes) **(source secondaire)**
+  - telephone : 0535 64 23 89
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0365757,-4.986261)
+  - coordonnees : 34.0365757, -4.986261
 
 ### Faculté des sciences et techniques d'Al Hoceïma
 
@@ -3242,6 +4048,180 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/299506577)
   - coordonnees : 31.64921, -8.01562
 
+### Faculté polydisciplinaire d'Errachidia
+
+- [ ] [Université Moulay Ismaïl : liste des établissements](https://formations.umi.ac.ma/formation/FILIEREZ4G2A3AWDQDLCJG6HGW1BLD8EY0FX551Y4H6KUNCH4HZ6KUSS7)
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+- [ ] [Tawjihnet : inscription en licence, Université Moulay Ismaïl, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-umi-meknes-2026-2027/amp/) **(source secondaire)**
+  - formations / diplome : Licence
+  - licences : Informatique appliquée, spécialité digitalisation (2026-2027)
+- [ ] [Orientation-Chabab : fiche FP Errachidia](https://orientation-chabab.com/ecole/fp-errachidia) **(source secondaire)**
+  - adresse : BP 512, Boutalamine, 52000 Errachidia
+  - telephone : 0535 57 00 24
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=31.941473,-4.4577703)
+  - coordonnees : 31.941473, -4.4577703
+
+### Faculté polydisciplinaire d'Ouarzazate
+
+- [ ] [FP Ouarzazate : licences nouvelle génération](https://fpo.uiz.ac.ma/formation-initiale/licence-nouvelle-generation)
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Cybersécurité
+  - licences : Intelligence artificielle et ingénierie logicielle
+  - licences : Sécurité et réseaux informatiques
+  - licences : Chimie appliquée et valorisation des substances naturelles
+  - licences : Génie énergétique et énergies renouvelables
+  - licences : Ingénierie mathématique
+- [ ] [FP Ouarzazate : site officiel, contact](https://fpo.uiz.ac.ma)
+  - adresse : Hay El Mohammadi, BP 638, 45000 Ouarzazate
+  - telephone : 0524 88 57 98
+- [ ] [Université Ibn Zohr : formations en sciences et techniques (page 2)](https://www.uiz.ac.ma/formation/discipline/st?page=1)
+  - licences : Cybersécurité
+- [ ] [Tawjihnet : inscription en licence, Université Ibn Zohr, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-ibn-zohr-agadir-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat de l'année ou de l'année d'avant. Préinscription jusqu'au 31 août en 2026, puis inscription à la faculté en septembre.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/398996507)
+  - coordonnees : 30.94428, -6.9407
+
+### Faculté polydisciplinaire de Khouribga
+
+- [ ] [Université Sultan Moulay Slimane : guide de préinscription 2026-2027 (PDF)](https://www.fpbm.ma/new/files/1786103609865_Doc1_merged.pdf)
+  - acces / niveaux : après le bac
+  - acces / conditions : Baccalauréat marocain ou diplôme équivalent. Préinscription du 6 août au 6 septembre en 2026. Les conditions de chaque filière sont sur la plateforme de l'université.
+- [ ] [Le Matin : deux nouvelles facultés à Béni Mellal, projet pour Khouribga](https://lematin.ma/regions/deux-nouvelles-facultes-voient-le-jour-a-beni-mellal/365762/amp) **(source secondaire)**
+  - acces / mode : inscription directe
+- [ ] [9rayti : fiche FP Khouribga](https://www.9rayti.com/ecole/fp-khouribga) **(source secondaire)**
+  - adresse : BP 145, 25000 Khouribga
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Sciences mathématiques et applications
+  - licences : Mathématiques et informatique
+  - licences : Sciences de la matière physique
+  - licences : Sciences de la matière chimie
+  - licences : Sciences de la vie
+  - licences : Sciences de la Terre et de l'Univers
+- [ ] [Université Sultan Moulay Slimane : FP Khouribga, contact](https://cfc.usms.ac.ma/etablissements/faculte-polydisciplinaire-de-khouribga)
+  - telephone : 0523 48 51 12
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.8694794,-6.9057317)
+  - coordonnees : 32.8694794, -6.9057317
+
+### Faculté polydisciplinaire de Larache
+
+- [ ] [FP Larache : cycle licence](https://fpl.uae.ac.ma/cycle-licence/)
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Modélisation mathématique et applications
+  - licences : Développement informatique et méthodes DevOps
+  - licences : Électronique, automatique et télécommunications
+  - licences : Mécanique et énergétique
+  - licences : Biotechnologie et agrodiversité
+- [ ] [FP Larache : licence en cybersécurité appliquée](https://fpl.uae.ac.ma/cycle-licence/licence-cyber-securite-appliquee/)
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Pour la licence en cybersécurité : bac sciences maths, sciences physiques, SVT ou sciences et technologies. Préinscription jusqu'au 4 septembre en 2026.
+  - licences : Cybersécurité appliquée (2026-2027)
+- [ ] [Université Abdelmalek Essaâdi : licences accréditées 2023-2024 (PDF)](https://www.uae.ac.ma/sites/default/files/2023-09/licences_uae_23-24-min.pdf)
+  - licences : Aquaculture (2023-2024)
+- [ ] [Université Abdelmalek Essaâdi : FP Larache](https://www.uae.ac.ma/etablissements/fpl)
+- [ ] [FP Larache : site officiel, contact](https://fpl.uae.ac.ma/)
+  - adresse : BP 745, 92004 Larache
+  - telephone : 0539 52 39 60
+- [ ] [Tawjihnet : inscription en licence, Université Abdelmalek Essaâdi, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-uae-facultes-tetouan-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Pour la licence en cybersécurité : bac sciences maths, sciences physiques, SVT ou sciences et technologies. Préinscription jusqu'au 4 septembre en 2026.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.1485305,-6.1443203)
+  - coordonnees : 35.1485305, -6.1443203
+
+### Faculté polydisciplinaire de Sidi Bennour
+
+- [ ] [FP Sidi Bennour : formations initiales](https://www.fpsb.ucd.ac.ma/?page_id=152)
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Informatique et mathématiques appliquées
+  - licences : Business intelligence et big data
+  - licences : Développement logiciel
+  - licences : Gestion des systèmes et réseaux
+  - licences : Biotechnologie et valorisation des bioressources naturelles
+  - licences : Géoinformatique et gestion du territoire
+- [ ] [Tawjihnet : inscription en licence, Université Chouaïb Doukkali, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-ucd-fac-el-jadida-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat. L'accès tient compte des choix, de la série du bac et des notes dans les matières liées. Préinscription du 5 au 31 août en 2026.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : centre-ville, faute d'adresse localisée](https://www.openstreetmap.org/relation/2823035)
+  - coordonnees : 32.65078, -8.42421, approximative
+
+### Faculté polydisciplinaire de Taroudant
+
+- [ ] [Université Ibn Zohr : FP Taroudant, présentation et contact](https://www.uiz.ac.ma/faculte-polydisciplinaire-taroudant)
+  - adresse : Hay El Mohammadi (Lastah), BP 271, Taroudant
+  - telephone : 0528 55 10 10
+- [ ] [Université Ibn Zohr : formations en sciences et techniques (page 1)](https://www.uiz.ac.ma/formation/discipline/st)
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Biosciences, biotechnologie et environnement
+  - licences : Chimie analytique et contrôle qualité
+- [ ] [Université Ibn Zohr : formations en sciences et techniques (page 2)](https://www.uiz.ac.ma/formation/discipline/st?page=1)
+  - formations / diplome : Licence
+  - licences : Efficacité énergétique industrielle et agricole
+- [ ] [Université Ibn Zohr : formations en sciences et techniques (page 3)](https://www.uiz.ac.ma/formation/discipline/st?page=2)
+  - formations / diplome : Licence
+  - licences : Génie informatique
+- [ ] [Université Ibn Zohr : formations en sciences et techniques (page 4)](https://www.uiz.ac.ma/formation/discipline/st?page=3)
+  - formations / diplome : Licence
+  - licences : Mathématiques et applications aux sciences de l'ingénieur
+- [ ] [Université Ibn Zohr : formations en sciences et techniques (page 5)](https://www.uiz.ac.ma/formation/discipline/st?page=4)
+  - formations / diplome : Licence
+  - licences : Sciences et ingénierie de l'eau
+- [ ] [Université Ibn Zohr : formations en sciences et techniques (page 6)](https://www.uiz.ac.ma/formation/discipline/st?page=5)
+  - licences : Valorisation des ressources halieutiques et développement durable
+- [ ] [Tawjihnet : inscription en licence, Université Ibn Zohr, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-ibn-zohr-agadir-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat de l'année ou de l'année d'avant. Préinscription jusqu'au 31 août en 2026, puis inscription à la faculté en septembre.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/461517056)
+  - coordonnees : 30.49618, -8.86924
+
 ### Institut agronomique et vétérinaire Hassan II
 
 - [ ] [IAV Hassan II : brochure médecine vétérinaire (PDF, 2020)](https://www.iav.ac.ma/sites/default/files/2020-06/M%C3%A9decine-v%C3%A9t%C3%A9rinaire-Brochure.pdf)
@@ -3473,6 +4453,26 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [INSAP : site officiel, contact](https://insap.ac.ma/contact)
   - adresse : Angle rues 5 et 7, avenue Allal El Fassi, Hay Riad, BP 6828, Rabat
   - telephone : 0537 77 77 16
+
+### Institut national du numérique et d'intelligence artificielle de Settat
+
+- [ ] [Université Hassan Ier : concours d'accès à l'INNIA 2026-2027](https://www.uh1.ac.ma/concours-dacces-a-linnia-annee-universitaire-2026-2027/)
+  - acces / niveaux : après le bac, après bac+2, après bac+3
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques, SVT, sciences agronomiques, sciences et technologies électriques ou mécaniques. Inscription en ligne sur le site de l'université. Pour le cycle d'ingénieur : dossier et écrit, avec un bac+2 ou une licence en maths, informatique ou physique.
+  - troncs communs : Deux années préparatoires (2026-2027)
+  - cycles ingenieur : Génie de l'intelligence artificielle et machine learning (2026-2027)
+  - cycles ingenieur : Génie de la cybersécurité et IA de confiance (2026-2027)
+- [ ] [INNIA : avis du concours 2026-2027 (PDF)](https://preinscription.uh1.ac.ma/preinscription/Document/Avis_Concours_INNIA_Settat_2026-2027-2.pdf)
+  - adresse : Complexe universitaire, route de Casablanca, Settat
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques, SVT, sciences agronomiques, sciences et technologies électriques ou mécaniques. Inscription en ligne sur le site de l'université. Pour le cycle d'ingénieur : dossier et écrit, avec un bac+2 ou une licence en maths, informatique ou physique.
+  - formations / diplome : Diplôme d'ingénieur d'État
+- [ ] [Tawjihnet : présélection de l'INNIA 2026-2027](https://www.tawjihnet.net/preselection-innia-settat-bac-cycle-preparatoire-2026-2027/) **(source secondaire)**
+  - formations / duree annees : 5
+- [ ] [Google Maps (point provisoire, faute d'adresse)](https://www.google.com/maps?q=33.03087,-7.61624)
+  - coordonnees : 33.03087, -7.61624, approximative
 
 ### Institut royal de formation des cadres
 
@@ -4502,14 +5502,11 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
   - modalites : Présélection sur les notes de l'examen régional et du baccalauréat, puis épreuves pour les candidatures présélectionnées.
 
-### Concours des licences d'éducation (ESEF)
+### Concours des licences d'éducation (ENS, ESEF, FSE et ENSET)
 
-- [ ] [ESEF Berrechid : présentation](https://www-esef.uh1.ac.ma/?page_id=692)
-  - epreuves : Étude du dossier, Entretien oral
-  - modalites : Présélection sur dossier, puis entretien. En 2022, le dossier comptait pour 60 % et l'oral pour 40 %.
-- [ ] [Université Cadi Ayyad : brochure du cycle de licence en éducation 2022-2023 (PDF)](https://www.uca.ma/public/files/docs/site-163-3987ccc1deb9bd7262436ca6923e6b61-371313667.pdf)
-  - epreuves : Étude du dossier, Entretien oral
-  - modalites : Présélection sur dossier, puis entretien. En 2022, le dossier comptait pour 60 % et l'oral pour 40 %.
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - epreuves : Présélection avec les notes du bac, Épreuve orale
+  - modalites : Inscription en ligne sur cursussup.gov.ma. La présélection compte pour 75 % du résultat : 75 % de l'examen national et 25 % de l'examen régional, multipliés par un coefficient selon le bac. L'oral compte pour 25 %, et moins de 5 sur 20 élimine. On classe 3 choix au plus dans chacun des 8 groupes de filières.
 
 ### TAFEM, le concours des ENCG
 
@@ -6274,21 +7271,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - bon a savoir : Il y a une visite médicale stricte : vue, vision des couleurs, audition. L'asthme, le diabète, l'épilepsie et le bégaiement sont éliminatoires. Il faut avoir 23 ans au plus.
   - etudes : Ingénieur en sciences navales à l'ISEM de Casablanca, en 3 ans, par le concours national commun après les classes préparatoires. Une autre voie existe avec un bac+2, s'il reste des places.
 
-### Officier de marine
-
-- [ ] [Agence MAP : les métiers de la Marine Royale (2021)](https://www.mapnews.ma/fr/dossier/marine-royale-des-femmes-courage-%C3%A0-la-conqu%C3%AAte-du-grand-bleu)
-  - quotidien : Surveiller la navigation au radar et calculer la route, Participer à la garde côtière et au secours en mer, Assurer des tours de garde à bord, appelés quarts, Prendre part aux manœuvres navales
-  - bon a savoir : L'École Royale Navale recrute des femmes officiers depuis 2014.
-- [ ] [Agence MAP : l'École Royale Navale de Casablanca](https://www.mapexpress.ma/actualite/societe-et-regions/lecole-royale-navale-casablanca-femmes-barre/)
-  - annees etudes : 4, 5
-  - quotidien : Surveiller la navigation au radar et calculer la route, Participer à la garde côtière et au secours en mer, Assurer des tours de garde à bord, appelés quarts, Prendre part aux manœuvres navales
-  - debouches : Frégates et autres unités de la Marine Royale, encadrement, enseignement et postes techniques.
-  - etudes : École Royale Navale de Casablanca : cycle ingénieur en 5 ans, ou cycle licence en 4 ans.
-- [ ] [Agence MAP : Marine Royale, la formation des officiers (2020)](https://www.mapexpress.ma/actualite/opinions-et-debats/marine-royale-les-femmes-manoeuvre/)
-  - debouches : Frégates et autres unités de la Marine Royale, encadrement, enseignement et postes techniques.
-  - bon a savoir : L'École Royale Navale recrute des femmes officiers depuis 2014.
-- [ ] [Forces Armées Royales : portail de recrutement](https://recrutement.far.ma/Concours?categorieId=3) (page pas encore ouverte)
-
 ### Officier de pêche
 
 - [ ] [ISPM Agadir : dépliant (PDF)](https://www.ispm.ac.ma/wp-content/uploads/2023/05/de%CC%81pliant-ISPM-_-FR.pdf)
@@ -6989,9 +7971,9 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 - [ ] [École Mohammadia d'Ingénieurs : formation militaire](https://www.emi.ac.ma/formation/formation-militaire/)
   - etudes : À l'École Mohammadia d'Ingénieurs : une instruction militaire théorique, technique et pratique et du sport, en plus de la formation d'ingénieur.
-  - debouches : Officier après une école militaire : Académie Royale Militaire, École Royale de l'Air, École Royale Navale, école du service de santé, Gendarmerie Royale. L'École Mohammadia mène au grade d'officier de réserve.
+  - debouches : Officier après une école militaire : Académie Royale Militaire, École Royale de l'Air, école du service de santé, Gendarmerie Royale. L'École Mohammadia mène au grade d'officier de réserve.
 - [ ] [Maroc.ma : allocution royale aux lauréats des écoles militaires](https://maroc.ma/fr/discours-messages-royaux/lallocution-de-sm-le-roi-mohammed-vi-lors-de-la-ceremonie-de-prestation-de-serment-par-les-officiers)
-  - debouches : Officier après une école militaire : Académie Royale Militaire, École Royale de l'Air, École Royale Navale, école du service de santé, Gendarmerie Royale. L'École Mohammadia mène au grade d'officier de réserve.
+  - debouches : Officier après une école militaire : Académie Royale Militaire, École Royale de l'Air, école du service de santé, Gendarmerie Royale. L'École Mohammadia mène au grade d'officier de réserve.
   - idee recue : Tout ne se passe pas au combat : il existe aussi une école militaire pour les services de santé.
 - [ ] [Forces Armées Royales : portail de recrutement](https://recrutement.far.ma/Concours?categorieId=3) (page pas encore ouverte)
 
