@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react';
 import { z } from 'zod';
+import { SERIES } from '../modele/schemas.ts';
 
 export const STATUTS = ['À explorer', 'Intéressée', 'Candidature envoyée', 'Admise', 'Refusée'] as const;
 export type Statut = (typeof STATUTS)[number];
@@ -10,11 +11,19 @@ const schema = z.object({
   coches: z.array(z.string()),
   // Absent des sauvegardes faites avant l'arrivée du questionnaire.
   reponses: z.array(z.string()).default([]),
+  // Notes du calculateur. Absentes des sauvegardes plus anciennes.
+  notes: z
+    .object({
+      serie: z.enum(SERIES),
+      regional: z.number().min(0).max(20).nullable(),
+      national: z.number().min(0).max(20).nullable(),
+    })
+    .default({ serie: 'pc', regional: null, national: null }),
 });
 export type Suivi = z.infer<typeof schema>;
 
 const CLE = 'mon-orientation';
-const vide: Suivi = { version: 1, ecoles: {}, coches: [], reponses: [] };
+const vide: Suivi = { version: 1, ecoles: {}, coches: [], reponses: [], notes: { serie: 'pc', regional: null, national: null } };
 
 function charger(): Suivi {
   try {
@@ -90,6 +99,9 @@ export function basculerReponse(id: string) {
 }
 
 export const effacerReponses = () => enregistrer({ ...etat, reponses: [] });
+
+export const modifierNotes = (changement: Partial<Suivi['notes']>) => enregistrer({ ...etat, notes: { ...etat.notes, ...changement } });
+export const effacerNotes = () => enregistrer({ ...etat, notes: vide.notes });
 
 export const exporter = () => JSON.stringify(etat, null, 2);
 

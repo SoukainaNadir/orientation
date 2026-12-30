@@ -39,8 +39,17 @@ const vise = (l: { reseaux?: string[]; ecoles?: string[] }, c: Cible) =>
 export const seuilsDe = (c: Cible) => catalogue.seuils.concours.find((s) => vise(s, c));
 /** L'école sélectionne sur les notes, sans publier de seuil. */
 export const sansSeuil = (c: Cible) => vise(catalogue.seuils.sans_seuil, c);
+/** L'école ou le réseau prépare la licence d'éducation. */
+export const licenceEducation = (c: Cible) => vise(catalogue.seuils.licence_education, c);
 /** Seuils d'une série, ou seuils communs à tous les bacs. Vide si la série n'est pas suivie pour ce concours. */
 export const seuilsDeLaSerie = (s: SeuilsConcours, serie: Serie) => ('toutes' in s.series ? s.series.toutes : (s.series[serie] ?? []));
+
+/** Le réseau ou l'école dont l'historique vaut pour tout le concours. Aucun si chaque école a son propre seuil. */
+export const cibleSeuils = (c: Concours) => {
+  const cibles = [...trouver(reseaux, c.reseaux ?? []), ...trouver(ecoles, c.ecoles)];
+  const trouves = new Set(cibles.map(seuilsDe));
+  return trouves.size === 1 && !trouves.has(undefined) ? cibles[0] : undefined;
+};
 
 export const metiersDuDomaine = (id: string) => catalogue.metiers.filter((m) => m.domaines.includes(id));
 export const ecolesDuDomaine = (id: string) => catalogue.ecoles.filter((e) => e.domaines.includes(id));

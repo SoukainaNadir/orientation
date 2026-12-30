@@ -328,6 +328,16 @@ export const seuils = controler(
     ),
     /** Présélection sur les notes, sans seuil publié. */
     sans_seuil: z.strictObject({ reseaux: z.array(identifiant), ecoles: z.array(identifiant) }),
+    /** Note de présélection multipliée par un coefficient selon la série et la filière. */
+    licence_education: z.strictObject({
+      reseaux: z.array(identifiant),
+      ecoles: z.array(identifiant),
+      annee: z.string().min(1),
+      source: z.string().min(1),
+      filieres: z.array(
+        z.strictObject({ id: identifiant, nom: z.string().min(1), coefficients: z.strictObject({ pc: z.number(), svt: z.number(), sm: z.number() }) }),
+      ),
+    }),
     ...verification,
   }),
 );

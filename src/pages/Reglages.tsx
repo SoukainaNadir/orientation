@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Haut, Section, Titre } from '../composants/base.tsx';
 import { changerLangue, langue, t } from '../langue/langue.ts';
 import { aujourdhui } from '../modele/catalogue.ts';
-import { exporter, importer } from '../suivi/suivi.ts';
+import { effacerNotes, exporter, importer, useSuivi } from '../suivi/suivi.ts';
 
 async function sauvegarder() {
   const fichier = new File([exporter()], `mon-orientation-${aujourdhui()}.json`, { type: 'application/json' });
@@ -16,6 +16,7 @@ async function sauvegarder() {
 
 export function Reglages() {
   const [message, setMessage] = useState('');
+  const { notes } = useSuivi();
   const [enAttente, setEnAttente] = useState<string | null>(null);
 
   return (
@@ -80,6 +81,18 @@ export function Reglages() {
           </div>
         )}
         <p role="status" className="mt-4 font-medium">{message}</p>
+      </Section>
+      <Section titre={t('Notes du calculateur')}>
+        {notes.regional === null && notes.national === null ? (
+          <p>{t('Aucune note enregistrée.')}</p>
+        ) : (
+          <>
+            <p>{t('Tes notes sont enregistrées sur ce téléphone seulement.')}</p>
+            <button type="button" onClick={effacerNotes} className="mt-4 min-h-12 rounded-full border-2 border-majorelle px-6 font-semibold text-majorelle">
+              {t('Effacer mes notes')}
+            </button>
+          </>
+        )}
       </Section>
       <Section titre={t("Installer l'application")}>
         <p>{t("Sur Android, ouvre le menu de Chrome puis « Installer l'application ». Sur iPhone, ouvre le menu Partager de Safari puis « Sur l'écran d'accueil ».")}</p>
