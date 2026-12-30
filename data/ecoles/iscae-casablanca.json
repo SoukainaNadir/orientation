@@ -71,10 +71,12 @@
       ]
     },
     "seuil": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "Présélection sur les résultats du bac, sans seuil publié."
+      "valeur": "Présélection 2026 : 18,70 en sciences physiques, 18,10 en SVT, 17,66 en sciences mathématiques.",
+      "annee": "2026-2027",
+      "sources": [
+        "9rayti-commerce"
+      ],
+      "note": "Ce seuil ouvre seulement la porte du concours. Il change chaque année."
     },
     "age": {
       "valeur": "21 ans au plus au 31 décembre de l'année du concours.",
@@ -139,6 +141,13 @@
       "url": "https://www.groupeiscae.ma/",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "9rayti-commerce",
+      "titre": "9rayti : seuils des ENCG et de l'ISCAE",
+      "url": "https://www.9rayti.com/article/seuils-de-preselection-aux-ecoles-de-commerce-au-maroc",
+      "officielle": false,
+      "consulte_le": "2026-12-30"
     }
   ],
   "statut_verification": "à vérifier",

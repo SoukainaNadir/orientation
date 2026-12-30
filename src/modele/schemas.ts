@@ -298,6 +298,40 @@ export const voies = controler(
   }),
 );
 
+/** Séries du bac suivies. `toutes` : le même seuil pour tous les bacs. */
+export const SERIES = ['pc', 'svt', 'sm'] as const;
+
+const note20 = z.number().min(0).max(20);
+/** Deux nombres différents quand les sources ne donnent pas le même. */
+const seuilsParAnnee = z
+  .array(info(z.strictObject({ min: note20, max: note20 }).refine((s) => s.min <= s.max, 'min dépasse max')))
+  .min(1)
+  .refine((l) => l.every((s, i) => /^\d{4}$/.test(s.annee ?? '') && (i === 0 || s.annee! > l[i - 1]!.annee!)), 'années à écrire « 2026 », dans l\'ordre');
+
+export const seuils = controler(
+  z.strictObject({
+    /** Première année dont les seuils ne sont pas encore connus. */
+    annee_attendue: z.number().int(),
+    concours: z.array(
+      z.strictObject({
+        id: identifiant,
+        nom: z.string().min(1),
+        reseaux: z.array(identifiant).optional(),
+        ecoles: z.array(identifiant).optional(),
+        calcul: z.enum(['national-regional', 'national', 'moyenne-bac']),
+        series: z.union([
+          z.strictObject({ toutes: seuilsParAnnee }),
+          z.strictObject({ pc: seuilsParAnnee, svt: seuilsParAnnee.optional(), sm: seuilsParAnnee.optional() }),
+        ]),
+        remarque: z.string().min(1).optional(),
+      }),
+    ),
+    /** Présélection sur les notes, sans seuil publié. */
+    sans_seuil: z.strictObject({ reseaux: z.array(identifiant), ecoles: z.array(identifiant) }),
+    ...verification,
+  }),
+);
+
 export const checklist = controler(
   z.strictObject({
     groupes: z.array(
@@ -384,6 +418,9 @@ export type EcoleEcrite = z.infer<typeof ecoleEcrite>;
 export type Reseau = z.infer<typeof reseau> & Localise;
 export type Concours = z.infer<typeof concours> & Localise;
 export type Voies = z.infer<typeof voies>;
+export type Seuils = z.infer<typeof seuils>;
+export type SeuilsConcours = Seuils['concours'][number];
+export type Serie = (typeof SERIES)[number];
 export type Checklist = z.infer<typeof checklist>;
 export type Questionnaire = z.infer<typeof questionnaire>;
 export type Glossaire = z.infer<typeof glossaire>;
@@ -407,6 +444,7 @@ export type Catalogue = {
   types: z.infer<typeof typeEtablissement>[];
   villes: z.infer<typeof ville>[];
   voies: Voies;
+  seuils: Seuils;
   checklist: Checklist;
   questionnaire: Questionnaire;
   glossaire: Glossaire;

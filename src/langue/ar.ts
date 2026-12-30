@@ -269,6 +269,21 @@ export const ar = {
     'ثلاث طرق لولوج المؤسسات. وفي كل منها، المؤسسات مرتبة أبجديًا.',
   'Ce que ça demande': 'ما يتطلبه هذا المسار',
   'Ce que ça ouvre': 'ما يتيحه هذا المسار',
+  // Seuils
+  'Seuils des années passées': 'عتبات السنوات الماضية',
+  'Bac Sciences physiques': 'بكالوريا العلوم الفيزيائية',
+  'Tous les bacs': 'كل أنواع البكالوريا',
+  Année: 'السنة',
+  'En attente': 'في الانتظار',
+  'Pas de valeur trouvée': 'لم يُعثر على قيمة',
+  '{min} à {max}': '{min} إلى {max}',
+  'Le seuil ouvre seulement la porte du concours écrit. Il change chaque année.': 'العتبة تفتح فقط باب الاختبار الكتابي، وتتغير كل سنة.',
+  'Seuil {annee} : publié en général vers la mi-juillet, après le bac.': 'عتبة {annee}: تُنشر عادة في منتصف يوليوز تقريبًا، بعد البكالوريا.',
+  'Source officielle pour {annees}. Source secondaire, à vérifier, pour le reste.': 'مصدر رسمي بالنسبة إلى {annees}. مصدر ثانوي، يجب التحقق، بالنسبة إلى الباقي.',
+  'Pas de seuil publié : la présélection se fait selon les places et le classement des candidats.': 'لا توجد عتبة منشورة: يتم الانتقاء الأولي حسب المقاعد وترتيب المترشحين.',
+  'Pas de seuil pour les classes préparatoires': 'لا توجد عتبة للأقسام التحضيرية',
+  "La sélection suit une autre formule : la moyenne de la première année du bac, la moyenne du bac, les notes des matières de la filière, une note du conseil de classe sur 25 et une note qui tient compte du redoublement. La candidature se fait en mai ou en juin, avant les résultats du bac.":
+    'يتبع الانتقاء صيغة أخرى: معدل السنة الأولى من البكالوريا، ومعدل البكالوريا، ونقط مواد المسلك، ونقطة يمنحها مجلس القسم على 25، ونقطة تراعي التكرار. ويتم الترشيح في ماي أو يونيو، قبل نتائج البكالوريا.',
   // Réseaux
   'Son réseau': 'شبكة المؤسسة',
   "Réseaux d'écoles": 'شبكات المؤسسات',

@@ -4,6 +4,7 @@ import { Link, useParams } from 'react-router';
 import { AVerifier, Bandeau, Bientot, Depliable, Donnee, Donnees, EnGros, Filiere, LigneMetier, LigneReseau, Pile, Section, Sources, SourceSecondaire, Texte, TITRES } from '../composants/base.tsx';
 import { Mots } from '../composants/Mots.tsx';
 import { Secours, useEnLigne } from '../composants/Secours.tsx';
+import { Seuils } from '../composants/Seuils.tsx';
 import { Session } from '../composants/Session.tsx';
 import { compter, enArabe, enumerer, majuscule, t, virgule } from '../langue/langue.ts';
 import { concoursDeLEcole, domaines, ecoles, filieresDeLEcole, metiersDeLEcole, reseaux, types, villes } from '../modele/catalogue.ts';
@@ -110,6 +111,7 @@ export function FicheEcole() {
             <Donnee nom={t('Seuil')} info={ecole.acces.seuil} />
             <Donnee nom={t('Âge')} info={ecole.acces.age ?? INCONNUE} />
           </Donnees>
+          <Seuils fiche={ecole} />
         </Depliable>
 
         <Depliable titre={t('Concours')}>
