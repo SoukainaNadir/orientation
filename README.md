@@ -60,6 +60,14 @@ L'ordre des voies est celui du parcours. Dans une voie, les écoles sont par ord
 - `calcul` : `national-regional` (75 % et 25 %), `national` (ENA Meknès) ou `moyenne-bac` (moyenne générale du bac).
 - `sans_seuil` : écoles qui sélectionnent sur les notes sans publier de seuil.
 
+### Le calculateur
+
+`/calculateur` calcule la note de présélection (75 % examen national, 25 % examen régional) et la compare au dernier seuil connu. Les formules sont dans `src/modele/preselection.ts`. Rien n'est envoyé : la série et les deux notes sont dans le suivi local, effaçables dans Réglages.
+
+- ENA Meknès : examen national seul. ISIC et ISITT : moyenne générale du bac, donc sans comparaison.
+- Licence d'éducation : coefficients de `licence_education` dans `data/seuils.json`.
+- CPGE : exclues, avec l'explication de leur formule.
+
 ### Ce qu'affiche la fiche école
 
 Dans l'ordre : l'en-tête, l'encadré « En bref », les sections à ouvrir, la mini-carte, puis les sources (officielles d'abord). Trois informations facultatives complètent l'encadré et les conditions ; absentes, elles s'affichent « À vérifier » :

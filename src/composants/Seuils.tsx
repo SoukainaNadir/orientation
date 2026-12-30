@@ -1,6 +1,7 @@
-import { ExternalLink } from 'lucide-react';
+import { Calculator, ExternalLink } from 'lucide-react';
+import { Link } from 'react-router';
 import { enNote, enumerer, t } from '../langue/langue.ts';
-import { catalogue, sansSeuil, seuilsDe, seuilsDeLaSerie } from '../modele/catalogue.ts';
+import { catalogue, licenceEducation, sansSeuil, seuilsDe, seuilsDeLaSerie } from '../modele/catalogue.ts';
 import type { Info, SeuilsConcours, Serie, Source } from '../modele/schemas.ts';
 import { Bientot, SourceSecondaire } from './base.tsx';
 
@@ -47,7 +48,7 @@ export function OrigineSeuils({ seuils }: { seuils: Seuil[] }) {
 
 const guideCpge = catalogue.concours.find((c) => c.id === 'candidature-cpge')?.sources.find((s) => s.id === 'cpge-guide-2026');
 
-const Liens = ({ sources }: { sources: Source[] }) => (
+export const Liens = ({ sources }: { sources: Source[] }) => (
   <ul className="mt-2 text-sm">
     {sources.map((s) => (
       <li key={s.id}>
@@ -69,10 +70,23 @@ export const SansSeuilCpge = () => (
   </div>
 );
 
+const VersCalculateur = () => (
+  <Link to="/calculateur" className="mt-3 flex min-h-11 items-center justify-center gap-2 rounded-full border-2 border-majorelle px-5 font-semibold text-majorelle">
+    <Calculator aria-hidden className="size-4" /> {t('Calculer ma note de présélection')}
+  </Link>
+);
+
 /** Historique des seuils d'une école ou d'un réseau. Rien si l'école n'est pas suivie. */
 export function Seuils({ fiche }: { fiche: { id: string; type: string; reseau?: string } }) {
   if (fiche.type === 'cpge') return <SansSeuilCpge />;
   if (sansSeuil(fiche)) return <Bientot>{t('Pas de seuil publié : la présélection se fait selon les places et le classement des candidats.')}</Bientot>;
+  if (licenceEducation(fiche))
+    return (
+      <div className="rounded-2xl bg-white p-4">
+        <p>{t("Licence d'éducation : pas de seuil publié. La note de présélection est multipliée par un coefficient, selon le bac et la filière.")}</p>
+        <VersCalculateur />
+      </div>
+    );
   const concours = seuilsDe(fiche);
   if (!concours) return null;
   const seuils = seuilsDeLaSerie(concours, 'pc');
@@ -86,6 +100,7 @@ export function Seuils({ fiche }: { fiche: { id: string; type: string; reseau?: 
       <p className="mt-1 text-sm text-doux">{t('Seuil {annee} : publié en général vers la mi-juillet, après le bac.', { annee: attendue })}</p>
       {concours.remarque && <p className="mt-1 text-sm text-doux">{concours.remarque}</p>}
       <OrigineSeuils seuils={seuils} />
+      <VersCalculateur />
       <Liens sources={catalogue.seuils.sources.filter((s) => citees.has(s.id))} />
     </div>
   );

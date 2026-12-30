@@ -110,12 +110,13 @@ if (voies && voies.voies.map((v) => v.id).join() !== s.VOIES.join()) erreurs.pus
 for (const e of ecoles) if (e.voie_secondaire === e.voie) erreurs.push(`école ${e.id} : voie_secondaire répète voie`);
 
 if (seuils) {
-  const blocs = [...seuils.concours.map((c) => ({ nom: c.id, reseaux: c.reseaux ?? [], ecoles: c.ecoles ?? [] })), { nom: 'sans_seuil', ...seuils.sans_seuil }];
+  const blocs = [...seuils.concours.map((c) => ({ nom: c.id, reseaux: c.reseaux ?? [], ecoles: c.ecoles ?? [] })), { nom: 'sans_seuil', ...seuils.sans_seuil }, { nom: 'licence_education', ...seuils.licence_education }];
   for (const b of blocs) {
     relier(`seuils ${b.nom}`, 'réseau', b.reseaux, reseaux);
     relier(`seuils ${b.nom}`, 'école', b.ecoles, ecoles);
     if (b.reseaux.length + b.ecoles.length === 0) erreurs.push(`seuils ${b.nom} : aucune école ni aucun réseau`);
   }
+  if (!seuils.sources.some((x) => x.id === seuils.licence_education.source)) erreurs.push('seuils licence_education : source inconnue');
   const cites = blocs.flatMap((b) => [...b.reseaux, ...b.ecoles]);
   for (const id of new Set(cites.filter((x, i) => cites.indexOf(x) !== i))) erreurs.push(`data/seuils.json : ${id} est cité deux fois`);
 }

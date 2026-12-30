@@ -6,6 +6,7 @@ import { t } from './langue/langue.ts';
 import { Accueil } from './pages/Accueil.tsx';
 import { Agenda } from './pages/Agenda.tsx';
 import { ApresBac } from './pages/ApresBac.tsx';
+import { Calculateur } from './pages/Calculateur.tsx';
 import { Comparateur } from './pages/Comparateur.tsx';
 import { Checklist } from './pages/Checklist.tsx';
 import { FicheConcours } from './pages/FicheConcours.tsx';
@@ -66,6 +67,7 @@ export function App() {
           <Route path="/reseaux/:id" element={<FicheReseau />} />
           <Route path="/concours/:id" element={<FicheConcours />} />
           <Route path="/carte" element={<Suspense fallback={<p className="p-5 text-doux">{t('Chargement')}</p>}><Carte /></Suspense>} />
+          <Route path="/calculateur" element={<Calculateur />} />
           <Route path="/comparateur" element={<Comparateur />} />
           <Route path="/ma-liste" element={<MaListe />} />
           <Route path="/agenda" element={<Agenda />} />

@@ -7686,6 +7686,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - concours / ISIC Rabat / toutes : 14, 14
 - [ ] [Ministère du Tourisme : avis du concours de l'ISITT 2024-2025 (PDF)](https://mtaess.gov.ma/wp-content/uploads/2024/08/Avis-de-concours-dacces-au-CN-de-lISITT-2024-2025.pdf)
   - concours / ISITT Tanger / toutes : 14, 14
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
 
 ## Après le bac
 
