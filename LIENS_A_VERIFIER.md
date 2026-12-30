@@ -650,6 +650,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
   - cycles ingenieur : Ingénieur généraliste
 - [ ] [École Centrale Casablanca : reconnaissance du diplôme](https://centrale-casablanca.ma/en/the-school/institutional/diploma-recognition/)
+  - reconnu etat : oui
   - formations / diplome : Diplôme d'ingénieur, diplôme d'État marocain
 - [ ] [École Centrale Casablanca : gouvernance](https://centrale-casablanca.ma/en/the-school/institutional/school-governance-and-organization/)
 - [ ] [École Centrale Casablanca : admission sur licence 2024 (PDF)](https://centrale-casablanca.ma/wp-content/uploads/2024/05/Notice-admission-sur-licence-Maroc-Edition-2024.pdf)
@@ -1431,7 +1432,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Université Ibn Zohr : concours d'accès aux ENTA de Laâyoune et de Dakhla 2026-2027](https://www.uiz.ac.ma/concours-dacces-lecole-nationale-des-technologies-avancees-enta-de-laayoune-et-de-dakhla)
   - acces / niveaux : après le bac
   - acces / mode : concours
-  - acces / conditions : Inscription en ligne sur preinscription.uiz.ac.ma, puis présélection et concours.
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac en sciences mathématiques (A ou B), sciences physiques, SVT, sciences et technologies électriques ou sciences et technologies mécaniques. Inscription en ligne sur preinscription.uiz.ac.ma, puis présélection et concours.
   - troncs communs : Deux années préparatoires (2026-2027)
 - [ ] [Université Ibn Zohr : consignes du concours des ENTA 2026-2027 (PDF)](https://www.uiz.ac.ma/sites/default/files/2026/CONSIGNES%20ENTA.pdf)
   - acces / mode : concours
@@ -1443,7 +1445,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Université Ibn Zohr : concours d'accès aux ENTA de Laâyoune et de Dakhla 2026-2027](https://www.uiz.ac.ma/concours-dacces-lecole-nationale-des-technologies-avancees-enta-de-laayoune-et-de-dakhla)
   - acces / niveaux : après le bac
   - acces / mode : concours
-  - acces / conditions : Inscription en ligne sur preinscription.uiz.ac.ma, puis présélection et concours.
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac en sciences mathématiques (A ou B), sciences physiques, SVT, sciences et technologies électriques ou sciences et technologies mécaniques. Inscription en ligne sur preinscription.uiz.ac.ma, puis présélection et concours.
   - troncs communs : Deux années préparatoires (2026-2027)
 - [ ] [Université Ibn Zohr : consignes du concours des ENTA 2026-2027 (PDF)](https://www.uiz.ac.ma/sites/default/files/2026/CONSIGNES%20ENTA.pdf)
   - acces / mode : concours

@@ -50,6 +50,10 @@ Les sources citées par une information commune sont ajoutées toutes seules à 
 
 L'ordre des voies est celui du parcours. Dans une voie, les écoles sont par ordre alphabétique. Ne jamais afficher de rang, d'étoiles de notation, ni les mots « top » ou « meilleures écoles ».
 
+### Une école privée reconnue par l'État
+
+`reconnu_etat` (`oui` ou `non`) est réservé aux écoles de secteur `privé`. C'est une information sourcée : citer le décret dans `note`, avec la dernière année couverte, car la reconnaissance est accordée pour une durée limitée. Sans ce champ, la fiche affiche « À vérifier ». Avec `oui`, la mention « Reconnu par l'État » apparaît sur la fiche, dans les listes, sur la carte et dans le comparateur.
+
 ### L'historique des seuils
 
 `data/seuils.json` contient les seuils de présélection des années passées, un bloc par concours, relié aux fiches par `reseaux` ou `ecoles`. Les fiches affichent la série Sciences physiques (`pc`, ou `toutes` quand le seuil est le même pour tous les bacs).

@@ -5,13 +5,21 @@
   "en_gros": "C'est une école d'ingénieurs généralistes : on y apprend un peu de tout avant de choisir un métier. On n'y entre pas juste après le bac : il faut d'abord une classe préparatoire ou des études de maths ou de physique.",
   "type": "ecole-ingenieurs",
   "voie": "prepa-grandes-ecoles",
-  "secteur": "public",
+  "secteur": "privé",
+  "reconnu_etat": {
+    "valeur": "oui",
+    "annee": null,
+    "sources": [
+      "ecc-diplome"
+    ],
+    "note": "Décret n° 2.17.329 du 3 juillet 2017. D'après le site de l'école, la reconnaissance est renouvelée jusqu'en 2025-2026 : la suite reste à vérifier."
+  },
   "ville": "casablanca",
   "domaines": [
     "ingenierie",
     "informatique"
   ],
-  "presentation": "Une école née d'un accord entre le Maroc et la France en 2013. Elle est gérée par une fondation, dont le conseil est présidé par le ministre de l'Industrie. Un séjour d'au moins six mois à l'étranger est obligatoire. Elle est payante, avec des bourses selon les revenus. Places annoncées pour 2027 : 90 en MP, 25 en PSI et 5 en TSI.",
+  "presentation": "Une école privée née d'un accord entre le Maroc et la France en 2013. Elle est gérée par une fondation, dont le conseil est présidé par le ministre de l'Industrie. Un séjour d'au moins six mois à l'étranger est obligatoire. Elle est payante, avec des bourses selon les revenus. Places annoncées pour 2027 : 90 en MP, 25 en PSI et 5 en TSI.",
   "pour_qui": "Pour toi si tu vises une classe préparatoire et que tu préfères rester généraliste plutôt que choisir une spécialité tout de suite.",
   "lien_officiel": "https://centrale-casablanca.ma/",
   "adresse": {
@@ -101,7 +109,8 @@
         "sources": [
           "ecc-diplome",
           "ecc-cursus"
-        ]
+        ],
+        "note": "Accrédité aussi par la CTI, la commission française qui contrôle les écoles d'ingénieurs, jusqu'en 2026-2027. L'école a le label européen EUR-ACE."
       },
       "duree_annees": {
         "valeur": 3,
@@ -170,7 +179,7 @@
       "titre": "École Centrale Casablanca : reconnaissance du diplôme",
       "url": "https://centrale-casablanca.ma/en/the-school/institutional/diploma-recognition/",
       "officielle": true,
-      "consulte_le": "2026-12-27"
+      "consulte_le": "2026-12-30"
     },
     {
       "id": "ecc-gouvernance",

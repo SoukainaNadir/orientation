@@ -1,7 +1,7 @@
 import { ArrowDown, ArrowUp, ArrowUpDown, Star } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { Link, useSearchParams } from 'react-router';
-import { AVerifier, Bientot, Haut, Titre } from '../composants/base.tsx';
+import { AVerifier, Bientot, Haut, ReconnuEtat, Titre } from '../composants/base.tsx';
 import { Filtres } from '../composants/Filtres.tsx';
 import { annees, comparer, majuscule, t } from '../langue/langue.ts';
 import { types, villes } from '../modele/catalogue.ts';
@@ -21,7 +21,7 @@ const colonnes: Colonne[] = [
   { id: 'nom', nom: t('École'), tri: (e) => e.sigle ?? e.nom, afficher: (e) => e.sigle ?? e.nom },
   { id: 'type', nom: t('Type'), tri: (e) => types.get(e.type)?.nom ?? null, afficher: (e) => types.get(e.type)?.nom },
   { id: 'ville', nom: t('Ville'), tri: (e) => villes.get(e.ville)?.nom ?? null, afficher: (e) => villes.get(e.ville)?.nom },
-  { id: 'secteur', nom: t('Secteur'), tri: (e) => e.secteur, afficher: (e) => majuscule(t(e.secteur)) },
+  { id: 'secteur', nom: t('Secteur'), tri: (e) => e.secteur, afficher: (e) => <>{majuscule(t(e.secteur))}<ReconnuEtat ecole={e} /></> },
   {
     id: 'duree',
     nom: t('Durée'),
