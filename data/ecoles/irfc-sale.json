@@ -2,7 +2,7 @@
   "id": "irfc-sale",
   "nom": "Institut royal de formation des cadres",
   "sigle": "IRFC",
-  "en_gros": "C'est un institut public installé dans un grand centre sportif. On y apprend à entraîner des sportifs, en trois ans. Les conditions d'entrée sont à vérifier auprès de l'institut.",
+  "en_gros": "C'est un institut public installé dans un grand centre sportif. On y apprend à entraîner des sportifs, en trois ans. On y entre après le bac, par un concours avec des épreuves de sport, un écrit et un entretien.",
   "type": "institut-sport",
   "voie": "concours-apres-bac",
   "secteur": "public",
@@ -39,32 +39,43 @@
   },
   "acces": {
     "niveaux": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2024-2025",
+      "sources": [
+        "9rayti-irfc"
+      ]
     },
     "mode": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "Le seul document trouvé vise les candidats étrangers."
+      "valeur": "concours",
+      "annee": "2024-2025",
+      "sources": [
+        "9rayti-irfc"
+      ],
+      "note": "Présélection sur dossier, épreuves physiques et de spécialité sportive, écrit en français, puis entretien. Une note sous 7/20 à l'écrit élimine. L'avis officiel de 2021 décrit les mêmes étapes."
     },
     "bac_sciences_physiques": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "Le seul document trouvé vise les candidats étrangers."
+      "valeur": "oui",
+      "annee": "2024-2025",
+      "sources": [
+        "9rayti-irfc"
+      ],
+      "note": "Déduit de « baccalauréat scientifique »."
     },
     "conditions": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "Le seul document trouvé vise les candidats étrangers."
+      "valeur": "Bac scientifique, ou toutes les séries pour les sportifs de haut niveau. Il faut aussi justifier d'une pratique sportive.",
+      "annee": "2024-2025",
+      "sources": [
+        "9rayti-irfc"
+      ],
+      "note": "Les conditions de 2026 n'ont pas été trouvées."
     },
     "seuil": {
       "valeur": null,
       "annee": null,
-      "sources": []
+      "sources": [],
+      "note": "Aucun seuil publié trouvé."
     }
   },
   "formations": [
@@ -117,6 +128,20 @@
       "url": "https://www.google.com/maps?q=34.0290378,-6.7214612",
       "officielle": false,
       "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "9rayti-irfc",
+      "titre": "9rayti : concours de première année de la licence Entraînement sportif de l'IRFC 2024-2025",
+      "url": "https://www.9rayti.com/concoursa/concours-1ere-annee-licence-entrainement-sportif-irfc-2024-2025",
+      "officielle": false,
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "id": "avis-2021",
+      "titre": "Ministère de la Jeunesse, de la Culture et de la Communication : avis du concours de l'IRFC 2021 (PDF)",
+      "url": "https://mjcs.gov.ma/wp-content/uploads/2022/02/concours_2021_es_1are-annace.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-30"
     }
   ],
   "statut_verification": "à vérifier",
