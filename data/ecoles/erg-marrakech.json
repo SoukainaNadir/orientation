@@ -25,31 +25,54 @@
   },
   "acces": {
     "niveaux": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026",
+      "sources": [
+        "dreamjob-gr",
+        "tawjihnet-gr"
+      ]
     },
     "mode": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "À vérifier auprès de la Gendarmerie Royale."
+      "valeur": "concours",
+      "annee": "2026",
+      "sources": [
+        "dreamjob-gr",
+        "tawjihnet-gr"
+      ],
+      "note": "Concours militaire : visite médicale, tests psychologiques et épreuves de sport. Inscription sur recrutement.gr.ma."
     },
     "bac_sciences_physiques": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
+      "valeur": "oui",
+      "annee": "2026",
+      "sources": [
+        "dreamjob-gr",
+        "tawjihnet-gr"
+      ],
+      "note": "Toutes les séries de bac sont acceptées."
     },
     "conditions": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "Le niveau d'études, l'âge et les épreuves sont à vérifier."
+      "valeur": "Bac de 2025 ou de 2026, toutes séries. Nationalité marocaine, célibataire. Taille minimale : 1,68 m pour les femmes et 1,70 m pour les hommes.",
+      "annee": "2026",
+      "sources": [
+        "dreamjob-gr"
+      ],
+      "note": "Mention « Assez bien » minimum : à vérifier, elle n'apparaît pas dans les annonces de 2026 consultées."
     },
     "seuil": {
       "valeur": null,
       "annee": null,
-      "sources": []
+      "sources": [],
+      "note": "Pas de seuil chiffré publié."
+    },
+    "age": {
+      "valeur": "De 18 à 24 ans au 1er septembre 2026.",
+      "annee": "2026",
+      "sources": [
+        "dreamjob-gr",
+        "tawjihnet-gr"
+      ]
     }
   },
   "formations": [
@@ -102,6 +125,20 @@
       "url": "https://www.google.com/maps?q=31.6353523,-8.02845",
       "officielle": false,
       "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "dreamjob-gr",
+      "titre": "Dreamjob : concours de la Gendarmerie Royale 2026",
+      "url": "https://www.dreamjob.ma/emploi-public/concours-de-recrutement-gendarmerie-royale-2026-maroc-1500-postes/",
+      "officielle": false,
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "id": "tawjihnet-gr",
+      "titre": "Tawjihnet : concours de la Gendarmerie Royale 2026",
+      "url": "https://www.tawjihnet.net/concours-gendarme-royale-maroc-2026/amp/",
+      "officielle": false,
+      "consulte_le": "2026-12-30"
     }
   ],
   "statut_verification": "à vérifier",

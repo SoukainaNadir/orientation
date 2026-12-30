@@ -1907,6 +1907,17 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 2
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=31.6353523,-8.02845)
   - coordonnees : 31.6353523, -8.02845
+- [ ] [Dreamjob : concours de la Gendarmerie Royale 2026](https://www.dreamjob.ma/emploi-public/concours-de-recrutement-gendarmerie-royale-2026-maroc-1500-postes/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de 2025 ou de 2026, toutes séries. Nationalité marocaine, célibataire. Taille minimale : 1,68 m pour les femmes et 1,70 m pour les hommes.
+  - acces / age : De 18 à 24 ans au 1er septembre 2026.
+- [ ] [Tawjihnet : concours de la Gendarmerie Royale 2026](https://www.tawjihnet.net/concours-gendarme-royale-maroc-2026/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / age : De 18 à 24 ans au 1er septembre 2026.
 
 ### École Royale du Service de Santé Militaire
 
@@ -4286,6 +4297,12 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - telephone : 0660 06 80 43
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0290378,-6.7214612)
   - coordonnees : 34.0290378, -6.7214612
+- [ ] [9rayti : concours de première année de la licence Entraînement sportif de l'IRFC 2024-2025](https://www.9rayti.com/concoursa/concours-1ere-annee-licence-entrainement-sportif-irfc-2024-2025) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac scientifique, ou toutes les séries pour les sportifs de haut niveau. Il faut aussi justifier d'une pratique sportive.
+- [ ] [Ministère de la Jeunesse, de la Culture et de la Communication : avis du concours de l'IRFC 2021 (PDF)](https://mjcs.gov.ma/wp-content/uploads/2022/02/concours_2021_es_1are-annace.pdf)
 
 ### Institut supérieur d'art dramatique et d'animation culturelle
 
@@ -4387,6 +4404,13 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Etudiant.ma : fiche ISMAC](https://www.etudiant.ma/etablissements/ismac) **(source secondaire)**
   - adresse : Avenue Allal El Fassi, BP 10000, Rabat
   - telephone : 0537 27 17 13
+- [ ] [9rayti : concours de première année de licence de l'ISMAC 2026-2027, avec les tableaux de l'avis](https://www.9rayti.com/actualite/concours-1-ere-annee-cycle-licence-ismac-2026-2027) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de 2025 ou de 2026. Toutes les séries pour les licences Études cinématographiques et audiovisuelles, et Cinéma, gaming et production web. Pour la licence Technologies du son et de l'image : sciences mathématiques, sciences physiques, SVT, technologies électriques, ou bac professionnel en maintenance et systèmes numériques.
+  - acces / seuil : 12/20 de moyenne générale au bac. 13/20 pour la licence Cinéma, gaming et production web.
+  - acces / age : De 17 à 25 ans à la date du concours.
 
 ### Institut supérieur des pêches maritimes
 
@@ -6635,6 +6659,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Le Matin : la formation en médecine passe à 6 ans (2023)](https://lematin.ma/express/2023/medecine-voici-details-nouveau-cursus-formation-6-ans/387969.html) **(source secondaire)**
   - annees etudes : 6, 6
   - etudes : Doctorat en médecine : 6 ans d'études, puis une thèse.
+- [ ] [Médias24 : décision n° 2175.22 du 4 août 2022 sur la durée des études de médecine (16/02/2024)](https://medias24.com/2024/02/16/etudes-de-medecine-de-nouveaux-avantages-concedes-aux-futures-blouses-blanches/) **(source secondaire)**
+  - annees etudes : 6, 6
 
 ### Médecin militaire
 
@@ -7782,13 +7808,11 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - termes / Master : Deux ans d'études après la licence, donc cinq ans après le bac. On s'y spécialise.
 - [ ] [FMP Rabat : formation au diplôme de docteur en médecine (PDF)](https://fmp.um5.ac.ma/sites/default/files/2025-05/FORMATION%20AU%20DIPLOME%20DE%20DOCTEUR%20EN%20MEDECINE.pdf)
   - termes / Doctorat : Le diplôme le plus élevé. Après un master, on fait de la recherche pendant au moins trois ans : cela fait au moins huit ans après le bac. En médecine et en pharmacie, le mot désigne le diplôme de fin d'études.
-  - termes / FMP : Faculté de médecine et de pharmacie. Sept ans d'études pour la médecine, six pour la pharmacie.
 - [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
   - termes / DUT : Diplôme universitaire de technologie. Deux ans après le bac, dans une EST, avec beaucoup de pratique.
   - termes / ENCG : École nationale de commerce et de gestion. Une école publique, sur concours, en cinq ans après le bac.
   - termes / EST : École supérieure de technologie. On y prépare un DUT en deux ans. Rien à voir avec l'est, le point cardinal !
   - termes / FMD : Faculté de médecine dentaire. Elle forme les dentistes, en six ans.
-  - termes / FMP : Faculté de médecine et de pharmacie. Sept ans d'études pour la médecine, six pour la pharmacie.
 - [ ] [ENA Rabat : modalités d'accès](https://www.enarabat.ac.ma/modalite-dacces-modalite-dacces/)
   - termes / ENA : École nationale d'architecture : elle forme les architectes. Attention, l'École nationale d'agriculture de Meknès porte le même sigle.
 - [ ] [ENCG Tanger : diplôme de l'ENCG et accès](https://encgt.ma/diplome-de-lencg/)
@@ -7824,6 +7848,11 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - termes / APESA : L'année préparatoire de l'IAV Hassan II, à Rabat. On y entre par concours après le bac. Elle ouvre vers les études d'agronomie et de vétérinaire.
 - [ ] [Décret 2-11-672 sur les CRMEF, version 2024, en arabe (PDF)](https://crmef-ms.ac.ma/uploads/textes-reglementaires/decret-2-11-672-crmef-consolide-2024.pdf)
   - termes / CRMEF : Le centre régional des métiers de l'éducation et de la formation. C'est là qu'on se forme pour enseigner dans le public.
+- [ ] [Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)](https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf)
+  - termes / FMD : Faculté de médecine dentaire. Elle forme les dentistes, en six ans.
+  - termes / FMP : Faculté de médecine et de pharmacie. Les études durent six ans, en médecine comme en pharmacie.
+- [ ] [Médias24 : décision n° 2175.22 du 4 août 2022 sur la durée des études de médecine (16/02/2024)](https://medias24.com/2024/02/16/etudes-de-medecine-de-nouveaux-avantages-concedes-aux-futures-blouses-blanches/) **(source secondaire)**
+  - termes / FMP : Faculté de médecine et de pharmacie. Les études durent six ans, en médecine comme en pharmacie.
 
 ## Checklist
 

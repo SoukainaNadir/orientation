@@ -15,9 +15,10 @@
     "annee": null,
     "sources": [
       "fmpm-guide",
-      "lematin-reforme"
+      "lematin-reforme",
+      "medias24-duree"
     ],
-    "note": "6 ans d'études, puis une thèse. C'était 7 ans avant la réforme de 2022."
+    "note": "6 ans d'études, puis une thèse. La durée a été réduite par la réforme de 2022."
   },
   "journee_type": [
     {
@@ -119,6 +120,13 @@
       "url": "https://lematin.ma/express/2023/medecine-voici-details-nouveau-cursus-formation-6-ans/387969.html",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "medias24-duree",
+      "titre": "Médias24 : décision n° 2175.22 du 4 août 2022 sur la durée des études de médecine (16/02/2024)",
+      "url": "https://medias24.com/2024/02/16/etudes-de-medecine-de-nouveaux-avantages-concedes-aux-futures-blouses-blanches/",
+      "officielle": false,
+      "consulte_le": "2026-12-30"
     }
   ],
   "statut_verification": "à vérifier",

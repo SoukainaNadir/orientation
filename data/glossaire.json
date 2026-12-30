@@ -351,6 +351,7 @@
       ],
       "definition": "Faculté de médecine dentaire. Elle forme les dentistes, en six ans.",
       "sources": [
+        "note-fmp",
         "amci"
       ]
     },
@@ -360,10 +361,10 @@
       "formes": [
         "FMP"
       ],
-      "definition": "Faculté de médecine et de pharmacie. Sept ans d'études pour la médecine, six pour la pharmacie.",
+      "definition": "Faculté de médecine et de pharmacie. Les études durent six ans, en médecine comme en pharmacie.",
       "sources": [
-        "fmp",
-        "amci"
+        "note-fmp",
+        "medias24-duree"
       ]
     },
     {
@@ -753,6 +754,20 @@
       "url": "https://crmef-ms.ac.ma/uploads/textes-reglementaires/decret-2-11-672-crmef-consolide-2024.pdf",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "note-fmp",
+      "titre": "Ministère de l'Enseignement supérieur : note d'accès aux facultés de médecine 2026-2027 (PDF en arabe, sur le site de la FMP Béni Mellal)",
+      "url": "https://fmpbm.usms.ac.ma/content/files/2026/06/Notre%20FMP-FMD_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "medias24-duree",
+      "titre": "Médias24 : décision n° 2175.22 du 4 août 2022 sur la durée des études de médecine (16/02/2024)",
+      "url": "https://medias24.com/2024/02/16/etudes-de-medecine-de-nouveaux-avantages-concedes-aux-futures-blouses-blanches/",
+      "officielle": false,
+      "consulte_le": "2026-12-30"
     }
   ],
   "statut_verification": "à vérifier",

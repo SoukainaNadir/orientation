@@ -2,7 +2,7 @@
   "id": "ismac-rabat",
   "nom": "Institut supérieur des métiers de l'audiovisuel et du cinéma",
   "sigle": "ISMAC",
-  "en_gros": "C'est l'école publique du cinéma et de la télévision. On y apprend à filmer, à enregistrer le son, à réaliser ou à produire. Les conditions d'entrée sont à vérifier auprès de l'institut.",
+  "en_gros": "C'est l'école publique du cinéma et de la télévision. On y apprend à filmer, à enregistrer le son, à réaliser ou à produire. On y entre après le bac, par un concours avec un écrit et un oral.",
   "type": "institut-specialise",
   "voie": "concours-apres-bac",
   "secteur": "public",
@@ -39,29 +39,50 @@
   },
   "acces": {
     "niveaux": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "9rayti-ismac"
+      ]
     },
     "mode": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
+      "valeur": "concours",
+      "annee": "2026-2027",
+      "sources": [
+        "9rayti-ismac"
+      ],
+      "note": "Présélection sur les notes, puis un écrit (sujet général, sujet de spécialité, langue) et un oral où l'on présente un projet."
     },
     "bac_sciences_physiques": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "9rayti-ismac"
+      ]
     },
     "conditions": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
+      "valeur": "Bac de 2025 ou de 2026. Toutes les séries pour les licences Études cinématographiques et audiovisuelles, et Cinéma, gaming et production web. Pour la licence Technologies du son et de l'image : sciences mathématiques, sciences physiques, SVT, technologies électriques, ou bac professionnel en maintenance et systèmes numériques.",
+      "annee": "2026-2027",
+      "sources": [
+        "9rayti-ismac"
+      ]
     },
     "seuil": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
+      "valeur": "12/20 de moyenne générale au bac. 13/20 pour la licence Cinéma, gaming et production web.",
+      "annee": "2026-2027",
+      "sources": [
+        "9rayti-ismac"
+      ],
+      "note": "C'est un minimum : le dossier est ensuite étudié sur les notes de langues, et aussi de maths et de physique pour la licence du son et de l'image."
+    },
+    "age": {
+      "valeur": "De 17 à 25 ans à la date du concours.",
+      "annee": "2026-2027",
+      "sources": [
+        "9rayti-ismac"
+      ]
     }
   },
   "formations": [
@@ -126,6 +147,13 @@
       "url": "https://www.etudiant.ma/etablissements/ismac",
       "officielle": false,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "9rayti-ismac",
+      "titre": "9rayti : concours de première année de licence de l'ISMAC 2026-2027, avec les tableaux de l'avis",
+      "url": "https://www.9rayti.com/actualite/concours-1-ere-annee-cycle-licence-ismac-2026-2027",
+      "officielle": false,
+      "consulte_le": "2026-12-30"
     }
   ],
   "statut_verification": "à vérifier",
