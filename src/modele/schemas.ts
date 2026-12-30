@@ -198,6 +198,8 @@ const champsEcole = {
   /** Réseau dont la fiche reprend les informations communes. */
   reseau: identifiant.optional(),
   secteur: z.enum(['public', 'privé']),
+  /** Écoles privées seulement. Absent tant que personne ne l'a cherché : la fiche affiche « à vérifier ». */
+  reconnu_etat: info(z.enum(['oui', 'non'])).optional(),
   ville: identifiant,
   domaines: z.array(identifiant).min(1),
   presentation: z.string(),
@@ -217,7 +219,10 @@ const champsEcole = {
 };
 
 /** Fiche complète, telle que l'application la lit. */
-export const ecole = controler(z.strictObject(champsEcole));
+export const ecole = controler(z.strictObject(champsEcole)).refine(
+  (e) => e.secteur === 'privé' || !e.reconnu_etat,
+  '`reconnu_etat` est réservé aux écoles de secteur « privé »',
+);
 
 /** Fiche telle qu'elle est écrite : dans un réseau, les champs absents viennent de la fiche du réseau. */
 export const ecoleEcrite = controler(

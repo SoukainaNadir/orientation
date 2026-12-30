@@ -39,7 +39,7 @@ export function FicheEcole() {
         domaine={domaines.get(ecole.domaines[0]!)}
         surtitre={ecole.sigle ?? types.get(ecole.type)?.nom}
         titre={ecole.nom}
-        sous={`${villes.get(ecole.ville)?.nom}${virgule}${t(`établissement ${ecole.secteur}`)}`}
+        sous={`${villes.get(ecole.ville)?.nom}${virgule}${t(ecole.reconnu_etat?.valeur === 'oui' ? "établissement privé reconnu par l'État" : `établissement ${ecole.secteur}`)}`}
         voies={[ecole.voie, ...(ecole.voie_secondaire ? [ecole.voie_secondaire] : [])]}
         action={
           <button
@@ -172,6 +172,9 @@ function EnBref({ ecole, concours }: { ecole: Ecole; concours: Concours[] }) {
       <h2 className="mb-3 text-xl font-semibold">{t('En bref')}</h2>
       <dl className="rounded-2xl border border-trait bg-white px-4 py-1">
         <Ligne nom={t('Secteur')}>{majuscule(t(ecole.secteur))}</Ligne>
+        {ecole.secteur === 'privé' && (
+          <Donnee nom={t("Reconnu par l'État")} info={ecole.reconnu_etat ?? INCONNUE} afficher={(v) => majuscule(t(v as 'oui' | 'non'))} />
+        )}
         <Ligne nom={t('Ville')}>{villes.get(ecole.ville)?.nom} ({villes.get(ecole.ville)?.region})</Ligne>
         <Donnee nom={t('Adresse')} info={ecole.adresse ?? INCONNUE} afficher={(v) => v} />
         <Ligne nom={t('Site officiel')}>

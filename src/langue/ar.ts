@@ -96,6 +96,8 @@ export const ar = {
   "Pour qui c'est fait": 'لمن تناسب',
   'établissement public': 'مؤسسة عمومية',
   'établissement privé': 'مؤسسة خصوصية',
+  "établissement privé reconnu par l'État": 'مؤسسة خصوصية معترف بها من طرف الدولة',
+  "Reconnu par l'État": 'معترف بها من طرف الدولة',
   public: 'عمومي',
   privé: 'خصوصي',
   'En bref': 'لمحة سريعة',

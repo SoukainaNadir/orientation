@@ -214,7 +214,7 @@ export function Sources({ fiche }: { fiche: { sources: Source[]; statut_verifica
 }
 
 export function LigneFiche({ vers, titre, sous, domaine, apres }: {
-  vers: string; titre: string; sous: string; domaine?: Domaine; apres?: ReactNode;
+  vers: string; titre: string; sous: ReactNode; domaine?: Domaine; apres?: ReactNode;
 }) {
   return (
     <Link to={vers} className="flex items-center gap-3 rounded-2xl bg-white p-3 active:bg-majorelle-clair">
@@ -243,13 +243,17 @@ export const LigneReseau = ({ reseau }: { reseau: Reseau }) => (
   />
 );
 
+/** Mention des écoles privées reconnues, dans les listes, sur la carte et dans le comparateur. */
+export const ReconnuEtat = ({ ecole }: { ecole: Ecole }) =>
+  ecole.reconnu_etat?.valeur === 'oui' && <span className="block text-sm font-medium text-majorelle">{t("Reconnu par l'État")}</span>;
+
 export function LigneEcole({ ecole }: { ecole: Ecole }) {
   const suivie = useSuivi().ecoles[ecole.id];
   return (
     <LigneFiche
       vers={`/ecoles/${ecole.id}`}
       titre={nomCourt(ecole)}
-      sous={`${types.get(ecole.type)?.nom_complet}${virgule}${villes.get(ecole.ville)?.nom}`}
+      sous={<>{types.get(ecole.type)?.nom_complet}{virgule}{villes.get(ecole.ville)?.nom}<ReconnuEtat ecole={ecole} /></>}
       domaine={domaines.get(ecole.domaines[0]!)}
       apres={suivie && <Etoile className="size-4 shrink-0 text-safran" />}
     />

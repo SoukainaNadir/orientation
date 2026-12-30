@@ -45,17 +45,18 @@
       "note": "Présélection, puis un QCM de maths et de physique, en trois heures."
     },
     "bac_sciences_physiques": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
-    },
-    "conditions": {
-      "valeur": "Inscription en ligne sur preinscription.uiz.ac.ma, puis présélection et concours.",
+      "valeur": "oui",
       "annee": "2026-2027",
       "sources": [
         "uiz-concours"
-      ],
-      "note": "Liste des bacs acceptés : à vérifier sur l'avis officiel."
+      ]
+    },
+    "conditions": {
+      "valeur": "Bac en sciences mathématiques (A ou B), sciences physiques, SVT, sciences et technologies électriques ou sciences et technologies mécaniques. Inscription en ligne sur preinscription.uiz.ac.ma, puis présélection et concours.",
+      "annee": "2026-2027",
+      "sources": [
+        "uiz-concours"
+      ]
     },
     "seuil": {
       "valeur": null,

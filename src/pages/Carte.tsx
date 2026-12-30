@@ -1,7 +1,7 @@
 import { Star, WifiOff, X } from 'lucide-react';
 import { lazy, Suspense, useCallback, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
-import { Bientot, LigneEcole, Pile, Titre, TITRES } from '../composants/base.tsx';
+import { Bientot, LigneEcole, ReconnuEtat, Pile, Titre, TITRES } from '../composants/base.tsx';
 import { Filtres } from '../composants/Filtres.tsx';
 import { Secours, useEnLigne } from '../composants/Secours.tsx';
 import { compter, t, virgule } from '../langue/langue.ts';
@@ -92,6 +92,7 @@ function MiniFiche({ ecole, specialite, fermer }: { ecole: Ecole; specialite: st
       <h2 className="pe-9 text-lg leading-tight font-semibold">{ecole.sigle ?? ecole.nom}</h2>
       <p className="mt-1 text-sm text-doux">
         {types.get(ecole.type)?.nom_complet}{virgule}{villes.get(ecole.ville)?.nom}{virgule}{t(ecole.secteur)}
+        <ReconnuEtat ecole={ecole} />
       </p>
       {ecole.coordonnees.valeur?.approximative && <p className="mt-1 text-sm font-medium text-safran-fonce">{t('Position approximative, adresse exacte à confirmer.')}</p>}
       {listes.length > 0 && (
