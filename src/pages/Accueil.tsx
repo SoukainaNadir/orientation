@@ -1,8 +1,10 @@
 import { Settings } from 'lucide-react';
 import { Link } from 'react-router';
-import { Bientot, Etoile, LigneEcole, LigneFiche, LigneMetier, Pile, Section } from '../composants/base.tsx';
-import { changerLangue, enArabe, enDate, majuscule, t } from '../langue/langue.ts';
-import { catalogue, domaines, ecoles, ficheDeLaSemaine, prochainesEcheances } from '../modele/catalogue.ts';
+import { Etoile, LigneFiche, Pile, Section } from '../composants/base.tsx';
+import { EnCeMoment } from '../composants/EnCeMoment.tsx';
+import { changerLangue, enArabe, enDate, enNote, majuscule, t } from '../langue/langue.ts';
+import { catalogue, domaines, ecoles, prochainesEcheances } from '../modele/catalogue.ts';
+import { notePreselection } from '../modele/preselection.ts';
 import { useSuivi } from '../suivi/suivi.ts';
 
 export function Accueil() {
@@ -12,7 +14,7 @@ export function Accueil() {
   // Une école retirée de l'application reste dans le suivi, sans fiche.
   const nbEcoles = Object.keys(suivi.ecoles).filter((id) => ecoles.has(id)).length;
   const aRepondu = suivi.reponses.length > 0;
-  const semaine = ficheDeLaSemaine();
+  const note = notePreselection(suivi.notes);
   const echeances = prochainesEcheances().slice(0, 3);
 
   return (
@@ -42,6 +44,40 @@ export function Accueil() {
           </Link>
         </div>
       </header>
+
+      <Section titre={t('En ce moment')}>
+        <EnCeMoment />
+        {echeances.length > 0 && (
+          <div className="mt-4">
+            <h3 className="mb-2 font-semibold">{t('Prochaines échéances')}</h3>
+            <Pile>
+              {echeances.map((e) => (
+                <LigneFiche
+                  key={`${e.concours.id}-${e.type}-${e.date}`}
+                  vers={`/concours/${e.concours.id}`}
+                  titre={e.concours.nom}
+                  sous={`${majuscule(t(e.type))}${enArabe ? '' : ' '}: ${e.limite ? t("Jusqu'au {fin}", { fin: enDate(e.date) }) : enDate(e.date)}`}
+                  domaine={domaines.get(ecoles.get(e.concours.ecoles[0]!)!.domaines[0]!)}
+                />
+              ))}
+            </Pile>
+          </div>
+        )}
+        <Link to="/agenda" className="mt-3 inline-flex min-h-11 items-center font-medium text-majorelle">{t("Voir tout l'agenda")}</Link>
+      </Section>
+
+      <Section titre={t('Calcule ta note de présélection')}>
+        <div className="rounded-2xl bg-white p-4">
+          {note === null ? (
+            <p>{t("Avec ta note de l'examen régional et une estimation pour l'examen national, compare-toi aux seuils des années passées.")}</p>
+          ) : (
+            <p className="text-lg">{t('Ta note estimée :')} <strong>{enNote(note)}</strong></p>
+          )}
+          <Link to="/calculateur" className="mt-4 flex min-h-12 items-center justify-center rounded-full bg-majorelle px-6 font-semibold text-white">
+            {note === null ? t('Ouvrir le calculateur') : t('Voir les concours')}
+          </Link>
+        </div>
+      </Section>
 
       <Section titre={t('Questionnaire découverte')}>
         <div className="rounded-2xl bg-white p-4">
@@ -88,31 +124,6 @@ export function Accueil() {
           <LigneFiche vers="/glossaire" titre={t('Glossaire')} sous={t('Les mots des études, expliqués simplement')} />
         </Pile>
       </Section>
-
-      <Section titre={t('Prochaines échéances')}>
-        {echeances.length === 0 ? (
-          <Bientot>{t('Aucune date officielle à venir pour le moment. Elles apparaîtront ici dès leur publication.')}</Bientot>
-        ) : (
-          <Pile>
-            {echeances.map((e) => (
-              <LigneFiche
-                key={`${e.concours.id}-${e.type}-${e.date}`}
-                vers={`/concours/${e.concours.id}`}
-                titre={e.concours.nom}
-                sous={`${majuscule(t(e.type))}${enArabe ? '' : ' '}: ${e.limite ? t("Jusqu'au {fin}", { fin: enDate(e.date) }) : enDate(e.date)}`}
-                domaine={domaines.get(ecoles.get(e.concours.ecoles[0]!)!.domaines[0]!)}
-              />
-            ))}
-          </Pile>
-        )}
-        <Link to="/agenda" className="mt-3 inline-flex min-h-11 items-center font-medium text-majorelle">{t("Voir tout l'agenda")}</Link>
-      </Section>
-
-      {semaine && (
-        <Section titre={t('La fiche de la semaine')}>
-          {semaine.genre === 'metier' ? <LigneMetier metier={semaine.fiche} /> : <LigneEcole ecole={semaine.fiche} />}
-        </Section>
-      )}
     </>
   );
 }
