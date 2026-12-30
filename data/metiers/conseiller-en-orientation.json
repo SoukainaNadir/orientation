@@ -3,8 +3,7 @@
   "nom": "Conseiller en orientation",
   "en_gros": "C'est la personne qui aide les élèves à choisir leurs études. Elle écoute ce qu'ils aiment et leur explique les chemins possibles. Exemple : un élève aime la biologie mais pas l'hôpital ; elle lui parle du laboratoire et de l'agronomie.",
   "domaines": [
-    "enseignement",
-    "sciences-humaines"
+    "enseignement"
   ],
   "moins_connu": true,
   "resume": "Aider les élèves à construire leur projet et à choisir leurs études.",

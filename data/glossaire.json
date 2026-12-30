@@ -6,7 +6,7 @@
       "formes": [
         "accès ouvert"
       ],
-      "definition": "On peut s'inscrire dès qu'on a le bac, sans concours, dans la limite des places. C'est le cas de beaucoup de facultés : sciences, lettres, droit et économie.",
+      "definition": "On peut s'inscrire dès qu'on a le bac, sans concours, dans la limite des places. C'est le cas, par exemple, des facultés des sciences.",
       "sources": [
         "umi"
       ]
@@ -595,17 +595,6 @@
       ]
     },
     {
-      "id": "technicien-specialise",
-      "terme": "Technicien spécialisé",
-      "formes": [
-        "technicien spécialisé"
-      ],
-      "definition": "Un diplôme court, après le bac, pour apprendre un métier précis. On le prépare par exemple en 2 ans à l'ISTAHT de Tanger, dans l'hôtellerie et le tourisme.",
-      "sources": [
-        "istaht"
-      ]
-    },
-    {
       "id": "tronc-commun",
       "terme": "Tronc commun",
       "formes": [
@@ -736,13 +725,6 @@
       "url": "https://ensam-casa.ma/filieres/details?id=47",
       "officielle": true,
       "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "istaht",
-      "titre": "ISTAHT Tanger : tourisme d'affaires et événementiel, technicien spécialisé",
-      "url": "https://istahttanger.ma/tourisme-daffaires-et-evenementiel/",
-      "officielle": true,
-      "consulte_le": "2026-12-25"
     },
     {
       "id": "fmpm-guide",

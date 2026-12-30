@@ -4,7 +4,7 @@
     {
       "id": "acces-ouvert",
       "titre": "L'université à accès ouvert",
-      "en_gros": "La fac « classique ». Tu t'inscris avec ton bac, sans concours. On y étudie les sciences, les lettres, le droit ou l'économie.",
+      "en_gros": "La fac « classique ». Tu t'inscris avec ton bac, sans concours. On y étudie par exemple les maths, la physique, la chimie, la biologie ou l'informatique.",
       "acces": {
         "valeur": "Ouvert à toutes les personnes qui ont le bac, dans la limite des places.",
         "annee": null,
@@ -28,8 +28,6 @@
         ]
       },
       "types": [
-        "fsjes",
-        "flsh",
         "faculte-sciences",
         "faculte-polydisciplinaire"
       ]
@@ -148,10 +146,9 @@
         ]
       },
       "duree": {
-        "valeur": "2 ans à l'institut de tourisme ISTAHT de Tanger, 3 ans pour une licence en soins infirmiers, 6 ans pour l'architecture.",
+        "valeur": "3 ans pour une licence en soins infirmiers, 6 ans pour l'architecture.",
         "annee": "2025-2026",
         "sources": [
-          "istaht",
           "amci"
         ],
         "note": "La durée change selon l'école : regarde sa fiche."
@@ -241,21 +238,6 @@
           "umi",
           "amci"
         ]
-      }
-    },
-    {
-      "id": "technicien-specialise",
-      "nom": "Technicien spécialisé",
-      "annees": {
-        "valeur": {
-          "min": 2,
-          "max": 2
-        },
-        "annee": null,
-        "sources": [
-          "istaht"
-        ],
-        "note": "Durée relevée à l'ISTAHT de Tanger."
       }
     },
     {
@@ -476,13 +458,6 @@
       "id": "cpge-rapport",
       "titre": "Classes préparatoires : rapport de rentrée 2025-2026 (PDF)",
       "url": "https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-25"
-    },
-    {
-      "id": "istaht",
-      "titre": "ISTAHT Tanger : tourisme d'affaires et événementiel, technicien spécialisé",
-      "url": "https://istahttanger.ma/tourisme-daffaires-et-evenementiel/",
       "officielle": true,
       "consulte_le": "2026-12-25"
     },

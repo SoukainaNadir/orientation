@@ -7,7 +7,6 @@
   "secteur": "public",
   "ville": "rabat",
   "domaines": [
-    "histoire-patrimoine",
     "informatique"
   ],
   "presentation": "Une école publique créée en 1975, rattachée au Haut-Commissariat au Plan. Elle forme des ingénieurs en données et en systèmes d'information, et des spécialistes des archives et des bibliothèques.",
@@ -120,10 +119,7 @@
         ],
         "note": "Deux ans après une licence."
       },
-      "metiers": [
-        "archiviste",
-        "documentaliste"
-      ],
+      "metiers": [],
       "debouches": "Archiviste, documentaliste, bibliothécaire, consultant, veilleur."
     }
   ],

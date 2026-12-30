@@ -7,16 +7,6 @@
   ],
   "moins_connu": true,
   "resume": "Protéger la santé des clients et des équipes.",
-  "annees_etudes": {
-    "valeur": {
-      "min": 2,
-      "max": 2
-    },
-    "annee": null,
-    "sources": [
-      "istaht-qualite"
-    ]
-  },
   "journee_type": [
     {
       "moment": "Le matin",
@@ -77,12 +67,10 @@
     ]
   },
   "etudes": {
-    "valeur": "Gestion de la qualité, de l'hygiène et de la salubrité à l'ISTAHT de Tanger, en 2 ans après le bac.",
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "istaht-qualite",
-      "istaht-ministere"
-    ]
+    "sources": [],
+    "note": "La formation qui mène à ce métier reste à vérifier."
   },
   "image": {
     "fichier": "metier-responsable-qualite-hotellerie.webp",
@@ -96,13 +84,6 @@
       "id": "istaht-qualite",
       "titre": "ISTAHT Tanger : gestion de la qualité, de l'hygiène et de la salubrité",
       "url": "https://istahttanger.ma/index.php/gestion-de-la-qualite-hygiene-et-salubrite-en-tourisme-hotellerie-et-restauration/",
-      "officielle": true,
-      "consulte_le": "2026-12-26"
-    },
-    {
-      "id": "istaht-ministere",
-      "titre": "Ministère du Tourisme : formation professionnelle (PDF, 2023)",
-      "url": "https://mtaess.gov.ma/wp-content/uploads/2023/05/Formation-Professionnelle.pdf",
       "officielle": true,
       "consulte_le": "2026-12-26"
     }

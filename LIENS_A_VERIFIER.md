@@ -10,7 +10,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - **ENFI :** pas d'accès direct après le bac. Les conditions de la sélection après les deux années de préparation ne sont pas publiées sur le site de l'école.
 - **Infirmier :** les secteurs d'exercice viennent d'un avant-projet de loi (43-13), pas du texte définitif.
 - **Limite d'âge des ENA :** moins de 25 ans selon Agadir, moins de 22 ans selon Rabat et Oujda.
-- **Avocat :** une loi de 2026 (66.23) demande un master en droit. La page du ministère de la Justice montre encore l'ancienne règle.
 - **ISITT :** le seuil de 14/20 vient de l'avis 2024-2025. L'avis 2026 n'a pas pu être lu.
 - **INBA et ISADAC :** la durée reste « à vérifier », car les sources officielles se contredisent.
 - **AMCI :** ce répertoire vise les candidats étrangers. Il ne sert plus que pour les durées et les diplômes, jamais pour les conditions d'accès : la construction le refuse.
@@ -18,19 +17,19 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - **Topographie à l'IAV :** le document de 2020 cite plusieurs durées ; la fiche retient 5 ans.
 - **APESA :** les bacs acceptés, l'âge et les 480 places viennent de 9rayti et de Tawjihnet. L'avis officiel n'est plus accessible.
 - **ISPM :** l'avis officiel 2026 n'a pas été trouvé sur le site de l'institut. Deux sources secondaires citent trois épreuves, maths comprises, et un seuil de 12/20 (13/20 dans l'avis officiel de 2025).
-- **INSAP :** les trois filières et les épreuves de 2026 viennent d'Etudiant.ma. La conservation-restauration n'y figure pas.
-- **INAS Tanger :** l'âge, les bacs et les dates de l'écrit et de l'oral viennent de Tawjihnet. Le début des inscriptions diffère selon les sites (1er ou 7 juillet 2026).
 - **École militaire de santé (ERSSM) :** l'âge, la taille et le seuil viennent de 9rayti : à confirmer sur recrutement.far.ma.
 - **ISEM :** l'ouverture de l'architecture navale et de la licence en hydrographie n'est pas confirmée.
 - **Facultés des sciences :** la brochure de Tétouan date de 2023-2024. L'accès à Marrakech reste à trouver.
+- **Facultés polydisciplinaires :** plusieurs sont en train d'être séparées. Béni Mellal, Safi, Taza et Nador ont déjà une faculté des sciences appliquées, Khouribga et Errachidia doivent suivre. Leurs licences viennent en partie de listes publiées sous l'ancien nom.
+- **FSA Safi et FSA Nador, position :** les fiches Google portent encore le nom de l'ancienne faculté polydisciplinaire. À confirmer que la nouvelle faculté est au même endroit.
+- **FP Sidi Bennour, position :** le point est au centre de Sidi Bennour. La seule fiche Google est à El Jadida (33.2269559,-8.4876556), faculté peut-être hébergée là-bas pour l'instant, à vérifier sur fpsb.ucd.ac.ma.
 - **FST, licences et cycles d'ingénieur :** les places des troncs communs viennent de la note du ministère. Les listes de licences et de cycles d'ingénieur viennent des sites des facultés, souvent sans année. À Fès, le guide 2025 et la page « Formation initiale » ne donnent pas la même liste : la fiche suit le guide.
 - **FST Taourirt et Guelmim :** la liste des licences reste à trouver, comme celle des cycles d'ingénieur de Taourirt.
-- **Positions relevées sur OpenStreetMap :** le repère de la FST Guelmim et celui de la faculté des langues d'Aït Melloul ont été posés par des contributeurs, sans contour du bâtiment.
-- **Positions relevées sur Wikidata :** AIAC, École des beaux-arts de Casablanca, EST Agadir, FST Fès et faculté des lettres Dhar El Mehraz. Celle de l'EST Agadir est approximative.
+- **Positions relevées sur OpenStreetMap :** le repère de la FST Guelmim a été posé par des contributeurs, sans contour du bâtiment.
+- **Positions relevées sur Wikidata :** AIAC, École des beaux-arts de Casablanca, EST Agadir et FST Fès. Celle de l'EST Agadir est approximative.
 - **Adresses et téléphones :** quand le site de l'école n'a pas pu être lu, ils viennent de 9rayti ou d'Etudiant.ma et portent la mention « Source secondaire ». Certaines de ces pages sont anciennes : appeler avant de se déplacer.
 - **ISPITS, adresses :** elles viennent de 9rayti, qui cite encore l'ancien nom (IFCS). Celle de Marrakech n'est pas reprise : 9rayti la place dans la médina, alors que Google Maps montre l'hôpital Ibn Tofaïl. Aucun téléphone n'a été trouvé.
 - **Adresses anciennes écartées :** ENCG Béni Mellal (l'école a un nouveau siège au campus M'ghila) et le téléphone de l'ENSA Fès, donné avec une ancienne adresse.
-- **Faculté de droit et d'économie de Marrakech (FSJES) :** le site de l'université liste maintenant deux facultés, « Sciences juridiques et politiques » et « Économie et gestion ». La fiche reste à séparer en deux.
 - **ESEF Agadir :** le site donne deux lieux, Aït Melloul et le nouveau complexe universitaire d'Agadir.
 - **Positions relevées sur Google Maps :** quatre sont à confirmer en premier. EST Ouarzazate : la fiche n'a pas de site officiel. EST Taounate : le repère montre l'Agence nationale des plantes médicinales. ISPITS Tanger : deux sites existent, le repère montre celui de la ville. ISPITS Guelmim : fiche presque vide. Celle de l'ESMAB est le campus de l'Université privée de Fès, et celle de la FMP Errachidia montre ses locaux provisoires à la FST.
 - **Positions approximatives, au centre-ville :** EST, ISPITS et ENCG d'Al Hoceïma, ISPITS Zagora, FMP Kénitra et FMP Settat. Adresse exacte à confirmer.
@@ -106,6 +105,34 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - acces / conditions : Il faut un bac scientifique ou technique (certains bacs professionnels sont acceptés aussi), obtenu l'année même ou l'année d'avant. Inscription en ligne sur CursusSup : du 19 juin au 10 juillet en 2026. La présélection compte 75 % de l'examen national et 25 % de l'examen régional.
 - [ ] [Tawjihnet : présélection des ENSAM 2026-2027](https://www.tawjihnet.net/preselection-ensam-meknes-casa-rabat-2026-2027/) **(source secondaire)**
   - acces / seuil : Présélection 2026 : 12 en sciences mathématiques et en bac technique, 16 en sciences physiques, en SVT et en bac professionnel.
+
+### Écoles normales supérieures
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant. Un bac sciences expérimentales, option sciences physiques (PC), donne accès à toutes les filières. Sélection : 75 % sur les notes du bac et 25 % sur un oral ; une note d'oral de moins de 5 sur 20 élimine. Inscription en ligne sur cursussup.gov.ma, avec 3 choix au plus par groupe de filières.
+  - acces / age : 21 ans au plus au 31 décembre de l'année du bac.
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+- [ ] [9rayti : concours du cycle de licence d'éducation 2026-2027](https://www.9rayti.com/actualite/concours-cycle-licence-education-cle-2026-2027) **(source secondaire)**
+
+### Écoles supérieures de l'éducation et de la formation
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant. Un bac sciences expérimentales, option sciences physiques (PC), donne accès à toutes les filières. Sélection : 75 % sur les notes du bac et 25 % sur un oral ; une note d'oral de moins de 5 sur 20 élimine. Inscription en ligne sur cursussup.gov.ma, avec 3 choix au plus par groupe de filières.
+  - acces / age : 21 ans au plus au 31 décembre de l'année du bac.
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+- [ ] [9rayti : concours du cycle de licence d'éducation 2026-2027](https://www.9rayti.com/actualite/concours-cycle-licence-education-cle-2026-2027) **(source secondaire)**
 
 ### Écoles supérieures de technologie
 
@@ -605,6 +632,38 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.5853006,-5.3386654)
   - coordonnees : 35.5853006, -5.3386654
 
+### École Centrale Casablanca
+
+- [ ] [École Centrale Casablanca : notice du concours ECC-CNC 2027 (PDF)](https://centrale-casablanca.ma/wp-content/uploads/2026/11/Notice-Concours-ECC-CNC-Session-2027.pdf)
+  - adresse : Ville Verte, côté latéral est, Bouskoura
+  - telephone : 0522 49 35 00
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / mode : concours
+  - acces / bac sciences physiques : sous conditions
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI : écrits du concours national commun, puis un oral propre à l'école. Ou par un concours pour les étudiants en maths ou en physique, en deuxième ou troisième année de licence : écrits de maths et de physique, puis entretien.
+  - frais : Jusqu'à 50 000 DH par an, selon les revenus de la famille : la scolarité peut être gratuite. S'ajoutent 1 600 DH d'inscription par an.
+- [ ] [École Centrale Casablanca : frais de scolarité](https://centrale-casablanca.ma/formations-initiales/frais-de-scolarite/)
+  - frais : Jusqu'à 50 000 DH par an, selon les revenus de la famille : la scolarité peut être gratuite. S'ajoutent 1 600 DH d'inscription par an.
+- [ ] [École Centrale Casablanca : cursus](https://centrale-casablanca.ma/en/initial-training-programs/centralien-engineering-program/the-curriculum-2/)
+  - telephone : 0522 49 35 00
+  - formations / diplome : Diplôme d'ingénieur, diplôme d'État marocain
+  - formations / duree annees : 3
+  - cycles ingenieur : Ingénieur généraliste
+- [ ] [École Centrale Casablanca : reconnaissance du diplôme](https://centrale-casablanca.ma/en/the-school/institutional/diploma-recognition/)
+  - formations / diplome : Diplôme d'ingénieur, diplôme d'État marocain
+- [ ] [École Centrale Casablanca : gouvernance](https://centrale-casablanca.ma/en/the-school/institutional/school-governance-and-organization/)
+- [ ] [École Centrale Casablanca : admission sur licence 2024 (PDF)](https://centrale-casablanca.ma/wp-content/uploads/2024/05/Notice-admission-sur-licence-Maroc-Edition-2024.pdf)
+  - acces / niveaux : après bac+2, après bac+3
+  - acces / mode : concours
+  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI : écrits du concours national commun, puis un oral propre à l'école. Ou par un concours pour les étudiants en maths ou en physique, en deuxième ou troisième année de licence : écrits de maths et de physique, puis entretien.
+  - acces / age : Avec une licence : moins de 23 ans à la date du concours.
+- [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - adresse : Ville Verte, côté latéral est, Bouskoura
+  - acces / bac sciences physiques : sous conditions
+- [ ] [Notice du concours national commun 2023 : places, filières et adresses (PDF)](https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf)
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.4800758,-7.6204414)
+  - coordonnees : 33.4800758, -7.6204414
+
 ### École des sciences de l'information
 
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/808448053)
@@ -1061,6 +1120,30 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - adresse : Route de l'Aéroport, BP 1255, 90000 Tanger
   - telephone : 0539 31 34 87
 
+### École nationale de l'intelligence artificielle et du digital de Berkane
+
+- [ ] [ENIAD Berkane : admission](https://eniad.ump.ma/fr/admission)
+  - acces / niveaux : après le bac, après bac+2, après bac+3
+  - acces / mode : concours
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques, sciences et technologies électriques ou mécaniques. Inscription en ligne. Pour le cycle d'ingénieur : concours national commun après une classe préparatoire, ou concours de l'école avec un DUT, un DEUG, un DEUST, un DEUP ou une licence.
+  - formations / duree annees : 5
+  - troncs communs : Deux années préparatoires (2026-2027)
+  - cycles ingenieur : Génie informatique
+  - cycles ingenieur : Intelligence artificielle
+  - cycles ingenieur : Robotique et objets connectés
+  - cycles ingenieur : Réseaux et sécurité informatique
+  - cycles ingenieur : Sciences et ingénierie des données
+- [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques, sciences et technologies électriques ou mécaniques. Inscription en ligne. Pour le cycle d'ingénieur : concours national commun après une classe préparatoire, ou concours de l'école avec un DUT, un DEUG, un DEUST, un DEUP ou une licence.
+- [ ] [Tawjihnet : concours de l'ENIAD Berkane 2026-2027](https://www.tawjihnet.net/bac-eniad-berkane-concours-cycle-preparatoire-2026-2027/) **(source secondaire)**
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques, sciences et technologies électriques ou mécaniques. Inscription en ligne. Pour le cycle d'ingénieur : concours national commun après une classe préparatoire, ou concours de l'école avec un DUT, un DEUG, un DEUST, un DEUP ou une licence.
+  - formations / duree annees : 5
+- [ ] [9rayti : ENIAD Berkane](https://www.9rayti.com/ecole/eniad-berkane) **(source secondaire)**
+  - formations / diplome : Diplôme d'ingénieur d'État
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.9178009,-2.361781)
+  - coordonnees : 34.9178009, -2.361781
+
 ### École nationale des sciences appliquées d'Agadir
 
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux ENSA 2026-2027 (PDF, sur le site de l'ENSA Kénitra)](https://ensa.uit.ac.ma/wp-content/uploads/2026/06/Note-ENSA_2026_2027.pdf)
@@ -1329,6 +1412,30 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [9rayti : fiche ENSA Tétouan](https://www.9rayti.com/ecole/ensa-tetouan) **(source secondaire)**
   - adresse : M'haneche II, BP 2121, Tétouan
 
+### École nationale des technologies avancées de Dakhla
+
+- [ ] [Université Ibn Zohr : concours d'accès aux ENTA de Laâyoune et de Dakhla 2026-2027](https://www.uiz.ac.ma/concours-dacces-lecole-nationale-des-technologies-avancees-enta-de-laayoune-et-de-dakhla)
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / conditions : Inscription en ligne sur preinscription.uiz.ac.ma, puis présélection et concours.
+  - troncs communs : Deux années préparatoires (2026-2027)
+- [ ] [Université Ibn Zohr : consignes du concours des ENTA 2026-2027 (PDF)](https://www.uiz.ac.ma/sites/default/files/2026/CONSIGNES%20ENTA.pdf)
+  - acces / mode : concours
+- [ ] [Google Maps (point provisoire, faute d'adresse)](https://www.google.com/maps?q=23.6848,-15.958)
+  - coordonnees : 23.6848, -15.958, approximative
+
+### École nationale des technologies avancées de Laâyoune
+
+- [ ] [Université Ibn Zohr : concours d'accès aux ENTA de Laâyoune et de Dakhla 2026-2027](https://www.uiz.ac.ma/concours-dacces-lecole-nationale-des-technologies-avancees-enta-de-laayoune-et-de-dakhla)
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / conditions : Inscription en ligne sur preinscription.uiz.ac.ma, puis présélection et concours.
+  - troncs communs : Deux années préparatoires (2026-2027)
+- [ ] [Université Ibn Zohr : consignes du concours des ENTA 2026-2027 (PDF)](https://www.uiz.ac.ma/sites/default/files/2026/CONSIGNES%20ENTA.pdf)
+  - acces / mode : concours
+- [ ] [Google Maps (point provisoire, faute d'adresse)](https://www.google.com/maps?q=27.1536,-13.2033)
+  - coordonnees : 27.1536, -13.2033, approximative
+
 ### École nationale forestière d'ingénieurs
 
 - [ ] [ENFI : formation](https://enfi.ac.ma/formation/)
@@ -1467,6 +1574,23 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/140654865)
   - coordonnees : 33.539338, -7.656726
 
+### École nationale supérieure d'industrie alimentaire et biotechnologies d'Aït Melloul
+
+- [ ] [Université Ibn Zohr : consignes du concours de l'ENSIAB 2026-2027 (PDF)](https://www.uiz.ac.ma/sites/default/files/2026/CONSIGNES%20ENSIAB.pdf)
+  - acces / mode : concours
+- [ ] [Dreamjob : concours de l'ENSIAB 2026-2027](https://www.dreamjob.ma/orientation/inscription-concours-ensiab-ait-melloul-2026-2027/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques, SVT, sciences agronomiques, sciences et technologies électriques ou mécaniques, ou bac professionnel de sciences et techniques. Inscription en ligne sur preinscription.uiz.ac.ma.
+  - troncs communs : Deux années préparatoires (2026-2027)
+- [ ] [Tawjihnet : concours de l'ENSIAB 2026-2027](https://www.tawjihnet.net/concours-ensiab-ait-melloul-agadir-2026-2027/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques, SVT, sciences agronomiques, sciences et technologies électriques ou mécaniques, ou bac professionnel de sciences et techniques. Inscription en ligne sur preinscription.uiz.ac.ma.
+  - troncs communs : Deux années préparatoires (2026-2027)
+- [ ] [Google Maps (point provisoire, faute d'adresse)](https://www.google.com/maps?q=30.3529659,-9.4715772)
+  - coordonnees : 30.3529659, -9.4715772, approximative
+
 ### École nationale supérieure d'informatique et d'analyse des systèmes
 
 - [ ] [ENSIAS : grande école d'ingénieurs](https://ensias.um5.ac.ma/article/grande-ecole-ding%C3%A9nieurs)
@@ -1486,6 +1610,38 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Etudiant.ma : fiche ENSIAS](https://www.etudiant.ma/etablissements/ensias) **(source secondaire)**
   - adresse : Avenue Mohammed Ben Abdallah Regragui, Madinat Al Irfane, Rabat
   - telephone : 0537 77 85 79
+
+### École nationale supérieure de chimie de Kénitra
+
+- [ ] [ENSC Kénitra : site officiel](https://ensc.uit.ac.ma/)
+  - adresse : Campus universitaire, B.P. 242, Kénitra
+  - telephone : 0537 32 94 48
+- [ ] [ENSC Kénitra : modalités d'admission](https://ensc.uit.ac.ma/modalites-dadmission/)
+  - acces / niveaux : après le bac, après bac+2, après bac+3
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques ou SVT. Inscription en ligne sur le site de l'école. Pour le cycle d'ingénieur : concours national commun après une classe préparatoire, ou dossier et entretien avec un DEUG, un DUT ou une licence de maths, physique ou chimie.
+  - formations / duree annees : 5
+  - troncs communs : Deux années préparatoires (2026-2027)
+- [ ] [ENSC Kénitra : architecture pédagogique](https://ensc.uit.ac.ma/architecture-pedagogique/)
+  - formations / diplome : Diplôme d'ingénieur de l'ENSC
+  - formations / duree annees : 5
+  - cycles ingenieur : Chimie des matériaux et procédés
+  - cycles ingenieur : Chimie et ingénierie de formulation
+  - cycles ingenieur : Technologie de l'eau et de l'énergie
+- [ ] [Dreamjob : concours de l'ENSC Kénitra 2026-2027](https://www.dreamjob.ma/etudiants/inscription-concours-ensc-kenitra-2026-2027/) **(source secondaire)**
+  - acces / niveaux : après le bac, après bac+2, après bac+3
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques ou SVT. Inscription en ligne sur le site de l'école. Pour le cycle d'ingénieur : concours national commun après une classe préparatoire, ou dossier et entretien avec un DEUG, un DUT ou une licence de maths, physique ou chimie.
+- [ ] [9rayti : concours de l'ENSC Kénitra 2026-2027](https://www.9rayti.com/concoursa/ensc-kenitra-concours-dacces-au-cycle-preparatoire-integre-cpi-2026-2027) **(source secondaire)**
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques ou SVT. Inscription en ligne sur le site de l'école. Pour le cycle d'ingénieur : concours national commun après une classe préparatoire, ou dossier et entretien avec un DEUG, un DUT ou une licence de maths, physique ou chimie.
+- [ ] [Tawjihnet : seuils de l'ENSC Kénitra 2026-2027](https://www.tawjihnet.net/preselection-seuil-ensc-kenitra-ensck-2026-2027/) **(source secondaire)**
+  - acces / mode : concours
+  - acces / seuil : Présélection 2026 : 14,00 en sciences mathématiques, 15,90 en sciences physiques et 17,00 en SVT.
+- [ ] [Tawjihnet : seuils de l'ENSC Kénitra 2025-2026](https://www.tawjihnet.net/preselction-seuil-ensc-kenitra-ensck-2025-2026/) **(source secondaire)**
+  - acces / seuil : Présélection 2026 : 14,00 en sciences mathématiques, 15,90 en sciences physiques et 17,00 en SVT.
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.2473801,-6.5875401)
+  - coordonnees : 34.2473801, -6.5875401
 
 ### École nationale supérieure de l'intelligence artificielle et sciences des données de Taroudant
 
@@ -1558,20 +1714,58 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 
 ### École normale supérieure de Casablanca
 
-- [ ] [ENS Casablanca : pré-inscription en licence d'éducation 2026-2027](https://www.enscasa.ac.ma/preinscription-licences/)
-  - acces / mode : concours
-  - acces / conditions : Pour l'entrée en deuxième année : Bac+1 dans la matière choisie (toutes filières pour le primaire et le sport) et 22 ans au maximum au 31 décembre 2026.
-  - acces / age : 22 ans au plus au 31 décembre 2026, pour l'entrée en deuxième année.
-  - formations / diplome : Licence d'éducation
-- [ ] [Université Cadi Ayyad : brochure du cycle de licence en éducation 2022-2023 (PDF)](https://www.uca.ma/public/files/docs/site-163-3987ccc1deb9bd7262436ca6923e6b61-371313667.pdf)
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - telephone : 0522 25 38 97
+  - formations / diplome : Licence d'éducation, avec la spécialité
   - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (389 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (98 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (91 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (117 places, 2026-2027)
+  - licences : Enseignement secondaire, éducation physique et sportive (422 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (93 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (66 places, 2026-2027)
+- [ ] [ENS Casablanca : pré-inscription en licence d'éducation 2026-2027](https://www.enscasa.ac.ma/preinscription-licences/)
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/140654867)
   - coordonnees : 33.53925, -7.65897
 - [ ] [9rayti : fiche ENS Casablanca](https://www.9rayti.com/ecole/ens-casablanca) **(source secondaire)**
   - adresse : Route d'El Jadida, BP 50069, Ghandi, Casablanca
 
+### École normale supérieure de Fès
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : BP 5206, Bensouda, Fès
+  - telephone : 0535 65 58 61
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (416 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (127 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (74 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (67 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (148 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (61 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (56 places, 2026-2027)
+  - licences : Enseignement secondaire, études islamiques (159 places, 2026-2027)
+  - licences : Enseignement secondaire, philosophie (56 places, 2026-2027)
+- [ ] [ENS Fès : site officiel](https://ens.usmba.ac.ma/)
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0162201,-5.04734)
+  - coordonnees : 34.0162201, -5.04734
+
 ### École normale supérieure de l'enseignement technique de Mohammedia
 
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence d'éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - acces / niveaux : après le bac, après bac+2, après bac+3
+  - acces / mode : concours
+  - acces / bac sciences physiques : sous conditions
+  - acces / conditions : Licence d'éducation, après le bac : inscription sur cursussup.gov.ma. Sélection : 75 % sur les notes du bac et 25 % sur un oral ; une note d'oral de moins de 5 sur 20 élimine. Cycle d'ingénieur : après une classe préparatoire MP, PSI ou TSI, par le concours national commun, ou par un concours de l'école, avec un DEUG, un DEUST ou un DUT obtenu en quatre semestres avec au moins 12/20 de moyenne, ou avec une licence scientifique.
+  - acces / age : Licence d'éducation : 21 ans au plus au 31 décembre de l'année du bac (de l'année du concours avec un bac de l'année d'avant).
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement secondaire, sciences économiques et gestion (58 places, 2026-2027)
 - [ ] [ENSET Mohammedia : formation initiale](https://enset-media.ac.ma/formation-initiale/)
   - formations / diplome : Diplôme d'ingénieur d'État
   - cycles ingenieur : Ingénierie informatique, big data et cloud computing
@@ -1588,18 +1782,105 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ENSET Mohammedia : inscription des admis du concours national commun 2026](https://enset-media.ac.ma/inscription-en-1ere-annee-du-cycle-ingenieur-des-etudiants-issus-du-cnc/)
   - adresse : Boulevard Hassan II, B.P. 159, Mohammedia
 - [ ] [Ministère de l'Éducation nationale : rapport de rentrée des CPGE 2025-2026, écoles du concours national commun (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
-  - acces / niveaux : après bac+2, après bac+3
+  - acces / niveaux : après le bac, après bac+2, après bac+3
   - acces / mode : concours
   - acces / bac sciences physiques : sous conditions
-  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST ou un DUT obtenu en quatre semestres avec au moins 12/20 de moyenne, ou avec une licence scientifique.
+  - acces / conditions : Licence d'éducation, après le bac : inscription sur cursussup.gov.ma. Sélection : 75 % sur les notes du bac et 25 % sur un oral ; une note d'oral de moins de 5 sur 20 élimine. Cycle d'ingénieur : après une classe préparatoire MP, PSI ou TSI, par le concours national commun, ou par un concours de l'école, avec un DEUG, un DEUST ou un DUT obtenu en quatre semestres avec au moins 12/20 de moyenne, ou avec une licence scientifique.
 - [ ] [Notice du concours national commun 2023 : places, filières et adresses (PDF)](https://www.cpge.ac.ma/documents/Cont/Notice%20CNC%20EMI-2023.pdf)
 - [ ] [Orientation-Chabab : ENSET Mohammedia](https://orientation-chabab.com/ecole/enset-mohammedia) **(source secondaire)**
   - telephone : 0523 32 22 20
-  - acces / niveaux : après bac+2, après bac+3
+  - acces / niveaux : après le bac, après bac+2, après bac+3
   - acces / mode : concours
-  - acces / conditions : Après une classe préparatoire MP, PSI ou TSI, par le concours national commun. Ou par un concours de l'école, avec un DEUG, un DEUST ou un DUT obtenu en quatre semestres avec au moins 12/20 de moyenne, ou avec une licence scientifique.
+  - acces / conditions : Licence d'éducation, après le bac : inscription sur cursussup.gov.ma. Sélection : 75 % sur les notes du bac et 25 % sur un oral ; une note d'oral de moins de 5 sur 20 élimine. Cycle d'ingénieur : après une classe préparatoire MP, PSI ou TSI, par le concours national commun, ou par un concours de l'école, avec un DEUG, un DEUST ou un DUT obtenu en quatre semestres avec au moins 12/20 de moyenne, ou avec une licence scientifique.
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/521261490)
   - coordonnees : 33.7053, -7.361475
+
+### École normale supérieure de Marrakech
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : Route d'Essaouira, Hay Hassani, BP 2400, Marrakech
+  - telephone : 0524 34 01 25
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (518 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (162 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (74 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (92 places, 2026-2027)
+  - licences : Enseignement secondaire, informatique (37 places, 2026-2027)
+  - licences : Enseignement secondaire, éducation physique et sportive (86 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (81 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (69 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (78 places, 2026-2027)
+- [ ] [ENS Marrakech : site officiel](https://ens.uca.ma/)
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=31.628627,-8.0497976)
+  - coordonnees : 31.628627, -8.0497976
+
+### École normale supérieure de Meknès
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : BP 3104, Toulal, Meknès
+  - telephone : 0535 53 38 85
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (561 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (166 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (70 places, 2026-2027)
+  - licences : Enseignement secondaire, informatique (77 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (140 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (187 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (149 places, 2026-2027)
+  - licences : Enseignement secondaire, philosophie (80 places, 2026-2027)
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/292597797)
+  - coordonnees : 33.88854, -5.59738
+
+### École normale supérieure de Rabat
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : Avenue Mohamed Bel Hassan El Ouazzani, BP 5118, Takaddoum, Rabat
+  - telephone : 0537 75 80 96
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (496 places, 2026-2027)
+  - licences : Enseignement primaire, langue amazighe (154 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (30 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (50 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (21 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (65 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (155 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (92 places, 2026-2027)
+  - licences : Enseignement secondaire, histoire et géographie (103 places, 2026-2027)
+  - licences : Enseignement secondaire, études islamiques (161 places, 2026-2027)
+  - licences : Enseignement secondaire, philosophie (44 places, 2026-2027)
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/988699626)
+  - coordonnees : 33.97925, -6.82676
+
+### École normale supérieure de Tétouan
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : Avenue Hassan II, BP 209, Martil
+  - telephone : 0539 97 91 75
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (603 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (161 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (139 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (122 places, 2026-2027)
+  - licences : Enseignement secondaire, éducation physique et sportive (292 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (162 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (79 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (121 places, 2026-2027)
+  - licences : Enseignement secondaire, histoire et géographie (120 places, 2026-2027)
+  - licences : Enseignement secondaire, études islamiques (163 places, 2026-2027)
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/4913871421)
+  - coordonnees : 35.61835, -5.27512
 
 ### École Royale de Gendarmerie de Marrakech
 
@@ -1626,40 +1907,22 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - acces / seuil : Mention Assez bien au moins.
   - acces / age : De 18 à 22 ans au 31 décembre.
 
-### École Royale Navale de Casablanca
-
-- [ ] [Agence MAP : l'École Royale Navale de Casablanca](https://www.mapexpress.ma/actualite/societe-et-regions/lecole-royale-navale-casablanca-femmes-barre/)
-  - acces / niveaux : après le bac
-  - acces / conditions : Après le baccalauréat.
-  - formations / diplome : Ingénieur d'État
-  - formations / duree annees : 5
-  - formations / diplome : Licence
-  - formations / duree annees : 4
-- [ ] [Agence MAP : Marine Royale, la formation des officiers (2020)](https://www.mapexpress.ma/actualite/opinions-et-debats/marine-royale-les-femmes-manoeuvre/)
-  - formations / diplome : Ingénieur d'État
-  - formations / diplome : Licence
-- [ ] [Maroc.ma : allocution royale aux lauréats des écoles militaires](https://maroc.ma/fr/discours-messages-royaux/lallocution-de-sm-le-roi-mohammed-vi-lors-de-la-ceremonie-de-prestation-de-serment-par-les-officiers)
-- [ ] [Forces Armées Royales : portail de recrutement](https://recrutement.far.ma/Concours?categorieId=3) (page pas encore ouverte)
-- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/591899001)
-  - coordonnees : 33.6056, -7.62517
-- [ ] [Portail des CPGE : établissements publics, adresses et téléphones](https://www.cpge.ac.ma/cpgepages/cont/accescpgepublics.aspx)
-  - adresse : Boulevard Sour Jdid, Casablanca
-  - telephone : 0522 27 84 51
-
 ### École supérieure de l'éducation et de la formation d'Agadir
 
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - telephone : 0528 22 71 25
+  - licences : Enseignement primaire, bilingue (561 places, 2026-2027)
+  - licences : Enseignement primaire, langue amazighe (140 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (111 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (65 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (71 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (57 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (97 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (51 places, 2026-2027)
 - [ ] [ESEF Agadir : licence d'éducation, physique et chimie](https://esef.uiz.ac.ma/en/education-license-secondary-teaching-physics-and-chemistry/)
-  - acces / niveaux : après le bac
-  - acces / mode : concours
-  - acces / conditions : Baccalauréat ou diplôme équivalent, 21 ans au maximum. Étude du dossier, puis concours d'entrée.
-  - acces / age : 21 ans au plus.
   - formations / diplome : Licence d'éducation
   - formations / duree annees : 3
 - [ ] [ESEF Agadir : licence d'éducation, enseignement primaire](https://esef.uiz.ac.ma/en/education-license-primary-teaching-primary-education/)
-  - acces / niveaux : après le bac
-  - acces / mode : concours
-  - acces / conditions : Baccalauréat ou diplôme équivalent, 21 ans au maximum. Étude du dossier, puis concours d'entrée.
-  - acces / age : 21 ans au plus.
   - formations / diplome : Licence d'éducation
 - [ ] [Université Cadi Ayyad : brochure du cycle de licence en éducation 2022-2023 (PDF)](https://www.uca.ma/public/files/docs/site-163-3987ccc1deb9bd7262436ca6923e6b61-371313667.pdf)
   - formations / duree annees : 3
@@ -1673,26 +1936,120 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ESEF Agadir : site officiel, contact](https://esef.uiz.ac.ma/contactez-nous)
   - adresse : Pôle universitaire, Aït Melloul
 
+### École supérieure de l'éducation et de la formation d'El Jadida
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : Route nationale n° 1, El Haouzia, El Jadida
+  - telephone : 0523 35 09 18
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (663 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (136 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (66 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (63 places, 2026-2027)
+  - licences : Enseignement secondaire, informatique (13 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences industrielles pour l'ingénieur (63 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (104 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (91 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (56 places, 2026-2027)
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=33.2514983,-8.4344371)
+  - coordonnees : 33.2514983, -8.4344371
+
+### École supérieure de l'éducation et de la formation d'Oujda
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - telephone : 0536 50 06 12
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (650 places, 2026-2027)
+  - licences : Enseignement primaire, langue amazighe (700 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (100 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (80 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (90 places, 2026-2027)
+  - licences : Enseignement secondaire, informatique (36 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences industrielles pour l'ingénieur (55 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (110 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (180 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (100 places, 2026-2027)
+  - licences : Enseignement secondaire, histoire et géographie (100 places, 2026-2027)
+  - licences : Enseignement secondaire, philosophie (100 places, 2026-2027)
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.6514358,-1.9016651)
+  - coordonnees : 34.6514358, -1.9016651
+
+### École supérieure de l'éducation et de la formation de Béni Mellal
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : Avenue Mohammed V, BP 591, Béni Mellal
+  - telephone : 0523 48 02 18
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (624 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (126 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (57 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (85 places, 2026-2027)
+  - licences : Enseignement secondaire, éducation physique et sportive (34 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (136 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (202 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (114 places, 2026-2027)
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.3666337,-6.3155367)
+  - coordonnees : 32.3666337, -6.3155367
+
 ### École supérieure de l'éducation et de la formation de Berrechid
 
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : BP 218, Berrechid
+  - telephone : 0523 72 12 75
+  - licences : Enseignement primaire, bilingue (420 places, 2026-2027)
+  - licences : Enseignement primaire, langue amazighe (100 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (80 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (65 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (70 places, 2026-2027)
+  - licences : Enseignement secondaire, informatique (35 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (85 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (60 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (59 places, 2026-2027)
+  - licences : Enseignement secondaire, histoire et géographie (80 places, 2026-2027)
 - [ ] [ESEF Berrechid : enseignement primaire](https://www-esef.uh1.ac.ma/?p=717)
-  - acces / mode : concours
   - formations / diplome : Licence d'éducation
 - [ ] [ESEF Berrechid : présentation](https://www-esef.uh1.ac.ma/?page_id=692)
-  - acces / niveaux : après le bac
-  - acces / mode : concours
-  - acces / conditions : Baccalauréat ou diplôme équivalent, et baccalauréat scientifique pour la physique-chimie. Sélection sur dossier, puis entretien.
   - formations / diplome : Licence d'éducation
   - formations / duree annees : 3
   - formations / diplome : Licence d'éducation
   - formations / duree annees : 3
 - [ ] [ESEF Berrechid : enseignement secondaire, sciences physiques et chimiques](https://www-esef.uh1.ac.ma/?p=757)
-  - acces / niveaux : après le bac
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Baccalauréat ou diplôme équivalent, et baccalauréat scientifique pour la physique-chimie. Sélection sur dossier, puis entretien.
   - formations / diplome : Licence d'éducation
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1301400037)
   - coordonnees : 33.25852, -7.58576
+
+### École supérieure de l'éducation et de la formation de Kénitra
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : Avenue de l'Université, BP 242, Kénitra
+  - telephone : 0537 32 92 00
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (372 places, 2026-2027)
+  - licences : Enseignement primaire, langue amazighe (31 places, 2026-2027)
+  - licences : Enseignement secondaire, mathématiques (102 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences physiques et chimiques (39 places, 2026-2027)
+  - licences : Enseignement secondaire, sciences de la vie et de la Terre (86 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (114 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (58 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (87 places, 2026-2027)
+  - licences : Enseignement secondaire, histoire et géographie (102 places, 2026-2027)
+  - licences : Enseignement secondaire, études islamiques (145 places, 2026-2027)
+  - licences : Enseignement secondaire, philosophie (60 places, 2026-2027)
+- [ ] [ESEF Kénitra : site officiel](https://esef.uit.ac.ma/)
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1117448001)
+  - coordonnees : 34.24339, -6.5916
 
 ### École supérieure de technologie d'Agadir
 
@@ -2249,29 +2606,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0069335,-5.0166373)
   - coordonnees : 34.0069335, -5.0166373
 
-### École supérieure Roi Fahd de traduction de Tanger
-
-- [ ] [Université Abdelmalek Essaâdi : École supérieure Roi Fahd de traduction](https://www.uae.ac.ma/etablissements/esrft)
-  - acces / mode : concours
-- [ ] [École Roi Fahd de traduction, Tanger : traduction arabe, anglais, français](https://www.uae.ac.ma/formations/esrft/arabic-english-french-translation-0)
-  - acces / niveaux : après bac+3
-  - acces / bac sciences physiques : sous conditions
-  - acces / conditions : Licence ou diplôme équivalent et très bon niveau dans la langue choisie. Le dossier compte : mentions et nombre d'années d'études.
-  - formations / duree annees : 2
-- [ ] [École Roi Fahd de traduction, Tanger : traduction, communication et médias](https://www.uae.ac.ma/formations/esrft/traduction-communication-et-medias)
-  - acces / niveaux : après bac+3
-  - acces / conditions : Licence ou diplôme équivalent et très bon niveau dans la langue choisie. Le dossier compte : mentions et nombre d'années d'études.
-  - formations / diplome : Master spécialisé
-  - formations / duree annees : 2
-- [ ] [École Roi Fahd de traduction, Tanger : traduction arabe, chinois, anglais](https://www.uae.ac.ma/formations/esrft/arabic-chinese-english-translation)
-  - formations / diplome : Master
-  - formations / duree annees : 2
-- [ ] [Etudiant.ma : fiche ESRFT](https://www.etudiant.ma/etablissements/esrft) **(source secondaire)**
-  - adresse : Route du Charf, BP 410, Tanger
-  - telephone : 0539 94 28 13
-- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.7682517,-5.7945059)
-  - coordonnees : 35.7682517, -5.7945059
-
 ### Faculté de médecine dentaire de Casablanca
 
 - [ ] [FMD Casablanca : formation de docteur en médecine dentaire](https://www.fmd-uh2c.ac.ma/?page_id=59)
@@ -2489,96 +2823,195 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Google Maps (centre-ville, faute d'adresse)](https://www.google.com/maps?q=34.2541,-6.5890)
   - coordonnees : 34.2541, -6.589, approximative
 
-### Faculté des langues, arts et sciences humaines d'Aït Melloul
+### Faculté des sciences Aïn Chock de Casablanca
 
-- [ ] [Université Ibn Zohr, Agadir : métiers de la culture et travail social](https://www.uiz.ac.ma/node/936)
-  - formations / diplome : Licence professionnelle
-  - formations / duree annees : 3
-- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/14055349407)
-  - coordonnees : 30.35338, -9.47262
-- [ ] [9rayti : fiche FLASH Aït Melloul](https://www.9rayti.com/ecole/flash-ait-melloul) **(source secondaire)**
-  - adresse : Campus universitaire, cité Azrou, route de Taroudant, Aït Melloul
-
-### Faculté des lettres et des sciences humaines d'Agadir
-
-- [ ] [Université Ibn Zohr, Agadir : licence accompagnement social](https://www.uiz.ac.ma/node/174)
-  - acces / niveaux : après bac+2
-  - acces / mode : concours
-  - acces / bac sciences physiques : sous conditions
-  - acces / conditions : Quatre semestres validés en sociologie, puis concours.
-  - formations / diplome : Licence professionnelle
-  - formations / duree annees : 1
-- [ ] [Université Ibn Zohr, Agadir : métiers et pratiques des médias](https://www.uiz.ac.ma/node/181)
-  - formations / diplome : Master spécialisé
-  - formations / duree annees : 2
-- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/406698001)
-  - coordonnees : 30.40665, -9.54668
-- [ ] [9rayti : fiche FLSH Agadir](https://www.9rayti.com/ecole/flsh-agadir) **(source secondaire)**
-  - adresse : Cité Dakhla, BP 29/S, Agadir
-- [ ] [Université Ibn Zohr : FLSH Agadir](https://www.uiz.ac.ma/faculte-des-lettres-et-des-sciences-humaines-agadir)
-  - telephone : 0528 22 08 78
-
-### Faculté des lettres et des sciences humaines de Marrakech
-
-- [ ] [Faculté des lettres de Marrakech : licence de psychologie (en arabe)](https://flsh.uca.ma/psychologie-sociale-du-travail-et-des-organisations/)
+- [ ] [Université Hassan II de Casablanca : préinscription en licence, filières en accès ouvert](https://preins2.univh2c.ma/etabs/liste/o)
   - acces / niveaux : après le bac
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Baccalauréat.
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat. La faculté dépend de la province où tu as passé le bac : la plateforme de l'université affiche la liste. Préinscriptions du 4 août au 2 septembre en 2026.
   - formations / diplome : Licence
-  - formations / duree annees : 3
-- [ ] [Faculté des lettres de Marrakech : licence de sociologie (en arabe)](https://flsh.uca.ma/sociologie-appliquee-aux-dynamiques-societale/)
-  - acces / niveaux : après le bac
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Baccalauréat.
   - formations / diplome : Licence
-  - formations / duree annees : 3
-- [ ] [Faculté des lettres de Marrakech : licence d'études françaises](https://flsh.uca.ma/sciences-du-langage-communication-et-societe/)
-  - acces / niveaux : après le bac
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Baccalauréat.
   - formations / diplome : Licence
-  - formations / duree annees : 3
-- [ ] [Faculté des lettres de Marrakech : licence d'études hispaniques (en espagnol)](https://flsh.uca.ma/cultura-hispanica-y-traduccion/)
-  - acces / niveaux : après le bac
-  - acces / conditions : Baccalauréat.
   - formations / diplome : Licence
-  - formations / duree annees : 3
-- [ ] [Faculté des lettres de Marrakech : géomatique et gestion territoriale](https://flsh.uca.ma/geomatique-et-gestion-territoriale-2/)
-  - formations / diplome : Licence professionnelle
-  - formations / duree annees : 1
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Mathématiques
+  - licences : Informatique
+  - licences : Physique
+  - licences : Chimie
+  - licences : Biologie
+  - licences : Géologie
+- [ ] [Tawjihnet : inscription en licence, Université Hassan II, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-uh2-casablanca-2026-2027/amp/) **(source secondaire)**
+  - acces / conditions : Baccalauréat. La faculté dépend de la province où tu as passé le bac : la plateforme de l'université affiche la liste. Préinscriptions du 4 août au 2 septembre en 2026.
+- [ ] [Orientation-Chabab : fiche FS Aïn Chock](https://orientation-chabab.com/ecole/fs-ainchock) **(source secondaire)**
+  - adresse : Km 8, route d'El Jadida, BP 5366 Maârif, 20100 Casablanca
+  - telephone : 0522 23 06 80
 - [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
   - formations / duree annees : 3
   - formations / duree annees : 3
   - formations / duree annees : 3
   - formations / duree annees : 3
-- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/127127593)
-  - coordonnees : 31.66677, -7.99784
-- [ ] [FLSH Marrakech : site officiel, contact](https://flsh.uca.ma/)
-  - adresse : Rue Amerchich, 40000 Marrakech
-  - telephone : 0524 31 20 31
-
-### Faculté des lettres et des sciences humaines Dhar El Mahraz de Fès
-
-- [ ] [Faculté des lettres Dhar El Mahraz, Fès : études anglaises](https://www.fldm.usmba.ac.ma/formation/cycle-licence-fondamentale/l-l-anglaises/)
-  - acces / niveaux : après le bac
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Baccalauréat. En psychologie, l'université peut limiter l'âge du bac.
-  - formations / diplome : Licence d'études fondamentales
   - formations / duree annees : 3
-- [ ] [Faculté des lettres Dhar El Mahraz, Fès : licence de psychologie (en arabe)](https://www.fldm.usmba.ac.ma/formation/cycle-licence-fondamentale/psychologie/)
-  - acces / niveaux : après le bac
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Baccalauréat. En psychologie, l'université peut limiter l'âge du bac.
-  - formations / diplome : Licence d'études fondamentales
   - formations / duree annees : 3
-- [ ] [Faculté des lettres Dhar El Mahraz, Fès : master sciences du langage (PDF)](https://www.fldm.usmba.ac.ma/wp-content/uploads/2020/10/Master-SDL-S.ELAYACHI-Depliant.pdf)
-  - formations / diplome : Master
-  - formations / duree annees : 2
-- [ ] [Wikidata : position de l'école](https://www.wikidata.org/wiki/Q16123198)
-  - coordonnees : 34.033, -4.977
-- [ ] [FLDM Fès : site officiel, contact](https://www.fldm.usmba.ac.ma/)
-  - adresse : Dhar El Mehraz, BP 50, 30000 Fès
-  - telephone : 0535 64 08 43
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/8756483702)
+  - coordonnees : 33.5454, -7.65656
+
+### Faculté des sciences appliquées de Béni Mellal
+
+- [ ] [Université Sultan Moulay Slimane : guide de préinscription 2026-2027 (PDF)](https://www.fpbm.ma/new/files/1786103609865_Doc1_merged.pdf)
+  - acces / niveaux : après le bac
+  - acces / conditions : Baccalauréat marocain ou diplôme équivalent. Préinscription du 6 août au 6 septembre en 2026. Les conditions de chaque filière sont sur la plateforme de l'université.
+- [ ] [Le Matin : deux nouvelles facultés à Béni Mellal](https://lematin.ma/regions/deux-nouvelles-facultes-voient-le-jour-a-beni-mellal/365762/amp) **(source secondaire)**
+  - acces / mode : inscription directe
+- [ ] [FP Béni Mellal : licence en sciences biomédicales appliquées 2023-2024 (PDF)](https://www.fpbm.ma/new/files/1692445822097_SBA_FPBM_2023-2024.pdf)
+  - formations / diplome : Licence
+  - licences : Sciences biomédicales appliquées (2023-2024)
+- [ ] [FP Béni Mellal : licence en matériaux et physique moderne 2023-2024 (PDF)](https://www.fpbm.ma/new/files/1692445888032_MPM_FPBM_2023-2024.pdf)
+  - formations / diplome : Licence
+  - licences : Matériaux et physique moderne (2023-2024)
+- [ ] [Orientation-Chabab : fiche FP Béni Mellal](https://orientation-chabab.com/ecole/fp-benimellal) **(source secondaire)**
+  - adresse : BP 592, Béni Mellal
+  - telephone : 0523 42 46 85
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/7899796026)
+  - coordonnees : 32.37526, -6.31976
+
+### Faculté des sciences appliquées de Nador
+
+- [ ] [FSA Nador : site officiel](https://fsan.ump.ma/)
+  - adresse : BP 300, Selouane, 62700 Nador
+  - telephone : 0536 35 89 41
+- [ ] [Université Mohammed Premier : licences d'études fondamentales](https://www.ump.ma/fr/licence-detude-fondamentale-lef)
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Sciences mathématiques et informatique
+  - licences : Sciences mathématiques et applications
+  - licences : Sciences de la matière physique
+  - licences : Sciences de la matière chimie
+  - licences : Sciences de la vie
+- [ ] [Tawjihnet : inscription dans les facultés de l'Université Mohammed Premier, 2026-2027](https://www.tawjihnet.net/inscription-universite-facultes-ump-oujda-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / bac sciences physiques : sous conditions
+  - acces / conditions : Baccalauréat. Préinscription en ligne jusqu'au 6 septembre en 2026, puis dépôt du dossier.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.0653598,-2.9119402)
+  - coordonnees : 35.0653598, -2.9119402
+
+### Faculté des sciences appliquées de Safi
+
+- [ ] [FSA Safi : licences et contact](https://fsas.uca.ma/licences/)
+  - adresse : Sidi Bouzid, BP 4162, 46000 Safi
+  - telephone : 0524 66 93 57
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Science de données
+  - licences : Ingénierie informatique et applications
+  - licences : Sciences mathématiques générales et applications
+  - licences : Physique et chimie : matériaux et énergie
+  - licences : Chimie analytique et moléculaire
+  - licences : Chimie et développement durable
+  - licences : Biotechnologie et environnement
+  - licences : Géosciences de l'environnement littoral
+- [ ] [Tawjihnet : inscription en licence, Université Cadi Ayyad, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-uca-marrakech-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat. L'accès tient compte des choix, de la série du bac et des notes dans les matières liées. Préinscription jusqu'au 31 août en 2026.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.3286092,-9.267827)
+  - coordonnees : 32.3286092, -9.267827
+
+### Faculté des sciences appliquées de Taza
+
+- [ ] [Tawjihnet : inscription en licence, Université Sidi Mohamed Ben Abdellah, 2026-2027](https://www.tawjihnet.net/?p=83243) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat de l'année ou des deux années d'avant. Les bacs plus anciens ont un choix limité. Préinscription du 17 août au 12 septembre en 2026.
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Biologie (2026-2027)
+  - licences : Géologie (2026-2027)
+  - licences : Chimie (2026-2027)
+- [ ] [FP Taza : licence en sciences mathématiques et applications (PDF)](https://fpt.usmba.ac.ma/new/wp-content/uploads/2025/04/Brochure-MA-MF.pdf)
+  - formations / diplome : Licence
+  - licences : Sciences mathématiques et applications
+- [ ] [Orientation-Chabab : fiche FP Taza](https://orientation-chabab.com/ecole/fp-taza) **(source secondaire)**
+  - adresse : Route d'Oujda, BP 1223, Taza
+  - telephone : 0535 21 19 76
+  - formations / diplome : Licence
+  - licences : Sciences de la matière physique
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/477599906)
+  - coordonnees : 34.22845, -3.99719
+
+### Faculté des sciences Ben M'Sik de Casablanca
+
+- [ ] [Université Hassan II de Casablanca : préinscription en licence, filières en accès ouvert](https://preins2.univh2c.ma/etabs/liste/o)
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat. La faculté dépend de la province où tu as passé le bac : la plateforme de l'université affiche la liste. Dépôt du dossier du 31 août au 11 septembre en 2026.
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Mathématiques
+  - licences : Informatique
+  - licences : Physique
+  - licences : Chimie
+  - licences : Biologie
+  - licences : Géologie
+- [ ] [Tawjihnet : inscription en licence, Université Hassan II, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-uh2-casablanca-2026-2027/amp/) **(source secondaire)**
+  - acces / conditions : Baccalauréat. La faculté dépend de la province où tu as passé le bac : la plateforme de l'université affiche la liste. Dépôt du dossier du 31 août au 11 septembre en 2026.
+- [ ] [Orientation-Chabab : fiche FS Ben M'Sik](https://orientation-chabab.com/ecole/fs-benmsick) **(source secondaire)**
+  - adresse : BP 7955, Sidi Othmane, Casablanca
+  - telephone : 0522 70 46 71
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/269570440)
+  - coordonnees : 33.56598, -7.54087
 
 ### Faculté des sciences d'Agadir
 
@@ -2626,6 +3059,236 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - adresse : Cité Dakhla, BP 8106, Agadir
   - telephone : 0528 22 09 57
 
+### Faculté des sciences d'El Jadida
+
+- [ ] [FS El Jadida : présentation](https://www.fs.ucd.ac.ma/presentation-de-lfsj/)
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Baccalauréat scientifique ou technique. Le site publie les prérequis de chaque licence dans un PDF à consulter avant de choisir. Préinscription du 5 au 31 août en 2026.
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Mathématiques
+  - licences : Informatique
+  - licences : Physique
+  - licences : Chimie
+  - licences : Biologie
+  - licences : Géologie
+- [ ] [FS El Jadida : cycle licence](https://www.fs.ucd.ac.ma/cycle-licence-accreditation/)
+  - acces / conditions : Baccalauréat scientifique ou technique. Le site publie les prérequis de chaque licence dans un PDF à consulter avant de choisir. Préinscription du 5 au 31 août en 2026.
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Mathématiques
+  - licences : Informatique
+  - licences : Physique
+  - licences : Chimie
+  - licences : Biologie
+  - licences : Géologie
+- [ ] [FS El Jadida : contact](https://www.fs.ucd.ac.ma/contact/)
+  - adresse : Route Ben Maachou, 24000 El Jadida
+  - telephone : 0523 34 23 25
+- [ ] [Tawjihnet : inscription en licence, Université Chouaïb Doukkali, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-ucd-fac-el-jadida-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat scientifique ou technique. Le site publie les prérequis de chaque licence dans un PDF à consulter avant de choisir. Préinscription du 5 au 31 août en 2026.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/166332497)
+  - coordonnees : 33.22667, -8.48772
+
+### Faculté des sciences d'Oujda
+
+- [ ] [Tawjihnet : inscription dans les facultés de l'Université Mohammed Premier, 2026-2027](https://www.tawjihnet.net/inscription-universite-facultes-ump-oujda-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat. En 2026, les nouveaux bacheliers s'inscrivaient à la faculté du 7 au 12 septembre, après une préinscription en ligne.
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Biologie (2026-2027)
+  - licences : Géologie (2026-2027)
+  - licences : Informatique appliquée (2026-2027)
+  - licences : Mathématiques et informatique (2026-2027)
+  - licences : Mathématiques (2026-2027)
+  - licences : Chimie (2026-2027)
+  - licences : Physique (2026-2027)
+- [ ] [Université Mohammed Premier : licences d'études fondamentales](https://www.ump.ma/fr/licence-detude-fondamentale-lef)
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+- [ ] [9rayti : fiche FS Oujda](https://www.9rayti.com/ecole/fso) **(source secondaire)**
+  - adresse : Boulevard Mohammed VI, BP 717, 60000 Oujda
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/2965762263)
+  - coordonnees : 34.65293, -1.89944
+
+### Faculté des sciences de Kénitra
+
+- [ ] [FS Kénitra : licences nouvelle génération](https://fs.uit.ac.ma/licence-nouvelle-generation/)
+  - adresse : Campus universitaire, BP 133, Kénitra
+  - telephone : 0537 32 94 00
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Intelligence artificielle
+  - licences : Informatique fondamentale
+  - licences : Mathématiques et applications
+  - licences : Mathématiques et informatique pour la décision
+  - licences : Ingénierie électronique et traitement de l'information
+  - licences : Physique fondamentale et applications
+  - licences : Ingénierie des énergies renouvelables
+  - licences : Radioprotection et dosimétrie médicale
+  - licences : Génie des matériaux
+  - licences : Génie des procédés industriels
+  - licences : Chimie et applications
+  - licences : Analyse et qualité
+  - licences : Sciences biomédicales et santé
+  - licences : Biotechnologie et productions végétales
+  - licences : Biosciences
+  - licences : Sciences et techniques de l'eau en agriculture
+  - licences : Génie civil et géosciences de l'environnement
+  - licences : Géoressources
+- [ ] [Tawjihnet : inscription en licence, Université Ibn Tofaïl, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-uit-ibn-tofail-kenitra-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat. Le choix de la licence tient compte de la série du bac et des notes dans les matières liées. Préinscription du 7 au 31 août en 2026.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/6176247306)
+  - coordonnees : 34.2469, -6.58744
+
+### Faculté des sciences de l'éducation de Rabat
+
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - adresse : Avenue Mohamed Ben Abdellah Regragui, BP 6211, Madinat Al Irfane, Rabat
+  - telephone : 0537 77 42 78
+  - acces / niveaux : après le bac
+  - acces / mode : concours
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant. Un bac sciences expérimentales, option sciences physiques (PC), donne accès à toutes les filières. Sélection : 75 % sur les notes du bac et 25 % sur un oral ; une note d'oral de moins de 5 sur 20 élimine. Inscription en ligne sur cursussup.gov.ma, avec 3 choix au plus par groupe de filières.
+  - acces / age : 21 ans au plus au 31 décembre de l'année du bac.
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - formations / diplome : Licence d'éducation, avec la spécialité
+  - formations / duree annees : 3
+  - licences : Enseignement primaire, bilingue (577 places, 2026-2027)
+  - licences : Enseignement secondaire, éducation physique et sportive (75 places, 2026-2027)
+  - licences : Enseignement secondaire, langue française (137 places, 2026-2027)
+  - licences : Enseignement secondaire, langue anglaise (178 places, 2026-2027)
+  - licences : Enseignement secondaire, langue arabe (111 places, 2026-2027)
+  - licences : Enseignement secondaire, histoire et géographie (192 places, 2026-2027)
+  - licences : Enseignement secondaire, philosophie (43 places, 2026-2027)
+- [ ] [OpenStreetMap : position de la faculté](https://www.openstreetmap.org/way/152609309)
+  - coordonnees : 33.99036, -6.86196
+
+### Faculté des sciences de Meknès
+
+- [ ] [FS Meknès : licences accréditées](https://www.fs-umi.ac.ma/index.php/licence/)
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Biologie cellulaire et physiologie humaine
+  - licences : Chimie organique et bioorganique
+  - licences : Chimie physique appliquée et environnement
+  - licences : Digitalisation
+  - licences : Électronique et systèmes
+  - licences : Génie informatique
+  - licences : Géosciences et géologie de l'ingénieur
+  - licences : Hydrologie et hydrogéologie
+  - licences : Matériaux et énergétique
+  - licences : Mathématiques et applications
+- [ ] [Université Moulay Ismaïl : licence en génie informatique et liste des établissements](https://formations.umi.ac.ma/formation/FILIEREZ4G2A3AWDQDLCJG6HGW1BLD8EY0FX551Y4H6KUNCH4HZ6KUSS7)
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Pour le génie informatique : bac sciences maths, sciences physiques, sciences et technologies, ou bac professionnel technique. Préinscription jusqu'au 15 septembre en 2026.
+- [ ] [FS Meknès : avis de candidature aux parcours d'excellence 2026-2027 (PDF)](https://www.fs-umi.ac.ma/wp-content/uploads/2026/08/Avis_Candidature_PE_FSM.pdf)
+  - licences : Intelligence et sécurité des objets connectés (2026-2027)
+  - licences : Systèmes intelligents et recherche opérationnelle (2026-2027)
+  - licences : Sciences des données et intelligence artificielle (2026-2027)
+  - licences : Chimie des matériaux et des procédés industriels (2026-2027)
+- [ ] [FS Meknès : site officiel, contact](https://www.fs-umi.ac.ma)
+  - adresse : BP 11201, Zitoune, Meknès
+  - telephone : 0535 53 73 21
+- [ ] [Tawjihnet : inscription en licence, Université Moulay Ismaïl, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-umi-meknes-2026-2027/amp/) **(source secondaire)**
+  - acces / conditions : Pour le génie informatique : bac sciences maths, sciences physiques, sciences et technologies, ou bac professionnel technique. Préinscription jusqu'au 15 septembre en 2026.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/798322321)
+  - coordonnees : 33.86975, -5.5419
+
+### Faculté des sciences de Rabat
+
+- [ ] [Tawjihnet : inscription en licence, Université Mohammed V de Rabat, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-um5-rabat-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat. Préinscription en ligne jusqu'au 1er septembre en 2026. Le choix de la licence tient compte de la série du bac et des notes dans les matières liées.
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Biosciences (2026-2027)
+  - licences : Chimie (2026-2027)
+  - licences : Géosciences (2026-2027)
+  - licences : Sciences des données et intelligence artificielle (2026-2027)
+  - licences : Cybersécurité (2026-2027)
+  - licences : Sciences du logiciel (2026-2027)
+  - licences : Mathématiques et applications (2026-2027)
+  - licences : Physique (2026-2027)
+  - licences : Électronique, informatique et robotique (2026-2027)
+- [ ] [9rayti : fiche FS Rabat](https://www.9rayti.com/ecole/fsr-rabat) **(source secondaire)**
+  - adresse : 4, avenue Ibn Battouta, BP 1014 RP, Rabat
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/395368649)
+  - coordonnees : 34.00734, -6.83805
+
 ### Faculté des sciences de Tétouan
 
 - [ ] [Faculté des sciences de Tétouan : offre de formation 2023-2024 (PDF)](https://www.fst.ac.ma/site/sites/default/files/Brochure%20Facult%C3%A9%20des%20Sciences%20de%20T%C3%A9touan%20%202023-2024-act.pdf)
@@ -2656,6 +3319,41 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - coordonnees : 35.56143, -5.36241
 - [ ] [9rayti : fiche FS Tétouan](https://www.9rayti.com/ecole/fst-tetouan) **(source secondaire)**
   - adresse : M'hannech II, BP 2121, Tétouan
+
+### Faculté des sciences Dhar El Mahraz de Fès
+
+- [ ] [9rayti : fiche FS Fès Dhar El Mehraz](https://www.9rayti.com/ecole/fs-fes-dhar-el-mehraz) **(source secondaire)**
+  - adresse : Dhar El Mehraz, BP 1796 Atlas, 30000 Fès
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Sciences mathématiques et applications
+  - licences : Sciences mathématiques et informatique
+  - licences : Sciences de la matière physique
+  - licences : Sciences de la matière chimie
+  - licences : Sciences de la vie
+  - licences : Sciences de la Terre et de l'Univers
+- [ ] [Orientation-Chabab : licences d'excellence de la FS Fès 2026-2027](https://orientation-chabab.com/licence-d-excellence/concours-fs-fes-2026) **(source secondaire)**
+  - licences : Génie biomédical et technologie digitale (2026-2027)
+  - licences : Biotechnologie, agroalimentaire et sécurité sanitaire des aliments (2026-2027)
+- [ ] [Tawjihnet : inscription en licence, Université Sidi Mohamed Ben Abdellah, 2026-2027](https://www.tawjihnet.net/?p=83243) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat de l'année ou des deux années d'avant. Les bacs plus anciens ont un choix limité. Préinscription du 17 août au 12 septembre en 2026.
+- [ ] [Orientation-Chabab : fiche FS Fès](https://orientation-chabab.com/ecole/fs-fes) **(source secondaire)**
+  - telephone : 0535 64 23 89
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0365757,-4.986261)
+  - coordonnees : 34.0365757, -4.986261
 
 ### Faculté des sciences et techniques d'Al Hoceïma
 
@@ -3152,72 +3850,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.4072846,-2.9348365)
   - coordonnees : 34.4072846, -2.9348365
 
-### Faculté des sciences juridiques, économiques et sociales Aïn Sebaâ
-
-- [ ] [FSJES Aïn Sebaâ : pré-candidatures en 1re année 2025 (PDF)](https://fsjesas.univh2c.ma/wp-content/uploads/2025/08/OUVERTURE-DES-PRE-CANDIDATURES-EN-LIGNE-1-ere-annee-TC-1.pdf)
-  - acces / niveaux : après le bac
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Baccalauréat. Pré-inscription en ligne, puis dépôt du dossier à la faculté.
-- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
-  - formations / diplome : Licence
-  - formations / duree annees : 3
-- [ ] [FSJES Aïn Sebaâ : candidature à la licence Droit des affaires (2024)](https://fsjesas.univh2c.ma/candidature-pour-lacces-a-la-premiere-annee-de-la-licence-droit-des-affaires/)
-  - formations / diplome : Licence
-- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/285573275)
-  - coordonnees : 33.59333, -7.53145
-- [ ] [FSJES Aïn Sebaâ : site officiel, contact](https://fsjesas.univh2c.ma/contact/)
-  - telephone : 0522 34 34 82
-
-### Faculté des sciences juridiques, économiques et sociales de Marrakech
-
-- [ ] [FSJES Marrakech : licence fondamentale](http://www4.fsjes.uca.ma/?page_id=1229)
-  - formations / diplome : Licence d'études fondamentales
-  - formations / duree annees : 3
-- [ ] [Université Cadi Ayyad, Marrakech : logistique et supply chain management](https://www.uca.ma/fr/formations/formation-initiale/logistique-et-supply-chain-management)
-  - formations / diplome : Licence
-  - formations / duree annees : 3
-- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
-  - formations / duree annees : 3
-- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/127127590)
-  - coordonnees : 31.66434, -7.99934
-
-### Faculté des sciences juridiques, économiques et sociales de Salé
-
-- [ ] [FSJES Salé : licence de droit en français (PDF)](https://fsjes-sale.um5.ac.ma/sites/default/files/Droit%20en%20fran%C3%A7ait.pdf)
-  - acces / niveaux : après le bac
-  - acces / mode : inscription directe
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Baccalauréat toutes séries ou diplôme équivalent. Pré-inscription en ligne, puis dépôt du dossier.
-  - formations / diplome : Licence d'études fondamentales en droit
-  - formations / duree annees : 3
-- [ ] [FSJES Salé : avis d'inscription 2025-2026 (PDF)](https://fsjes-sale.um5.ac.ma/sites/default/files/AVIS%20INSCRIPTION%202025%202026.pdf)
-  - acces / niveaux : après le bac
-  - acces / conditions : Baccalauréat toutes séries ou diplôme équivalent. Pré-inscription en ligne, puis dépôt du dossier.
-  - frais : 100 dirhams d'assurance à l'inscription.
-- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
-  - formations / duree annees : 3
-- [ ] [9rayti : fiche FSJES Salé](https://www.9rayti.com/ecole/fsjes-sale) **(source secondaire)**
-  - adresse : Route Outa Hssain, BP 5295, Sala Al Jadida
-- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0199785,-6.7369835)
-  - coordonnees : 34.0199785, -6.7369835
-
-### Faculté des sciences juridiques, économiques et sociales de Souissi
-
-- [ ] [FSJES Souissi : guide 2019-2020 (PDF)](https://www.um5.ac.ma/um5/sites/default/files/docs/academique/Livret%20FSJES-Souissi.pdf)
-  - acces / niveaux : après le bac
-  - acces / mode : inscription directe
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Baccalauréat ou diplôme équivalent. L'inscription dépend du lieu : Yacoub El Mansour à Rabat et la préfecture de Skhirat-Témara.
-  - formations / diplome : Licence fondamentale
-- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
-  - formations / duree annees : 3
-- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/152609311)
-  - coordonnees : 33.98732, -6.86454
-- [ ] [9rayti : fiche FSJES Souissi](https://www.9rayti.com/ecole/fsjes-rabat-souissi) **(source secondaire)**
-  - adresse : Avenue Mohammed Ben Abdallah Regragui, Al Irfane, BP 6430, Rabat
-- [ ] [FSJES Souissi : site officiel, contact](https://fsjes-souissi.um5.ac.ma/node/66)
-  - telephone : 0537 67 17 19
-
 ### Faculté des sciences Semlalia de Marrakech
 
 - [ ] [Faculté des sciences Semlalia : présentation et troncs communs](https://www.uca.ma/fssm/fr)
@@ -3241,6 +3873,180 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - formations / duree annees : 3
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/299506577)
   - coordonnees : 31.64921, -8.01562
+
+### Faculté polydisciplinaire d'Errachidia
+
+- [ ] [Université Moulay Ismaïl : liste des établissements](https://formations.umi.ac.ma/formation/FILIEREZ4G2A3AWDQDLCJG6HGW1BLD8EY0FX551Y4H6KUNCH4HZ6KUSS7)
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+- [ ] [Tawjihnet : inscription en licence, Université Moulay Ismaïl, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-umi-meknes-2026-2027/amp/) **(source secondaire)**
+  - formations / diplome : Licence
+  - licences : Informatique appliquée, spécialité digitalisation (2026-2027)
+- [ ] [Orientation-Chabab : fiche FP Errachidia](https://orientation-chabab.com/ecole/fp-errachidia) **(source secondaire)**
+  - adresse : BP 512, Boutalamine, 52000 Errachidia
+  - telephone : 0535 57 00 24
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=31.941473,-4.4577703)
+  - coordonnees : 31.941473, -4.4577703
+
+### Faculté polydisciplinaire d'Ouarzazate
+
+- [ ] [FP Ouarzazate : licences nouvelle génération](https://fpo.uiz.ac.ma/formation-initiale/licence-nouvelle-generation)
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Cybersécurité
+  - licences : Intelligence artificielle et ingénierie logicielle
+  - licences : Sécurité et réseaux informatiques
+  - licences : Chimie appliquée et valorisation des substances naturelles
+  - licences : Génie énergétique et énergies renouvelables
+  - licences : Ingénierie mathématique
+- [ ] [FP Ouarzazate : site officiel, contact](https://fpo.uiz.ac.ma)
+  - adresse : Hay El Mohammadi, BP 638, 45000 Ouarzazate
+  - telephone : 0524 88 57 98
+- [ ] [Université Ibn Zohr : formations en sciences et techniques (page 2)](https://www.uiz.ac.ma/formation/discipline/st?page=1)
+  - licences : Cybersécurité
+- [ ] [Tawjihnet : inscription en licence, Université Ibn Zohr, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-ibn-zohr-agadir-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat de l'année ou de l'année d'avant. Préinscription jusqu'au 31 août en 2026, puis inscription à la faculté en septembre.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/398996507)
+  - coordonnees : 30.94428, -6.9407
+
+### Faculté polydisciplinaire de Khouribga
+
+- [ ] [Université Sultan Moulay Slimane : guide de préinscription 2026-2027 (PDF)](https://www.fpbm.ma/new/files/1786103609865_Doc1_merged.pdf)
+  - acces / niveaux : après le bac
+  - acces / conditions : Baccalauréat marocain ou diplôme équivalent. Préinscription du 6 août au 6 septembre en 2026. Les conditions de chaque filière sont sur la plateforme de l'université.
+- [ ] [Le Matin : deux nouvelles facultés à Béni Mellal, projet pour Khouribga](https://lematin.ma/regions/deux-nouvelles-facultes-voient-le-jour-a-beni-mellal/365762/amp) **(source secondaire)**
+  - acces / mode : inscription directe
+- [ ] [9rayti : fiche FP Khouribga](https://www.9rayti.com/ecole/fp-khouribga) **(source secondaire)**
+  - adresse : BP 145, 25000 Khouribga
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Sciences mathématiques et applications
+  - licences : Mathématiques et informatique
+  - licences : Sciences de la matière physique
+  - licences : Sciences de la matière chimie
+  - licences : Sciences de la vie
+  - licences : Sciences de la Terre et de l'Univers
+- [ ] [Université Sultan Moulay Slimane : FP Khouribga, contact](https://cfc.usms.ac.ma/etablissements/faculte-polydisciplinaire-de-khouribga)
+  - telephone : 0523 48 51 12
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=32.8694794,-6.9057317)
+  - coordonnees : 32.8694794, -6.9057317
+
+### Faculté polydisciplinaire de Larache
+
+- [ ] [FP Larache : cycle licence](https://fpl.uae.ac.ma/cycle-licence/)
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Modélisation mathématique et applications
+  - licences : Développement informatique et méthodes DevOps
+  - licences : Électronique, automatique et télécommunications
+  - licences : Mécanique et énergétique
+  - licences : Biotechnologie et agrodiversité
+- [ ] [FP Larache : licence en cybersécurité appliquée](https://fpl.uae.ac.ma/cycle-licence/licence-cyber-securite-appliquee/)
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Pour la licence en cybersécurité : bac sciences maths, sciences physiques, SVT ou sciences et technologies. Préinscription jusqu'au 4 septembre en 2026.
+  - licences : Cybersécurité appliquée (2026-2027)
+- [ ] [Université Abdelmalek Essaâdi : licences accréditées 2023-2024 (PDF)](https://www.uae.ac.ma/sites/default/files/2023-09/licences_uae_23-24-min.pdf)
+  - licences : Aquaculture (2023-2024)
+- [ ] [Université Abdelmalek Essaâdi : FP Larache](https://www.uae.ac.ma/etablissements/fpl)
+- [ ] [FP Larache : site officiel, contact](https://fpl.uae.ac.ma/)
+  - adresse : BP 745, 92004 Larache
+  - telephone : 0539 52 39 60
+- [ ] [Tawjihnet : inscription en licence, Université Abdelmalek Essaâdi, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-uae-facultes-tetouan-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Pour la licence en cybersécurité : bac sciences maths, sciences physiques, SVT ou sciences et technologies. Préinscription jusqu'au 4 septembre en 2026.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.1485305,-6.1443203)
+  - coordonnees : 35.1485305, -6.1443203
+
+### Faculté polydisciplinaire de Sidi Bennour
+
+- [ ] [FP Sidi Bennour : formations initiales](https://www.fpsb.ucd.ac.ma/?page_id=152)
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Informatique et mathématiques appliquées
+  - licences : Business intelligence et big data
+  - licences : Développement logiciel
+  - licences : Gestion des systèmes et réseaux
+  - licences : Biotechnologie et valorisation des bioressources naturelles
+  - licences : Géoinformatique et gestion du territoire
+- [ ] [Tawjihnet : inscription en licence, Université Chouaïb Doukkali, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-ucd-fac-el-jadida-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat. L'accès tient compte des choix, de la série du bac et des notes dans les matières liées. Préinscription du 5 au 31 août en 2026.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : centre-ville, faute d'adresse localisée](https://www.openstreetmap.org/relation/2823035)
+  - coordonnees : 32.65078, -8.42421, approximative
+
+### Faculté polydisciplinaire de Taroudant
+
+- [ ] [Université Ibn Zohr : FP Taroudant, présentation et contact](https://www.uiz.ac.ma/faculte-polydisciplinaire-taroudant)
+  - adresse : Hay El Mohammadi (Lastah), BP 271, Taroudant
+  - telephone : 0528 55 10 10
+- [ ] [Université Ibn Zohr : formations en sciences et techniques (page 1)](https://www.uiz.ac.ma/formation/discipline/st)
+  - formations / diplome : Licence
+  - formations / diplome : Licence
+  - licences : Biosciences, biotechnologie et environnement
+  - licences : Chimie analytique et contrôle qualité
+- [ ] [Université Ibn Zohr : formations en sciences et techniques (page 2)](https://www.uiz.ac.ma/formation/discipline/st?page=1)
+  - formations / diplome : Licence
+  - licences : Efficacité énergétique industrielle et agricole
+- [ ] [Université Ibn Zohr : formations en sciences et techniques (page 3)](https://www.uiz.ac.ma/formation/discipline/st?page=2)
+  - formations / diplome : Licence
+  - licences : Génie informatique
+- [ ] [Université Ibn Zohr : formations en sciences et techniques (page 4)](https://www.uiz.ac.ma/formation/discipline/st?page=3)
+  - formations / diplome : Licence
+  - licences : Mathématiques et applications aux sciences de l'ingénieur
+- [ ] [Université Ibn Zohr : formations en sciences et techniques (page 5)](https://www.uiz.ac.ma/formation/discipline/st?page=4)
+  - formations / diplome : Licence
+  - licences : Sciences et ingénierie de l'eau
+- [ ] [Université Ibn Zohr : formations en sciences et techniques (page 6)](https://www.uiz.ac.ma/formation/discipline/st?page=5)
+  - licences : Valorisation des ressources halieutiques et développement durable
+- [ ] [Tawjihnet : inscription en licence, Université Ibn Zohr, 2026-2027](https://www.tawjihnet.net/inscription-licence-universite-ibn-zohr-agadir-2026-2027/amp/) **(source secondaire)**
+  - acces / niveaux : après le bac
+  - acces / mode : inscription directe
+  - acces / conditions : Baccalauréat de l'année ou de l'année d'avant. Préinscription jusqu'au 31 août en 2026, puis inscription à la faculté en septembre.
+- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+  - formations / duree annees : 3
+- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/461517056)
+  - coordonnees : 30.49618, -8.86924
 
 ### Institut agronomique et vétérinaire Hassan II
 
@@ -3366,26 +4172,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - adresse : Avenue Allal El Fassi, Madinat Al Irfane, Rabat
   - telephone : 0537 77 61 89
 
-### Institut national de l'action sociale de Tanger
-
-- [ ] [Ministère du Développement social : annonces et concours (INAS)](https://social.gov.ma/annonces-et-concours/)
-  - acces / mode : concours
-- [ ] [MAP : première promotion de la licence en action sociale de l'INAS (2022)](https://www.mapnews.ma/fr/actualites/r%C3%A9gional/tanger-sortie-de-la-1%C3%A8re-promotion-de-la-licence-professionnelle-en-action)
-  - formations / diplome : Licence professionnelle en action sociale
-- [ ] [INAS : avis du concours de licence 2025 (PDF)](https://social.gov.ma/wp-content/uploads/2025/06/Avis-Concours-dacces-Cycle-Licence-version-Fr.pdf) (page pas encore ouverte)
-- [ ] [Tawjihnet : concours INAS Tanger, licence 2026-2027](https://www.tawjihnet.net/concours-inas-tanger-licence-2026-2027/) **(source secondaire)**
-  - acces / niveaux : après le bac
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Baccalauréat, toutes séries. 24 ans au plus à la date de l'écrit. Présélection, puis écrit et oral.
-  - acces / age : 24 ans au plus à la date de l'écrit.
-- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
-  - formations / duree annees : 3
-- [ ] [Etudiant.ma : fiche INAS](https://www.etudiant.ma/etablissements/inas) **(source secondaire)**
-  - adresse : Rue Hariri, BP 1168, Tanger
-  - telephone : 0539 94 09 71
-- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.7745157,-5.8055474)
-  - coordonnees : 35.7745157, -5.8055474
-
 ### Institut national de statistique et d'économie appliquée
 
 - [ ] [INSEA Rabat : les formations](https://insea.ac.ma/index.php/programme/formation/com-jumi-menu/53-formation)
@@ -3451,28 +4237,25 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - adresse : Avenue Allal El Fassi, Madinat Al Irfane, Rabat
   - telephone : 0538 00 27 00
 
-### Institut national des sciences de l'archéologie et du patrimoine
+### Institut national du numérique et d'intelligence artificielle de Settat
 
-- [ ] [Etudiant.ma : concours INSAP Rabat 2026-2027](https://www.etudiant.ma/concours/concours-insap-rabat-2026-2027-ouverture-des-candidatures-au-cycle-fondamental) **(source secondaire)**
-  - acces / niveaux : après le bac
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Baccalauréat ou équivalent, 25 ans au plus. Préinscription en ligne obligatoire.
-  - acces / age : 25 ans au plus.
-- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1025713628)
-  - coordonnees : 33.9774002, -6.8717461
-- [ ] [INSAP Rabat : concours du cycle fondamental 2025-2026](https://insap.ac.ma/concours/cycle-fondamental)
-  - acces / niveaux : après le bac
+- [ ] [Université Hassan Ier : concours d'accès à l'INNIA 2026-2027](https://www.uh1.ac.ma/concours-dacces-a-linnia-annee-universitaire-2026-2027/)
+  - acces / niveaux : après le bac, après bac+2, après bac+3
   - acces / mode : concours
   - acces / bac sciences physiques : oui
-  - acces / conditions : Baccalauréat ou équivalent, 25 ans au plus. Préinscription en ligne obligatoire.
-  - acces / age : 25 ans au plus.
-  - formations / duree annees : 3
-- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
-  - formations / diplome : Diplôme du cycle fondamental de l'INSAP
-  - formations / duree annees : 3
-- [ ] [INSAP : site officiel, contact](https://insap.ac.ma/contact)
-  - adresse : Angle rues 5 et 7, avenue Allal El Fassi, Hay Riad, BP 6828, Rabat
-  - telephone : 0537 77 77 16
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques, SVT, sciences agronomiques, sciences et technologies électriques ou mécaniques. Inscription en ligne sur le site de l'université. Pour le cycle d'ingénieur : dossier et écrit, avec un bac+2 ou une licence en maths, informatique ou physique.
+  - troncs communs : Deux années préparatoires (2026-2027)
+  - cycles ingenieur : Génie de l'intelligence artificielle et machine learning (2026-2027)
+  - cycles ingenieur : Génie de la cybersécurité et IA de confiance (2026-2027)
+- [ ] [INNIA : avis du concours 2026-2027 (PDF)](https://preinscription.uh1.ac.ma/preinscription/Document/Avis_Concours_INNIA_Settat_2026-2027-2.pdf)
+  - adresse : Complexe universitaire, route de Casablanca, Settat
+  - acces / bac sciences physiques : oui
+  - acces / conditions : Bac de l'année ou de l'année d'avant, en sciences mathématiques, sciences physiques, SVT, sciences agronomiques, sciences et technologies électriques ou mécaniques. Inscription en ligne sur le site de l'université. Pour le cycle d'ingénieur : dossier et écrit, avec un bac+2 ou une licence en maths, informatique ou physique.
+  - formations / diplome : Diplôme d'ingénieur d'État
+- [ ] [Tawjihnet : présélection de l'INNIA 2026-2027](https://www.tawjihnet.net/preselection-innia-settat-bac-cycle-preparatoire-2026-2027/) **(source secondaire)**
+  - formations / duree annees : 5
+- [ ] [Google Maps (point provisoire, faute d'adresse)](https://www.google.com/maps?q=33.03087,-7.61624)
+  - coordonnees : 33.03087, -7.61624, approximative
 
 ### Institut royal de formation des cadres
 
@@ -3484,63 +4267,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - telephone : 0660 06 80 43
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0290378,-6.7214612)
   - coordonnees : 34.0290378, -6.7214612
-
-### Institut spécialisé de technologie appliquée hôtelière et touristique de Ouarzazate
-
-- [ ] [Ministère du Tourisme : concours des instituts hôteliers 2025-2026 (PDF)](https://mtaess.gov.ma/wp-content/uploads/2025/06/ANNONCE-DU-CONCOURS-DACCES-au-EFPHT-AU-TITRE-DE-2025-2026.pdf)
-  - adresse : Avenue Moulay Rachid, BP 294, Ouarzazate
-  - telephone : 0524 88 23 47
-  - acces / niveaux : après le bac
-  - acces / mode : concours
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Technicien spécialisé : baccalauréat de toutes séries. Technicien : avoir terminé la 2e année du bac. Moins de 30 ans au début de la formation.
-  - acces / age : Moins de 30 ans au début de la formation.
-  - formations / diplome : Technicien spécialisé
-  - formations / diplome : Technicien spécialisé
-  - formations / diplome : Technicien spécialisé
-- [ ] [Ministère du Tourisme : formation professionnelle (PDF, 2023)](https://mtaess.gov.ma/wp-content/uploads/2023/05/Formation-Professionnelle.pdf)
-- [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/399133477)
-  - coordonnees : 30.92194, -6.90959
-
-### Institut spécialisé de technologie appliquée hôtelière et touristique de Tanger
-
-- [ ] [Ministère du Tourisme : concours des instituts hôteliers 2025-2026 (PDF)](https://mtaess.gov.ma/wp-content/uploads/2025/06/ANNONCE-DU-CONCOURS-DACCES-au-EFPHT-AU-TITRE-DE-2025-2026.pdf)
-  - adresse : Rue du Docteur Faraj, BP 175, Tanger
-  - telephone : 0539 94 94 68
-  - acces / mode : concours
-  - formations / diplome : Technicien
-- [ ] [ISTAHT Tanger : avis de concours 2026-2027](https://istahttanger.ma/avis-de-concours-2026-2027/)
-  - acces / niveaux : après le bac
-  - acces / mode : concours
-  - acces / bac sciences physiques : oui
-  - acces / conditions : Technicien spécialisé : baccalauréat de toutes séries. Technicien : avoir terminé la 2e année du bac. Moins de 30 ans au 6 octobre 2026.
-  - acces / age : Moins de 30 ans au 6 octobre 2026.
-- [ ] [ISTAHT Tanger : hôtellerie internationale et de luxe](https://istahttanger.ma/index.php/hotellerie-internationale-et-de-luxe/)
-  - formations / diplome : Technicien spécialisé
-  - formations / duree annees : 2
-- [ ] [ISTAHT Tanger : tourisme d'affaires et événementiel](https://istahttanger.ma/tourisme-daffaires-et-evenementiel/)
-  - formations / diplome : Technicien spécialisé
-  - formations / duree annees : 2
-- [ ] [ISTAHT Tanger : cuisine](https://istahttanger.ma/index.php/cuisine/)
-  - formations / duree annees : 2
-- [ ] [ISTAHT Tanger : présentation de l'institut](https://istahttanger.ma/index.php/a-propos-de-linstitut/)
-- [ ] [Ministère du Tourisme : formation professionnelle (PDF, 2023)](https://mtaess.gov.ma/wp-content/uploads/2023/05/Formation-Professionnelle.pdf)
-  - formations / diplome : Technicien spécialisé
-  - formations / diplome : Technicien spécialisé
-  - formations / diplome : Technicien spécialisé
-  - formations / diplome : Technicien
-- [ ] [ISTAHT Tanger : assistant de direction d'hébergement](https://istahttanger.ma/index.php/assistant-de-direction-dhebergement/)
-  - formations / duree annees : 2
-- [ ] [ISTAHT Tanger : gestion et ingénierie de la restauration](https://istahttanger.ma/index.php/gestion-et-ingenierie-de-la-restauration/)
-  - formations / duree annees : 2
-- [ ] [ISTAHT Tanger : gestion des destinations touristiques](https://istahttanger.ma/index.php/gestion-des-destinations-touristiques/)
-  - formations / duree annees : 2
-- [ ] [ISTAHT Tanger : gestion de la qualité, de l'hygiène et de la salubrité](https://istahttanger.ma/index.php/gestion-de-la-qualite-hygiene-et-salubrite-en-tourisme-hotellerie-et-restauration/)
-  - formations / duree annees : 2
-- [ ] [ISTAHT Tanger : service de la restauration](https://istahttanger.ma/index.php/service-de-la-restauration/)
-  - formations / duree annees : 2
-- [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=35.773405,-5.8202551)
-  - coordonnees : 35.773405, -5.8202551
 
 ### Institut supérieur d'art dramatique et d'animation culturelle
 
@@ -4408,20 +5134,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - sessions / etapes / debut : 2026-09-06
   - sessions / etapes / fin : 2026-09-06
 
-### Concours d'accès à la licence de l'INAS
-
-- [ ] [Ministère du Développement social : annonces et concours (INAS)](https://social.gov.ma/annonces-et-concours/)
-  - sessions / etapes / debut : 2026-07-31
-  - sessions / etapes / debut : 2026-09-09
-- [ ] [Tawjihnet : concours INAS Tanger, licence 2026-2027](https://www.tawjihnet.net/concours-inas-tanger-licence-2026-2027/) **(source secondaire)**
-  - epreuves : Écrit, Oral
-  - modalites : Préinscription en ligne, présélection, écrit, puis oral pour celles et ceux qui réussissent l'écrit.
-  - sessions / etapes / fin : 2026-07-27
-  - sessions / etapes / debut : 2026-09-01
-  - sessions / etapes / fin : 2026-09-01
-  - sessions / etapes / debut : 2026-09-08
-  - sessions / etapes / fin : 2026-09-08
-
 ### Concours d'accès à la licence de l'ISIC
 
 - [ ] [ISIC : avis des concours d'accès 2026-2027 (PDF)](https://isic.ac.ma/wp-content/uploads/2026/05/Avis-concours-dacces-les-3-cycles-de-formation_2026-2027.pdf)
@@ -4430,17 +5142,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - sessions / etapes / fin : 2026-06-18
   - sessions / etapes / debut : 2026-07-12
   - sessions / etapes / fin : 2026-07-12
-
-### Concours d'accès au cycle fondamental de l'INSAP
-
-- [ ] [INSAP Rabat : concours du cycle fondamental 2025-2026](https://insap.ac.ma/concours/cycle-fondamental)
-  - modalites : Préinscription en ligne obligatoire. Les résultats sont publiés sur les sites de l'INSAP et du ministère de la Culture.
-- [ ] [Etudiant.ma : concours INSAP Rabat 2026-2027](https://www.etudiant.ma/concours/concours-insap-rabat-2026-2027-ouverture-des-candidatures-au-cycle-fondamental) **(source secondaire)**
-  - epreuves : Traduction de l'arabe vers le français (1 h 30), Langue étrangère au choix : anglais, espagnol ou allemand (1 h 30), Test psychotechnique (1 h 30)
-  - sessions / etapes / debut : 2026-06-10
-  - sessions / etapes / fin : 2026-07-15
-  - sessions / etapes / debut : 2026-07-26
-  - sessions / etapes / fin : 2026-07-26
 
 ### Concours d'accès au cycle normal de l'ISITT
 
@@ -4470,15 +5171,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - sessions / etapes / debut : 2026-09-15
   - sessions / etapes / fin : 2026-09-18
 
-### Concours d'accès aux ISTAHT
-
-- [ ] [ISTAHT Tanger : avis de concours 2026-2027](https://istahttanger.ma/avis-de-concours-2026-2027/)
-  - modalites : Inscription en ligne, présélection sur dossier, puis concours du 16 au 29 juillet 2026.
-  - sessions / etapes / fin : 2026-07-14
-- [ ] [Ministère du Tourisme : formation professionnelle (PDF, 2023)](https://mtaess.gov.ma/wp-content/uploads/2023/05/Formation-Professionnelle.pdf)
-  - modalites : Inscription en ligne, présélection sur dossier, puis concours du 16 au 29 juillet 2026.
-- [ ] [Ministère du Tourisme : concours des instituts hôteliers 2025-2026 (PDF)](https://mtaess.gov.ma/wp-content/uploads/2025/06/ANNONCE-DU-CONCOURS-DACCES-au-EFPHT-AU-TITRE-DE-2025-2026.pdf)
-
 ### Concours de la licence en gestion de l'ISCAE
 
 - [ ] [Groupe ISCAE : licence fondamentale en gestion](https://www.groupeiscae.ma/formations-academiqueslicence-fondamentale-en-gestion/)
@@ -4502,14 +5194,11 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
   - modalites : Présélection sur les notes de l'examen régional et du baccalauréat, puis épreuves pour les candidatures présélectionnées.
 
-### Concours des licences d'éducation (ESEF)
+### Concours des licences d'éducation (ENS, ESEF, FSE et ENSET)
 
-- [ ] [ESEF Berrechid : présentation](https://www-esef.uh1.ac.ma/?page_id=692)
-  - epreuves : Étude du dossier, Entretien oral
-  - modalites : Présélection sur dossier, puis entretien. En 2022, le dossier comptait pour 60 % et l'oral pour 40 %.
-- [ ] [Université Cadi Ayyad : brochure du cycle de licence en éducation 2022-2023 (PDF)](https://www.uca.ma/public/files/docs/site-163-3987ccc1deb9bd7262436ca6923e6b61-371313667.pdf)
-  - epreuves : Étude du dossier, Entretien oral
-  - modalites : Présélection sur dossier, puis entretien. En 2022, le dossier comptait pour 60 % et l'oral pour 40 %.
+- [ ] [Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf) **(source secondaire)**
+  - epreuves : Présélection avec les notes du bac, Épreuve orale
+  - modalites : Inscription en ligne sur cursussup.gov.ma. La présélection compte pour 75 % du résultat : 75 % de l'examen national et 25 % de l'examen régional, multipliés par un coefficient selon le bac. L'oral compte pour 25 %, et moins de 5 sur 20 élimine. On classe 3 choix au plus dans chacun des 8 groupes de filières.
 
 ### TAFEM, le concours des ENCG
 
@@ -4566,16 +5255,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [INPT : guide de l'école 2023 (PDF)](https://www.inpt.ac.ma/sites/default/files/DocSite/com/guide_INPT_2023.pdf)
   - annees etudes : 2, 5
   - etudes : DUT en réseaux ou en informatique dans une EST, ou diplôme d'ingénieur, par exemple à l'INPT.
-
-### Adoul
-
-- [ ] [Décret 2.08.378 sur la profession d'adoul, en arabe (ministère de la Justice)](https://adala.justice.gov.ma/api/uploads/2025/11/10/%D9%85%D8%B1%D8%B3%D9%88%D9%85%202.08.378%20%D8%A8%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%A3%D8%AD%D9%83%D8%A7%D9%85%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2016.03%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%AE%D8%B7%D8%A9%20%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%84%D8%A9-1762772579511.pdf)
-  - quotidien : Recevoir les déclarations avec un autre adoul, Les inscrire dans un registre et rédiger l'acte, Présenter l'acte au juge chargé du contrôle, Faire les démarches d'enregistrement
-  - debouches : Bureaux d'adouls, en lien avec la section de la famille du tribunal.
-  - bon a savoir : Un adoul ne travaille pas seul : les déclarations sont reçues à deux.
-  - etudes : Concours écrit et oral (droit de la famille, droit musulman, successions), environ un an de stage, puis examen professionnel.
-- [ ] [Ministère de la Justice : les adouls (en arabe)](https://justice.gov.ma/%D8%A7%D9%84%D8%B9%D8%AF%D9%88%D9%84/) (page pas encore ouverte)
-- [ ] [Ministère de la Justice : projet de loi 16.22 sur les adouls (février 2026, en arabe)](https://justice.gov.ma/2026/02/05/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D9%8A%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82/) (page pas encore ouverte)
 
 ### Agent de voyages
 
@@ -4678,19 +5357,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Loi 30-09 relative à l'éducation physique et aux sports](https://bdj.mmsp.gov.ma/Fr/Document/9011-Dahir.aspx)
   - etudes : Au basketball : école d'arbitrage de la ligue, puis examen. Pour arbitrer contre rémunération, la loi demande un diplôme reconnu ou un certificat de la fédération.
 
-### Archéologue
-
-- [ ] [INSAP Rabat : concours du cycle fondamental 2025-2026](https://insap.ac.ma/concours/cycle-fondamental)
-  - annees etudes : 3, 3
-  - etudes : Cycle fondamental de l'INSAP, à Rabat, en 3 ans après le bac, sur concours. L'archéologie est l'une des spécialités.
-- [ ] [INSAP Rabat : mission archéologique de Kouass](https://insap.ac.ma/mission-archeologique-maroco-francaise-de-kouass/)
-  - quotidien : Explorer un terrain pour repérer un site, Fouiller en suivant les couches du sol, Dater et étudier les céramiques, Analyser l'environnement ancien
-- [ ] [INSAP Rabat : à propos et débouchés](https://insap.ac.ma/a-propos)
-  - debouches : Surtout l'État, mais aussi des agences, des collectivités locales ou le privé.
-  - bon a savoir : Les sciences servent beaucoup : l'INSAP a des laboratoires de datation, de microscopie, d'ADN ancien et d'imagerie 3D.
-- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
-  - etudes : Cycle fondamental de l'INSAP, à Rabat, en 3 ans après le bac, sur concours. L'archéologie est l'une des spécialités.
-
 ### Architecte
 
 - [ ] [Loi 016-89 sur la profession d'architecte (ministère de la Justice)](https://adala.justice.gov.ma/api/uploads/2024/10/21/192122~1.PDF-1729501843306.pdf)
@@ -4722,21 +5388,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - bon a savoir : La filière est en cours de mise en place à l'ISEM : son ouverture est à vérifier. Pas d'internat ni de discipline militaire, contrairement aux filières qui naviguent.
   - etudes : Ingénieur en architecture navale à l'ISEM de Casablanca, en 3 ans, par le concours national commun après les classes préparatoires, ou avec un bac+2 s'il reste des places.
 
-### Archiviste
-
-- [ ] [École des sciences de l'information : master en management de l'information](http://www.esi.ac.ma/en/formation-initiale/cycle-master/ms-mi/)
-  - annees etudes : 5, 5
-  - debouches : Archives du Maroc, administrations, collectivités, établissements publics, bibliothèques.
-  - etudes : Master en management de l'information à l'ESI, à Rabat, en 2 ans, sur concours après une licence.
-- [ ] [Archives du Maroc : présentation](https://www.archivesdumaroc.ma/fr/blog/ova_dep/presentation/)
-  - quotidien : Collecter, trier et classer les archives, Les conserver et les restaurer, Créer des outils pour s'y retrouver, Les communiquer au public
-- [ ] [Revue Archives du Maroc n° 1 (PDF)](https://www.archivesdumaroc.ma/fr/wp-content/uploads/2024/02/REVUE-ARCHIVES-DU-MAROC-N%C2%B0-1-2016.pdf)
-  - quotidien : Collecter, trier et classer les archives, Les conserver et les restaurer, Créer des outils pour s'y retrouver, Les communiquer au public
-  - qualites : Intégrité, Impartialité, Respect des documents et de la vie privée
-  - debouches : Archives du Maroc, administrations, collectivités, établissements publics, bibliothèques.
-- [ ] [École des sciences de l'information : cycle ingénieur](https://esi.ac.ma/en/formation-initiale/cycle-ingenieur/)
-  - bon a savoir : Le métier devient numérique : l'ESI forme aussi à l'information numérique et à la sécurité des systèmes d'information.
-
 ### Artisan d'art
 
 - [ ] [Académie des arts traditionnels : formation initiale](https://www.aat.ac.ma/fr/formations/formation-initiale)
@@ -4762,22 +5413,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Loi 68-16 sur l'artiste et les métiers artistiques (ministère de la Justice)](https://adala.justice.gov.ma/api/uploads/2024/03/27/Artiste%20et%20m%C3%A9tiers%20artistiques-1711542119027.pdf)
   - bon a savoir : Une carte professionnelle d'artiste existe pour les plasticiens, les sculpteurs et les calligraphes.
 
-### Assistant social
-
-- [ ] [Université Ibn Zohr, Agadir : métiers de la culture et travail social](https://www.uiz.ac.ma/node/936)
-  - annees etudes : 3, 3
-  - quotidien : Aider des personnes ou des groupes en difficulté à retrouver leur place, Protéger leur dignité et leur vie privée, Analyser un problème social et proposer des solutions
-  - qualites : Écoute et dialogue, Respect du secret professionnel, Respect des personnes, sans discrimination
-  - debouches : Associations, collectivités, écoles et hôpitaux. Plus de 60 % des travailleurs sociaux sont dans des associations.
-  - etudes : Licence professionnelle, par exemple à l'Institut national de l'action sociale (INAS) de Tanger ou à la faculté d'Aït Melloul.
-- [ ] [CESE : avis sur le projet de loi 45-18 sur les travailleurs sociaux (PDF)](https://www.cese.ma/media/2020/12/Avis-projet-de-loi-45-18-VF.pdf)
-  - quotidien : Aider des personnes ou des groupes en difficulté à retrouver leur place, Protéger leur dignité et leur vie privée, Analyser un problème social et proposer des solutions
-  - qualites : Écoute et dialogue, Respect du secret professionnel, Respect des personnes, sans discrimination
-  - debouches : Associations, collectivités, écoles et hôpitaux. Plus de 60 % des travailleurs sociaux sont dans des associations.
-  - bon a savoir : Le projet de loi 45-18 prévoit un diplôme reconnu et une autorisation pour exercer ce métier.
-- [ ] [MAP : première promotion de la licence en action sociale de l'INAS (2022)](https://www.mapnews.ma/fr/actualites/r%C3%A9gional/tanger-sortie-de-la-1%C3%A8re-promotion-de-la-licence-professionnelle-en-action)
-  - etudes : Licence professionnelle, par exemple à l'Institut national de l'action sociale (INAS) de Tanger ou à la faculté d'Aït Melloul.
-
 ### Astronome
 
 - [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
@@ -4801,18 +5436,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - etudes : Bac+5 en école de commerce ou à l'université, en audit, finance, contrôle ou gestion des risques.
 - [ ] [Ministère de la Fonction publique : référentiel des emplois-types (PDF)](https://www.mmsp.gov.ma/sites/default/files/2022-05/Presentation_REC.pdf)
   - debouches : Banques, grandes entreprises et administrations.
-
-### Avocat
-
-- [ ] [Loi 66.23 sur la profession d'avocat, en arabe (ministère de la Justice)](https://adala.justice.gov.ma/api/uploads/2026/09/22/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.26.75%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2066.23%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%AA%D9%86%D8%B8%D9%8A%D9%85%20%D9%85%D9%87%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9-1790070416475.pdf)
-  - annees etudes : 8, 8
-  - quotidien : Plaider et représenter ses clients devant les tribunaux, Donner des conseils juridiques, Rédiger des actes, Aider à trouver un accord par la conciliation ou la médiation
-  - qualites : Indépendance, Respect du secret professionnel, Envie de continuer à se former
-  - debouches : Profession libre : seul, en association, en société d'avocats ou comme collaborateur dans un cabinet.
-  - bon a savoir : La loi a changé en 2026 : il faut maintenant un master en droit pour passer le concours, et avoir entre 21 et 45 ans.
-  - etudes : Master en droit, concours d'accès à l'Institut de formation des avocats, un an de formation, puis 24 mois de stage.
-- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
-  - annees etudes : 8, 8
 
 ### Biologiste
 
@@ -4902,13 +5525,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Chargé de développement touristique
 
 - [ ] [ISTAHT Tanger : gestion des destinations touristiques](https://istahttanger.ma/index.php/gestion-des-destinations-touristiques/)
-  - annees etudes : 2, 2
   - quotidien : Créer un projet touristique sur un territoire, Réunir les acteurs : institutions, entreprises, associations, habitants, Faire évoluer le projet, Organiser la promotion
   - debouches : Chef de projet, agent de promotion touristique, chargé de mission en développement local.
-  - bon a savoir : La formation de Tanger se termine par un long stage de 480 heures en deuxième année.
-  - etudes : Gestion des destinations touristiques à l'ISTAHT de Tanger, en 2 ans après le bac.
-- [ ] [Ministère du Tourisme : formation professionnelle (PDF, 2023)](https://mtaess.gov.ma/wp-content/uploads/2023/05/Formation-Professionnelle.pdf)
-  - etudes : Gestion des destinations touristiques à l'ISTAHT de Tanger, en 2 ans après le bac.
 
 ### Chef de projet en aménagement urbain
 
@@ -5066,19 +5684,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - bon a savoir : Ce n'est pas un premier métier : l'accès au centre de formation demande au moins six ans de service dans l'Éducation nationale.
   - etudes : Devenir d'abord enseignant ou spécialiste de l'éducation, puis réussir le concours du Centre d'orientation et de planification de l'éducation, à Rabat.
 
-### Conservateur de musée
-
-- [ ] [INSAP Rabat : concours du cycle fondamental 2025-2026](https://insap.ac.ma/concours/cycle-fondamental)
-  - annees etudes : 3, 3
-  - etudes : INSAP, à Rabat, spécialité anthropologie et muséologie, sur concours après le bac.
-- [ ] [Décret 2-90-922 : statut du personnel du ministère de la Culture (1993)](https://bdj.mmsp.gov.ma/Fr/Document/245-D%c3%a9cret-n-2-90-922-du-7-ka%c3%a2da-1413--29-avril-1993.aspx)
-  - quotidien : Acquérir et inventorier des objets, Étudier et conserver les collections, Administrer le musée
-- [ ] [Fondation nationale des musées : master en muséologie et médiation culturelle](https://fnm.ma/lancement-dun-master-en-museologie-et-mediation-culturelle-a-luniversite-mohammed-v-de-rabat/)
-  - debouches : Musées, sites patrimoniaux et galeries d'art.
-  - bon a savoir : Un master de muséologie et de médiation culturelle a été créé à Rabat avec la Fondation nationale des musées. Son ouverture actuelle est à vérifier.
-- [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
-  - etudes : INSAP, à Rabat, spécialité anthropologie et muséologie, sur concours après le bac.
-
 ### Conservateur du patrimoine et des monuments
 
 - [ ] [INSAP Rabat : concours du cycle fondamental 2025-2026](https://insap.ac.ma/concours/cycle-fondamental)
@@ -5148,16 +5753,11 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Cuisinier
 
 - [ ] [ISTAHT Tanger : cuisine](https://istahttanger.ma/index.php/cuisine/)
-  - annees etudes : 2, 2
   - quotidien : Préparer les plats et les envoyer en salle, Organiser son poste, Participer aux achats et au stockage, Respecter l'hygiène et la sécurité
   - qualites : Respect des règles d'hygiène et de sécurité, Organisation, Respect des consignes
   - debouches : Commis, cuisinier, cuisine de collectivité, chef à domicile, traiteur.
-  - bon a savoir : La formation de Tanger prévoit deux stages : 60 heures la première année et 180 heures la deuxième. Un chef de cuisine, lui, crée les recettes, surveille les coûts et dirige l'équipe.
-  - etudes : Formation de cuisine de l'ISTAHT de Tanger, en 2 ans, ouverte dès la fin de la 2e année du bac.
-- [ ] [ISTAHT Tanger : avis de concours 2026-2027](https://istahttanger.ma/avis-de-concours-2026-2027/)
-  - etudes : Formation de cuisine de l'ISTAHT de Tanger, en 2 ans, ouverte dès la fin de la 2e année du bac.
 - [ ] [Université privée de Marrakech : métiers de l'hôtellerie et des arts culinaires](https://upm.ac.ma/explorez-les-metiers-hotellerie-arts-culinaires/) **(source secondaire, université privée)**
-  - bon a savoir : La formation de Tanger prévoit deux stages : 60 heures la première année et 180 heures la deuxième. Un chef de cuisine, lui, crée les recettes, surveille les coûts et dirige l'équipe.
+  - bon a savoir : Un chef de cuisine ne fait pas que cuisiner : il crée les recettes, surveille les coûts et dirige l'équipe.
 
 ### Data scientist
 
@@ -5246,19 +5846,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - quotidien : Établir et suivre des régimes adaptés à chaque patient, Organiser les repas dans un lieu de soin, Contrôler la qualité et l'hygiène des aliments, Participer à des actions de santé publique
   - debouches : Hôpitaux, cabinets de conseil, cantines, centres de sport, industrie agroalimentaire, contrôle des aliments.
 
-### Diplomate
-
-- [ ] [Décret 2-04-534, statut du personnel des Affaires étrangères (PDF)](https://diplomatie.ma/sites/default/files/inline-files/D%C3%A9cr%C3%AAt.pdf)
-  - annees etudes : 3, 3
-  - quotidien : Travailler au ministère, puis dans une ambassade ou un consulat, Faire des tâches administratives et consulaires au début, Prendre plus de responsabilités avec les années
-  - qualites : Discrétion, Réserve, Respect des lois du pays d'accueil
-  - debouches : Ministère des Affaires étrangères, à Rabat et dans les ambassades et consulats.
-  - bon a savoir : On ne part pas tout de suite : il faut d'abord trois ans au ministère. Ensuite, on reste quatre ans au plus dans un même poste.
-  - etudes : Licence et maîtrise de deux langues étrangères, concours du ministère, puis un an de stage. Le diplôme de l'École nationale d'administration est une autre voie.
-- [ ] [Ministère des Affaires étrangères : concours et examens](https://diplomatie.ma/index.php/fr/appels-candidatures) (page pas encore ouverte)
-- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
-  - annees etudes : 3, 3
-
 ### Directeur d'établissement scolaire
 
 - [ ] [Décret 2.24.140, statut du personnel de l'Éducation nationale, en arabe (PDF)](https://mmsp.gov.ma/sites/default/files/publications/Decret_N_2-24-140_29022024.pdf)
@@ -5293,15 +5880,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - annees etudes : 3, 3
 - [ ] [Ministère de la Communication : nouveau directeur de l'ISMAC (2019)](https://mjcs.gov.ma/fr/installation-du-nouveau-directeur-de-linstitut-superieur-des-metiers-de-laudiovisuel-et-du-cinema/)
   - etudes : Licence en gestion de la production cinématographique et audiovisuelle à Ouarzazate, ou formation à la production à l'ISMAC.
-
-### Documentaliste
-
-- [ ] [Ministère de la Fonction publique : référentiel des emplois-types (PDF)](https://www.mmsp.gov.ma/sites/default/files/2022-05/Presentation_REC.pdf)
-  - annees etudes : 4, 4
-  - quotidien : Classer et référencer les documents, Tenir une base de données, Aider le public dans ses recherches, Conserver les documents en bon état
-  - debouches : Bibliothèques et centres de documentation des administrations.
-  - bon a savoir : Une grande partie du travail se fait sur ordinateur : il faut créer et tenir à jour une base de données.
-  - etudes : Bac+4 en sciences de l'information et de la documentation.
 
 ### Économiste
 
@@ -5448,20 +6026,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Agence MAP : une maître-chien de la Gendarmerie royale (2021)](https://www.mapexpress.ma/actualite/societe-et-regions/boutaina-mezrane-jeune-maitre-chien-gendarmerie-royale-exemple-bravoure-dabnegation/)
   - bon a savoir : La Gendarmerie a d'autres métiers : maître-chien, médecin…
 
-### Géographe
-
-- [ ] [Université Cadi Ayyad, Marrakech : géomatique et gestion territoriale](https://www.uca.ma/en/formations/initial-training/geomatique-et-gestion-territoriale)
-  - annees etudes : 3, 3
-  - quotidien : Lire et créer des cartes, Analyser des images satellites, Étudier les risques naturels, Aider à préparer des projets pour un territoire
-  - debouches : Bureaux d'études, collectivités territoriales et services publics.
-  - etudes : Deux ans de géographie à l'université, puis licence professionnelle en géomatique, sur dossier, écrit et oral.
-- [ ] [Faculté des lettres de Marrakech : programme géomatique et gestion territoriale](https://flsh.uca.ma/geomatique-et-gestion-territoriale-2/)
-  - quotidien : Lire et créer des cartes, Analyser des images satellites, Étudier les risques naturels, Aider à préparer des projets pour un territoire
-  - bon a savoir : Ce n'est pas seulement apprendre des capitales : on utilise des logiciels de cartes et des images satellites.
-  - etudes : Deux ans de géographie à l'université, puis licence professionnelle en géomatique, sur dossier, écrit et oral.
-- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
-  - annees etudes : 3, 3
-
 ### Géologue
 
 - [ ] [Université Cadi Ayyad : licence géologie appliquée aux ressources minérales](https://www.uca.ma/fr/formations/formation-initiale/geologie-appliquee-aux-ressources-minerales)
@@ -5504,28 +6068,15 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - debouches : Gestion des ressources naturelles et de la biodiversité, études d'impact, enseignement et recherche.
   - etudes : Ingénieur agronome à l'IAV Hassan II, option écologie et management des écosystèmes naturels. L'École nationale forestière d'ingénieurs mène aussi vers la gestion des parcs.
 
-### Greffier
-
-- [ ] [Statut des greffiers, version d'octobre 2024, en arabe (ministère de la Justice)](https://adala.justice.gov.ma/api/uploads/2024/11/01/%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%20%D8%A8%D9%87%D9%8A%D8%A6%D8%A9%20%D9%83%D8%AA%D8%A7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%B6%D8%A8%D8%B7%20(1)-1730453926743.pdf)
-  - annees etudes : 3, 5
-  - quotidien : Assister la justice, dans un tribunal ou une administration de la justice, Accomplir les missions prévues pour son grade
-  - debouches : Ministère de la Justice : c'est un emploi de fonctionnaire, sur concours.
-  - bon a savoir : Il y a trois niveaux : commis de greffe avec le bac, rédacteur judiciaire avec un diplôme de deux ans, mandataire judiciaire avec une licence ou un master.
-  - etudes : Concours du ministère de la Justice selon le diplôme, puis un an de stage, avec au moins six mois de formation.
-- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
-  - annees etudes : 3, 5
-
 ### Guide de tourisme
 
 - [ ] [Loi 05-12 sur les guides de tourisme (PDF)](https://mtaess.gov.ma/wp-content/uploads/2022/04/dahir_guides_loi_05_12_bo_6088_fr.pdf)
   - quotidien : Accompagner les touristes en ville, sur les sites ou en randonnée, Raconter l'histoire, la géographie et la culture, Veiller à leur sécurité
   - debouches : À son compte, dans une société de guides, ou comme salarié d'une entreprise touristique.
   - bon a savoir : Il faut un agrément : nationalité marocaine, 18 ans au moins, aptitude physique et formation. On choisit entre villes et circuits, ou espaces naturels.
-  - etudes : La loi demande une formation, précisée par décret. L'ISTAHT de Ouarzazate a une filière de guide des espaces naturels.
+  - etudes : La loi demande une formation, précisée par décret.
 - [ ] [Ministère du Tourisme : guides de tourisme](https://mtaess.gov.ma/fr/tourisme/metiers-tourisme/guides-de-tourisme/)
   - quotidien : Accompagner les touristes en ville, sur les sites ou en randonnée, Raconter l'histoire, la géographie et la culture, Veiller à leur sécurité
-- [ ] [Ministère du Tourisme : concours des instituts hôteliers 2025-2026 (PDF)](https://mtaess.gov.ma/wp-content/uploads/2025/06/ANNONCE-DU-CONCOURS-DACCES-au-EFPHT-AU-TITRE-DE-2025-2026.pdf)
-  - etudes : La loi demande une formation, précisée par décret. L'ISTAHT de Ouarzazate a une filière de guide des espaces naturels.
 
 ### Gynécologue-obstétricien
 
@@ -5539,20 +6090,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Décret 2-26-342 sur les études de médecine, internat et résidanat (ministère de la Fonction publique, en arabe)](https://mmsp.gov.ma/sites/default/files/publications/D%C3%A9cret%20n%C2%B0%202.26.342.pdf)
   - bon a savoir : On choisit sa spécialité après le doctorat de médecine, pas après le bac. Le nouveau décret prévoit ensuite au moins 3 ans de travail dans le public.
 - [ ] [FMP Casablanca : concours de résidanat 2026, spécialités ouvertes (PDF)](https://www.fmpc.ac.ma/wp-content/uploads/2026/06/Concours-R%C3%A9sidanat-2026.pdf)
-
-### Huissier de justice
-
-- [ ] [Ministère de la Justice : les huissiers de justice (en arabe)](https://justice.gov.ma/%D8%A7%D9%84%D9%85%D9%81%D9%88%D8%B6%D9%88%D9%86-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A6%D9%8A%D9%88%D9%86/)
-  - quotidien : Remettre des convocations et des actes de justice, Faire des constats sur place, sans donner son avis, Faire exécuter les décisions des tribunaux, Rédiger des procès-verbaux, par exemple de ventes aux enchères
-  - debouches : Profession judiciaire, exercée sous le contrôle du président du tribunal de première instance.
-  - bon a savoir : On ne peut pas exercer en même temps un commerce, un emploi salarié ou un métier comme avocat ou notaire, sauf exceptions.
-  - etudes : Licence en droit ou en charia, concours (entre 21 et 45 ans), stage, puis examen de fin de stage.
-- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
-  - annees etudes : 3, 4
-- [ ] [Loi 81.03 sur la profession d'huissier de justice, en arabe (ministère de la Justice)](https://adala.justice.gov.ma/api/uploads/2024/12/11/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.06.23%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2081.03%20%D8%A8%D8%AA%D9%86%D8%B8%D9%8A%D9%85%20%D9%85%D9%87%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%81%D9%88%D8%B6%D9%8A%D9%86%20%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A6%D9%8A%D9%8A%D9%86-1733906892345.pdf)
-  - annees etudes : 3, 4
-  - qualites : Loyauté, Rigueur, Respect du secret professionnel
-- [ ] [Loi 46.21 sur la profession d'huissier de justice, nouveau texte en arabe (ministère de la Justice)](https://adala.justice.gov.ma/api/uploads/2026/06/26/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%201.25.49%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2046.21%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82-1782468659592.pdf) (page pas encore ouverte)
 
 ### Hydrogéologue
 
@@ -5991,20 +6528,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - bon a savoir : Ce n'est pas un premier métier : il faut 10 ans de service pour le primaire et le collège, 7 ans pour le lycée.
   - etudes : Devenir professeur, puis présélection et concours du Centre de formation des inspecteurs, et deux ans d'études.
 
-### Interprète
-
-- [ ] [Université Abdelmalek Essaâdi : École supérieure Roi Fahd de traduction](https://www.uae.ac.ma/etablissements/esrft)
-  - quotidien : Traduire à l'oral, juste après la personne qui parle ou en même temps qu'elle, Passer d'une langue à l'autre : arabe, français, anglais
-  - bon a savoir : C'est une spécialité à part : le concours de l'École Roi Fahd distingue la traduction écrite et la traduction simultanée, c'est-à-dire à l'oral et en direct.
-  - etudes : Licence, puis formation à l'École supérieure Roi Fahd de Tanger, où l'on entre sur concours.
-- [ ] [École Roi Fahd de traduction, Tanger : traduction, communication et médias](https://www.uae.ac.ma/formations/esrft/traduction-communication-et-medias)
-  - annees etudes : 5, 5
-  - quotidien : Traduire à l'oral, juste après la personne qui parle ou en même temps qu'elle, Passer d'une langue à l'autre : arabe, français, anglais
-  - debouches : Administrations, entreprises, organisations internationales, ONG et médias.
-  - etudes : Licence, puis formation à l'École supérieure Roi Fahd de Tanger, où l'on entre sur concours.
-- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
-  - annees etudes : 5, 5
-
 ### Journaliste
 
 - [ ] [ISIC : licence en information et communication](https://isic.ac.ma/fr/licence-en-information-et-communication/)
@@ -6017,16 +6540,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - debouches : Presse écrite, presse électronique, radio, télévision ou agence de presse, comme salarié ou indépendant.
   - bon a savoir : La carte de presse, valable un an, atteste la qualité de journaliste professionnel. Le repos hebdomadaire et les jours fériés peuvent être pris par roulement.
 
-### Juriste d'entreprise
-
-- [ ] [Al Omrane Souss-Massa : poste de cadre juriste (2026)](https://alomrane.gov.ma/Carrieres/Avis-de-recrutement-01-cadre-juriste-h-f-al-omrane-souss-massa)
-  - annees etudes : 4, 5
-  - quotidien : Relire les contrats et conseiller les équipes, Préparer les dossiers en cas de conflit, Chercher un accord à l'amiable, Suivre les avocats, les huissiers et les jugements
-  - qualites : Aisance en arabe et en français, Rigueur et organisation, Capacité d'analyse, Discrétion
-  - debouches : Entreprises publiques ou privées et cabinets de conseil juridique.
-  - bon a savoir : Contrairement à l'avocat, qui a ses propres clients, le juriste travaille pour son entreprise et suit le travail des avocats.
-  - etudes : Bac+4 ou Bac+5 en droit, par exemple en droit des affaires ou en droit public.
-
 ### Kinésithérapeute
 
 - [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
@@ -6038,28 +6551,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - quotidien : Faire un bilan et construire un plan de traitement, Rééduquer par le massage, les exercices et les appareils, Conseiller et prévenir, Suivre les progrès du patient
   - debouches : Hôpitaux et services publics, ou privé : à son compte, en groupe ou comme salarié.
   - bon a savoir : Dans le privé, il faut une autorisation de l'administration, avec le diplôme demandé.
-
-### Linguiste
-
-- [ ] [Faculté des lettres Dhar El Mahraz, Fès : master sciences du langage (PDF)](https://www.fldm.usmba.ac.ma/wp-content/uploads/2020/10/Master-SDL-S.ELAYACHI-Depliant.pdf)
-  - annees etudes : 5, 8
-  - quotidien : Étudier les sons, les mots et la construction des phrases, Analyser des données et vérifier des hypothèses, Travailler avec l'informatique sur les langues
-  - debouches : Recherche et enseignement supérieur, technologies des langues, vocabulaire spécialisé, édition numérique et communication.
-  - bon a savoir : Langues et informatique vont ensemble : le master de Fès commence par une initiation au traitement automatique des langues.
-  - etudes : Licence d'études françaises, puis master en sciences du langage, sur dossier et tests, et parfois doctorat.
-- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
-  - annees etudes : 5, 8
-
-### Magistrat
-
-- [ ] [Loi organique 106-13 sur le statut des magistrats (ministère de la Justice)](https://adala.justice.gov.ma/api/uploads/2024/12/20/Dahir%20n%C2%B0%201-16-41%20portant%20promulgation%20de%20la%20loi%20organique%20n%C2%B0%20106-13%20portant%20statut%20des%20magistrats-1734703993053.pdf)
-  - quotidien : Au siège : appliquer la loi de façon impartiale et rendre des décisions, Au parquet : veiller à l'application de la loi, Travailler dans un tribunal, une cour d'appel ou à la Cour de cassation, Continuer à se former pendant toute la carrière
-  - qualites : Impartialité, Indépendance, Intégrité, Réserve
-  - debouches : Tribunaux, cours d'appel et Cour de cassation, au siège ou au parquet.
-  - bon a savoir : Un magistrat ne peut pas adhérer à un parti politique ou à un syndicat, ni avoir une autre activité professionnelle.
-  - etudes : Diplôme universitaire, concours des attachés de justice (45 ans au maximum), formation à l'Institut supérieur de la magistrature, puis examen final.
-- [ ] [Institut supérieur de la magistrature : règlement intérieur (PDF)](https://ism.ma/wp-content/uploads/2023/01/reglement_fr.pdf)
-  - etudes : Diplôme universitaire, concours des attachés de justice (45 ans au maximum), formation à l'Institut supérieur de la magistrature, puis examen final.
 
 ### Maître-chien
 
@@ -6226,21 +6717,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - bon a savoir : On choisit sa spécialité après le doctorat de médecine, pas après le bac. Le nouveau décret prévoit ensuite au moins 3 ans de travail dans le public.
 - [ ] [FMP Casablanca : concours de résidanat 2026, spécialités ouvertes (PDF)](https://www.fmpc.ac.ma/wp-content/uploads/2026/06/Concours-R%C3%A9sidanat-2026.pdf)
 
-### Notaire
-
-- [ ] [Loi 32.09 sur la profession de notaire, en arabe (ministère de la Justice)](https://adala.justice.gov.ma/api/uploads/2024/12/09/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%201.11.179%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2032.09%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%AA%D9%86%D8%B8%D9%8A%D9%85%20%D9%85%D9%87%D9%86%D8%A9%20%D8%A7%D9%84%D8%AA%D9%88%D8%AB%D9%8A%D9%82-1733737983421.pdf)
-  - annees etudes : 7, 7
-  - quotidien : Recevoir et rédiger des actes officiels, Vérifier l'identité des parties et les documents, Expliquer aux parties les effets de leur signature, Conserver les originaux et délivrer des copies
-  - qualites : Probité, Impartialité, Respect du secret professionnel, Rigueur
-  - debouches : Profession libérale, seul ou en association avec d'autres notaires.
-  - bon a savoir : Le notaire est responsable de ses erreurs et doit avoir une assurance. Il ne peut pas exercer un commerce en même temps.
-  - etudes : Licence en droit, concours (entre 23 et 45 ans), un an à l'institut du notariat, puis trois ans de stage et un examen professionnel.
-- [ ] [Ministère de la Justice : les notaires (en arabe)](https://justice.gov.ma/%D8%A7%D9%84%D9%85%D9%88%D8%AB%D9%82%D9%88%D9%86/)
-  - annees etudes : 7, 7
-  - etudes : Licence en droit, concours (entre 23 et 45 ans), un an à l'institut du notariat, puis trois ans de stage et un examen professionnel.
-- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
-  - annees etudes : 7, 7
-
 ### Océanographe
 
 - [ ] [Faculté des Sciences Aïn Chock : master environnement marin (PDF)](https://fsac.univh2c.ma/front/docs/formations/MR/EMGBR.pdf)
@@ -6273,21 +6749,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - debouches : À bord, puis à terre : compagnies maritimes, ports, pilotage, expertise ou formation.
   - bon a savoir : Il y a une visite médicale stricte : vue, vision des couleurs, audition. L'asthme, le diabète, l'épilepsie et le bégaiement sont éliminatoires. Il faut avoir 23 ans au plus.
   - etudes : Ingénieur en sciences navales à l'ISEM de Casablanca, en 3 ans, par le concours national commun après les classes préparatoires. Une autre voie existe avec un bac+2, s'il reste des places.
-
-### Officier de marine
-
-- [ ] [Agence MAP : les métiers de la Marine Royale (2021)](https://www.mapnews.ma/fr/dossier/marine-royale-des-femmes-courage-%C3%A0-la-conqu%C3%AAte-du-grand-bleu)
-  - quotidien : Surveiller la navigation au radar et calculer la route, Participer à la garde côtière et au secours en mer, Assurer des tours de garde à bord, appelés quarts, Prendre part aux manœuvres navales
-  - bon a savoir : L'École Royale Navale recrute des femmes officiers depuis 2014.
-- [ ] [Agence MAP : l'École Royale Navale de Casablanca](https://www.mapexpress.ma/actualite/societe-et-regions/lecole-royale-navale-casablanca-femmes-barre/)
-  - annees etudes : 4, 5
-  - quotidien : Surveiller la navigation au radar et calculer la route, Participer à la garde côtière et au secours en mer, Assurer des tours de garde à bord, appelés quarts, Prendre part aux manœuvres navales
-  - debouches : Frégates et autres unités de la Marine Royale, encadrement, enseignement et postes techniques.
-  - etudes : École Royale Navale de Casablanca : cycle ingénieur en 5 ans, ou cycle licence en 4 ans.
-- [ ] [Agence MAP : Marine Royale, la formation des officiers (2020)](https://www.mapexpress.ma/actualite/opinions-et-debats/marine-royale-les-femmes-manoeuvre/)
-  - debouches : Frégates et autres unités de la Marine Royale, encadrement, enseignement et postes techniques.
-  - bon a savoir : L'École Royale Navale recrute des femmes officiers depuis 2014.
-- [ ] [Forces Armées Royales : portail de recrutement](https://recrutement.far.ma/Concours?categorieId=3) (page pas encore ouverte)
 
 ### Officier de pêche
 
@@ -6348,13 +6809,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Organisateur d'événements
 
 - [ ] [ISTAHT Tanger : tourisme d'affaires et événementiel](https://istahttanger.ma/tourisme-daffaires-et-evenementiel/)
-  - annees etudes : 2, 2
   - quotidien : Concevoir l'événement, Organiser le matériel et la logistique
   - debouches : Chef de projet événementiel, promotion et vente d'événements, responsable des banquets.
-  - bon a savoir : La formation de Tanger prévoit 600 heures de stage sur deux ans.
-  - etudes : Tourisme d'affaires et événementiel à l'ISTAHT de Tanger, en 2 ans après le bac.
-- [ ] [Ministère du Tourisme : concours des instituts hôteliers 2025-2026 (PDF)](https://mtaess.gov.ma/wp-content/uploads/2025/06/ANNONCE-DU-CONCOURS-DACCES-au-EFPHT-AU-TITRE-DE-2025-2026.pdf)
-  - etudes : Tourisme d'affaires et événementiel à l'ISTAHT de Tanger, en 2 ans après le bac.
 - [ ] [Université Cadi Ayyad : master communication, médias et industries créatives](https://www.uca.ma/fr/formations/formation-initiale/communication-medias-et-industries-creatives)
   - qualites : Créativité, Autonomie, Travail en groupe
 
@@ -6635,26 +7091,20 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Responsable d'hébergement
 
 - [ ] [ISTAHT Tanger : assistant de direction d'hébergement](https://istahttanger.ma/index.php/assistant-de-direction-dhebergement/)
-  - annees etudes : 2, 3
   - quotidien : Coordonner les différents services, Piloter une équipe, Participer à la gestion de l'hôtel
   - debouches : Responsable d'étages, responsable d'hébergement, assistant de direction ou chef de service.
-  - bon a savoir : La formation de Tanger se fait en alternance : une partie à l'institut, une partie en entreprise.
-  - etudes : Assistant de direction d'hébergement à l'ISTAHT de Tanger, ou cycle normal de l'ISITT.
 - [ ] [ISITT Tanger : cycle normal](https://www.isitt.ma/index.php/formations/cycle-normal)
-  - annees etudes : 2, 3
-  - etudes : Assistant de direction d'hébergement à l'ISTAHT de Tanger, ou cycle normal de l'ISITT.
+  - annees etudes : 3, 3
+  - etudes : Cycle normal de l'ISITT, à Tanger.
 
 ### Responsable de restaurant
 
 - [ ] [ISTAHT Tanger : gestion et ingénierie de la restauration](https://istahttanger.ma/index.php/gestion-et-ingenierie-de-la-restauration/)
-  - annees etudes : 2, 3
   - quotidien : Encadrer et évaluer le personnel, Contrôler la qualité du service, Rendre l'activité rentable, Assurer le suivi administratif
   - debouches : Restaurants traditionnels, gastronomiques, à thème ou collectifs, et restauration d'hôtel.
-  - bon a savoir : La formation comprend un stage de 60 heures la première année, puis de 320 heures la deuxième.
-  - etudes : Gestion et ingénierie de la restauration à l'ISTAHT de Tanger, ou cycle normal de l'ISITT.
 - [ ] [ISITT Tanger : cycle normal](https://www.isitt.ma/index.php/formations/cycle-normal)
-  - annees etudes : 2, 3
-  - etudes : Gestion et ingénierie de la restauration à l'ISTAHT de Tanger, ou cycle normal de l'ISITT.
+  - annees etudes : 3, 3
+  - etudes : Cycle normal de l'ISITT, à Tanger.
 
 ### Responsable des ressources humaines
 
@@ -6700,14 +7150,10 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Responsable qualité et hygiène en hôtellerie
 
 - [ ] [ISTAHT Tanger : gestion de la qualité, de l'hygiène et de la salubrité](https://istahttanger.ma/index.php/gestion-de-la-qualite-hygiene-et-salubrite-en-tourisme-hotellerie-et-restauration/)
-  - annees etudes : 2, 2
   - quotidien : Repérer les risques pour la santé, le travail et l'environnement, Mettre en place des règles de qualité, d'hygiène et de sécurité, Former et conseiller les équipes
   - qualites : Aisance en communication, Sens des relations humaines
   - debouches : Directeur qualité, responsable qualité et sécurité, responsable de l'expérience client.
   - bon a savoir : Convaincre fait partie du métier : il faut que les équipes comprennent pourquoi une règle existe.
-  - etudes : Gestion de la qualité, de l'hygiène et de la salubrité à l'ISTAHT de Tanger, en 2 ans après le bac.
-- [ ] [Ministère du Tourisme : formation professionnelle (PDF, 2023)](https://mtaess.gov.ma/wp-content/uploads/2023/05/Formation-Professionnelle.pdf)
-  - etudes : Gestion de la qualité, de l'hygiène et de la salubrité à l'ISTAHT de Tanger, en 2 ans après le bac.
 
 ### Restaurateur d'œuvres et de patrimoine
 
@@ -6743,24 +7189,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Serveur
 
 - [ ] [ISTAHT Tanger : service de la restauration](https://istahttanger.ma/index.php/service-de-la-restauration/)
-  - annees etudes : 2, 2
   - quotidien : Accueillir les clients, Assurer le service au restaurant, au bar ou en libre-service, Réaliser certaines préparations
   - debouches : Restaurant, banquet, service en chambre, puis demi-chef de rang et chef de rang.
-  - bon a savoir : La formation prévoit plusieurs stages sur deux ans, dont 180 heures en milieu professionnel la deuxième année.
-  - etudes : Service de la restauration à l'ISTAHT de Tanger, en 2 ans. Il faut avoir terminé la 2e année du bac.
-- [ ] [Ministère du Tourisme : formation professionnelle (PDF, 2023)](https://mtaess.gov.ma/wp-content/uploads/2023/05/Formation-Professionnelle.pdf)
-  - etudes : Service de la restauration à l'ISTAHT de Tanger, en 2 ans. Il faut avoir terminé la 2e année du bac.
-
-### Sociologue
-
-- [ ] [Faculté des lettres de Marrakech : licence de sociologie appliquée (en arabe)](https://flsh.uca.ma/sociologie-appliquee-aux-dynamiques-societale/)
-  - annees etudes : 3, 5
-  - quotidien : Mener des enquêtes sur le terrain, Utiliser des entretiens et des statistiques, Étudier la ville, le monde rural, le travail ou la santé
-  - bon a savoir : Il y a aussi des chiffres : le programme de Marrakech comprend des méthodes de calcul et des statistiques sociales.
-  - etudes : Licence de sociologie en faculté des lettres, ouverte avec le bac, puis master.
-- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
-  - annees etudes : 3, 5
-  - etudes : Licence de sociologie en faculté des lettres, ouverte avec le bac, puis master.
 
 ### Statisticien
 
@@ -6807,19 +7237,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - annees etudes : 3, 3
   - quotidien : Préparer le matériel de prise de son, Placer les micros et régler la table de mixage, Vérifier la qualité du son, Entretenir le matériel
   - qualites : Écoute fine, Sens de l'organisation, Travail en équipe, Connaissances en musique et en acoustique
-
-### Traducteur
-
-- [ ] [École Roi Fahd de traduction, Tanger : traduction arabe, anglais, français](https://www.uae.ac.ma/formations/esrft/arabic-english-french-translation-0)
-  - annees etudes : 5, 5
-  - quotidien : Traduire des textes généraux, puis spécialisés : droit, économie, relations internationales, Utiliser des logiciels de traduction et l'intelligence artificielle, Relire et corriger une traduction
-  - debouches : Agences de traduction, organisations internationales, ministères, Parlement, médias, ambassades.
-  - bon a savoir : L'intelligence artificielle fait maintenant partie du métier : l'École Roi Fahd l'enseigne, avec la correction des traductions automatiques.
-  - etudes : Licence, puis école de traduction, par exemple l'École supérieure Roi Fahd à Tanger, après une présélection et un concours.
-- [ ] [Université Abdelmalek Essaâdi : École supérieure Roi Fahd de traduction](https://www.uae.ac.ma/etablissements/esrft)
-  - etudes : Licence, puis école de traduction, par exemple l'École supérieure Roi Fahd à Tanger, après une présélection et un concours.
-- [ ] [FSJES Marrakech : système pédagogique (licence, master, doctorat)](https://fsjes.uca.ma/systeme-pedagogique/)
-  - annees etudes : 5, 5
 
 ### Transitaire en douane
 
@@ -6918,14 +7335,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ISIC : avis de concours 2026-2027 (PDF)](https://isic.ac.ma/wp-content/uploads/2026/05/Avis-concours-dacces-les-3-cycles-de-formation_2026-2027.pdf)
   - matieres utiles : Arabe, Français, Une troisième langue
 
-### Droit
-
-- [ ] [FSJES Souissi : guide 2019-2020 (PDF)](https://www.um5.ac.ma/um5/sites/default/files/docs/academique/Livret%20FSJES-Souissi.pdf)
-  - etudes : Une culture juridique générale, la méthode de recherche et les langues. En arabe, la spécialisation commence au cinquième semestre.
-  - debouches : Administrations et collectivités locales, professions juridiques et judiciaires, entreprises, ou poursuite en master.
-- [ ] [FSJES Salé : licence de droit en français (PDF)](https://fsjes-sale.um5.ac.ma/sites/default/files/Droit%20en%20fran%C3%A7ait.pdf)
-  - idee recue : Ce n'est pas réservé aux bacs littéraires : à Salé, la licence de droit en français accepte toutes les séries.
-
 ### Eau, énergie et environnement
 
 - [ ] [ENSC Kénitra : technologie de l'eau et de l'énergie](https://ensc.uit.ac.ma/technologie-de-leau-et-de-lenergie/)
@@ -6947,14 +7356,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Décret 2-11-672 sur les CRMEF, version 2024, en arabe (PDF)](https://crmef-ms.ac.ma/uploads/textes-reglementaires/decret-2-11-672-crmef-consolide-2024.pdf)
   - idee recue : La licence d'éducation ne suffit pas pour enseigner dans le public : il faut ensuite un concours et un an de formation.
 
-### Histoire et patrimoine
-
-- [ ] [INSAP Rabat : à propos et débouchés](https://insap.ac.ma/a-propos)
-  - debouches : L'État, des agences, des collectivités locales ou le privé : archéologie, monuments historiques, musées, inventaire et restauration.
-  - idee recue : Ce n'est pas que des fouilles : on peut aussi diriger un établissement culturel ou s'occuper d'un musée.
-- [ ] [INSAP Rabat : concours du cycle fondamental 2025-2026](https://insap.ac.ma/concours/cycle-fondamental)
-  - etudes : Le cycle fondamental de l'INSAP, à Rabat, dure trois ans. On y entre avec le bac, sur concours, à 25 ans au maximum.
-
 ### Informatique
 
 - [ ] [ENSA Safi : filières informatique et données (PDF)](https://ensas.uca.ma/contenu/filieres/new/info.pdf)
@@ -6975,23 +7376,13 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ENSA El Jadida : formation initiale et débouchés](https://www.ensaj.ucd.ac.ma/formation-initiale-2/)
   - debouches : Bureaux d'études, production, qualité, maintenance, logistique ou conseil, dans l'industrie, le bâtiment et les travaux publics, les services et l'administration.
 
-### Langues, lettres et traduction
-
-- [ ] [Faculté des lettres Dhar El Mahraz, Fès : études anglaises](https://www.fldm.usmba.ac.ma/formation/cycle-licence-fondamentale/l-l-anglaises/)
-  - etudes : Une licence à la faculté des lettres. En études anglaises, à Fès et à Marrakech : grammaire, rédaction, expression orale, littérature, linguistique et traduction.
-  - debouches : Enseignement, traduction, interprétariat, culture, communication, médias, fonction publique et tourisme.
-- [ ] [Université Cadi Ayyad, Marrakech : études littéraires avancées (anglais)](https://www.uca.ma/fr/formations/formation-initiale/advanced-literary-studies)
-  - etudes : Une licence à la faculté des lettres. En études anglaises, à Fès et à Marrakech : grammaire, rédaction, expression orale, littérature, linguistique et traduction.
-  - debouches : Enseignement, traduction, interprétariat, culture, communication, médias, fonction publique et tourisme.
-  - idee recue : Étudier une langue, ce n'est pas seulement lire des romans : à Marrakech, le programme contient aussi une introduction à l'intelligence artificielle et la prise de parole en public.
-
 ### Militaire
 
 - [ ] [École Mohammadia d'Ingénieurs : formation militaire](https://www.emi.ac.ma/formation/formation-militaire/)
   - etudes : À l'École Mohammadia d'Ingénieurs : une instruction militaire théorique, technique et pratique et du sport, en plus de la formation d'ingénieur.
-  - debouches : Officier après une école militaire : Académie Royale Militaire, École Royale de l'Air, École Royale Navale, école du service de santé, Gendarmerie Royale. L'École Mohammadia mène au grade d'officier de réserve.
+  - debouches : Officier après une école militaire : Académie Royale Militaire, École Royale de l'Air, école du service de santé, Gendarmerie Royale. L'École Mohammadia mène au grade d'officier de réserve.
 - [ ] [Maroc.ma : allocution royale aux lauréats des écoles militaires](https://maroc.ma/fr/discours-messages-royaux/lallocution-de-sm-le-roi-mohammed-vi-lors-de-la-ceremonie-de-prestation-de-serment-par-les-officiers)
-  - debouches : Officier après une école militaire : Académie Royale Militaire, École Royale de l'Air, École Royale Navale, école du service de santé, Gendarmerie Royale. L'École Mohammadia mène au grade d'officier de réserve.
+  - debouches : Officier après une école militaire : Académie Royale Militaire, École Royale de l'Air, école du service de santé, Gendarmerie Royale. L'École Mohammadia mène au grade d'officier de réserve.
   - idee recue : Tout ne se passe pas au combat : il existe aussi une école militaire pour les services de santé.
 - [ ] [Forces Armées Royales : portail de recrutement](https://recrutement.far.ma/Concours?categorieId=3) (page pas encore ouverte)
 
@@ -7015,17 +7406,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Faculté des sciences Semlalia, Marrakech : licence sciences de la vie](https://www.uca.ma/fssm/fr/departement/biologie/licence-detudes-fondamentales-sciences-de-la-vie)
   - etudes : Une licence dans une faculté des sciences. À Marrakech, la physique commence par une base en physique, maths et chimie. En sciences de la vie : biologie cellulaire, biochimie, physiologie animale.
   - debouches : Enseignement, concours de la fonction publique, entreprises, ou suite des études en master et en école d'ingénieurs.
-
-### Sciences humaines et sociales
-
-- [ ] [Faculté des lettres de Marrakech : programme de la licence de psychologie](https://flsh.uca.ma/psychologie-sociale-du-travail-et-des-organisations/)
-  - etudes : Une licence à l'université. En psychologie, à Marrakech : psychologie sociale, clinique, du développement et statistiques. À Agadir, une licence mêle sociologie, psychologie, anthropologie et travail social.
-  - idee recue : La psychologie, ce n'est pas seulement écouter : on apprend aussi les statistiques, les tests et la biologie du comportement.
-- [ ] [Université Cadi Ayyad, Marrakech : psychologie sociale du travail](https://www.uca.ma/fr/formations/formation-initiale/%D8%B9%D9%84%D9%85-%D8%A7%D9%84%D9%86%D9%81%D8%B3-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A-%D9%84%D9%84%D8%B9%D9%85%D9%84-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85%D8%A7%D8%AA)
-  - debouches : Ressources humaines, conseil en recrutement, prévention des risques psychosociaux au travail, éducation spécialisée, métiers de la culture.
-- [ ] [Université Ibn Zohr, Agadir : métiers de la culture et travail social](https://www.uiz.ac.ma/node/936)
-  - etudes : Une licence à l'université. En psychologie, à Marrakech : psychologie sociale, clinique, du développement et statistiques. À Agadir, une licence mêle sociologie, psychologie, anthropologie et travail social.
-  - debouches : Ressources humaines, conseil en recrutement, prévention des risques psychosociaux au travail, éducation spécialisée, métiers de la culture.
 
 ### Sport
 
@@ -7093,7 +7473,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [AMCI : répertoire des établissements 2025-2026](https://www.amci.ma/sites/default/files/2025-07/repertoire-des-etablissements-2025-2026.pdf)
   - voies / duree : 5 ans pour un diplôme d'ingénieur ou de l'ENCG, 6 ans pour la médecine.
   - voies / duree : 2 ans.
-  - voies / duree : 2 ans à l'institut de tourisme ISTAHT de Tanger, 3 ans pour une licence en soins infirmiers, 6 ans pour l'architecture.
+  - voies / duree : 3 ans pour une licence en soins infirmiers, 6 ans pour l'architecture.
   - diplomes / annees : 2, 2
   - diplomes / annees : 5, 5
   - diplomes / annees : 6, 6
@@ -7104,9 +7484,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Classes préparatoires : rapport de rentrée 2025-2026 (PDF)](https://www.cpge.ac.ma/documents/Cont/RapRentreeCPGE2526.pdf)
   - voies / duree : 2 ans.
   - voies / ensuite : Une école d'ingénieurs avec le Concours national commun, ou une école de commerce avec un autre concours.
-- [ ] [ISTAHT Tanger : tourisme d'affaires et événementiel, technicien spécialisé](https://istahttanger.ma/tourisme-daffaires-et-evenementiel/)
-  - voies / duree : 2 ans à l'institut de tourisme ISTAHT de Tanger, 3 ans pour une licence en soins infirmiers, 6 ans pour l'architecture.
-  - diplomes / annees : 2, 2
 - [ ] [ENA Rabat : modalités d'accès](https://www.enarabat.ac.ma/modalite-dacces-modalite-dacces/)
   - voies / acces : Souvent un concours, propre à l'école ou commun à plusieurs. Par exemple pour l'architecture, les ISPITS et l'ISCAE.
 - [ ] [Maroc.ma : communiqué du ministère de la Santé sur le concours des ISPITS (2025)](https://www.maroc.ma/fr/actualites/concours-dacces-aux-ispits-le-ministere-de-la-sante-affirme-son-engagement-pour-lequite-et)
@@ -7131,7 +7508,7 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 ### Définitions
 
 - [ ] [Université Moulay Ismaïl : rapport sur l'éducation de qualité (accès ouvert et accès régulé, DUT)](https://iro.umi.ac.ma/wp-content/uploads/2021/10/ODD-4-A1-Rapport-QualitA%C2%A9-Education-UMI.pdf)
-  - termes / Accès ouvert : On peut s'inscrire dès qu'on a le bac, sans concours, dans la limite des places. C'est le cas de beaucoup de facultés : sciences, lettres, droit et économie.
+  - termes / Accès ouvert : On peut s'inscrire dès qu'on a le bac, sans concours, dans la limite des places. C'est le cas, par exemple, des facultés des sciences.
   - termes / Accès régulé : Il ne suffit pas d'avoir le bac : l'école choisit parmi les candidatures, sur dossier, sur concours, ou les deux. Exemples : ENSA, ENCG, FST, EST.
   - termes / DUT : Diplôme universitaire de technologie. Deux ans après le bac, dans une EST, avec beaucoup de pratique.
   - termes / ENS : École normale supérieure. Elle prépare aux métiers de l'enseignement. Elle choisit parmi les candidatures.
@@ -7187,8 +7564,6 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - termes / FST : Faculté des sciences et techniques. Une faculté publique à accès régulé : deux ans de base commune, puis une spécialité.
 - [ ] [ENSAM Casablanca : deux années préparatoires](https://ensam-casa.ma/filieres/details?id=47)
   - termes / Diplôme d'ingénieur d'État : Le diplôme public d'ingénieur, obtenu cinq ans après le bac.
-- [ ] [ISTAHT Tanger : tourisme d'affaires et événementiel, technicien spécialisé](https://istahttanger.ma/tourisme-daffaires-et-evenementiel/)
-  - termes / Technicien spécialisé : Un diplôme court, après le bac, pour apprendre un métier précis. On le prépare par exemple en 2 ans à l'ISTAHT de Tanger, dans l'hôtellerie et le tourisme.
 - [ ] [FMP Marrakech : guide de l'étudiant 2024 (PDF)](https://www.fmpm.uca.ma/wp-content/uploads/2024/10/Guide-de-le%CC%81tudiant-FMPM-2024.pdf)
   - termes / Internat : Deux sens. À l'école : le logement sur place. En médecine : des années de travail à l'hôpital, sur concours, pour devenir spécialiste.
   - termes / Résidanat : Le concours et les années de formation pour devenir médecin spécialiste, après le doctorat de médecine.

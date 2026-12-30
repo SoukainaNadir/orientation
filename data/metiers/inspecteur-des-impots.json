@@ -3,7 +3,6 @@
   "nom": "Inspecteur des impôts",
   "en_gros": "C'est la personne qui vérifie que les impôts sont bien calculés et payés. Cet argent sert à tout le pays. Exemple : elle compare ce qu'une entreprise a déclaré avec ses factures.",
   "domaines": [
-    "droit",
     "commerce-gestion"
   ],
   "moins_connu": true,

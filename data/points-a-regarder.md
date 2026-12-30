@@ -5,7 +5,6 @@
 - **ENFI :** pas d'accès direct après le bac. Les conditions de la sélection après les deux années de préparation ne sont pas publiées sur le site de l'école.
 - **Infirmier :** les secteurs d'exercice viennent d'un avant-projet de loi (43-13), pas du texte définitif.
 - **Limite d'âge des ENA :** moins de 25 ans selon Agadir, moins de 22 ans selon Rabat et Oujda.
-- **Avocat :** une loi de 2026 (66.23) demande un master en droit. La page du ministère de la Justice montre encore l'ancienne règle.
 - **ISITT :** le seuil de 14/20 vient de l'avis 2024-2025. L'avis 2026 n'a pas pu être lu.
 - **INBA et ISADAC :** la durée reste « à vérifier », car les sources officielles se contredisent.
 - **AMCI :** ce répertoire vise les candidats étrangers. Il ne sert plus que pour les durées et les diplômes, jamais pour les conditions d'accès : la construction le refuse.
@@ -13,8 +12,6 @@
 - **Topographie à l'IAV :** le document de 2020 cite plusieurs durées ; la fiche retient 5 ans.
 - **APESA :** les bacs acceptés, l'âge et les 480 places viennent de 9rayti et de Tawjihnet. L'avis officiel n'est plus accessible.
 - **ISPM :** l'avis officiel 2026 n'a pas été trouvé sur le site de l'institut. Deux sources secondaires citent trois épreuves, maths comprises, et un seuil de 12/20 (13/20 dans l'avis officiel de 2025).
-- **INSAP :** les trois filières et les épreuves de 2026 viennent d'Etudiant.ma. La conservation-restauration n'y figure pas.
-- **INAS Tanger :** l'âge, les bacs et les dates de l'écrit et de l'oral viennent de Tawjihnet. Le début des inscriptions diffère selon les sites (1er ou 7 juillet 2026).
 - **École militaire de santé (ERSSM) :** l'âge, la taille et le seuil viennent de 9rayti : à confirmer sur recrutement.far.ma.
 - **ISEM :** l'ouverture de l'architecture navale et de la licence en hydrographie n'est pas confirmée.
 - **Facultés des sciences :** la brochure de Tétouan date de 2023-2024. L'accès à Marrakech reste à trouver.
@@ -24,11 +21,10 @@
 - **FST, licences et cycles d'ingénieur :** les places des troncs communs viennent de la note du ministère. Les listes de licences et de cycles d'ingénieur viennent des sites des facultés, souvent sans année. À Fès, le guide 2025 et la page « Formation initiale » ne donnent pas la même liste : la fiche suit le guide.
 - **FST Taourirt et Guelmim :** la liste des licences reste à trouver, comme celle des cycles d'ingénieur de Taourirt.
 - **Positions relevées sur OpenStreetMap :** le repère de la FST Guelmim a été posé par des contributeurs, sans contour du bâtiment.
-- **Positions relevées sur Wikidata :** AIAC, École des beaux-arts de Casablanca, EST Agadir, FST Fès et faculté des lettres Dhar El Mehraz. Celle de l'EST Agadir est approximative.
+- **Positions relevées sur Wikidata :** AIAC, École des beaux-arts de Casablanca, EST Agadir et FST Fès. Celle de l'EST Agadir est approximative.
 - **Adresses et téléphones :** quand le site de l'école n'a pas pu être lu, ils viennent de 9rayti ou d'Etudiant.ma et portent la mention « Source secondaire ». Certaines de ces pages sont anciennes : appeler avant de se déplacer.
 - **ISPITS, adresses :** elles viennent de 9rayti, qui cite encore l'ancien nom (IFCS). Celle de Marrakech n'est pas reprise : 9rayti la place dans la médina, alors que Google Maps montre l'hôpital Ibn Tofaïl. Aucun téléphone n'a été trouvé.
 - **Adresses anciennes écartées :** ENCG Béni Mellal (l'école a un nouveau siège au campus M'ghila) et le téléphone de l'ENSA Fès, donné avec une ancienne adresse.
-- **Faculté de droit et d'économie de Marrakech (FSJES) :** le site de l'université liste maintenant deux facultés, « Sciences juridiques et politiques » et « Économie et gestion ». La fiche reste à séparer en deux.
 - **ESEF Agadir :** le site donne deux lieux, Aït Melloul et le nouveau complexe universitaire d'Agadir.
 - **Positions relevées sur Google Maps :** quatre sont à confirmer en premier. EST Ouarzazate : la fiche n'a pas de site officiel. EST Taounate : le repère montre l'Agence nationale des plantes médicinales. ISPITS Tanger : deux sites existent, le repère montre celui de la ville. ISPITS Guelmim : fiche presque vide. Celle de l'ESMAB est le campus de l'Université privée de Fès, et celle de la FMP Errachidia montre ses locaux provisoires à la FST.
 - **Positions approximatives, au centre-ville :** EST, ISPITS et ENCG d'Al Hoceïma, ISPITS Zagora, FMP Kénitra et FMP Settat. Adresse exacte à confirmer.

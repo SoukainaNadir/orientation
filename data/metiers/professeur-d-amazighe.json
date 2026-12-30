@@ -3,8 +3,7 @@
   "nom": "Professeur d'amazighe",
   "en_gros": "C'est la personne qui apprend aux enfants à parler, lire et écrire l'amazighe, une langue officielle du Maroc. Elle utilise l'alphabet tifinaghe. Exemple : les élèves apprennent une chanson, puis écrivent ses mots au tableau.",
   "domaines": [
-    "enseignement",
-    "langues-traduction"
+    "enseignement"
   ],
   "moins_connu": true,
   "resume": "Apprendre la langue amazighe aux enfants de l'école primaire.",

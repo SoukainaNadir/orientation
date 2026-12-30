@@ -30,12 +30,6 @@
     "couleur": "#77777f"
   },
   {
-    "id": "fsjes",
-    "nom": "FSJES",
-    "nom_complet": "Faculté des sciences juridiques, économiques et sociales",
-    "couleur": "#b06fc4"
-  },
-  {
     "id": "esef",
     "nom": "ESEF",
     "nom_complet": "École supérieure de l'éducation et de la formation",
@@ -112,12 +106,6 @@
     "nom": "Sport",
     "nom_complet": "Institut du sport",
     "couleur": "#7d1f1f"
-  },
-  {
-    "id": "flsh",
-    "nom": "FLSH",
-    "nom_complet": "Faculté des lettres et des sciences humaines",
-    "couleur": "#7f96c9"
   },
   {
     "id": "faculte-sciences",

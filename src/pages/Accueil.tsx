@@ -9,7 +9,8 @@ export function Accueil() {
   const suivi = useSuivi();
   const elements = catalogue.checklist.groupes.flatMap((g) => g.elements);
   const faits = elements.filter((e) => suivi.coches.includes(e.id)).length;
-  const nbEcoles = Object.keys(suivi.ecoles).length;
+  // Une école retirée de l'application reste dans le suivi, sans fiche.
+  const nbEcoles = Object.keys(suivi.ecoles).filter((id) => ecoles.has(id)).length;
   const aRepondu = suivi.reponses.length > 0;
   const semaine = ficheDeLaSemaine();
   const echeances = prochainesEcheances().slice(0, 3);
