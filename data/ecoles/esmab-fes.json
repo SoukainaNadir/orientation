@@ -6,6 +6,14 @@
   "type": "institut-specialise",
   "voie": "universite",
   "secteur": "privé",
+  "reconnu_etat": {
+    "valeur": "oui",
+    "annee": null,
+    "sources": [
+      "reconnus-etat"
+    ],
+    "note": "Par l'Université privée de Fès, dont l'ESMAB fait partie : reconnaissance renouvelée jusqu'en 2026-2027 (décret n° 2.23.659 du 9 octobre 2023)."
+  },
   "ville": "fes",
   "domaines": [
     "architecture",
@@ -119,6 +127,13 @@
       "url": "https://www.google.com/maps?q=34.0069335,-5.0166373",
       "officielle": false,
       "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "reconnus-etat",
+      "titre": "Liste des établissements privés reconnus par l'État, copiée par Tawjihnet (PDF)",
+      "url": "https://tawjihnet.net/actualites/wp-content/uploads/2025/01/tawjihnet-net-Liste-des-universites-et-etablissements-reconnus-par-lEtat.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-30"
     }
   ],
   "statut_verification": "à vérifier",

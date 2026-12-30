@@ -2622,6 +2622,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - acces / conditions : Tout baccalauréat ou diplôme équivalent. Dossier avec les notes, les motivations et des travaux, puis entretien oral.
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.0069335,-5.0166373)
   - coordonnees : 34.0069335, -5.0166373
+- [ ] [Liste des établissements privés reconnus par l'État, copiée par Tawjihnet (PDF)](https://tawjihnet.net/actualites/wp-content/uploads/2025/01/tawjihnet-net-Liste-des-universites-et-etablissements-reconnus-par-lEtat.pdf) **(source secondaire)**
+  - reconnu etat : oui
 
 ### Faculté de médecine dentaire de Casablanca
 
