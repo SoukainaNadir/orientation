@@ -7,16 +7,6 @@
   ],
   "moins_connu": false,
   "resume": "Préparer des plats et faire tourner une cuisine.",
-  "annees_etudes": {
-    "valeur": {
-      "min": 2,
-      "max": 2
-    },
-    "annee": null,
-    "sources": [
-      "istaht-cuisine"
-    ]
-  },
   "journee_type": [
     {
       "moment": "Le matin",
@@ -72,20 +62,17 @@
     ]
   },
   "bon_a_savoir": {
-    "valeur": "La formation de Tanger prévoit deux stages : 60 heures la première année et 180 heures la deuxième. Un chef de cuisine, lui, crée les recettes, surveille les coûts et dirige l'équipe.",
+    "valeur": "Un chef de cuisine ne fait pas que cuisiner : il crée les recettes, surveille les coûts et dirige l'équipe.",
     "annee": null,
     "sources": [
-      "istaht-cuisine",
       "upm-hotellerie"
     ]
   },
   "etudes": {
-    "valeur": "Formation de cuisine de l'ISTAHT de Tanger, en 2 ans, ouverte dès la fin de la 2e année du bac.",
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "istaht-cuisine",
-      "istaht-2026"
-    ]
+    "sources": [],
+    "note": "La formation qui mène à ce métier reste à vérifier."
   },
   "image": {
     "fichier": "metier-cuisinier.webp",
@@ -99,13 +86,6 @@
       "id": "istaht-cuisine",
       "titre": "ISTAHT Tanger : cuisine",
       "url": "https://istahttanger.ma/index.php/cuisine/",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "istaht-2026",
-      "titre": "ISTAHT Tanger : avis de concours 2026-2027",
-      "url": "https://istahttanger.ma/avis-de-concours-2026-2027/",
       "officielle": true,
       "consulte_le": "2026-12-24"
     },

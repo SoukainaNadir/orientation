@@ -9,15 +9,14 @@
   "resume": "Diriger une équipe et faire tourner un restaurant.",
   "annees_etudes": {
     "valeur": {
-      "min": 2,
+      "min": 3,
       "max": 3
     },
     "annee": null,
     "sources": [
-      "istaht-restauration",
       "isitt"
     ],
-    "note": "Deux ans à l'ISTAHT de Tanger, trois ans à l'ISITT."
+    "note": "Trois ans à l'ISITT."
   },
   "journee_type": [
     {
@@ -68,17 +67,14 @@
     ]
   },
   "bon_a_savoir": {
-    "valeur": "La formation comprend un stage de 60 heures la première année, puis de 320 heures la deuxième.",
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "istaht-restauration"
-    ]
+    "sources": []
   },
   "etudes": {
-    "valeur": "Gestion et ingénierie de la restauration à l'ISTAHT de Tanger, ou cycle normal de l'ISITT.",
+    "valeur": "Cycle normal de l'ISITT, à Tanger.",
     "annee": null,
     "sources": [
-      "istaht-restauration",
       "isitt"
     ]
   },

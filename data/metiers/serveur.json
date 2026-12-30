@@ -7,16 +7,6 @@
   ],
   "moins_connu": false,
   "resume": "Accueillir et servir les clients à table.",
-  "annees_etudes": {
-    "valeur": {
-      "min": 2,
-      "max": 2
-    },
-    "annee": null,
-    "sources": [
-      "istaht-service"
-    ]
-  },
   "journee_type": [
     {
       "moment": "Avant le service",
@@ -65,19 +55,15 @@
     ]
   },
   "bon_a_savoir": {
-    "valeur": "La formation prévoit plusieurs stages sur deux ans, dont 180 heures en milieu professionnel la deuxième année.",
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "istaht-service"
-    ]
+    "sources": []
   },
   "etudes": {
-    "valeur": "Service de la restauration à l'ISTAHT de Tanger, en 2 ans. Il faut avoir terminé la 2e année du bac.",
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "istaht-service",
-      "istaht-ministere"
-    ]
+    "sources": [],
+    "note": "La formation qui mène à ce métier reste à vérifier."
   },
   "image": {
     "fichier": "metier-serveur.webp",
@@ -91,13 +77,6 @@
       "id": "istaht-service",
       "titre": "ISTAHT Tanger : service de la restauration",
       "url": "https://istahttanger.ma/index.php/service-de-la-restauration/",
-      "officielle": true,
-      "consulte_le": "2026-12-26"
-    },
-    {
-      "id": "istaht-ministere",
-      "titre": "Ministère du Tourisme : formation professionnelle (PDF, 2023)",
-      "url": "https://mtaess.gov.ma/wp-content/uploads/2023/05/Formation-Professionnelle.pdf",
       "officielle": true,
       "consulte_le": "2026-12-26"
     }

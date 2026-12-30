@@ -127,7 +127,7 @@ Pour une élève ou un élève de terminale qui ne connaît pas les études sup�
 
 L'interface est dans `src/langue/ar.ts` : le texte français sert de clé, et un texte oublié bloque la construction. Le contenu est dans `data/ar/`, avec les mêmes noms de fichiers que dans `data/`.
 
-1. Créer `data/ar/metiers/avocat.json` pour traduire `data/metiers/avocat.json`. Modèle : `data/ar/metiers/infirmier.json`.
+1. Créer `data/ar/metiers/urbaniste.json` pour traduire `data/metiers/urbaniste.json`. Modèle : `data/ar/metiers/infirmier.json`.
 2. N'écrire que les textes. Les nombres, dates, liens et sources viennent toujours de la fiche française. Une information sourcée s'écrit `"etudes": { "valeur": "...", "note": "..." }`.
 3. Lancer `npm run catalogue`. Un champ absent reste en français et la fiche porte une mention. Une liste qui n'a pas le même nombre d'éléments qu'en français est signalée et reste en français.
 

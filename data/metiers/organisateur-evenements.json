@@ -8,16 +8,6 @@
   ],
   "moins_connu": true,
   "resume": "Monter un congrès, un festival ou un mariage, de l'idée au jour J.",
-  "annees_etudes": {
-    "valeur": {
-      "min": 2,
-      "max": 2
-    },
-    "annee": null,
-    "sources": [
-      "istaht-evenementiel"
-    ]
-  },
   "journee_type": [
     {
       "moment": "Le matin",
@@ -72,19 +62,15 @@
     ]
   },
   "bon_a_savoir": {
-    "valeur": "La formation de Tanger prévoit 600 heures de stage sur deux ans.",
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "istaht-evenementiel"
-    ]
+    "sources": []
   },
   "etudes": {
-    "valeur": "Tourisme d'affaires et événementiel à l'ISTAHT de Tanger, en 2 ans après le bac.",
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "istaht-evenementiel",
-      "istaht-2025"
-    ]
+    "sources": [],
+    "note": "La formation qui mène à ce métier reste à vérifier."
   },
   "image": {
     "fichier": "metier-organisateur-evenements.webp",
@@ -98,13 +84,6 @@
       "id": "istaht-evenementiel",
       "titre": "ISTAHT Tanger : tourisme d'affaires et événementiel",
       "url": "https://istahttanger.ma/tourisme-daffaires-et-evenementiel/",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "istaht-2025",
-      "titre": "Ministère du Tourisme : concours des instituts hôteliers 2025-2026 (PDF)",
-      "url": "https://mtaess.gov.ma/wp-content/uploads/2025/06/ANNONCE-DU-CONCOURS-DACCES-au-EFPHT-AU-TITRE-DE-2025-2026.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
     },

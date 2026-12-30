@@ -61,9 +61,7 @@
           "domaines": [
             "arts-design",
             "communication-medias",
-            "droit",
-            "enseignement",
-            "langues-traduction"
+            "enseignement"
           ]
         },
         {
@@ -72,9 +70,7 @@
           "raison": "aimer l'arabe",
           "domaines": [
             "communication-medias",
-            "droit",
-            "enseignement",
-            "langues-traduction"
+            "enseignement"
           ]
         },
         {
@@ -85,7 +81,6 @@
             "commerce-gestion",
             "communication-medias",
             "enseignement",
-            "langues-traduction",
             "tourisme-hotellerie",
             "transport-logistique"
           ]
@@ -96,10 +91,7 @@
           "raison": "aimer l'histoire et la géographie",
           "domaines": [
             "architecture",
-            "droit",
             "enseignement",
-            "histoire-patrimoine",
-            "sciences-humaines",
             "tourisme-hotellerie"
           ]
         },
@@ -136,7 +128,6 @@
             "communication-medias",
             "enseignement",
             "sante",
-            "sciences-humaines",
             "sciences-recherche"
           ]
         },
@@ -156,10 +147,7 @@
           "raison": "aimer écrire",
           "domaines": [
             "arts-design",
-            "communication-medias",
-            "droit",
-            "langues-traduction",
-            "sciences-humaines"
+            "communication-medias"
           ]
         },
         {
@@ -208,8 +196,7 @@
           "raison": "aimer débattre",
           "domaines": [
             "commerce-gestion",
-            "communication-medias",
-            "droit"
+            "communication-medias"
           ]
         },
         {
@@ -243,9 +230,7 @@
           "texte": "Réparer une injustice",
           "raison": "vouloir réparer des injustices",
           "domaines": [
-            "communication-medias",
-            "droit",
-            "sciences-humaines"
+            "communication-medias"
           ]
         },
         {
@@ -265,7 +250,6 @@
           "raison": "aimer les énigmes logiques",
           "domaines": [
             "commerce-gestion",
-            "droit",
             "informatique",
             "ingenierie",
             "statistique-economie"
@@ -278,7 +262,6 @@
           "domaines": [
             "architecture",
             "arts-design",
-            "histoire-patrimoine",
             "tourisme-hotellerie"
           ]
         },
@@ -289,7 +272,6 @@
           "domaines": [
             "enseignement",
             "sante",
-            "sciences-humaines",
             "sport"
           ]
         },
@@ -335,10 +317,8 @@
           "domaines": [
             "commerce-gestion",
             "communication-medias",
-            "droit",
             "informatique",
             "ingenierie",
-            "langues-traduction",
             "statistique-economie",
             "transport-logistique"
           ]
@@ -351,7 +331,6 @@
             "agronomie-veterinaire",
             "architecture",
             "eau-energie-environnement",
-            "histoire-patrimoine",
             "militaire",
             "sport"
           ]
@@ -393,7 +372,6 @@
           "raison": "vouloir changer souvent d'endroit",
           "domaines": [
             "communication-medias",
-            "histoire-patrimoine",
             "militaire",
             "tourisme-hotellerie",
             "transport-logistique"
@@ -406,8 +384,7 @@
           "domaines": [
             "arts-design",
             "communication-medias",
-            "informatique",
-            "langues-traduction"
+            "informatique"
           ]
         }
       ]
@@ -424,7 +401,6 @@
           "domaines": [
             "enseignement",
             "sante",
-            "sciences-humaines",
             "sport"
           ]
         },
@@ -435,7 +411,6 @@
           "domaines": [
             "enseignement",
             "sante",
-            "sciences-humaines",
             "sport"
           ]
         },
@@ -467,9 +442,7 @@
           "raison": "aimer travailler au calme",
           "domaines": [
             "arts-design",
-            "droit",
             "informatique",
-            "langues-traduction",
             "sciences-recherche",
             "statistique-economie"
           ]
@@ -480,8 +453,7 @@
           "raison": "vouloir t'adresser à un public",
           "domaines": [
             "communication-medias",
-            "enseignement",
-            "histoire-patrimoine"
+            "enseignement"
           ]
         }
       ]
@@ -497,7 +469,6 @@
           "raison": "préférer des journées régulières",
           "domaines": [
             "commerce-gestion",
-            "droit",
             "enseignement",
             "informatique",
             "statistique-economie"
@@ -522,7 +493,6 @@
           "domaines": [
             "architecture",
             "arts-design",
-            "histoire-patrimoine",
             "informatique",
             "ingenierie",
             "sciences-recherche"
@@ -541,7 +511,6 @@
           "texte": "Un cadre clair, avec des règles",
           "raison": "aimer un cadre clair",
           "domaines": [
-            "droit",
             "militaire"
           ]
         }
@@ -557,12 +526,10 @@
           "texte": "Me sentir utile aux autres",
           "raison": "vouloir te sentir utile",
           "domaines": [
-            "droit",
             "eau-energie-environnement",
             "enseignement",
             "militaire",
-            "sante",
-            "sciences-humaines"
+            "sante"
           ]
         },
         {
@@ -582,7 +549,6 @@
           "raison": "vouloir des responsabilités",
           "domaines": [
             "commerce-gestion",
-            "droit",
             "militaire"
           ]
         },
@@ -601,8 +567,6 @@
           "raison": "vouloir découvrir des cultures",
           "domaines": [
             "communication-medias",
-            "histoire-patrimoine",
-            "langues-traduction",
             "tourisme-hotellerie"
           ]
         },
@@ -624,7 +588,6 @@
             "informatique",
             "ingenierie",
             "sante",
-            "sciences-humaines",
             "sciences-recherche",
             "statistique-economie"
           ]
@@ -654,11 +617,8 @@
           "texte": "En réfléchissant sur des idées",
           "raison": "aimer réfléchir sur des idées",
           "domaines": [
-            "droit",
             "enseignement",
             "ingenierie",
-            "langues-traduction",
-            "sciences-humaines",
             "sciences-recherche",
             "statistique-economie"
           ]
@@ -729,7 +689,6 @@
           "raison": "préférer éviter de parler devant un groupe",
           "domaines": [
             "communication-medias",
-            "droit",
             "enseignement",
             "tourisme-hotellerie"
           ]
@@ -750,7 +709,6 @@
           "raison": "préférer bouger plutôt que rester sur une chaise",
           "domaines": [
             "commerce-gestion",
-            "droit",
             "informatique"
           ]
         },
@@ -759,11 +717,7 @@
           "texte": "Lire et rédiger de longs textes",
           "raison": "préférer éviter les longs textes",
           "domaines": [
-            "communication-medias",
-            "droit",
-            "histoire-patrimoine",
-            "langues-traduction",
-            "sciences-humaines"
+            "communication-medias"
           ]
         },
         {

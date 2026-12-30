@@ -3,8 +3,7 @@
   "nom": "Professeur au collège ou au lycée",
   "en_gros": "C'est la personne qui enseigne une matière au collège ou au lycée : la physique, les maths, l'anglais... Exemple : elle fait une expérience devant la classe, puis elle aide à comprendre la formule.",
   "domaines": [
-    "enseignement",
-    "langues-traduction"
+    "enseignement"
   ],
   "moins_connu": false,
   "resume": "Transmettre une matière à des adolescents, au collège ou au lycée.",

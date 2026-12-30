@@ -9,15 +9,14 @@
   "resume": "Veiller à l'accueil et aux chambres d'un hôtel.",
   "annees_etudes": {
     "valeur": {
-      "min": 2,
+      "min": 3,
       "max": 3
     },
     "annee": null,
     "sources": [
-      "istaht-hebergement",
       "isitt"
     ],
-    "note": "Deux ans à l'ISTAHT de Tanger, trois ans à l'ISITT."
+    "note": "Trois ans à l'ISITT."
   },
   "journee_type": [
     {
@@ -67,17 +66,14 @@
     ]
   },
   "bon_a_savoir": {
-    "valeur": "La formation de Tanger se fait en alternance : une partie à l'institut, une partie en entreprise.",
+    "valeur": null,
     "annee": null,
-    "sources": [
-      "istaht-hebergement"
-    ]
+    "sources": []
   },
   "etudes": {
-    "valeur": "Assistant de direction d'hébergement à l'ISTAHT de Tanger, ou cycle normal de l'ISITT.",
+    "valeur": "Cycle normal de l'ISITT, à Tanger.",
     "annee": null,
     "sources": [
-      "istaht-hebergement",
       "isitt"
     ]
   },

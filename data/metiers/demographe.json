@@ -3,8 +3,7 @@
   "nom": "Démographe",
   "en_gros": "C'est la personne qui étudie la population d'un pays : combien on est, quel âge on a, où on vit. Exemple : si beaucoup d'enfants naissent dans une ville, il faudra des écoles. Elle aide à le prévoir.",
   "domaines": [
-    "statistique-economie",
-    "sciences-humaines"
+    "statistique-economie"
   ],
   "moins_connu": true,
   "resume": "Étudier la population : naissances, âges, déplacements.",
