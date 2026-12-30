@@ -1,47 +1,42 @@
 {
   "id": "concours-licence-education",
-  "nom": "Concours des licences d'éducation (ESEF)",
-  "en_gros": "C'est la sélection pour entrer dans une école qui forme les futurs professeurs. L'école regarde d'abord le dossier, puis fait passer un entretien. On y explique par exemple pourquoi on veut enseigner.",
+  "nom": "Concours des licences d'éducation (ENS, ESEF, FSE et ENSET)",
+  "en_gros": "C'est la sélection commune aux écoles publiques qui forment les futurs professeurs. Les notes du bac comptent d'abord, puis il y a un oral. On s'inscrit une seule fois, en classant ses choix.",
   "ecoles": [
-    "esef-agadir",
-    "esef-berrechid"
+    "fse-rabat",
+    "enset-mohammedia"
+  ],
+  "reseaux": [
+    "ens",
+    "esef"
   ],
   "lien_officiel": "https://www.cursussup.gov.ma/",
   "epreuves": {
     "valeur": [
-      "Étude du dossier",
-      "Entretien oral"
+      "Présélection avec les notes du bac",
+      "Épreuve orale"
     ],
-    "annee": null,
+    "annee": "2026-2027",
     "sources": [
-      "presentation",
-      "brochure-2022"
+      "note-licence-education"
     ]
   },
   "modalites": {
-    "valeur": "Présélection sur dossier, puis entretien. En 2022, le dossier comptait pour 60 % et l'oral pour 40 %.",
-    "annee": "2022-2023",
+    "valeur": "Inscription en ligne sur cursussup.gov.ma. La présélection compte pour 75 % du résultat : 75 % de l'examen national et 25 % de l'examen régional, multipliés par un coefficient selon le bac. L'oral compte pour 25 %, et moins de 5 sur 20 élimine. On classe 3 choix au plus dans chacun des 8 groupes de filières.",
+    "annee": "2026-2027",
     "sources": [
-      "brochure-2022",
-      "presentation"
+      "note-licence-education"
     ],
-    "note": "À confirmer dans l'avis de l'année."
+    "note": "Coefficient d'un bac sciences physiques : 1,5 pour les sciences, le primaire et le sport ; 1,3 pour les sciences industrielles ; 1,2 pour les langues et les lettres. Les dates changent chaque année : les regarder sur cursussup.gov.ma."
   },
   "sessions": [],
   "sources": [
     {
-      "id": "presentation",
-      "titre": "ESEF Berrechid : présentation",
-      "url": "https://www-esef.uh1.ac.ma/?page_id=692",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "brochure-2022",
-      "titre": "Université Cadi Ayyad : brochure du cycle de licence en éducation 2022-2023 (PDF)",
-      "url": "https://www.uca.ma/public/files/docs/site-163-3987ccc1deb9bd7262436ca6923e6b61-371313667.pdf",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
+      "id": "note-licence-education",
+      "titre": "Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)",
+      "url": "https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
     }
   ],
   "image": null,

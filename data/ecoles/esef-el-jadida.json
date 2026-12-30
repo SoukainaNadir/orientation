@@ -1,0 +1,218 @@
+{
+  "id": "esef-el-jadida",
+  "nom": "École supérieure de l'éducation et de la formation d'El Jadida",
+  "sigle": "ESEF El Jadida",
+  "en_gros": "C'est une école publique pour apprendre à enseigner, à la sortie d'El Jadida. Elle prépare au primaire, aux maths, aux sciences et aux langues. Elle forme aussi des professeurs de sciences industrielles, une filière rare.",
+  "type": "esef",
+  "reseau": "esef",
+  "secteur": "public",
+  "ville": "el-jadida",
+  "presentation": "Une école publique de l'Université Chouaïb Doukkali. En 2026-2027 : 1 255 places en première année, dont 136 en mathématiques, 66 en physique-chimie et 63 en sciences industrielles.",
+  "pour_qui": "Pour toi si tu aimes les maths, les sciences ou la technique et que tu veux les enseigner.",
+  "lien_officiel": "https://esef.ucd.ac.ma/",
+  "adresse": {
+    "valeur": "Route nationale n° 1, El Haouzia, El Jadida",
+    "annee": "2026-2027",
+    "sources": [
+      "note-licence-education"
+    ]
+  },
+  "telephone": {
+    "valeur": "0523 35 09 18",
+    "annee": "2026-2027",
+    "sources": [
+      "note-licence-education"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.2514983,
+      "lon": -8.4344371
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
+  },
+  "formations": [
+    {
+      "nom": "Licence d'éducation, enseignement primaire",
+      "diplome": {
+        "valeur": "Licence d'éducation, avec la spécialité",
+        "annee": "2026-2027",
+        "sources": [
+          "note-licence-education"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2026-2027",
+        "sources": [
+          "note-licence-education"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "professeur-du-primaire"
+      ],
+      "debouches": "Enseigner au primaire, après un concours de recrutement."
+    },
+    {
+      "nom": "Licence d'éducation, enseignement secondaire",
+      "diplome": {
+        "valeur": "Licence d'éducation, avec la spécialité",
+        "annee": "2026-2027",
+        "sources": [
+          "note-licence-education"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2026-2027",
+        "sources": [
+          "note-licence-education"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "professeur-du-secondaire"
+      ],
+      "debouches": "Enseigner sa matière au collège ou au lycée, après un concours de recrutement. Les matières et leurs places sont plus bas."
+    }
+  ],
+  "licences": [
+    {
+      "nom": "Enseignement primaire, bilingue",
+      "specialites": [
+        "enseignement-primaire"
+      ],
+      "places": 663,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, mathématiques",
+      "specialites": [
+        "enseignement-secondaire",
+        "mathematiques"
+      ],
+      "places": 136,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, sciences physiques et chimiques",
+      "specialites": [
+        "enseignement-secondaire",
+        "physique",
+        "chimie"
+      ],
+      "places": 66,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, sciences de la vie et de la Terre",
+      "specialites": [
+        "enseignement-secondaire",
+        "biologie",
+        "geosciences"
+      ],
+      "places": 63,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, informatique",
+      "specialites": [
+        "enseignement-secondaire",
+        "genie-informatique"
+      ],
+      "places": 13,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, sciences industrielles pour l'ingénieur",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 63,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, langue française",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 104,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, langue anglaise",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 91,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, langue arabe",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 56,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    }
+  ],
+  "image": null,
+  "sources": [
+    {
+      "id": "note-licence-education",
+      "titre": "Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)",
+      "url": "https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=33.2514983,-8.4344371",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -4,14 +4,29 @@
   "sigle": "ESEF Berrechid",
   "en_gros": "C'est une école publique où l'on apprend à être professeur, avec des stages dans de vraies classes. La licence dure trois ans. L'école choisit sur dossier, puis avec un entretien.",
   "type": "esef",
+  "reseau": "esef",
   "secteur": "public",
   "ville": "berrechid",
   "domaines": [
     "enseignement"
   ],
-  "presentation": "Une école publique de l'Université Hassan Ier. Elle prépare à enseigner au primaire, ou au secondaire en physique-chimie, mathématiques, sciences de la vie et de la Terre ou français.",
+  "presentation": "Une école publique de l'Université Hassan Ier. En 2026-2027 : 1 054 places en première année, au primaire ou dans une matière du secondaire, dont 80 en mathématiques et 65 en physique-chimie.",
   "pour_qui": "Pour toi si tu te vois devant une classe et que tu veux des stages en milieu scolaire dès la licence.",
   "lien_officiel": "https://www-esef.uh1.ac.ma/",
+  "adresse": {
+    "valeur": "BP 218, Berrechid",
+    "annee": "2026-2027",
+    "sources": [
+      "note-licence-education"
+    ]
+  },
+  "telephone": {
+    "valeur": "0523 72 12 75",
+    "annee": "2026-2027",
+    "sources": [
+      "note-licence-education"
+    ]
+  },
   "coordonnees": {
     "valeur": {
       "lat": 33.25852,
@@ -21,48 +36,6 @@
     "sources": [
       "osm"
     ]
-  },
-  "acces": {
-    "niveaux": {
-      "valeur": [
-        "après le bac"
-      ],
-      "annee": null,
-      "sources": [
-        "presentation",
-        "physique-chimie-berrechid"
-      ]
-    },
-    "mode": {
-      "valeur": "concours",
-      "annee": null,
-      "sources": [
-        "primaire-berrechid",
-        "presentation"
-      ],
-      "note": "Présélection sur dossier, puis entretien oral."
-    },
-    "bac_sciences_physiques": {
-      "valeur": "oui",
-      "annee": null,
-      "sources": [
-        "physique-chimie-berrechid"
-      ],
-      "note": "Déduit de « baccalauréat scientifique », pour la licence de physique-chimie."
-    },
-    "conditions": {
-      "valeur": "Baccalauréat ou diplôme équivalent, et baccalauréat scientifique pour la physique-chimie. Sélection sur dossier, puis entretien.",
-      "annee": null,
-      "sources": [
-        "presentation",
-        "physique-chimie-berrechid"
-      ]
-    },
-    "seuil": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
-    }
   },
   "formations": [
     {
@@ -105,18 +78,149 @@
         ]
       },
       "metiers": [
-        "professeur-du-primaire"
+        "professeur-du-primaire",
+        "professeur-d-amazighe"
       ],
       "debouches": "Enseignement primaire public ou privé, ou poursuite en master."
     }
   ],
-  "frais": {
-    "valeur": null,
-    "annee": null,
-    "sources": []
-  },
+  "licences": [
+    {
+      "nom": "Enseignement primaire, bilingue",
+      "specialites": [
+        "enseignement-primaire"
+      ],
+      "places": 420,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement primaire, langue amazighe",
+      "specialites": [
+        "enseignement-primaire"
+      ],
+      "places": 100,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, mathématiques",
+      "specialites": [
+        "enseignement-secondaire",
+        "mathematiques"
+      ],
+      "places": 80,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, sciences physiques et chimiques",
+      "specialites": [
+        "enseignement-secondaire",
+        "physique",
+        "chimie"
+      ],
+      "places": 65,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, sciences de la vie et de la Terre",
+      "specialites": [
+        "enseignement-secondaire",
+        "biologie",
+        "geosciences"
+      ],
+      "places": 70,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, informatique",
+      "specialites": [
+        "enseignement-secondaire",
+        "genie-informatique"
+      ],
+      "places": 35,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, langue française",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 85,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, langue anglaise",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 60,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, langue arabe",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 59,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, histoire et géographie",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 80,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    }
+  ],
   "image": null,
   "sources": [
+    {
+      "id": "note-licence-education",
+      "titre": "Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)",
+      "url": "https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
     {
       "id": "primaire-berrechid",
       "titre": "ESEF Berrechid : enseignement primaire",

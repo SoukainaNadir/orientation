@@ -2,21 +2,29 @@
   "id": "ens-casablanca",
   "nom": "École normale supérieure de Casablanca",
   "sigle": "ENS Casablanca",
-  "en_gros": "C'est une école publique pour devenir professeur, au primaire, au collège ou au lycée. On y prépare une licence d'éducation. L'annonce de 2026 concerne des personnes qui ont déjà réussi une première année d'études.",
+  "en_gros": "C'est une école publique pour devenir professeur, au primaire, au collège ou au lycée. On y entre après le bac, avec ses notes puis un oral. Le sport y a beaucoup de places. La licence dure trois ans.",
   "type": "ens",
+  "reseau": "ens",
   "secteur": "public",
   "ville": "casablanca",
   "domaines": [
     "enseignement"
   ],
-  "presentation": "Une école publique de l'Université Hassan II. Ses licences d'éducation préparent au primaire ou au secondaire, dont physique-chimie, mathématiques et sport. L'annonce 2026-2027 porte sur une entrée en deuxième année.",
-  "pour_qui": "Pour toi si tu commences une licence et que l'enseignement t'attire après une première année.",
+  "presentation": "Une école publique de l'Université Hassan II. En 2026-2027 : 1 276 places en première année, dont 98 en mathématiques, 91 en physique-chimie et 422 en éducation physique. On peut aussi entrer en deuxième année après un bac+1.",
+  "pour_qui": "Pour toi si tu veux enseigner les sciences, le sport ou au primaire, et étudier à Casablanca.",
   "lien_officiel": "https://www.enscasa.ac.ma/",
   "adresse": {
     "valeur": "Route d'El Jadida, BP 50069, Ghandi, Casablanca",
     "annee": null,
     "sources": [
       "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0522 25 38 97",
+    "annee": "2026-2027",
+    "sources": [
+      "note-licence-education"
     ]
   },
   "coordonnees": {
@@ -29,89 +37,157 @@
       "osm"
     ]
   },
-  "acces": {
-    "niveaux": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "L'accès trouvé se fait après un bac+1. L'accès juste après le bac est à vérifier."
-    },
-    "mode": {
-      "valeur": "concours",
-      "annee": "2026-2027",
-      "sources": [
-        "preinscription-2026"
-      ]
-    },
-    "bac_sciences_physiques": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "L'entrée en deuxième année dépend de la première année réussie. L'accès juste après le bac reste à confirmer."
-    },
-    "conditions": {
-      "valeur": "Pour l'entrée en deuxième année : Bac+1 dans la matière choisie (toutes filières pour le primaire et le sport) et 22 ans au maximum au 31 décembre 2026.",
-      "annee": "2026-2027",
-      "sources": [
-        "preinscription-2026"
-      ]
-    },
-    "seuil": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
-    },
-    "age": {
-      "valeur": "22 ans au plus au 31 décembre 2026, pour l'entrée en deuxième année.",
-      "annee": "2026-2027",
-      "sources": [
-        "preinscription-2026"
-      ]
-    }
-  },
   "formations": [
     {
-      "nom": "Licence d'éducation, primaire ou secondaire",
+      "nom": "Licence d'éducation, enseignement primaire",
       "diplome": {
-        "valeur": "Licence d'éducation",
+        "valeur": "Licence d'éducation, avec la spécialité",
         "annee": "2026-2027",
         "sources": [
-          "preinscription-2026"
+          "note-licence-education"
         ]
       },
       "duree_annees": {
         "valeur": 3,
-        "annee": "2022-2023",
+        "annee": "2026-2027",
         "sources": [
-          "brochure-2022"
+          "note-licence-education"
         ],
-        "note": "Durée nationale du cycle, première année comprise."
+        "note": "Six semestres."
       },
       "metiers": [
-        "professeur-du-primaire",
-        "professeur-du-secondaire"
+        "professeur-du-primaire"
       ],
-      "debouches": "Enseignement primaire ou secondaire, après le concours de recrutement."
+      "debouches": "Enseigner au primaire, après un concours de recrutement."
+    },
+    {
+      "nom": "Licence d'éducation, enseignement secondaire",
+      "diplome": {
+        "valeur": "Licence d'éducation, avec la spécialité",
+        "annee": "2026-2027",
+        "sources": [
+          "note-licence-education"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": "2026-2027",
+        "sources": [
+          "note-licence-education"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "professeur-du-secondaire",
+        "enseignant-eps"
+      ],
+      "debouches": "Enseigner sa matière au collège ou au lycée, après un concours de recrutement. Les matières et leurs places sont plus bas."
     }
   ],
-  "frais": {
-    "valeur": null,
-    "annee": null,
-    "sources": []
-  },
+  "licences": [
+    {
+      "nom": "Enseignement primaire, bilingue",
+      "specialites": [
+        "enseignement-primaire"
+      ],
+      "places": 389,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, mathématiques",
+      "specialites": [
+        "enseignement-secondaire",
+        "mathematiques"
+      ],
+      "places": 98,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, sciences physiques et chimiques",
+      "specialites": [
+        "enseignement-secondaire",
+        "physique",
+        "chimie"
+      ],
+      "places": 91,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, sciences de la vie et de la Terre",
+      "specialites": [
+        "enseignement-secondaire",
+        "biologie",
+        "geosciences"
+      ],
+      "places": 117,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, éducation physique et sportive",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 422,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, langue française",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 93,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    },
+    {
+      "nom": "Enseignement secondaire, langue anglaise",
+      "specialites": [
+        "enseignement-secondaire"
+      ],
+      "places": 66,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "note-licence-education"
+      ]
+    }
+  ],
   "image": null,
   "sources": [
+    {
+      "id": "note-licence-education",
+      "titre": "Ministère de l'Enseignement supérieur : note du 24 juillet 2026 sur la licence en éducation, en arabe (PDF, copie publiée par 9rayti)",
+      "url": "https://uploads.9rayti.com/2026/07/CLE_2026-2027.pdf",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
     {
       "id": "preinscription-2026",
       "titre": "ENS Casablanca : pré-inscription en licence d'éducation 2026-2027",
       "url": "https://www.enscasa.ac.ma/preinscription-licences/",
-      "officielle": true,
-      "consulte_le": "2026-12-24"
-    },
-    {
-      "id": "brochure-2022",
-      "titre": "Université Cadi Ayyad : brochure du cycle de licence en éducation 2022-2023 (PDF)",
-      "url": "https://www.uca.ma/public/files/docs/site-163-3987ccc1deb9bd7262436ca6923e6b61-371313667.pdf",
       "officielle": true,
       "consulte_le": "2026-12-24"
     },
