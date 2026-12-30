@@ -1,0 +1,304 @@
+{
+  "id": "fsa-beni-mellal",
+  "nom": "Faculté des sciences appliquées de Béni Mellal",
+  "sigle": "FSA Béni Mellal",
+  "en_gros": "C'est une faculté publique de sciences. On y entre après le bac et une licence dure trois ans. Elle est toute récente : elle reprend la partie sciences de l'ancienne faculté polydisciplinaire.",
+  "type": "faculte-sciences",
+  "secteur": "public",
+  "ville": "beni-mellal",
+  "domaines": [
+    "sciences-recherche",
+    "eau-energie-environnement",
+    "informatique"
+  ],
+  "presentation": "Une faculté publique de l'Université Sultan Moulay Slimane, nouvelle à la rentrée 2026. Elle remplace, avec une faculté de droit, l'ancienne faculté polydisciplinaire. La liste de ses licences pour 2026-2027 reste à confirmer.",
+  "pour_qui": "Pour toi si tu aimes comprendre comment le monde marche et que tu sais travailler en autonomie : dans une faculté, on organise soi-même une grande partie de son travail.",
+  "lien_officiel": "https://www.fpbm.ma/",
+  "adresse": {
+    "valeur": "BP 592, Béni Mellal",
+    "annee": null,
+    "sources": [
+      "chabab"
+    ],
+    "note": "Adresse de l'ancienne faculté polydisciplinaire."
+  },
+  "telephone": {
+    "valeur": "0523 42 46 85",
+    "annee": null,
+    "sources": [
+      "chabab"
+    ],
+    "note": "Numéro de l'ancienne faculté polydisciplinaire."
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 32.37526,
+      "lon": -6.31976
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "Repère de l'ancienne faculté polydisciplinaire."
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "guide"
+      ]
+    },
+    "mode": {
+      "valeur": "inscription directe",
+      "annee": "2026-2027",
+      "sources": [
+        "lematin"
+      ],
+      "note": "Préinscription en ligne obligatoire, puis dépôt du dossier à la faculté."
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Les bacs acceptés ne figurent pas sur les pages lues."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat marocain ou diplôme équivalent. Préinscription du 6 août au 6 septembre en 2026. Les conditions de chaque filière sont sur la plateforme de l'université.",
+      "annee": "2026-2027",
+      "sources": [
+        "guide"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licences de mathématiques",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "chabab"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "mathematicien"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences d'informatique",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "chabab"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de physique et d'énergie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "materiaux",
+          "chabab"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "physicien"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de chimie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "chabab"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "chimiste"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de biologie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "biomedical",
+          "chabab"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "biologiste"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de géologie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "chabab"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "geologue"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    }
+  ],
+  "licences": [
+    {
+      "nom": "Sciences biomédicales appliquées",
+      "specialites": [
+        "biologie",
+        "biomedical"
+      ],
+      "places": null,
+      "annee": "2023-2024",
+      "sources": [
+        "biomedical"
+      ],
+      "note": "Licence de l'ancienne faculté polydisciplinaire : à confirmer."
+    },
+    {
+      "nom": "Matériaux et physique moderne",
+      "specialites": [
+        "materiaux",
+        "physique"
+      ],
+      "places": null,
+      "annee": "2023-2024",
+      "sources": [
+        "materiaux"
+      ],
+      "note": "Licence de l'ancienne faculté polydisciplinaire : à confirmer."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "guide",
+      "titre": "Université Sultan Moulay Slimane : guide de préinscription 2026-2027 (PDF)",
+      "url": "https://www.fpbm.ma/new/files/1786103609865_Doc1_merged.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "lematin",
+      "titre": "Le Matin : deux nouvelles facultés à Béni Mellal",
+      "url": "https://lematin.ma/regions/deux-nouvelles-facultes-voient-le-jour-a-beni-mellal/365762/amp",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "biomedical",
+      "titre": "FP Béni Mellal : licence en sciences biomédicales appliquées 2023-2024 (PDF)",
+      "url": "https://www.fpbm.ma/new/files/1692445822097_SBA_FPBM_2023-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "materiaux",
+      "titre": "FP Béni Mellal : licence en matériaux et physique moderne 2023-2024 (PDF)",
+      "url": "https://www.fpbm.ma/new/files/1692445888032_MPM_FPBM_2023-2024.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "chabab",
+      "titre": "Orientation-Chabab : fiche FP Béni Mellal",
+      "url": "https://orientation-chabab.com/ecole/fp-benimellal",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/node/7899796026",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

@@ -1,0 +1,442 @@
+{
+  "id": "fs-meknes",
+  "nom": "Faculté des sciences de Meknès",
+  "sigle": "FSM",
+  "en_gros": "C'est une faculté publique pour étudier les sciences après le bac : maths, physique, chimie, biologie, géologie ou informatique. Une licence dure trois ans. On peut ensuite continuer en master, puis en doctorat.",
+  "type": "faculte-sciences",
+  "secteur": "public",
+  "ville": "meknes",
+  "domaines": [
+    "sciences-recherche",
+    "eau-energie-environnement",
+    "informatique"
+  ],
+  "presentation": "Une faculté publique de l'Université Moulay Ismaïl. Son site liste dix licences accréditées, de la physiologie humaine au génie informatique. Quatre parcours d'excellence, sélectifs, s'y ajoutent en 2026-2027.",
+  "pour_qui": "Pour toi si tu aimes comprendre comment le monde marche et que tu sais travailler en autonomie : dans une faculté, on organise soi-même une grande partie de son travail.",
+  "lien_officiel": "https://www.fs-umi.ac.ma/",
+  "adresse": {
+    "valeur": "BP 11201, Zitoune, Meknès",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0535 53 73 21",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 33.86975,
+      "lon": -5.5419
+    },
+    "annee": null,
+    "sources": [
+      "osm"
+    ],
+    "note": "Repère du campus, partagé avec la faculté des lettres."
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "umi"
+      ]
+    },
+    "mode": {
+      "valeur": "inscription directe",
+      "annee": "2026-2027",
+      "sources": [
+        "umi"
+      ],
+      "note": "L'université classe la faculté dans les établissements à accès ouvert. Préinscription en ligne obligatoire."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": null,
+      "sources": [
+        "umi"
+      ],
+      "note": "Écrit pour la licence en génie informatique. Les autres licences ne sont pas précisées."
+    },
+    "conditions": {
+      "valeur": "Pour le génie informatique : bac sciences maths, sciences physiques, sciences et technologies, ou bac professionnel technique. Préinscription jusqu'au 15 septembre en 2026.",
+      "annee": "2026-2027",
+      "sources": [
+        "umi",
+        "tawjihnet"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licences de mathématiques",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "licences"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "mathematicien"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences d'informatique",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "licences"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de physique et d'énergie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "licences"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "physicien"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de chimie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "licences"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "chimiste"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de biologie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "licences"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "biologiste"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de géologie et sciences de l'eau",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "licences"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "geologue",
+        "hydrogeologue"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    }
+  ],
+  "licences": [
+    {
+      "nom": "Biologie cellulaire et physiologie humaine",
+      "specialites": [
+        "biologie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "licences"
+      ]
+    },
+    {
+      "nom": "Chimie organique et bioorganique",
+      "specialites": [
+        "chimie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "licences"
+      ]
+    },
+    {
+      "nom": "Chimie physique appliquée et environnement",
+      "specialites": [
+        "chimie",
+        "eau-environnement"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "licences"
+      ]
+    },
+    {
+      "nom": "Digitalisation",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "licences"
+      ]
+    },
+    {
+      "nom": "Électronique et systèmes",
+      "specialites": [
+        "genie-electrique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "licences"
+      ]
+    },
+    {
+      "nom": "Génie informatique",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "licences"
+      ]
+    },
+    {
+      "nom": "Géosciences et géologie de l'ingénieur",
+      "specialites": [
+        "geosciences"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "licences"
+      ]
+    },
+    {
+      "nom": "Hydrologie et hydrogéologie",
+      "specialites": [
+        "eau-environnement",
+        "geosciences"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "licences"
+      ]
+    },
+    {
+      "nom": "Matériaux et énergétique",
+      "specialites": [
+        "materiaux",
+        "energie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "licences"
+      ]
+    },
+    {
+      "nom": "Mathématiques et applications",
+      "specialites": [
+        "mathematiques"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "licences"
+      ]
+    },
+    {
+      "nom": "Intelligence et sécurité des objets connectés",
+      "specialites": [
+        "cybersecurite",
+        "systemes-embarques"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "excellence"
+      ],
+      "note": "Parcours d'excellence, sur candidature. Moment d'entrée à vérifier."
+    },
+    {
+      "nom": "Systèmes intelligents et recherche opérationnelle",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "excellence"
+      ],
+      "note": "Parcours d'excellence, sur candidature. Moment d'entrée à vérifier."
+    },
+    {
+      "nom": "Sciences des données et intelligence artificielle",
+      "specialites": [
+        "data-ia"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "excellence"
+      ],
+      "note": "Parcours d'excellence, sur candidature. Moment d'entrée à vérifier."
+    },
+    {
+      "nom": "Chimie des matériaux et des procédés industriels",
+      "specialites": [
+        "chimie",
+        "materiaux",
+        "genie-chimique"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "sources": [
+        "excellence"
+      ],
+      "note": "Parcours d'excellence, sur candidature. Moment d'entrée à vérifier."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "licences",
+      "titre": "FS Meknès : licences accréditées",
+      "url": "https://www.fs-umi.ac.ma/index.php/licence/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "umi",
+      "titre": "Université Moulay Ismaïl : licence en génie informatique et liste des établissements",
+      "url": "https://formations.umi.ac.ma/formation/FILIEREZ4G2A3AWDQDLCJG6HGW1BLD8EY0FX551Y4H6KUNCH4HZ6KUSS7",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "excellence",
+      "titre": "FS Meknès : avis de candidature aux parcours d'excellence 2026-2027 (PDF)",
+      "url": "https://www.fs-umi.ac.ma/wp-content/uploads/2026/08/Avis_Candidature_PE_FSM.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "contact",
+      "titre": "FS Meknès : site officiel, contact",
+      "url": "https://www.fs-umi.ac.ma",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet",
+      "titre": "Tawjihnet : inscription en licence, Université Moulay Ismaïl, 2026-2027",
+      "url": "https://www.tawjihnet.net/inscription-licence-universite-umi-meknes-2026-2027/amp/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "osm",
+      "titre": "OpenStreetMap : position de l'école",
+      "url": "https://www.openstreetmap.org/way/798322321",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

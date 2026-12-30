@@ -126,6 +126,12 @@
     "couleur": "#7a5230"
   },
   {
+    "id": "faculte-polydisciplinaire",
+    "nom": "FP",
+    "nom_complet": "Faculté polydisciplinaire",
+    "couleur": "#b5651d"
+  },
+  {
     "id": "cpge",
     "nom": "CPGE",
     "nom_complet": "Classes préparatoires aux grandes écoles",

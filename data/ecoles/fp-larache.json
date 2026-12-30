@@ -1,0 +1,323 @@
+{
+  "id": "fp-larache",
+  "nom": "Faculté polydisciplinaire de Larache",
+  "sigle": "FPL",
+  "en_gros": "C'est une faculté publique qui réunit plusieurs disciplines au même endroit. Cette fiche ne montre que ses licences de sciences. Une licence dure trois ans après le bac. On peut ensuite continuer en master.",
+  "type": "faculte-polydisciplinaire",
+  "secteur": "public",
+  "ville": "larache",
+  "domaines": [
+    "sciences-recherche",
+    "informatique",
+    "eau-energie-environnement"
+  ],
+  "presentation": "Une faculté publique de l'Université Abdelmalek Essaâdi, créée en 2009. Côté sciences : maths, informatique, physique et biologie, avec une nouvelle licence en cybersécurité à la rentrée 2026.",
+  "pour_qui": "Pour toi si tu veux étudier les sciences près de chez toi, dans une faculté qui réunit plusieurs disciplines, et que tu sais travailler en autonomie.",
+  "lien_officiel": "https://fpl.uae.ac.ma/",
+  "adresse": {
+    "valeur": "BP 745, 92004 Larache",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "telephone": {
+    "valeur": "0539 52 39 60",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 35.1485305,
+      "lon": -6.1443203
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet"
+      ]
+    },
+    "mode": {
+      "valeur": "inscription directe",
+      "annee": "2026-2027",
+      "sources": [
+        "tawjihnet"
+      ],
+      "note": "Préinscription en ligne obligatoire. La faculté dépend du lieu où tu as passé le bac."
+    },
+    "bac_sciences_physiques": {
+      "valeur": "oui",
+      "annee": "2026-2027",
+      "sources": [
+        "cyber"
+      ],
+      "note": "Écrit pour la licence en cybersécurité appliquée. Les autres licences ne sont pas précisées."
+    },
+    "conditions": {
+      "valeur": "Pour la licence en cybersécurité : bac sciences maths, sciences physiques, SVT ou sciences et technologies. Préinscription jusqu'au 4 septembre en 2026.",
+      "annee": "2026-2027",
+      "sources": [
+        "cyber",
+        "tawjihnet"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licences de mathématiques",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "licences"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "mathematicien"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences d'informatique",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "licences"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de physique et d'énergie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "licences"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "physicien"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de biologie et biotechnologie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "licences"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "biologiste",
+        "biotechnologiste"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    }
+  ],
+  "licences": [
+    {
+      "nom": "Modélisation mathématique et applications",
+      "specialites": [
+        "mathematiques"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "licences"
+      ]
+    },
+    {
+      "nom": "Développement informatique et méthodes DevOps",
+      "specialites": [
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "licences"
+      ]
+    },
+    {
+      "nom": "Cybersécurité appliquée",
+      "specialites": [
+        "cybersecurite"
+      ],
+      "places": null,
+      "annee": "2026-2027",
+      "acces": "après le bac",
+      "sources": [
+        "cyber"
+      ],
+      "note": "Entrée après le bac, ou plus tard sur dossier."
+    },
+    {
+      "nom": "Électronique, automatique et télécommunications",
+      "specialites": [
+        "genie-electrique",
+        "reseaux-telecoms"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "licences"
+      ]
+    },
+    {
+      "nom": "Mécanique et énergétique",
+      "specialites": [
+        "genie-mecanique",
+        "energie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "licences"
+      ]
+    },
+    {
+      "nom": "Biotechnologie et agrodiversité",
+      "specialites": [
+        "biologie",
+        "agriculture"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "licences"
+      ]
+    },
+    {
+      "nom": "Aquaculture",
+      "specialites": [
+        "aquaculture"
+      ],
+      "places": null,
+      "annee": "2023-2024",
+      "sources": [
+        "uae"
+      ],
+      "note": "Absente de la liste actuelle du site : à confirmer."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "licences",
+      "titre": "FP Larache : cycle licence",
+      "url": "https://fpl.uae.ac.ma/cycle-licence/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "cyber",
+      "titre": "FP Larache : licence en cybersécurité appliquée",
+      "url": "https://fpl.uae.ac.ma/cycle-licence/licence-cyber-securite-appliquee/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "uae",
+      "titre": "Université Abdelmalek Essaâdi : licences accréditées 2023-2024 (PDF)",
+      "url": "https://www.uae.ac.ma/sites/default/files/2023-09/licences_uae_23-24-min.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "presentation",
+      "titre": "Université Abdelmalek Essaâdi : FP Larache",
+      "url": "https://www.uae.ac.ma/etablissements/fpl",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "contact",
+      "titre": "FP Larache : site officiel, contact",
+      "url": "https://fpl.uae.ac.ma/",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet",
+      "titre": "Tawjihnet : inscription en licence, Université Abdelmalek Essaâdi, 2026-2027",
+      "url": "https://www.tawjihnet.net/inscription-licence-universite-uae-facultes-tetouan-2026-2027/amp/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=35.1485305,-6.1443203",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

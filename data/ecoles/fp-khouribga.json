@@ -1,0 +1,339 @@
+{
+  "id": "fp-khouribga",
+  "nom": "Faculté polydisciplinaire de Khouribga",
+  "sigle": "FPK",
+  "en_gros": "C'est une faculté publique qui réunit plusieurs disciplines au même endroit. Cette fiche ne montre que ses licences de sciences. Une licence dure trois ans après le bac. On peut ensuite continuer en master.",
+  "type": "faculte-polydisciplinaire",
+  "secteur": "public",
+  "ville": "khouribga",
+  "domaines": [
+    "sciences-recherche",
+    "eau-energie-environnement",
+    "informatique"
+  ],
+  "presentation": "Une faculté publique de l'Université Sultan Moulay Slimane. L'université prévoit de la séparer en cinq établissements, dont un de sciences appliquées : son nom peut changer.",
+  "pour_qui": "Pour toi si tu veux étudier les sciences près de chez toi, dans une faculté qui réunit plusieurs disciplines, et que tu sais travailler en autonomie.",
+  "lien_officiel": "http://www.fpk.ac.ma/",
+  "adresse": {
+    "valeur": "BP 145, 25000 Khouribga",
+    "annee": null,
+    "sources": [
+      "9rayti"
+    ]
+  },
+  "telephone": {
+    "valeur": "0523 48 51 12",
+    "annee": null,
+    "sources": [
+      "contact"
+    ]
+  },
+  "coordonnees": {
+    "valeur": {
+      "lat": 32.8694794,
+      "lon": -6.9057317
+    },
+    "annee": null,
+    "sources": [
+      "google-maps"
+    ]
+  },
+  "acces": {
+    "niveaux": {
+      "valeur": [
+        "après le bac"
+      ],
+      "annee": "2026-2027",
+      "sources": [
+        "guide"
+      ]
+    },
+    "mode": {
+      "valeur": "inscription directe",
+      "annee": "2026-2027",
+      "sources": [
+        "lematin"
+      ],
+      "note": "Préinscription en ligne obligatoire, puis dépôt du dossier à la faculté."
+    },
+    "bac_sciences_physiques": {
+      "valeur": null,
+      "annee": null,
+      "sources": [],
+      "note": "Les bacs acceptés ne figurent pas sur les pages lues."
+    },
+    "conditions": {
+      "valeur": "Baccalauréat marocain ou diplôme équivalent. Préinscription du 6 août au 6 septembre en 2026. Les conditions de chaque filière sont sur la plateforme de l'université.",
+      "annee": "2026-2027",
+      "sources": [
+        "guide"
+      ]
+    },
+    "seuil": {
+      "valeur": null,
+      "annee": null,
+      "sources": []
+    }
+  },
+  "formations": [
+    {
+      "nom": "Licences de mathématiques",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "9rayti"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "mathematicien"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences d'informatique",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "9rayti"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "developpeur"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de physique et d'énergie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "9rayti"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "physicien"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de chimie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "9rayti"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "chimiste"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de biologie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "9rayti"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "biologiste"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    },
+    {
+      "nom": "Licences de géologie",
+      "diplome": {
+        "valeur": "Licence",
+        "annee": null,
+        "sources": [
+          "9rayti"
+        ]
+      },
+      "duree_annees": {
+        "valeur": 3,
+        "annee": null,
+        "sources": [
+          "fsjes-lmd"
+        ],
+        "note": "Six semestres."
+      },
+      "metiers": [
+        "geologue"
+      ],
+      "debouches": "Un master, puis un doctorat, ou la vie active. Les débouchés propres à cette faculté restent à vérifier."
+    }
+  ],
+  "licences": [
+    {
+      "nom": "Sciences mathématiques et applications",
+      "specialites": [
+        "mathematiques"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "9rayti"
+      ],
+      "note": "Liste sans année : à confirmer."
+    },
+    {
+      "nom": "Mathématiques et informatique",
+      "specialites": [
+        "mathematiques",
+        "genie-informatique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "9rayti"
+      ],
+      "note": "Liste sans année : à confirmer."
+    },
+    {
+      "nom": "Sciences de la matière physique",
+      "specialites": [
+        "physique"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "9rayti"
+      ],
+      "note": "Liste sans année : à confirmer."
+    },
+    {
+      "nom": "Sciences de la matière chimie",
+      "specialites": [
+        "chimie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "9rayti"
+      ],
+      "note": "Liste sans année : à confirmer."
+    },
+    {
+      "nom": "Sciences de la vie",
+      "specialites": [
+        "biologie"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "9rayti"
+      ],
+      "note": "Liste sans année : à confirmer."
+    },
+    {
+      "nom": "Sciences de la Terre et de l'Univers",
+      "specialites": [
+        "geosciences"
+      ],
+      "places": null,
+      "annee": null,
+      "sources": [
+        "9rayti"
+      ],
+      "note": "Liste sans année : à confirmer."
+    }
+  ],
+  "frais": {
+    "valeur": null,
+    "annee": null,
+    "sources": []
+  },
+  "image": null,
+  "sources": [
+    {
+      "id": "guide",
+      "titre": "Université Sultan Moulay Slimane : guide de préinscription 2026-2027 (PDF)",
+      "url": "https://www.fpbm.ma/new/files/1786103609865_Doc1_merged.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "lematin",
+      "titre": "Le Matin : deux nouvelles facultés à Béni Mellal, projet pour Khouribga",
+      "url": "https://lematin.ma/regions/deux-nouvelles-facultes-voient-le-jour-a-beni-mellal/365762/amp",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "9rayti",
+      "titre": "9rayti : fiche FP Khouribga",
+      "url": "https://www.9rayti.com/ecole/fp-khouribga",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "contact",
+      "titre": "Université Sultan Moulay Slimane : FP Khouribga, contact",
+      "url": "https://cfc.usms.ac.ma/etablissements/faculte-polydisciplinaire-de-khouribga",
+      "officielle": true,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "fsjes-lmd",
+      "titre": "FSJES Marrakech : système pédagogique (licence, master, doctorat)",
+      "url": "https://fsjes.uca.ma/systeme-pedagogique/",
+      "officielle": true,
+      "consulte_le": "2026-12-25"
+    },
+    {
+      "id": "google-maps",
+      "titre": "Google Maps (fiche de l'établissement)",
+      "url": "https://www.google.com/maps?q=32.8694794,-6.9057317",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

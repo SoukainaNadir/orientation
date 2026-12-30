@@ -19,6 +19,8 @@ const officiels = [
   'marocmeteo.ma', 'onda.ma',
   // Agence de presse publique
   'mapexpress.ma', 'mapnews.ma',
+  // Faculté des sciences appliquées de Béni Mellal, ex-faculté polydisciplinaire
+  'fpbm.ma',
 ];
 
 const appartient = (hote: string, domaines: string[]) => domaines.some((d) => hote === d || hote.endsWith(`.${d}`));

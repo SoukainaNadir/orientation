@@ -18,9 +18,12 @@
 - **École militaire de santé (ERSSM) :** l'âge, la taille et le seuil viennent de 9rayti : à confirmer sur recrutement.far.ma.
 - **ISEM :** l'ouverture de l'architecture navale et de la licence en hydrographie n'est pas confirmée.
 - **Facultés des sciences :** la brochure de Tétouan date de 2023-2024. L'accès à Marrakech reste à trouver.
+- **Facultés polydisciplinaires :** plusieurs sont en train d'être séparées. Béni Mellal, Safi, Taza et Nador ont déjà une faculté des sciences appliquées, Khouribga et Errachidia doivent suivre. Leurs licences viennent en partie de listes publiées sous l'ancien nom.
+- **FSA Safi et FSA Nador, position :** les fiches Google portent encore le nom de l'ancienne faculté polydisciplinaire. À confirmer que la nouvelle faculté est au même endroit.
+- **FP Sidi Bennour, position :** le point est au centre de Sidi Bennour. La seule fiche Google est à El Jadida (33.2269559,-8.4876556), faculté peut-être hébergée là-bas pour l'instant, à vérifier sur fpsb.ucd.ac.ma.
 - **FST, licences et cycles d'ingénieur :** les places des troncs communs viennent de la note du ministère. Les listes de licences et de cycles d'ingénieur viennent des sites des facultés, souvent sans année. À Fès, le guide 2025 et la page « Formation initiale » ne donnent pas la même liste : la fiche suit le guide.
 - **FST Taourirt et Guelmim :** la liste des licences reste à trouver, comme celle des cycles d'ingénieur de Taourirt.
-- **Positions relevées sur OpenStreetMap :** le repère de la FST Guelmim et celui de la faculté des langues d'Aït Melloul ont été posés par des contributeurs, sans contour du bâtiment.
+- **Positions relevées sur OpenStreetMap :** le repère de la FST Guelmim a été posé par des contributeurs, sans contour du bâtiment.
 - **Positions relevées sur Wikidata :** AIAC, École des beaux-arts de Casablanca, EST Agadir, FST Fès et faculté des lettres Dhar El Mehraz. Celle de l'EST Agadir est approximative.
 - **Adresses et téléphones :** quand le site de l'école n'a pas pu être lu, ils viennent de 9rayti ou d'Etudiant.ma et portent la mention « Source secondaire ». Certaines de ces pages sont anciennes : appeler avant de se déplacer.
 - **ISPITS, adresses :** elles viennent de 9rayti, qui cite encore l'ancien nom (IFCS). Celle de Marrakech n'est pas reprise : 9rayti la place dans la médina, alors que Google Maps montre l'hôpital Ibn Tofaïl. Aucun téléphone n'a été trouvé.
