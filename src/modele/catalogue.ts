@@ -1,5 +1,5 @@
 import { comparer, enArabe } from '../langue/langue.ts';
-import { LISTES, VOIES, type Catalogue, type Concours, type Ecole, type Filiere } from './schemas.ts';
+import { LISTES, VOIES, type Catalogue, type Concours, type Ecole, type Filiere, type Serie, type SeuilsConcours } from './schemas.ts';
 
 // Seule la langue choisie est chargée ; les deux sont gardées hors ligne.
 const { default: brut } = enArabe ? await import('../genere/catalogue.ar.json') : await import('../genere/catalogue.json');
@@ -31,11 +31,24 @@ export const parVoie = (liste: Ecole[]) =>
     ecoles: liste.filter((e) => e.voie === id || e.voie_secondaire === id).sort((a, b) => comparer(nomCourt(a), nomCourt(b))),
   })).filter((g) => g.ecoles.length > 0);
 
+type Cible = { id: string; reseau?: string };
+const vise = (l: { reseaux?: string[]; ecoles?: string[] }, c: Cible) =>
+  Boolean(l.ecoles?.includes(c.id) || l.reseaux?.includes(c.id) || (c.reseau && l.reseaux?.includes(c.reseau)));
+
+/** Historique des seuils d'une école ou d'un réseau. */
+export const seuilsDe = (c: Cible) => catalogue.seuils.concours.find((s) => vise(s, c));
+/** L'école sélectionne sur les notes, sans publier de seuil. */
+export const sansSeuil = (c: Cible) => vise(catalogue.seuils.sans_seuil, c);
+/** Seuils d'une série, ou seuils communs à tous les bacs. Vide si la série n'est pas suivie pour ce concours. */
+export const seuilsDeLaSerie = (s: SeuilsConcours, serie: Serie) => ('toutes' in s.series ? s.series.toutes : (s.series[serie] ?? []));
+
 export const metiersDuDomaine = (id: string) => catalogue.metiers.filter((m) => m.domaines.includes(id));
 export const ecolesDuDomaine = (id: string) => catalogue.ecoles.filter((e) => e.domaines.includes(id));
 export const ecolesDuMetier = (id: string) =>
   catalogue.ecoles.filter((e) => e.formations.some((f) => f.metiers.includes(id)));
-export const ecolesDuReseau = (id: string) => catalogue.ecoles.filter((e) => e.reseau === id);
+/** Par ordre alphabétique : l'ordre des écoles ne dit rien d'elles. */
+export const ecolesDuReseau = (id: string) =>
+  catalogue.ecoles.filter((e) => e.reseau === id).sort((a, b) => comparer(nomCourt(a), nomCourt(b)));
 export const ecolesDuConcours = (c: Concours) =>
   catalogue.ecoles.filter((e) => c.ecoles.includes(e.id) || Boolean(e.reseau && c.reseaux?.includes(e.reseau)));
 export const concoursDeLEcole = (id: string) => catalogue.concours.filter((c) => ecolesDuConcours(c).some((e) => e.id === id));

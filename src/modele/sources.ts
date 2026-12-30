@@ -2,7 +2,7 @@
 export type Nature = 'officielle' | 'secondaire' | 'université privée' | 'position';
 
 /** Presse et sites d'orientation admis en complément, jamais comme preuve suffisante. Liste fermée. */
-const secondaires = ['9rayti.com', 'tawjihnet.net', 'etudiant.ma', 'moutamadris.ma', 'dreamjob.ma', 'orientation-chabab.com', 'lematin.ma', 'medias24.com'];
+const secondaires = ['9rayti.com', 'tawjihnet.net', 'tawjih.pro', 'etudiant.ma', 'moutamadris.ma', 'dreamjob.ma', 'orientation-chabab.com', 'lematin.ma', 'medias24.com'];
 const universitesPrivees = ['uir.ac.ma', 'upf.ac.ma', 'upm.ac.ma'];
 
 /**

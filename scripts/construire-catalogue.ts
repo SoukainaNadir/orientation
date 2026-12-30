@@ -44,6 +44,7 @@ const specialites = lire('data/specialites.json', z.array(s.specialite)) ?? [];
 const types = lire('data/types-etablissement.json', z.array(s.typeEtablissement)) ?? [];
 const villes = lire('data/villes.json', z.array(s.ville)) ?? [];
 const voies = lire('data/voies.json', s.voies);
+const seuils = lire('data/seuils.json', s.seuils);
 const checklist = lire('data/checklist.json', s.checklist);
 const questionnaire = lire('data/questionnaire.json', s.questionnaire);
 const glossaire = lire('data/glossaire.json', s.glossaire);
@@ -108,6 +109,17 @@ const ecoles = ecolesEcrites.flatMap((e) => {
 if (voies && voies.voies.map((v) => v.id).join() !== s.VOIES.join()) erreurs.push(`data/voies.json : il faut les voies ${s.VOIES.join(', ')}, dans cet ordre`);
 for (const e of ecoles) if (e.voie_secondaire === e.voie) erreurs.push(`école ${e.id} : voie_secondaire répète voie`);
 
+if (seuils) {
+  const blocs = [...seuils.concours.map((c) => ({ nom: c.id, reseaux: c.reseaux ?? [], ecoles: c.ecoles ?? [] })), { nom: 'sans_seuil', ...seuils.sans_seuil }];
+  for (const b of blocs) {
+    relier(`seuils ${b.nom}`, 'réseau', b.reseaux, reseaux);
+    relier(`seuils ${b.nom}`, 'école', b.ecoles, ecoles);
+    if (b.reseaux.length + b.ecoles.length === 0) erreurs.push(`seuils ${b.nom} : aucune école ni aucun réseau`);
+  }
+  const cites = blocs.flatMap((b) => [...b.reseaux, ...b.ecoles]);
+  for (const id of new Set(cites.filter((x, i) => cites.indexOf(x) !== i))) erreurs.push(`data/seuils.json : ${id} est cité deux fois`);
+}
+
 for (const x of specialites) relier(`spécialité ${x.id}`, 'domaine', [x.domaine], domaines);
 for (const r of reseaux) {
   relier(`réseau ${r.id}`, 'domaine', r.domaines, domaines);
@@ -169,7 +181,7 @@ function signaler(noeud: unknown, sources: s.Source[]) {
   }
   for (const v of Object.values(noeud)) signaler(v, sources);
 }
-if (erreurs.length === 0) for (const f of [...domaines, ...metiers, ...reseaux, ...ecolesEcrites, ...ecoles, ...concours, ...(voies ? [voies] : []), ...(apresBac ? [apresBac] : [])]) signaler(f, f.sources);
+if (erreurs.length === 0) for (const f of [...domaines, ...metiers, ...reseaux, ...ecolesEcrites, ...ecoles, ...concours, ...(voies ? [voies] : []), ...(seuils ? [seuils] : []), ...(apresBac ? [apresBac] : [])]) signaler(f, f.sources);
 
 // --- Traductions arabes : un fichier par fiche dans data/ar/, tous facultatifs.
 
@@ -213,6 +225,7 @@ const arabe = {
   types: traduire('types', 'data/ar/types-etablissement.json', types).fiche,
   villes: traduire('villes', 'data/ar/villes.json', villes).fiche,
   voies: traduire('voies', 'data/ar/voies.json', voies).fiche,
+  seuils: traduire('seuils', 'data/ar/seuils.json', seuils).fiche,
   checklist: traduire('checklist', 'data/ar/checklist.json', checklist).fiche,
   questionnaire: traduire('questionnaire', 'data/ar/questionnaire.json', questionnaire).fiche,
   apresBac: traduire('apresBac', 'data/ar/apres-bac.json', apresBac).fiche,
@@ -225,12 +238,12 @@ if (arabe.glossaire) {
   arabe.glossaire.termes = arabe.glossaire.termes.map((m) => ({ ...m, formes: [...m.formes, ...(formesArabes[m.id] ?? [])] }));
 }
 
-if (erreurs.length > 0 || !voies || !checklist || !questionnaire || !glossaire || !apresBac) {
+if (erreurs.length > 0 || !voies || !seuils || !checklist || !questionnaire || !glossaire || !apresBac) {
   console.error(`${erreurs.length} erreur(s) dans les fiches :\n- ${erreurs.join('\n- ')}`);
   process.exit(1);
 }
 
-const catalogue: s.Catalogue = { domaines, metiers, ecoles, reseaux, concours, specialites, types, villes, voies, checklist, questionnaire, glossaire, apresBac };
+const catalogue: s.Catalogue = { domaines, metiers, ecoles, reseaux, concours, specialites, types, villes, voies, seuils, checklist, questionnaire, glossaire, apresBac };
 mkdirSync('src/genere', { recursive: true });
 // Espaces insécables avant « : ; ? ! % » et dans les guillemets, pour éviter une ponctuation seule en début de ligne.
 const ecrire = (fichier: string, contenu: unknown) =>
@@ -267,6 +280,7 @@ for (const [titre, fiches] of [
   ['Métiers', metiers],
   ['Domaines', domaines],
   ["Voies d'études", [{ nom: 'Les trois voies', ...voies }]],
+  ['Historique des seuils', [{ nom: 'Seuils de présélection', ...seuils, concours: seuils.concours.map((c) => ({ [c.nom]: c.series })) }]],
   ['Après le bac', [{ nom: 'Comment ça marche après le bac au Maroc', ...apresBac }]],
   [
     'Glossaire',

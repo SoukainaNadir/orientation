@@ -63,9 +63,12 @@
       ]
     },
     "seuil": {
-      "valeur": null,
-      "annee": null,
-      "sources": []
+      "valeur": "Présélection 2026 : 14,33, pour tous les bacs.",
+      "annee": "2026-2027",
+      "sources": [
+        "9rayti-ingenieurs"
+      ],
+      "note": "Ce seuil ouvre seulement la porte du concours. Il change chaque année."
     },
     "age": {
       "valeur": "Moins de 22 ans à la date du concours.",
@@ -156,6 +159,13 @@
       "url": "https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/",
       "officielle": false,
       "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "9rayti-ingenieurs",
+      "titre": "9rayti : seuils des écoles d'ingénieurs, des ENA et de l'ENA Meknès",
+      "url": "https://www.9rayti.com/article/seuils-de-preselection-aux-ecoles-dingenieurs-au-maroc",
+      "officielle": false,
+      "consulte_le": "2026-12-30"
     }
   ],
   "statut_verification": "à vérifier",

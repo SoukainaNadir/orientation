@@ -50,6 +50,16 @@ Les sources citées par une information commune sont ajoutées toutes seules à 
 
 L'ordre des voies est celui du parcours. Dans une voie, les écoles sont par ordre alphabétique. Ne jamais afficher de rang, d'étoiles de notation, ni les mots « top » ou « meilleures écoles ».
 
+### L'historique des seuils
+
+`data/seuils.json` contient les seuils de présélection des années passées, un bloc par concours, relié aux fiches par `reseaux` ou `ecoles`. Les fiches affichent la série Sciences physiques (`pc`, ou `toutes` quand le seuil est le même pour tous les bacs).
+
+- `valeur` : `{ "min": 14, "max": 14 }`. Deux nombres différents quand les sources ne sont pas d'accord.
+- Une année sans valeur trouvée est absente : le tableau affiche un tiret.
+- `annee_attendue` : la colonne « En attente ». Quand les seuils sortent, ajouter la valeur dans `series`, puis augmenter cette année d'un an.
+- `calcul` : `national-regional` (75 % et 25 %), `national` (ENA Meknès) ou `moyenne-bac` (moyenne générale du bac).
+- `sans_seuil` : écoles qui sélectionnent sur les notes sans publier de seuil.
+
 ### Ce qu'affiche la fiche école
 
 Dans l'ordre : l'en-tête, l'encadré « En bref », les sections à ouvrir, la mini-carte, puis les sources (officielles d'abord). Trois informations facultatives complètent l'encadré et les conditions ; absentes, elles s'affichent « À vérifier » :
@@ -92,7 +102,7 @@ Les seuils, frais, dates, durées et conditions s'écrivent ainsi :
 
 Les sources sont des sites officiels marocains, avec `"officielle": true` : tous les sites en `.ac.ma` et `.gov.ma`, et les autres sites en `.ma` de la liste `officiels` dans `src/modele/sources.ts`. Un site en `.ma` absent de la liste est refusé, car un média peut aussi avoir une adresse en `.ma` : vérifier qui le publie, puis l'ajouter. Les exceptions portent `"officielle": false` et sont dans le même fichier :
 
-- **Sources secondaires** (9rayti, Tawjihnet, Etudiant.ma, Moutamadris, Dreamjob, Orientation-Chabab, Le Matin, Médias24) et **universités privées** (UIR, UPF, UPM) : en complément seulement. L'application affiche « Source secondaire », et la fiche reste « à vérifier » tant qu'une valeur ne repose que sur elles.
+- **Sources secondaires** (9rayti, Tawjihnet, Tawjih.pro, Etudiant.ma, Moutamadris, Dreamjob, Orientation-Chabab, Le Matin, Médias24) et **universités privées** (UIR, UPF, UPM) : en complément seulement. L'application affiche « Source secondaire », et la fiche reste « à vérifier » tant qu'une valeur ne repose que sur elles.
 - **OpenStreetMap, Wikidata et Google Maps** : pour la position des écoles seulement.
 
 Le répertoire de l'AMCI vise les candidats étrangers : il est refusé pour l'accès, les épreuves et le déroulement des concours. Toujours distinguer l'accès après le bac et l'accès après bac+2 (CPGE, année préparatoire…).

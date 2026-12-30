@@ -780,6 +780,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ENA Meknès : site officiel, contact](https://www.enameknes.ac.ma/)
   - adresse : Km 10, route Haj Kaddour, BP S/40, 50000 Meknès
   - telephone : 0535 30 02 39
+- [ ] [9rayti : seuils des écoles d'ingénieurs, des ENA et de l'ENA Meknès](https://www.9rayti.com/article/seuils-de-preselection-aux-ecoles-dingenieurs-au-maroc) **(source secondaire)**
+  - acces / seuil : Présélection 2024 : 16,43 en sciences physiques, 15,90 en SVT, 15,61 en sciences mathématiques.
 
 ### École nationale d'architecture d'Agadir
 
@@ -799,6 +801,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=30.4104456,-9.5433195)
   - coordonnees : 30.4104456, -9.5433195
 - [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
+- [ ] [9rayti : seuils des écoles d'ingénieurs, des ENA et de l'ENA Meknès](https://www.9rayti.com/article/seuils-de-preselection-aux-ecoles-dingenieurs-au-maroc) **(source secondaire)**
+  - acces / seuil : Présélection 2026 : 14,99, pour tous les bacs.
 
 ### École nationale d'architecture d'Oujda
 
@@ -819,6 +823,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [Google Maps (fiche de l'établissement)](https://www.google.com/maps?q=34.7694662,-1.9454211)
   - coordonnees : 34.7694662, -1.9454211
 - [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
+- [ ] [9rayti : seuils des écoles d'ingénieurs, des ENA et de l'ENA Meknès](https://www.9rayti.com/article/seuils-de-preselection-aux-ecoles-dingenieurs-au-maroc) **(source secondaire)**
+  - acces / seuil : Présélection 2026 : 14,33, pour tous les bacs.
 
 ### École nationale d'architecture de Fès
 
@@ -843,6 +849,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - frais : Frais de dossier du concours : 100 DH. Frais de scolarité : à vérifier.
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/node/8244893628)
   - coordonnees : 34.0041839, -4.9592057
+- [ ] [9rayti : seuils des écoles d'ingénieurs, des ENA et de l'ENA Meknès](https://www.9rayti.com/article/seuils-de-preselection-aux-ecoles-dingenieurs-au-maroc) **(source secondaire)**
+  - acces / seuil : Présélection 2026 : 15,21, pour tous les bacs.
 
 ### École nationale d'architecture de Marrakech
 
@@ -868,6 +876,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - frais : Frais de dossier du concours : 100 DH. Frais de scolarité : à vérifier.
 - [ ] [OpenStreetMap : rue du Temple, position approximative](https://www.openstreetmap.org/way/15164222)
   - coordonnees : 31.622884, -8.0012721, approximative
+- [ ] [9rayti : seuils des écoles d'ingénieurs, des ENA et de l'ENA Meknès](https://www.9rayti.com/article/seuils-de-preselection-aux-ecoles-dingenieurs-au-maroc) **(source secondaire)**
+  - acces / seuil : Présélection 2026 : 14,67, pour tous les bacs.
 
 ### École nationale d'architecture de Rabat
 
@@ -891,6 +901,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - adresse : Avenue Allal El Fassi, Madinat Al Irfane, Rabat
   - telephone : 0537 67 84 51
 - [ ] [Dreamjob : avis du concours des ENA 2026-2027 (source secondaire)](https://www.dreamjob.ma/orientation/inscription-concours-ena-architecture/) **(source secondaire)**
+- [ ] [9rayti : seuils des écoles d'ingénieurs, des ENA et de l'ENA Meknès](https://www.9rayti.com/article/seuils-de-preselection-aux-ecoles-dingenieurs-au-maroc) **(source secondaire)**
+  - acces / seuil : Présélection 2026 : 15,80, pour tous les bacs.
 
 ### École nationale d'architecture de Tétouan
 
@@ -918,6 +930,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - telephone : 0539 99 88 57
 - [ ] [OpenStreetMap : position de l'école](https://www.openstreetmap.org/way/1456607519)
   - coordonnees : 35.5594026, -5.3666681
+- [ ] [9rayti : seuils des écoles d'ingénieurs, des ENA et de l'ENA Meknès](https://www.9rayti.com/article/seuils-de-preselection-aux-ecoles-dingenieurs-au-maroc) **(source secondaire)**
+  - acces / seuil : Présélection 2026 : 14,75, pour tous les bacs.
 
 ### École nationale de commerce et de gestion d'Agadir
 
@@ -4336,6 +4350,8 @@ Sous chaque lien figurent les informations à contrôler sur la page.
 - [ ] [ISCAE Casablanca : site officiel, contact](https://www.groupeiscae.ma/)
   - adresse : Km 9,5, route de Nouasseur, BP 8114, Casablanca
   - telephone : 0522 33 54 82
+- [ ] [9rayti : seuils des ENCG et de l'ISCAE](https://www.9rayti.com/article/seuils-de-preselection-aux-ecoles-de-commerce-au-maroc) **(source secondaire)**
+  - acces / seuil : Présélection 2026 : 18,70 en sciences physiques, 18,10 en SVT, 17,66 en sciences mathématiques.
 
 ### Institut supérieur de l'information et de la communication
 
@@ -7469,6 +7485,207 @@ Sous chaque lien figurent les informations à contrôler sur la page.
   - voies / ouvre : Les ENSA recrutent aussi après un bac+2 et un bac+3. C'est une vraie voie vers les mêmes écoles, plus tard.
 - [ ] [Ministère de l'Enseignement supérieur : note d'accès aux EST 2026-2027 (PDF, copie publiée par 9rayti)](https://uploads.9rayti.com/2026/07/EST_2026-2027.pdf) **(source secondaire)**
   - voies / ouvre : Dans les EST : un DUT en 2 ans, puis un emploi, un bachelor ou un concours d'école d'ingénieurs.
+
+## Historique des seuils
+
+### Seuils de présélection
+
+- [ ] [Tawjih.pro : guide des seuils de présélection 2023-2026](https://tawjih.pro/fr/seuils-preselection-acceder-ecoles-instituts-superieurs-guide-complet) **(source secondaire)**
+  - concours / ENA Agadir / toutes : 14.23, 14.23
+  - concours / ENA Agadir / toutes : 15.27, 15.27
+  - concours / ENA Agadir / toutes : 14.86, 14.86
+  - concours / ENA Agadir / toutes : 14.99, 14.99
+  - concours / ENA Fès / toutes : 13.48, 13.48
+  - concours / ENA Fès / toutes : 15.22, 15.22
+  - concours / ENA Fès / toutes : 14.8, 14.8
+  - concours / ENA Fès / toutes : 15.21, 15.21
+  - concours / ENA Marrakech / toutes : 14.18, 14.18
+  - concours / ENA Marrakech / toutes : 15.2, 15.2
+  - concours / ENA Marrakech / toutes : 14.36, 14.36
+  - concours / ENA Marrakech / toutes : 14.67, 14.67
+  - concours / ENA Meknès (agriculture) / pc : 14.8, 14.8
+  - concours / ENA Meknès (agriculture) / pc : 16.43, 16.43
+  - concours / ENA Meknès (agriculture) / svt : 14.8, 14.8
+  - concours / ENA Meknès (agriculture) / svt : 15.9, 15.9
+  - concours / ENA Meknès (agriculture) / sm : 14.8, 14.8
+  - concours / ENA Meknès (agriculture) / sm : 15.61, 15.61
+  - concours / ENA Oujda / toutes : 13.95, 13.95
+  - concours / ENA Oujda / toutes : 14.61, 14.61
+  - concours / ENA Oujda / toutes : 14.69, 14.69
+  - concours / ENA Oujda / toutes : 14.33, 14.33
+  - concours / ENA Rabat / toutes : 14.36, 14.36
+  - concours / ENA Rabat / toutes : 16.04, 16.04
+  - concours / ENA Rabat / toutes : 14.92, 14.92
+  - concours / ENA Rabat / toutes : 15.8, 15.8
+  - concours / ENA Tétouan / toutes : 14.45, 14.45
+  - concours / ENA Tétouan / toutes : 14.98, 14.98
+  - concours / ENA Tétouan / toutes : 15.16, 15.16
+  - concours / ENA Tétouan / toutes : 14.75, 14.75
+  - concours / ENCG (TAFEM) / pc : 14, 14
+  - concours / ENCG (TAFEM) / pc : 14, 14
+  - concours / ENCG (TAFEM) / pc : 14, 14
+  - concours / ENCG (TAFEM) / svt : 14, 14
+  - concours / ENCG (TAFEM) / svt : 14, 14
+  - concours / ENCG (TAFEM) / svt : 14, 14
+  - concours / ENCG (TAFEM) / sm : 12, 12
+  - concours / ENCG (TAFEM) / sm : 12, 12
+  - concours / ENCG (TAFEM) / sm : 12, 12
+  - concours / ENCG (TAFEM) / sm : 12, 12
+  - concours / ENSA / pc : 14.5, 14.5
+  - concours / ENSA / pc : 14.4, 14.4
+  - concours / ENSA / pc : 14, 14
+  - concours / ENSA / pc : 14, 14
+  - concours / ENSA / svt : 15, 15
+  - concours / ENSA / svt : 14.4, 14.4
+  - concours / ENSA / svt : 15, 15
+  - concours / ENSA / svt : 15, 15
+  - concours / ENSA / sm : 12, 12
+  - concours / ENSA / sm : 12, 12
+  - concours / ENSA / sm : 12, 12
+  - concours / ENSA / sm : 12, 12
+  - concours / ENSAM / pc : 16.25, 16.25
+  - concours / ENSAM / pc : 16.17, 16.17
+  - concours / ENSAM / pc : 15.4, 16.17
+  - concours / ENSAM / pc : 16, 16
+  - concours / ENSAM / svt : 16.25, 16.25
+  - concours / ENSAM / svt : 16.17, 16.17
+  - concours / ENSAM / svt : 16.17, 16.5
+  - concours / ENSAM / svt : 16, 16
+  - concours / ENSAM / sm : 12.25, 12.25
+  - concours / ENSAM / sm : 12.25, 12.25
+  - concours / ENSAM / sm : 12.25, 12.5
+  - concours / ENSAM / sm : 12, 12
+  - concours / ISCAE (licence) / pc : 18.05, 18.05
+  - concours / ISCAE (licence) / pc : 18.67, 18.67
+  - concours / ISCAE (licence) / pc : 18.59, 18.59
+  - concours / ISCAE (licence) / pc : 18.7, 18.7
+  - concours / ISCAE (licence) / svt : 17.25, 17.25
+  - concours / ISCAE (licence) / svt : 18.23, 18.23
+  - concours / ISCAE (licence) / svt : 18.14, 18.14
+  - concours / ISCAE (licence) / svt : 18.1, 18.1
+  - concours / ISCAE (licence) / sm : 17.25, 17.25
+  - concours / ISCAE (licence) / sm : 17.97, 17.97
+  - concours / ISCAE (licence) / sm : 17.66, 17.66
+  - concours / ISCAE (licence) / sm : 17.66, 17.66
+  - concours / ISITT Tanger / toutes : 15.5, 15.5
+  - concours / Médecine, pharmacie et médecine dentaire / toutes : 12, 12
+  - concours / Médecine, pharmacie et médecine dentaire / toutes : 13, 13
+  - concours / Médecine, pharmacie et médecine dentaire / toutes : 12, 12
+  - concours / Médecine, pharmacie et médecine dentaire / toutes : 12, 12
+- [ ] [9rayti : seuils des écoles d'ingénieurs, des ENA et de l'ENA Meknès](https://www.9rayti.com/article/seuils-de-preselection-aux-ecoles-dingenieurs-au-maroc) **(source secondaire)**
+  - concours / ENA Agadir / toutes : 14.23, 14.23
+  - concours / ENA Agadir / toutes : 15.27, 15.27
+  - concours / ENA Agadir / toutes : 14.86, 14.86
+  - concours / ENA Agadir / toutes : 14.99, 14.99
+  - concours / ENA Fès / toutes : 13.48, 13.48
+  - concours / ENA Fès / toutes : 15.22, 15.22
+  - concours / ENA Fès / toutes : 14.8, 14.8
+  - concours / ENA Fès / toutes : 15.21, 15.21
+  - concours / ENA Marrakech / toutes : 14.18, 14.18
+  - concours / ENA Marrakech / toutes : 15.2, 15.2
+  - concours / ENA Marrakech / toutes : 14.36, 14.36
+  - concours / ENA Marrakech / toutes : 14.67, 14.67
+  - concours / ENA Meknès (agriculture) / pc : 14.8, 14.8
+  - concours / ENA Meknès (agriculture) / pc : 16.43, 16.43
+  - concours / ENA Meknès (agriculture) / svt : 14.8, 14.8
+  - concours / ENA Meknès (agriculture) / svt : 15.9, 15.9
+  - concours / ENA Meknès (agriculture) / sm : 14.8, 14.8
+  - concours / ENA Meknès (agriculture) / sm : 15.61, 15.61
+  - concours / ENA Oujda / toutes : 13.95, 13.95
+  - concours / ENA Oujda / toutes : 14.61, 14.61
+  - concours / ENA Oujda / toutes : 14.69, 14.69
+  - concours / ENA Oujda / toutes : 14.33, 14.33
+  - concours / ENA Rabat / toutes : 14.36, 14.36
+  - concours / ENA Rabat / toutes : 16.04, 16.04
+  - concours / ENA Rabat / toutes : 14.92, 14.92
+  - concours / ENA Rabat / toutes : 15.8, 15.8
+  - concours / ENA Tétouan / toutes : 14.45, 14.45
+  - concours / ENA Tétouan / toutes : 14.98, 14.98
+  - concours / ENA Tétouan / toutes : 15.16, 15.16
+  - concours / ENA Tétouan / toutes : 14.75, 14.75
+  - concours / ENSA / pc : 14.5, 14.5
+  - concours / ENSA / pc : 14, 14
+  - concours / ENSA / pc : 14, 14
+  - concours / ENSA / svt : 15, 15
+  - concours / ENSA / svt : 15, 15
+  - concours / ENSA / svt : 15, 15
+  - concours / ENSA / sm : 12, 12
+  - concours / ENSA / sm : 12, 12
+  - concours / ENSA / sm : 12, 12
+  - concours / ENSA / sm : 12, 12
+  - concours / ENSAM / pc : 16.25, 16.25
+  - concours / ENSAM / pc : 16.17, 16.17
+  - concours / ENSAM / svt : 16.25, 16.25
+  - concours / ENSAM / svt : 16.17, 16.17
+  - concours / ENSAM / sm : 12.25, 12.25
+  - concours / ENSAM / sm : 12.25, 12.25
+- [ ] [9rayti : seuils des ENCG et de l'ISCAE](https://www.9rayti.com/article/seuils-de-preselection-aux-ecoles-de-commerce-au-maroc) **(source secondaire)**
+  - concours / ENCG (TAFEM) / pc : 14, 14
+  - concours / ENCG (TAFEM) / pc : 14, 14
+  - concours / ENCG (TAFEM) / pc : 14, 14
+  - concours / ENCG (TAFEM) / pc : 13.8, 14
+  - concours / ENCG (TAFEM) / svt : 14, 14
+  - concours / ENCG (TAFEM) / svt : 14, 14
+  - concours / ENCG (TAFEM) / svt : 14, 14
+  - concours / ENCG (TAFEM) / svt : 13.8, 14
+  - concours / ENCG (TAFEM) / sm : 12, 12
+  - concours / ENCG (TAFEM) / sm : 12, 12
+  - concours / ENCG (TAFEM) / sm : 12, 12
+  - concours / ENCG (TAFEM) / sm : 12, 12
+  - concours / ISCAE (licence) / pc : 18.05, 18.05
+  - concours / ISCAE (licence) / pc : 18.67, 18.67
+  - concours / ISCAE (licence) / pc : 18.59, 18.59
+  - concours / ISCAE (licence) / pc : 18.7, 18.7
+  - concours / ISCAE (licence) / svt : 17.25, 17.25
+  - concours / ISCAE (licence) / svt : 18.23, 18.23
+  - concours / ISCAE (licence) / svt : 18.14, 18.14
+  - concours / ISCAE (licence) / svt : 18.1, 18.1
+  - concours / ISCAE (licence) / sm : 17.25, 17.25
+  - concours / ISCAE (licence) / sm : 17.97, 17.97
+  - concours / ISCAE (licence) / sm : 17.66, 17.66
+  - concours / ISCAE (licence) / sm : 17.66, 17.66
+- [ ] [9rayti : seuils des facultés de médecine](https://www.9rayti.com/article/seuils-de-preselection-aux-facultes-de-medecine-maroc) **(source secondaire)**
+  - concours / Médecine, pharmacie et médecine dentaire / toutes : 12, 12
+  - concours / Médecine, pharmacie et médecine dentaire / toutes : 13, 13
+  - concours / Médecine, pharmacie et médecine dentaire / toutes : 12, 12
+  - concours / Médecine, pharmacie et médecine dentaire / toutes : 12, 12
+- [ ] [9rayti : seuils des ENSAM 2025-2026](https://www.9rayti.com/concoursa/concours-ensam-resultats-de-preselection-et-seuils-2025-2026) **(source secondaire)**
+  - concours / ENSAM / pc : 15.4, 16.17
+  - concours / ENSAM / svt : 16.17, 16.5
+  - concours / ENSAM / sm : 12.25, 12.5
+- [ ] [Tawjihnet : présélection des ENSAM 2026-2027](https://www.tawjihnet.net/preselection-ensam-meknes-casa-rabat-2026-2027/) **(source secondaire)**
+  - concours / ENSAM / pc : 16, 16
+  - concours / ENSAM / svt : 16, 16
+  - concours / ENSAM / sm : 12, 12
+- [ ] [Tawjihnet : présélection et seuils du concours ENCG 2026-2027](https://www.tawjihnet.net/preselection-seuil-concours-encg-tafem-2026-2027/) **(source secondaire)**
+  - concours / ENCG (TAFEM) / pc : 13.8, 14
+  - concours / ENCG (TAFEM) / svt : 13.8, 14
+- [ ] [ENSC Kénitra : note de présélection 2025 (PDF)](https://ensc.uit.ac.ma/wp-content/uploads/2025/07/Note-de-preselection.pdf)
+  - concours / ENSC Kénitra / pc : 16, 16
+  - concours / ENSC Kénitra / svt : 17, 17
+  - concours / ENSC Kénitra / sm : 14.5, 14.5
+- [ ] [Tawjihnet : seuils de l'ENSC Kénitra 2023-2024](https://www.tawjihnet.net/preselction-seuil-ensc-kenitra-chimie-2023-2024/) **(source secondaire)**
+  - concours / ENSC Kénitra / pc : 16, 16
+  - concours / ENSC Kénitra / svt : 16.5, 16.5
+  - concours / ENSC Kénitra / sm : 14.5, 14.5
+- [ ] [Tawjihnet : seuils de l'ENSC Kénitra 2024-2025](https://www.tawjihnet.net/preselction-seuil-ensc-kenitra-chimie-2024-2025/) **(source secondaire)**
+  - concours / ENSC Kénitra / pc : 16, 16
+  - concours / ENSC Kénitra / svt : 17, 17
+  - concours / ENSC Kénitra / sm : 14, 14
+- [ ] [Tawjihnet : seuils de l'ENSC Kénitra 2026-2027](https://www.tawjihnet.net/preselection-seuil-ensc-kenitra-ensck-2026-2027/) **(source secondaire)**
+  - concours / ENSC Kénitra / pc : 15.9, 15.9
+  - concours / ENSC Kénitra / svt : 17, 17
+  - concours / ENSC Kénitra / sm : 14, 14
+- [ ] [ISPM Agadir : avis de concours 2025-2026 (PDF)](https://www.ispm.ac.ma/wp-content/uploads/2025/07/Avis-de-concours-2025-2026.pdf)
+  - concours / ISPM Agadir / toutes : 13, 13
+- [ ] [Tawjihnet : concours ISPM Agadir 2026-2027](https://www.tawjihnet.net/concours-ispm-agadir-licence-s1-2026-2027/amp/) **(source secondaire)**
+  - concours / ISPM Agadir / toutes : 12, 12
+- [ ] [Dreamjob : concours ISPM Agadir 2026-2027](https://www.dreamjob.ma/orientation/inscription-concours-ispm-agadir-2026-2027/) **(source secondaire)**
+  - concours / ISPM Agadir / toutes : 12, 12
+- [ ] [ISIC : avis des concours d'accès 2026-2027 (PDF)](https://isic.ac.ma/wp-content/uploads/2026/05/Avis-concours-dacces-les-3-cycles-de-formation_2026-2027.pdf)
+  - concours / ISIC Rabat / toutes : 14, 14
+- [ ] [Ministère du Tourisme : avis du concours de l'ISITT 2024-2025 (PDF)](https://mtaess.gov.ma/wp-content/uploads/2024/08/Avis-de-concours-dacces-au-CN-de-lISITT-2024-2025.pdf)
+  - concours / ISITT Tanger / toutes : 14, 14
 
 ## Après le bac
 

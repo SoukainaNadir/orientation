@@ -1,0 +1,1437 @@
+{
+  "annee_attendue": 2027,
+  "concours": [
+    {
+      "id": "ena-agadir",
+      "nom": "ENA Agadir",
+      "ecoles": [
+        "ena-agadir"
+      ],
+      "calcul": "national-regional",
+      "series": {
+        "toutes": [
+          {
+            "valeur": {
+              "min": 14.23,
+              "max": 14.23
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 15.27,
+              "max": 15.27
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14.86,
+              "max": 14.86
+            },
+            "annee": "2025",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14.99,
+              "max": 14.99
+            },
+            "annee": "2026",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          }
+        ]
+      },
+      "remarque": "Le même seuil pour tous les bacs, mais un seuil par école. On choisit une seule école."
+    },
+    {
+      "id": "ena-fes",
+      "nom": "ENA Fès",
+      "ecoles": [
+        "ena-fes"
+      ],
+      "calcul": "national-regional",
+      "series": {
+        "toutes": [
+          {
+            "valeur": {
+              "min": 13.48,
+              "max": 13.48
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 15.22,
+              "max": 15.22
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14.8,
+              "max": 14.8
+            },
+            "annee": "2025",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 15.21,
+              "max": 15.21
+            },
+            "annee": "2026",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          }
+        ]
+      },
+      "remarque": "Le même seuil pour tous les bacs, mais un seuil par école. On choisit une seule école."
+    },
+    {
+      "id": "ena-marrakech",
+      "nom": "ENA Marrakech",
+      "ecoles": [
+        "ena-marrakech"
+      ],
+      "calcul": "national-regional",
+      "series": {
+        "toutes": [
+          {
+            "valeur": {
+              "min": 14.18,
+              "max": 14.18
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 15.2,
+              "max": 15.2
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14.36,
+              "max": 14.36
+            },
+            "annee": "2025",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14.67,
+              "max": 14.67
+            },
+            "annee": "2026",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          }
+        ]
+      },
+      "remarque": "Le même seuil pour tous les bacs, mais un seuil par école. On choisit une seule école."
+    },
+    {
+      "id": "ena-meknes",
+      "nom": "ENA Meknès (agriculture)",
+      "ecoles": [
+        "ena-meknes"
+      ],
+      "calcul": "national",
+      "series": {
+        "pc": [
+          {
+            "valeur": {
+              "min": 14.8,
+              "max": 14.8
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 16.43,
+              "max": 16.43
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          }
+        ],
+        "svt": [
+          {
+            "valeur": {
+              "min": 14.8,
+              "max": 14.8
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 15.9,
+              "max": 15.9
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          }
+        ],
+        "sm": [
+          {
+            "valeur": {
+              "min": 14.8,
+              "max": 14.8
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 15.61,
+              "max": 15.61
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          }
+        ]
+      },
+      "remarque": "Calcul sur l'examen national seul. 9rayti donne la deuxième valeur pour 2024, Tawjih.pro pour 2024 ou 2025 : à vérifier. Le seuil de 2026 n'est pas publié."
+    },
+    {
+      "id": "ena-oujda",
+      "nom": "ENA Oujda",
+      "ecoles": [
+        "ena-oujda"
+      ],
+      "calcul": "national-regional",
+      "series": {
+        "toutes": [
+          {
+            "valeur": {
+              "min": 13.95,
+              "max": 13.95
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14.61,
+              "max": 14.61
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14.69,
+              "max": 14.69
+            },
+            "annee": "2025",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14.33,
+              "max": 14.33
+            },
+            "annee": "2026",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          }
+        ]
+      },
+      "remarque": "Le même seuil pour tous les bacs, mais un seuil par école. On choisit une seule école."
+    },
+    {
+      "id": "ena-rabat",
+      "nom": "ENA Rabat",
+      "ecoles": [
+        "ena-rabat"
+      ],
+      "calcul": "national-regional",
+      "series": {
+        "toutes": [
+          {
+            "valeur": {
+              "min": 14.36,
+              "max": 14.36
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 16.04,
+              "max": 16.04
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14.92,
+              "max": 14.92
+            },
+            "annee": "2025",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 15.8,
+              "max": 15.8
+            },
+            "annee": "2026",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          }
+        ]
+      },
+      "remarque": "Le même seuil pour tous les bacs, mais un seuil par école. On choisit une seule école."
+    },
+    {
+      "id": "ena-tetouan",
+      "nom": "ENA Tétouan",
+      "ecoles": [
+        "ena-tetouan"
+      ],
+      "calcul": "national-regional",
+      "series": {
+        "toutes": [
+          {
+            "valeur": {
+              "min": 14.45,
+              "max": 14.45
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14.98,
+              "max": 14.98
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 15.16,
+              "max": 15.16
+            },
+            "annee": "2025",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14.75,
+              "max": 14.75
+            },
+            "annee": "2026",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          }
+        ]
+      },
+      "remarque": "Le même seuil pour tous les bacs, mais un seuil par école. On choisit une seule école."
+    },
+    {
+      "id": "encg",
+      "nom": "ENCG (TAFEM)",
+      "reseaux": [
+        "encg"
+      ],
+      "calcul": "national-regional",
+      "series": {
+        "pc": [
+          {
+            "valeur": {
+              "min": 14,
+              "max": 14
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14,
+              "max": 14
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14,
+              "max": 14
+            },
+            "annee": "2025",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 13.8,
+              "max": 14
+            },
+            "annee": "2026",
+            "sources": [
+              "9rayti-commerce",
+              "tawjihnet-encg"
+            ]
+          }
+        ],
+        "svt": [
+          {
+            "valeur": {
+              "min": 14,
+              "max": 14
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14,
+              "max": 14
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14,
+              "max": 14
+            },
+            "annee": "2025",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 13.8,
+              "max": 14
+            },
+            "annee": "2026",
+            "sources": [
+              "9rayti-commerce",
+              "tawjihnet-encg"
+            ]
+          }
+        ],
+        "sm": [
+          {
+            "valeur": {
+              "min": 12,
+              "max": 12
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 12,
+              "max": 12
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 12,
+              "max": 12
+            },
+            "annee": "2025",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 12,
+              "max": 12
+            },
+            "annee": "2026",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          }
+        ]
+      },
+      "remarque": "En 2022, le seuil était de 14,50 pour les bacs Sciences physiques et SVT. Pour 2026, les sources donnent 13,80 ou 14."
+    },
+    {
+      "id": "ensa",
+      "nom": "ENSA",
+      "reseaux": [
+        "ensa"
+      ],
+      "calcul": "national-regional",
+      "series": {
+        "pc": [
+          {
+            "valeur": {
+              "min": 14.5,
+              "max": 14.5
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14.4,
+              "max": 14.4
+            },
+            "annee": "2024",
+            "sources": [
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14,
+              "max": 14
+            },
+            "annee": "2025",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14,
+              "max": 14
+            },
+            "annee": "2026",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          }
+        ],
+        "svt": [
+          {
+            "valeur": {
+              "min": 15,
+              "max": 15
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14.4,
+              "max": 14.4
+            },
+            "annee": "2024",
+            "sources": [
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 15,
+              "max": 15
+            },
+            "annee": "2025",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 15,
+              "max": 15
+            },
+            "annee": "2026",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          }
+        ],
+        "sm": [
+          {
+            "valeur": {
+              "min": 12,
+              "max": 12
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 12,
+              "max": 12
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 12,
+              "max": 12
+            },
+            "annee": "2025",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 12,
+              "max": 12
+            },
+            "annee": "2026",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          }
+        ]
+      },
+      "remarque": "En 2019, le seuil était de 15,40 pour le bac Sciences physiques."
+    },
+    {
+      "id": "ensam",
+      "nom": "ENSAM",
+      "reseaux": [
+        "ensam"
+      ],
+      "calcul": "national-regional",
+      "series": {
+        "pc": [
+          {
+            "valeur": {
+              "min": 16.25,
+              "max": 16.25
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 16.17,
+              "max": 16.17
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 15.4,
+              "max": 16.17
+            },
+            "annee": "2025",
+            "sources": [
+              "tawjih-guide",
+              "9rayti-ensam"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 16,
+              "max": 16
+            },
+            "annee": "2026",
+            "sources": [
+              "tawjih-guide",
+              "tawjihnet-ensam"
+            ]
+          }
+        ],
+        "svt": [
+          {
+            "valeur": {
+              "min": 16.25,
+              "max": 16.25
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 16.17,
+              "max": 16.17
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 16.17,
+              "max": 16.5
+            },
+            "annee": "2025",
+            "sources": [
+              "tawjih-guide",
+              "9rayti-ensam"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 16,
+              "max": 16
+            },
+            "annee": "2026",
+            "sources": [
+              "tawjih-guide",
+              "tawjihnet-ensam"
+            ]
+          }
+        ],
+        "sm": [
+          {
+            "valeur": {
+              "min": 12.25,
+              "max": 12.25
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 12.25,
+              "max": 12.25
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-ingenieurs",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 12.25,
+              "max": 12.5
+            },
+            "annee": "2025",
+            "sources": [
+              "tawjih-guide",
+              "9rayti-ensam"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 12,
+              "max": 12
+            },
+            "annee": "2026",
+            "sources": [
+              "tawjih-guide",
+              "tawjihnet-ensam"
+            ]
+          }
+        ]
+      },
+      "remarque": "Pour 2025, les sources ne donnent pas le même chiffre : Tawjih.pro ou 9rayti."
+    },
+    {
+      "id": "ensc-kenitra",
+      "nom": "ENSC Kénitra",
+      "ecoles": [
+        "ensc-kenitra"
+      ],
+      "calcul": "national-regional",
+      "series": {
+        "pc": [
+          {
+            "valeur": {
+              "min": 16,
+              "max": 16
+            },
+            "annee": "2023",
+            "sources": [
+              "tawjihnet-ensc-2023"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 16,
+              "max": 16
+            },
+            "annee": "2024",
+            "sources": [
+              "tawjihnet-ensc-2024"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 16,
+              "max": 16
+            },
+            "annee": "2025",
+            "sources": [
+              "ensc-note"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 15.9,
+              "max": 15.9
+            },
+            "annee": "2026",
+            "sources": [
+              "tawjihnet-ensc-2026"
+            ]
+          }
+        ],
+        "svt": [
+          {
+            "valeur": {
+              "min": 16.5,
+              "max": 16.5
+            },
+            "annee": "2023",
+            "sources": [
+              "tawjihnet-ensc-2023"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 17,
+              "max": 17
+            },
+            "annee": "2024",
+            "sources": [
+              "tawjihnet-ensc-2024"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 17,
+              "max": 17
+            },
+            "annee": "2025",
+            "sources": [
+              "ensc-note"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 17,
+              "max": 17
+            },
+            "annee": "2026",
+            "sources": [
+              "tawjihnet-ensc-2026"
+            ]
+          }
+        ],
+        "sm": [
+          {
+            "valeur": {
+              "min": 14.5,
+              "max": 14.5
+            },
+            "annee": "2023",
+            "sources": [
+              "tawjihnet-ensc-2023"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14,
+              "max": 14
+            },
+            "annee": "2024",
+            "sources": [
+              "tawjihnet-ensc-2024"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14.5,
+              "max": 14.5
+            },
+            "annee": "2025",
+            "sources": [
+              "ensc-note"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 14,
+              "max": 14
+            },
+            "annee": "2026",
+            "sources": [
+              "tawjihnet-ensc-2026"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "iscae",
+      "nom": "ISCAE (licence)",
+      "ecoles": [
+        "iscae-casablanca"
+      ],
+      "calcul": "national-regional",
+      "series": {
+        "pc": [
+          {
+            "valeur": {
+              "min": 18.05,
+              "max": 18.05
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 18.67,
+              "max": 18.67
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 18.59,
+              "max": 18.59
+            },
+            "annee": "2025",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 18.7,
+              "max": 18.7
+            },
+            "annee": "2026",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          }
+        ],
+        "svt": [
+          {
+            "valeur": {
+              "min": 17.25,
+              "max": 17.25
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 18.23,
+              "max": 18.23
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 18.14,
+              "max": 18.14
+            },
+            "annee": "2025",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 18.1,
+              "max": 18.1
+            },
+            "annee": "2026",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          }
+        ],
+        "sm": [
+          {
+            "valeur": {
+              "min": 17.25,
+              "max": 17.25
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 17.97,
+              "max": 17.97
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 17.66,
+              "max": 17.66
+            },
+            "annee": "2025",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 17.66,
+              "max": 17.66
+            },
+            "annee": "2026",
+            "sources": [
+              "9rayti-commerce",
+              "tawjih-guide"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "isic",
+      "nom": "ISIC Rabat",
+      "ecoles": [
+        "isic-rabat"
+      ],
+      "calcul": "moyenne-bac",
+      "series": {
+        "toutes": [
+          {
+            "valeur": {
+              "min": 14,
+              "max": 14
+            },
+            "annee": "2026",
+            "sources": [
+              "isic-avis"
+            ]
+          }
+        ]
+      },
+      "remarque": "C'est la moyenne générale du bac. Il faut aussi 14 en arabe, en français et en troisième langue."
+    },
+    {
+      "id": "isitt",
+      "nom": "ISITT Tanger",
+      "ecoles": [
+        "isitt-tanger"
+      ],
+      "calcul": "moyenne-bac",
+      "series": {
+        "toutes": [
+          {
+            "valeur": {
+              "min": 14,
+              "max": 14
+            },
+            "annee": "2024",
+            "sources": [
+              "isitt-avis"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 15.5,
+              "max": 15.5
+            },
+            "annee": "2025",
+            "sources": [
+              "tawjih-guide"
+            ]
+          }
+        ]
+      },
+      "remarque": "C'est la moyenne générale du bac. Le seuil de 2026 n'est pas publié."
+    },
+    {
+      "id": "ispm",
+      "nom": "ISPM Agadir",
+      "ecoles": [
+        "ispm-agadir"
+      ],
+      "calcul": "national-regional",
+      "series": {
+        "toutes": [
+          {
+            "valeur": {
+              "min": 13,
+              "max": 13
+            },
+            "annee": "2025",
+            "sources": [
+              "ispm-avis"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 12,
+              "max": 12
+            },
+            "annee": "2026",
+            "sources": [
+              "tawjihnet-ispm",
+              "dreamjob-ispm"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "medecine",
+      "nom": "Médecine, pharmacie et médecine dentaire",
+      "reseaux": [
+        "fmp",
+        "fmd"
+      ],
+      "calcul": "national-regional",
+      "series": {
+        "toutes": [
+          {
+            "valeur": {
+              "min": 12,
+              "max": 12
+            },
+            "annee": "2023",
+            "sources": [
+              "9rayti-medecine",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 13,
+              "max": 13
+            },
+            "annee": "2024",
+            "sources": [
+              "9rayti-medecine",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 12,
+              "max": 12
+            },
+            "annee": "2025",
+            "sources": [
+              "9rayti-medecine",
+              "tawjih-guide"
+            ]
+          },
+          {
+            "valeur": {
+              "min": 12,
+              "max": 12
+            },
+            "annee": "2026",
+            "sources": [
+              "9rayti-medecine",
+              "tawjih-guide"
+            ]
+          }
+        ]
+      },
+      "remarque": "Le même seuil pour tous les bacs. En 2019, chaque faculté avait le sien : entre 14,18 et 15,18 en médecine."
+    }
+  ],
+  "sans_seuil": {
+    "reseaux": [
+      "est",
+      "fst",
+      "ispits"
+    ],
+    "ecoles": [
+      "eniad-berkane",
+      "ensiab-ait-melloul",
+      "enta-dakhla",
+      "enta-laayoune",
+      "iav-hassan-2",
+      "innia-settat"
+    ]
+  },
+  "sources": [
+    {
+      "id": "tawjih-guide",
+      "titre": "Tawjih.pro : guide des seuils de présélection 2023-2026",
+      "url": "https://tawjih.pro/fr/seuils-preselection-acceder-ecoles-instituts-superieurs-guide-complet",
+      "officielle": false,
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "id": "9rayti-ingenieurs",
+      "titre": "9rayti : seuils des écoles d'ingénieurs, des ENA et de l'ENA Meknès",
+      "url": "https://www.9rayti.com/article/seuils-de-preselection-aux-ecoles-dingenieurs-au-maroc",
+      "officielle": false,
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "id": "9rayti-commerce",
+      "titre": "9rayti : seuils des ENCG et de l'ISCAE",
+      "url": "https://www.9rayti.com/article/seuils-de-preselection-aux-ecoles-de-commerce-au-maroc",
+      "officielle": false,
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "id": "9rayti-medecine",
+      "titre": "9rayti : seuils des facultés de médecine",
+      "url": "https://www.9rayti.com/article/seuils-de-preselection-aux-facultes-de-medecine-maroc",
+      "officielle": false,
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "id": "9rayti-ensam",
+      "titre": "9rayti : seuils des ENSAM 2025-2026",
+      "url": "https://www.9rayti.com/concoursa/concours-ensam-resultats-de-preselection-et-seuils-2025-2026",
+      "officielle": false,
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "id": "tawjihnet-ensam",
+      "titre": "Tawjihnet : présélection des ENSAM 2026-2027",
+      "url": "https://www.tawjihnet.net/preselection-ensam-meknes-casa-rabat-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "tawjihnet-encg",
+      "titre": "Tawjihnet : présélection et seuils du concours ENCG 2026-2027",
+      "url": "https://www.tawjihnet.net/preselection-seuil-concours-encg-tafem-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ensc-note",
+      "titre": "ENSC Kénitra : note de présélection 2025 (PDF)",
+      "url": "https://ensc.uit.ac.ma/wp-content/uploads/2025/07/Note-de-preselection.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "id": "tawjihnet-ensc-2023",
+      "titre": "Tawjihnet : seuils de l'ENSC Kénitra 2023-2024",
+      "url": "https://www.tawjihnet.net/preselction-seuil-ensc-kenitra-chimie-2023-2024/",
+      "officielle": false,
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "id": "tawjihnet-ensc-2024",
+      "titre": "Tawjihnet : seuils de l'ENSC Kénitra 2024-2025",
+      "url": "https://www.tawjihnet.net/preselction-seuil-ensc-kenitra-chimie-2024-2025/",
+      "officielle": false,
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "id": "tawjihnet-ensc-2026",
+      "titre": "Tawjihnet : seuils de l'ENSC Kénitra 2026-2027",
+      "url": "https://www.tawjihnet.net/preselection-seuil-ensc-kenitra-ensck-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "id": "ispm-avis",
+      "titre": "ISPM Agadir : avis de concours 2025-2026 (PDF)",
+      "url": "https://www.ispm.ac.ma/wp-content/uploads/2025/07/Avis-de-concours-2025-2026.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "tawjihnet-ispm",
+      "titre": "Tawjihnet : concours ISPM Agadir 2026-2027",
+      "url": "https://www.tawjihnet.net/concours-ispm-agadir-licence-s1-2026-2027/amp/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "dreamjob-ispm",
+      "titre": "Dreamjob : concours ISPM Agadir 2026-2027",
+      "url": "https://www.dreamjob.ma/orientation/inscription-concours-ispm-agadir-2026-2027/",
+      "officielle": false,
+      "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "isic-avis",
+      "titre": "ISIC : avis des concours d'accès 2026-2027 (PDF)",
+      "url": "https://isic.ac.ma/wp-content/uploads/2026/05/Avis-concours-dacces-les-3-cycles-de-formation_2026-2027.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-24"
+    },
+    {
+      "id": "isitt-avis",
+      "titre": "Ministère du Tourisme : avis du concours de l'ISITT 2024-2025 (PDF)",
+      "url": "https://mtaess.gov.ma/wp-content/uploads/2024/08/Avis-de-concours-dacces-au-CN-de-lISITT-2024-2025.pdf",
+      "officielle": true,
+      "consulte_le": "2026-12-30"
+    }
+  ],
+  "statut_verification": "à vérifier",
+  "verifie_le": null
+}

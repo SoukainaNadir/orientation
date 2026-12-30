@@ -1,6 +1,7 @@
 import { ExternalLink, MapPin } from 'lucide-react';
 import { Link, useParams } from 'react-router';
 import { Bandeau, Bientot, Donnee, Donnees, EnGros, LigneEcole, LigneFiche, LigneMetier, Pile, Section, Sources } from '../composants/base.tsx';
+import { Seuils } from '../composants/Seuils.tsx';
 import { Mots } from '../composants/Mots.tsx';
 import { compter, enumerer, majuscule, t } from '../langue/langue.ts';
 import { catalogue, domaines, ecolesDuReseau, metiers, reseaux, trouver } from '../modele/catalogue.ts';
@@ -44,6 +45,7 @@ export function FicheReseau() {
           <Donnee nom={t('Seuil')} info={reseau.acces.seuil} />
           <Donnee nom={t('Frais')} info={reseau.frais} />
         </Donnees>
+        <div className="mt-4"><Seuils fiche={reseau} /></div>
       </Section>
 
       {concours.length > 0 && (

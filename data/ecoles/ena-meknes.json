@@ -69,10 +69,12 @@
       ]
     },
     "seuil": {
-      "valeur": null,
-      "annee": null,
-      "sources": [],
-      "note": "Présélection sur l'examen national du bac ; le seuil dépend du type de bac et des places."
+      "valeur": "Présélection 2024 : 16,43 en sciences physiques, 15,90 en SVT, 15,61 en sciences mathématiques.",
+      "annee": "2024-2025",
+      "sources": [
+        "9rayti-ingenieurs"
+      ],
+      "note": "Calcul sur l'examen national seul. Le seuil de 2026 n'est pas publié."
     },
     "age": {
       "valeur": "23 ans au plus au 31 décembre 2026.",
@@ -161,6 +163,13 @@
       "url": "https://www.enameknes.ac.ma/",
       "officielle": true,
       "consulte_le": "2026-12-26"
+    },
+    {
+      "id": "9rayti-ingenieurs",
+      "titre": "9rayti : seuils des écoles d'ingénieurs, des ENA et de l'ENA Meknès",
+      "url": "https://www.9rayti.com/article/seuils-de-preselection-aux-ecoles-dingenieurs-au-maroc",
+      "officielle": false,
+      "consulte_le": "2026-12-30"
     }
   ],
   "statut_verification": "à vérifier",
